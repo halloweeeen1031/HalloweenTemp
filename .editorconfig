@@ -10,6 +10,9 @@ cpp_generate_documentation_comments = doxygen_slash_star
 [*.h]
 charset = utf-8-bom
 
+[*.hpp]
+charset = utf-8-bom
+
 [*.cpp]
 charset = utf-8-bom
 
