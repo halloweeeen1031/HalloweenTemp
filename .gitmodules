@@ -1,0 +1,3 @@
+[submodule "Halloween/SDLFramework/lib/SDL3"]
+	path = Halloween/SDLFramework/lib/SDL3
+	url = https://github.com/libsdl-org/SDL.git
