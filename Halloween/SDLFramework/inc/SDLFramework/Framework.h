@@ -48,7 +48,7 @@ private:
     void generateOutput_();
 
 private:
-    Window* mpWindow; //! ウィンドウ
+    Window* mpWindow = nullptr; //! ウィンドウ
 
     bool mIsRunning = true; //! ゲームループが実行中かどうか
 };
