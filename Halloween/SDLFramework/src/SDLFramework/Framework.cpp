@@ -8,6 +8,9 @@
 #pragma once
 #include "SDLFramework/Framework.h"
 
+// framework
+#include "SDLFramework/DebugMacroDefine.h"
+
 // sdl3
 #include <SDL3/SDL.h>
 //------------------------------------------------------------------------------
@@ -21,25 +24,25 @@ class Window final
 {
 public:
     /*!
-     *  @brief  コンストラクタ
+     *  @brief  コンストラクタです。
      */
     Window() = default;
 
     /*!
-     *  @brief  デストラクタ
+     *  @brief  デストラクタです。
      */
     ~Window() = default;
 
 public:
     /*!
-     *  @brief     ウインドウの作成
+     *  @brief     ウインドウの作成します。
      *  @param[in] rect ウインドウの位置とサイズを表す矩形
      *  @return    成功した場合は true を返し、それ以外は false を返します。
      */
     bool create(const SDL_Rect& rect);
 
     /*!
-     *  @brief  ウインドウの破棄
+     *  @brief  ウインドウの破棄します。
      */
     void destroy();
 
@@ -61,14 +64,8 @@ bool Window::create(const SDL_Rect& rect)
         return true;
     }
 
-#if _DEBUG
-
-    SDL_LogError(SDL_LOG_CATEGORY_SYSTEM,
-             "Could not create window. [%s]\n",
-             SDL_GetError());
-
-#endif // _DEBUG
-
+    // NOTE() https://wiki.libsdl.org/SDL3/SDL_GetError
+    FW_LOG_ERROR("Could not create window. [{}]", SDL_GetError());
     return false;
 }
 //------------------------------------------------------------------------------
@@ -89,16 +86,7 @@ bool Framework::initialize()
     // TODO() Video の初期からグラフィックシステム側で行う
     if ( !(SDL_Init(SDL_INIT_EVENTS | SDL_INIT_VIDEO)) )
     {
-#if _DEBUG
-
-        // NOTE() https://wiki.libsdl.org/SDL3/SDL_LogError
-        // NOTE() https://wiki.libsdl.org/SDL3/SDL_GetError
-        SDL_LogError(SDL_LOG_CATEGORY_SYSTEM,
-                 "Failed to initialize the SDL Lib. [%s]\n",
-                 SDL_GetError());
-
-#endif // _DEBUG
-
+        FW_LOG_ERROR("Failed to initialize the SDL Lib. [{}]", SDL_GetError());
         return false;
     }
 
