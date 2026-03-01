@@ -5,7 +5,6 @@
  *  @copyright  (C) Halloween
  */
  //------------------------------------------------------------------------------
-#pragma once
 #include "SDLFramework/Framework.h"
 
 // framework
@@ -13,6 +12,10 @@
 
 // sdl3
 #include <SDL3/SDL.h>
+#include <SDL3/SDL_render.h>
+
+// std
+#include <memory>
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
@@ -35,6 +38,13 @@ public:
 
 public:
     /*!
+     *  @brief  ウインドウのハンドルを取得します。
+     *  @return ハンドルを返します。
+     */
+    Handle getHandle() const noexcept;
+
+public:
+    /*!
      *  @brief     ウインドウの作成します。
      *  @param[in] rect ウインドウの位置とサイズを表す矩形
      *  @return    成功した場合は true を返し、それ以外は false を返します。
@@ -50,9 +60,59 @@ private:
     SDL_Window* mpWindow = nullptr; //! SDL ウインドウ
 };
 //------------------------------------------------------------------------------
+class GraphicsSystem final
+{
+public:
+    /*!
+     *  @brief  コンストラクタです。
+     */
+    GraphicsSystem() = default;
+
+    /*!
+     *  @brief  デストラクタです。
+     */
+    ~GraphicsSystem() = default;
+
+public:
+    /*!
+     *  @brief     レンダラーを作成します。
+     *  @param[in] 描画先ウインドウのハンドル
+     *  @return    成功した場合は true を返し、それ以外は false を返します。
+     */
+    bool createRenderer(Handle window);
+
+    /*!
+     *  @brief  レンダラーを破棄します。
+     */
+    void destroyRenderer();
+
+public:
+    /*!
+     *  @brief 描画をクリアします。
+     * 
+     *  新しいフレームの描画を開始する前に呼び出してください。
+     */
+    void clear();
+
+    /*!
+     *  @brief  バッファを入れ替えます。
+     * 
+     *  画面を更新します。
+     */
+    void present();
+
+private:
+    SDL_Renderer* mpRenderer = nullptr; //! レンダラー
+};
+//------------------------------------------------------------------------------
 /*!
  *  ウインドウ
  */
+//------------------------------------------------------------------------------
+Handle Window::getHandle() const noexcept
+{
+    return mpWindow;
+}
 //------------------------------------------------------------------------------
 bool Window::create(const SDL_Rect& rect)
 {
@@ -60,7 +120,6 @@ bool Window::create(const SDL_Rect& rect)
     mpWindow = SDL_CreateWindow("SDL Framework", rect.w, rect.h, SDL_WINDOW_OPENGL);
     if (mpWindow)
     {
-        // ウインドウの作成に成功
         return true;
     }
 
@@ -74,6 +133,56 @@ void Window::destroy()
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_DestroyWindow
     SDL_DestroyWindow(mpWindow);
     mpWindow = nullptr;
+}
+//------------------------------------------------------------------------------
+/*!
+ *  グラフィックシステム
+ */
+ //------------------------------------------------------------------------------
+bool GraphicsSystem::createRenderer(Handle window)
+{
+    auto* p_window = static_cast<SDL_Window*>(window);
+    if ( !p_window )
+    {
+        FW_LOG_ERROR("Invalid window handle for rendering.");
+        return false;
+    }
+
+    // NOTE() https://wiki.libsdl.org/SDL3/SDL_CreateRenderer
+    // 初期化するレンダリングドライバーは SDL に選択させる
+    mpRenderer = SDL_CreateRenderer(p_window, NULL);
+    if ( mpRenderer )
+    {
+        return true;
+    }
+
+    FW_LOG_ERROR("Failed to create renderer. [{}]", SDL_GetError());
+    return false;
+}
+//------------------------------------------------------------------------------
+void GraphicsSystem::destroyRenderer()
+{
+    // NOTE() https://wiki.libsdl.org/SDL3/SDL_DestroyRenderer
+    SDL_DestroyRenderer(mpRenderer);
+    mpRenderer = nullptr;
+}
+//------------------------------------------------------------------------------
+void GraphicsSystem::clear()
+{
+    // NOTE() https://wiki.libsdl.org/SDL3/SDL_RenderClear
+    if ( !SDL_RenderClear(mpRenderer) )
+    {
+        FW_LOG_ERROR("Failed to clear renderer. [{}]", SDL_GetError());
+    }
+}
+//------------------------------------------------------------------------------
+void GraphicsSystem::present()
+{   
+    // NOTE() https://wiki.libsdl.org/SDL3/SDL_RenderPresent
+    if ( !SDL_RenderPresent(mpRenderer) )
+    {
+        FW_LOG_ERROR("Failed to present renderer. [{}]", SDL_GetError());
+    }
 }
 //------------------------------------------------------------------------------
 /*!
@@ -93,8 +202,15 @@ bool Framework::initialize()
     mpWindow = new Window();
     SDL_assert(mpWindow);
     
-    // ウインドウの作成
     if ( !(mpWindow->create({.x = 0, .y = 0, .w = 1280, .h = 720})) )
+    {
+        return false;
+    }
+
+    mpGraphicsSystem = new GraphicsSystem();
+    SDL_assert(mpGraphicsSystem);
+
+    if ( !(mpGraphicsSystem->createRenderer(mpWindow->getHandle())) )
     {
         return false;
     }
@@ -117,6 +233,13 @@ void Framework::runLoop()
 //------------------------------------------------------------------------------
 void Framework::shutdown()
 {
+    if ( mpGraphicsSystem )
+    {
+        mpGraphicsSystem->destroyRenderer();
+        delete mpGraphicsSystem;
+    }
+    mpGraphicsSystem = nullptr;
+
     if ( mpWindow )
     {
         mpWindow->destroy();
@@ -163,7 +286,11 @@ void Framework::updateGame_()
 //------------------------------------------------------------------------------
 void Framework::generateOutput_()
 {
+    mpGraphicsSystem->clear();
 
+    // TODO() ゲームシーン全体の描画
+
+    mpGraphicsSystem->present();
 }
 //------------------------------------------------------------------------------
 }  //  namespace halloween

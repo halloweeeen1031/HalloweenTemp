@@ -13,6 +13,9 @@ namespace halloween {
 class GraphicsSystem;
 class Window;
 //------------------------------------------------------------------------------
+//! ハンドル
+using Handle = void*;
+//------------------------------------------------------------------------------
 class Framework final
 {
 public:
