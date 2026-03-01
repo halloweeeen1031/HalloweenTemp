@@ -158,7 +158,7 @@
     <ClInclude Include="inc\SDLFramework\DebugLogger.h" />
     <ClInclude Include="inc\SDLFramework\DebugLogger.hpp" />
     <ClInclude Include="inc\SDLFramework\Framework.h" />
-    <ClInclude Include="inc\SDLFramework\FWDebugMacroDefine.h" />
+    <ClInclude Include="inc\SDLFramework\DebugMacroDefine.h" />
     <ClInclude Include="pch.h" />
   </ItemGroup>
   <ItemGroup>

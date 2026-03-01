@@ -33,7 +33,7 @@
     <ClInclude Include="inc\SDLFramework\DebugLogger.hpp">
       <Filter>ヘッダー ファイル\Debug</Filter>
     </ClInclude>
-    <ClInclude Include="inc\SDLFramework\FWDebugMacroDefine.h">
+    <ClInclude Include="inc\SDLFramework\DebugMacroDefine.h">
       <Filter>ヘッダー ファイル\Debug</Filter>
     </ClInclude>
   </ItemGroup>
