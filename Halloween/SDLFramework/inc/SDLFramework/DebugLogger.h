@@ -9,7 +9,7 @@
 
 // std
 #include <format>
-#include <string_view>
+#include <string>
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
@@ -22,7 +22,7 @@ public:
      *  @brief     エラーログを出力します。
      *  @param[in] msg 出力するエラーメッセージ
      */
-    static void LogError(std::string_view msg);
+    static void LogError(const std::string& msg);
 
     /*!
      *  @brief     エラーログを出力します。

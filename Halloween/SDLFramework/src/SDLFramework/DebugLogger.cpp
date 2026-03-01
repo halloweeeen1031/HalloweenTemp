@@ -5,7 +5,6 @@
  *  @copyright  (C) Halloween
  */
 //------------------------------------------------------------------------------
-#pragma once
 #include "SDLFramework/DebugLogger.h"
 
 // sdl3
@@ -15,10 +14,10 @@ namespace halloween {
 //------------------------------------------------------------------------------
 #if _DEBUG
 //------------------------------------------------------------------------------
-void DebugLogger::LogError(std::string_view msg)
+void DebugLogger::LogError(const std::string& msg)
 {
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_LogError
-    SDL_LogError(SDL_LOG_CATEGORY_ERROR, "%s\n", msg.data());
+    SDL_LogError(SDL_LOG_CATEGORY_APPLICATION, "%s\n", msg.c_str());
 }
 //------------------------------------------------------------------------------
 #endif // _DEBUG
