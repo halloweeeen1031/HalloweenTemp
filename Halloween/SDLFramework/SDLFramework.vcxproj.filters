@@ -36,6 +36,9 @@
     <ClInclude Include="inc\SDLFramework\DebugMacroDefine.h">
       <Filter>ヘッダー ファイル\Debug</Filter>
     </ClInclude>
+    <ClInclude Include="inc\SDLFramework\Window.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
@@ -46,6 +49,9 @@
     </ClCompile>
     <ClCompile Include="src\SDLFramework\DebugLogger.cpp">
       <Filter>ソース ファイル\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SDLFramework\Window.cpp">
+      <Filter>ソース ファイル</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>

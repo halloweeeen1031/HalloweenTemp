@@ -160,6 +160,7 @@
     <ClInclude Include="inc\SDLFramework\Framework.h" />
     <ClInclude Include="inc\SDLFramework\DebugMacroDefine.h" />
     <ClInclude Include="pch.h" />
+    <ClInclude Include="inc\SDLFramework\Window.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
@@ -170,6 +171,7 @@
     </ClCompile>
     <ClCompile Include="src\SDLFramework\DebugLogger.cpp" />
     <ClCompile Include="src\SDLFramework\Framework.cpp" />
+    <ClCompile Include="src\SDLFramework\Window.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="lib\SDL3\VisualC\SDL\SDL.vcxproj">
