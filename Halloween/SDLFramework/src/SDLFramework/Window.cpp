@@ -1,6 +1,6 @@
 ﻿//------------------------------------------------------------------------------
 /*! @file
- *  @brief      SDL フレームワーク
+ *  @brief      SDL ウインドウ
  *  @author     Halloween
  *  @copyright  (C) Halloween
  */
@@ -24,14 +24,11 @@ bool Window::create(s32 width, s32 height)
 {
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_CreateWindow
     mHandle = SDL_CreateWindow("SDL Framework", width, height, SDL_WINDOW_OPENGL);
-    if ( mHandle )
-    {
-        return true;
-    }
 
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_GetError
-    FW_LOG_ERROR("Could not create window. [{}]", SDL_GetError());
-    return false;
+    FW_LOG_ERROR_UNLESS(mHandle, "Could not create window. [{}]", SDL_GetError());
+
+    return mHandle;
 }
 //------------------------------------------------------------------------------
 void Window::destroy()

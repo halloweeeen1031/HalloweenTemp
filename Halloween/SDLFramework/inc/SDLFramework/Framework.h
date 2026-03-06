@@ -7,17 +7,28 @@
 //------------------------------------------------------------------------------
 #pragma once
 
+// framework
+#include "SDLFramework/GraphicsSystem.h"
+#include "SDLFramework/Window.h"
+
+// std
+#include <memory>
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
-class GraphicsSystem;
-class Window;
-//------------------------------------------------------------------------------
-//! ハンドル
-using Handle = void*;
-//------------------------------------------------------------------------------
 class Framework final
 {
+public:
+    /*!
+     *  @brief コンストラクタ
+     */
+    Framework();
+
+    /*!
+     *  @brief デストラクタ
+     */
+    ~Framework() = default;
+
 public:
     /*!
      *  @brief  初期化します。
@@ -52,8 +63,8 @@ private:
     void generateOutput_();
 
 private:
-    Window*         mpWindow         = nullptr; //! ウィンドウ
-    GraphicsSystem* mpGraphicsSystem = nullptr; //! グラフィックシステム
+    std::unique_ptr<Window>         mpWindow         = nullptr; //! ウィンドウ
+    std::unique_ptr<GraphicsSystem> mpGraphicsSystem = nullptr; //! グラフィックシステム
 
     bool mIsRunning = true; //! ゲームループが実行中かどうか
 };
