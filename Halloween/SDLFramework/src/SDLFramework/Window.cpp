@@ -15,30 +15,112 @@
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
+/*!
+ *  宣言
+ */
+//------------------------------------------------------------------------------
+class Window::Impl final
+{
+public:
+    /*!
+     *  @brief  ウインドウが有効か取得します。
+     *  @return 有効な場合は true を返します。
+     */
+    bool isValid() const noexcept
+    {
+        const bool is_valid = mpWindow;
+        return is_valid;
+    }
+
+    /*!
+     *  @brief  ハンドルを取得します。
+     *  @return ハンドルを返します。
+     */
+    Handle get() const noexcept
+    {
+        return mpWindow;
+    }
+
+public:
+    /*!
+     *  @brief     ウインドウの作成します。
+     *  @param[in] width  ウインドウの横幅
+     *  @param[in] height ウインドウの縦幅
+     *  @return    成功した場合は true を返し、それ以外は false を返します。
+     */
+    void create(s32 width, s32 height);
+
+    /*!
+     *  @brief  ウインドウの破棄します。
+     */
+    void destroy();
+
+private:
+    SDL_Window* mpWindow = nullptr; //! ウインドウ
+};
+//------------------------------------------------------------------------------
+/*!
+ *  ウインドウの実装クラス
+ */
+//------------------------------------------------------------------------------
+void Window::Impl::create(s32 width, s32 height)
+{
+    if ( isValid() )
+    {
+        FW_LOG_WARNING("Window has already been created.");
+        return;
+    }
+
+    // NOTE() https://wiki.libsdl.org/SDL3/SDL_CreateWindow
+    mpWindow = SDL_CreateWindow("SDL Framework", width, height, SDL_WINDOW_OPENGL);
+
+    // NOTE() https://wiki.libsdl.org/SDL3/SDL_GetError
+    FW_LOG_ERROR_UNLESS(mpWindow, "Could not create window. [{}]", SDL_GetError());
+}
+//------------------------------------------------------------------------------
+void Window::Impl::destroy()
+{
+    if ( !isValid() )
+    {
+        FW_LOG_WARNING("Window has not been created.");
+        return;
+    }
+
+    // NOTE() https://wiki.libsdl.org/SDL3/SDL_DestroyWindow
+    SDL_DestroyWindow(mpWindow);
+
+    mpWindow = nullptr;
+}
+//------------------------------------------------------------------------------
+/*!
+ *  ウインドウ
+ */
+//------------------------------------------------------------------------------
+Window::Window()
+    : mpImpl(std::make_unique<Impl>())
+{
+}
+//------------------------------------------------------------------------------
+Window::~Window()
+{
+    mpImpl.reset();
+}
+//------------------------------------------------------------------------------
 Handle Window::getHandle() const noexcept
 {
-    return mHandle;
+    return mpImpl->get();
 }
 //------------------------------------------------------------------------------
 bool Window::create(s32 width, s32 height)
 {
-    // NOTE() https://wiki.libsdl.org/SDL3/SDL_CreateWindow
-    mHandle = SDL_CreateWindow("SDL Framework", width, height, SDL_WINDOW_OPENGL);
+    mpImpl->create(width, height);
 
-    // NOTE() https://wiki.libsdl.org/SDL3/SDL_GetError
-    FW_LOG_ERROR_UNLESS(mHandle, "Could not create window. [{}]", SDL_GetError());
-
-    return mHandle;
+    return mpImpl->isValid();
 }
 //------------------------------------------------------------------------------
 void Window::destroy()
 {
-    if ( auto* p_window = static_cast<SDL_Window*>(mHandle) )
-    {
-        // NOTE() https://wiki.libsdl.org/SDL3/SDL_DestroyWindow
-        SDL_DestroyWindow(p_window);
-    }
-    mHandle = nullptr;
+    mpImpl->destroy();
 }
 //------------------------------------------------------------------------------
 }  //  namespace halloween

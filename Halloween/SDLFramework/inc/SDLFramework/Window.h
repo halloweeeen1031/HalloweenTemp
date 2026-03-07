@@ -9,22 +9,24 @@
 
 // framework
 #include "SDLFramework/Handle.h"
+
+// std
+#include <memory>
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
-//! ウインドウ
 class Window final
 {
 public:
     /*!
      *  @brief  コンストラクタです。
      */
-    Window() = default;
+    Window();
 
     /*!
      *  @brief  デストラクタです。
      */
-    ~Window() = default;
+    ~Window();
 
 public:
     /*!
@@ -48,7 +50,11 @@ public:
     void destroy();
 
 private:
-    Handle mHandle = nullptr; //! ウインドウハンドル
+    //! ウインドウクラスの実体
+    class Impl;
+
+private:
+    std::unique_ptr<Impl> mpImpl; //! ウインドウ
 };
 //------------------------------------------------------------------------------
 }  //  namespace halloween
