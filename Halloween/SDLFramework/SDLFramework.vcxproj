@@ -161,6 +161,7 @@
     <ClInclude Include="inc\SDLFramework\DebugMacroDefine.h" />
     <ClInclude Include="inc\SDLFramework\GraphicsSystem.h" />
     <ClInclude Include="inc\SDLFramework\Handle.h" />
+    <ClInclude Include="inc\SDLFramework\Renderer.h" />
     <ClInclude Include="pch.h" />
     <ClInclude Include="inc\SDLFramework\Window.h" />
   </ItemGroup>
@@ -174,6 +175,7 @@
     <ClCompile Include="src\SDLFramework\DebugLogger.cpp" />
     <ClCompile Include="src\SDLFramework\Framework.cpp" />
     <ClCompile Include="src\SDLFramework\GraphicsSystem.cpp" />
+    <ClCompile Include="src\SDLFramework\Renderer.cpp" />
     <ClCompile Include="src\SDLFramework\Window.cpp" />
   </ItemGroup>
   <ItemGroup>
