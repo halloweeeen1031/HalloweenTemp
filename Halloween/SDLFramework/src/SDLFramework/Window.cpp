@@ -51,7 +51,7 @@ public:
     void create(s32 width, s32 height);
 
     /*!
-     *  @brief  ウインドウの破棄します。
+     *  @brief  ウインドウを破棄します。
      */
     void destroy();
 
