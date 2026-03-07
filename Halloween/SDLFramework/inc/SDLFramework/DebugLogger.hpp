@@ -23,6 +23,13 @@ void DebugLogger::LogError(std::format_string<Args...> fmt, Args&&... args)
     LogError(msg);
 }
 //------------------------------------------------------------------------------
+template<typename... Args>
+void DebugLogger::LogWarning(std::format_string<Args...> fmt, Args&&... args)
+{
+    const std::string msg = std::format(fmt, std::forward<Args>(args)...);
+    LogWarning(msg);
+}
+//------------------------------------------------------------------------------
 #endif // _DEBUG
 //------------------------------------------------------------------------------
 }  //  namespace halloween

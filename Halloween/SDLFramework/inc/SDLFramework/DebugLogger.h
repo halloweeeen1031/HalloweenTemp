@@ -32,6 +32,21 @@ public:
      */
     template<typename... Args>
     static void LogError(std::format_string<Args...> fmt, Args&&... args);
+
+    /*!
+     *  @brief     ワーニングログを出力します。
+     *  @param[in] msg 出力するエラーメッセージ
+     */
+    static void LogWarning(const std::string& msg);
+
+    /*!
+     *  @brief     ワーニングログを出力します。
+     *  @tparam    Args フォーマット文字列に渡す引数
+     *  @param[in] fmt  出力するログのフォーマット
+     *  @param[in] args フォーマットに渡す引数
+     */
+    template<typename... Args>
+    static void LogWarning(std::format_string<Args...> fmt, Args&&... args);
 };
 //------------------------------------------------------------------------------
 #endif // _DEBUG
