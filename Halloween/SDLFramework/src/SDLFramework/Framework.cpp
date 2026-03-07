@@ -43,12 +43,12 @@ bool Framework::initialize()
     constexpr s32 cWindowWidth  = 1280; // ウインドウの横幅
     constexpr s32 cWindowHeight = 720;  // ウインドウの縦幅
 
-    if ( !(mpWindow && mpWindow->create(cWindowWidth, cWindowHeight)) )
+    if ( !(mpWindow->create(cWindowWidth, cWindowHeight)) )
     {
         return false;
     }
 
-    if ( !(mpGraphicsSystem && mpGraphicsSystem->createRenderer(mpWindow->getHandle())) )
+    if ( !(mpGraphicsSystem->initialize(mpWindow.get())) )
     {
         return false;
     }
@@ -71,15 +71,9 @@ void Framework::runLoop()
 //------------------------------------------------------------------------------
 void Framework::shutdown()
 {
-    if ( mpGraphicsSystem )
-    {
-        mpGraphicsSystem->destroyRenderer();
-    }
+    mpGraphicsSystem->finalize();
 
-    if ( mpWindow )
-    {
-        mpWindow->destroy();
-    }
+    mpWindow->destroy();
 
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_Quit
     SDL_Quit();
@@ -120,16 +114,7 @@ void Framework::updateGame_()
 //------------------------------------------------------------------------------
 void Framework::generateOutput_()
 {
-    if ( !mpGraphicsSystem )
-    {
-        return;
-    }
-
-    mpGraphicsSystem->clear();
-
-    // TODO() ゲームシーン全体の描画
-
-    mpGraphicsSystem->present();
+    mpGraphicsSystem->update();
 }
 //------------------------------------------------------------------------------
 }  //  namespace halloween

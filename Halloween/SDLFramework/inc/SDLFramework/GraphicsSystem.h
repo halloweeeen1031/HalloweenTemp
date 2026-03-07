@@ -7,10 +7,13 @@
 //------------------------------------------------------------------------------
 #pragma once
 
-// framework
-#include "SDLFramework/Handle.h"
+// std
+#include <memory>
 //------------------------------------------------------------------------------
 namespace halloween {
+//------------------------------------------------------------------------------
+class Renderer;
+class Window;
 //------------------------------------------------------------------------------
 class GraphicsSystem final
 {
@@ -18,43 +21,33 @@ public:
     /*!
      *  @brief  コンストラクタです。
      */
-    GraphicsSystem() = default;
+    GraphicsSystem();
 
     /*!
      *  @brief  デストラクタです。
      */
-    ~GraphicsSystem() = default;
+    ~GraphicsSystem();
 
 public:
     /*!
-     *  @brief     レンダラーを作成します。
-     *  @param[in] 描画先ウインドウのハンドル
+     *  @brief     初期化処理です。
+     *  @param[in] p_window 描画先ウインドウ
      *  @return    成功した場合は true を返し、それ以外は false を返します。
      */
-    bool createRenderer(Handle window_handle);
+    bool initialize(Window* p_window);
 
     /*!
-     *  @brief  レンダラーを破棄します。
+     *  @brief  終了処理です。
      */
-    void destroyRenderer();
-
-public:
-    /*!
-     *  @brief 描画をクリアします。
-     *
-     *  新しいフレームの描画を開始する前に呼び出してください。
-     */
-    void clear();
+    void finalize();
 
     /*!
-     *  @brief  バッファを入れ替えます。
-     *
-     *  画面を更新します。
+     *  @brief  更新処理です。
      */
-    void present();
+    void update();
 
 private:
-    Handle mHandle = nullptr; //! レンダラーハンドル
+    std::unique_ptr<Renderer> mpRenderer; //! レンダラー
 };
 //------------------------------------------------------------------------------
 }  //  namespace halloween
