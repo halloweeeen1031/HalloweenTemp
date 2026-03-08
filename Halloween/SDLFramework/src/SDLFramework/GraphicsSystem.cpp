@@ -18,12 +18,10 @@ namespace halloween {
 GraphicsSystem::GraphicsSystem()
     : mpRenderer(std::make_unique<Renderer>())
 {
-
 }
 //------------------------------------------------------------------------------
 GraphicsSystem::~GraphicsSystem()
 {
-
 }
 //------------------------------------------------------------------------------
 /*!*/

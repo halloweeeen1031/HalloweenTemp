@@ -17,6 +17,8 @@ class Window;
 //------------------------------------------------------------------------------
 class GraphicsSystem final
 {
+    friend class Framework;
+
 public:
     /*!
      *  @brief  コンストラクタです。
@@ -28,7 +30,7 @@ public:
      */
     ~GraphicsSystem();
 
-public:
+private:
     /*!
      *  @brief     初期化処理です。
      *  @param[in] p_window 描画先ウインドウ
@@ -47,7 +49,7 @@ public:
     void update();
 
 private:
-    std::unique_ptr<Renderer> mpRenderer; //! レンダラー
+    std::unique_ptr<Renderer> mpRenderer = nullptr; //! レンダラー
 };
 //------------------------------------------------------------------------------
 }  //  namespace halloween
