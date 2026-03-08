@@ -7,14 +7,13 @@
 //------------------------------------------------------------------------------
 #pragma once
 
-// framework
-#include "SDLFramework/GraphicsSystem.h"
-#include "SDLFramework/Window.h"
-
 // std
 #include <memory>
 //------------------------------------------------------------------------------
 namespace halloween {
+//------------------------------------------------------------------------------
+class GraphicsSystem;
+class Window;
 //------------------------------------------------------------------------------
 class Framework final
 {
@@ -27,7 +26,7 @@ public:
     /*!
      *  @brief デストラクタ
      */
-    ~Framework() = default;
+    ~Framework();
 
 public:
     /*!
