@@ -24,6 +24,20 @@ class Renderer::Impl final
 {
 public:
     /*!
+     *  @brief  コンストラクタです。
+     */
+    Impl() = default;
+
+    /*!
+     *  @brief  デストラクタです。
+     */
+    ~Impl()
+    {
+        destroy();
+    }
+
+public:
+    /*!
      *  @brief  レンダラーが有効か取得します。
      *  @return 有効な場合は true を返します。
      */
@@ -62,7 +76,7 @@ public:
     void present();
 
 private:
-    SDL_Renderer* mpRenderer; //! レンダラー
+    SDL_Renderer* mpRenderer = nullptr; //! レンダラー
 };
 //------------------------------------------------------------------------------
 /*!
@@ -146,7 +160,6 @@ Renderer::Renderer()
 //------------------------------------------------------------------------------
 Renderer::~Renderer()
 {
-    mpImpl.reset();
 }
 //------------------------------------------------------------------------------
 /*!*/
