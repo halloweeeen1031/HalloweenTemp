@@ -9,15 +9,13 @@
 
 // framework
 #include "SDLFramework/DebugMacroDefine.h"
+#include "SDLFramework/GraphicsSystem.h"
+#include "SDLFramework/Window.h"
 
 // sdl3
 #include <SDL3/SDL.h>
 //------------------------------------------------------------------------------
 namespace halloween {
-//------------------------------------------------------------------------------
-/*!
- *  グラフィックシステム
- */
 //------------------------------------------------------------------------------
 /*!
  *  フレームワーク
@@ -27,7 +25,10 @@ Framework::Framework()
     : mpWindow(std::make_unique<Window>())
     , mpGraphicsSystem(std::make_unique<GraphicsSystem>())
 {
-
+}
+//------------------------------------------------------------------------------
+Framework::~Framework()
+{
 }
 //------------------------------------------------------------------------------
 bool Framework::initialize()
