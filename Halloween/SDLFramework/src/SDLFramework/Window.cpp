@@ -50,7 +50,7 @@ public:
      *  @brief  ハンドルを取得します。
      *  @return ハンドルを返します。
      */
-    Handle get() const noexcept
+    Handle getHandle() const noexcept
     {
         return mpWindow;
     }
@@ -111,7 +111,7 @@ Window::~Window()
 //------------------------------------------------------------------------------
 Handle Window::getHandle() const noexcept
 {
-    return mpImpl->get();
+    return mpImpl->getHandle();
 }
 //------------------------------------------------------------------------------
 bool Window::create(s32 width, s32 height)
