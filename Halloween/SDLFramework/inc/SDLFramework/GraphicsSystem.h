@@ -17,8 +17,6 @@ class Window;
 //------------------------------------------------------------------------------
 class GraphicsSystem final
 {
-    friend class Framework;
-
 public:
     /*!
      *  @brief  コンストラクタです。
@@ -30,7 +28,7 @@ public:
      */
     ~GraphicsSystem();
 
-private:
+public:
     /*!
      *  @brief     初期化処理です。
      *  @param[in] p_window 描画先ウインドウ
