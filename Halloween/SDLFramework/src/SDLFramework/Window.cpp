@@ -84,6 +84,8 @@ bool Window::Impl::create(s32 width, s32 height)
 
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_GetError
     FW_LOG_ERROR_UNLESS(mpWindow, "Could not create window. [{}]", SDL_GetError());
+
+    return isValid();
 }
 //------------------------------------------------------------------------------
 void Window::Impl::destroy()
