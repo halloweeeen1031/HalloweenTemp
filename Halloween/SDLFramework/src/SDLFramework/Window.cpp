@@ -23,6 +23,20 @@ class Window::Impl final
 {
 public:
     /*!
+     *  @brief  コンストラクタです。
+     */
+    Impl() = default;
+
+    /*!
+     *  @brief  デストラクタです。
+     */
+    ~Impl()
+    {
+        destroy();
+    }
+
+public:
+    /*!
      *  @brief  ウインドウが有効か取得します。
      *  @return 有効な場合は true を返します。
      */
@@ -48,7 +62,7 @@ public:
      *  @param[in] height ウインドウの縦幅
      *  @return    成功した場合は true を返し、それ以外は false を返します。
      */
-    void create(s32 width, s32 height);
+    bool create(s32 width, s32 height);
 
     /*!
      *  @brief  ウインドウを破棄します。
@@ -63,14 +77,8 @@ private:
  *  ウインドウの実体クラス
  */
 //------------------------------------------------------------------------------
-void Window::Impl::create(s32 width, s32 height)
+bool Window::Impl::create(s32 width, s32 height)
 {
-    if ( isValid() )
-    {
-        FW_LOG_WARNING("Window has already been created.");
-        return;
-    }
-
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_CreateWindow
     mpWindow = SDL_CreateWindow("SDL Framework", width, height, SDL_WINDOW_OPENGL);
 
@@ -80,12 +88,6 @@ void Window::Impl::create(s32 width, s32 height)
 //------------------------------------------------------------------------------
 void Window::Impl::destroy()
 {
-    if ( !isValid() )
-    {
-        FW_LOG_WARNING("Window has not been created.");
-        return;
-    }
-
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_DestroyWindow
     SDL_DestroyWindow(mpWindow);
 
@@ -103,7 +105,6 @@ Window::Window()
 //------------------------------------------------------------------------------
 Window::~Window()
 {
-    mpImpl.reset();
 }
 //------------------------------------------------------------------------------
 Handle Window::getHandle() const noexcept
@@ -113,13 +114,23 @@ Handle Window::getHandle() const noexcept
 //------------------------------------------------------------------------------
 bool Window::create(s32 width, s32 height)
 {
-    mpImpl->create(width, height);
+    if ( mpImpl->isValid() )
+    {
+        FW_LOG_WARNING("Window has already been created.");
+        return true;
+    }
 
-    return mpImpl->isValid();
+    return mpImpl->create(width, height);
 }
 //------------------------------------------------------------------------------
 void Window::destroy()
 {
+    if ( !(mpImpl->isValid()) )
+    {
+        FW_LOG_WARNING("Window has not been created.");
+        return;
+    }
+
     mpImpl->destroy();
 }
 //------------------------------------------------------------------------------
