@@ -63,7 +63,7 @@ private:
     class Impl;
 
 private:
-    std::unique_ptr<Impl> mpImpl; //! レンダラー
+    std::unique_ptr<Impl> mpImpl = nullptr; //! レンダラー
 };
 //------------------------------------------------------------------------------
 }  //  namespace halloween
