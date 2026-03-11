@@ -7,18 +7,15 @@
 //------------------------------------------------------------------------------
 #pragma once
 
-// framework
-#include "SDLFramework/Window.h"
-
 // std
 #include <memory>
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
+class Window;
+//------------------------------------------------------------------------------
 class Renderer final
 {
-    friend class GraphicsSystem;
-
 public:
     /*!
      *  コンストラクタ
@@ -30,7 +27,7 @@ public:
      */
     ~Renderer();
 
-private:
+public:
     /*!
      *  @brief     レンダラーを作成します。
      *  @param[in] 描画先ウインドウ
@@ -43,7 +40,7 @@ private:
      */
     void destroy();
 
-private:
+public:
     /*!
      *  @brief 描画をクリアします。
      *

@@ -53,7 +53,7 @@ public:
      *  @param[in] 描画先ウインドウ
      *  @return    成功した場合は true を返し、それ以外は false を返します。
      */
-    void create(Window* p_window);
+    bool create(Window* p_window);
 
     /*!
      *  @brief  レンダラーを破棄します。
@@ -87,32 +87,25 @@ private:
  *  レンダラーの実体クラス
  */
 //------------------------------------------------------------------------------
-void Renderer::Impl::create(Window* p_window)
+bool Renderer::Impl::create(Window* p_window)
 {
-    if ( isValid() )
+    SDL_Window* p_sdl_window = nullptr;
+    if ( p_window )
     {
-        FW_LOG_WARNING("Window has already been created.");
-        return;
+        p_sdl_window = static_cast<SDL_Window*>(p_window->getHandle());
     }
 
-    if ( auto* ptr = static_cast<SDL_Window*>(p_window->getHandle()) )
-    {
-        // NOTE() https://wiki.libsdl.org/SDL3/SDL_CreateRenderer
-        // 初期化するレンダリングドライバーは SDL に選択させる
-        mpRenderer = SDL_CreateRenderer(ptr, NULL);
-    }
+    // NOTE() https://wiki.libsdl.org/SDL3/SDL_CreateRenderer
+    // 初期化するレンダリングドライバーは SDL に選択させる
+    mpRenderer = SDL_CreateRenderer(p_sdl_window, NULL);
 
     FW_LOG_ERROR_UNLESS(mpRenderer, "Failed to create renderer. [{}]", SDL_GetError());
+
+    return isValid();
 }
 //------------------------------------------------------------------------------
 void Renderer::Impl::destroy()
 {
-    if ( !isValid() )
-    {
-        FW_LOG_WARNING("Window has not been created.");
-        return;
-    }
-
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_DestroyRenderer
     SDL_DestroyRenderer(mpRenderer);
 
@@ -123,11 +116,6 @@ void Renderer::Impl::destroy()
 //------------------------------------------------------------------------------
 void Renderer::Impl::clear()
 {
-    if ( !isValid() )
-    {
-        return;
-    }
-
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_RenderClear
     if ( !SDL_RenderClear(mpRenderer) )
     {
@@ -137,11 +125,6 @@ void Renderer::Impl::clear()
 //------------------------------------------------------------------------------
 void Renderer::Impl::present()
 {
-    if ( !isValid() )
-    {
-        return;
-    }
-
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_RenderPresent
     if ( !SDL_RenderPresent(mpRenderer) )
     {
@@ -166,13 +149,23 @@ Renderer::~Renderer()
 //------------------------------------------------------------------------------
 bool Renderer::create(Window* p_window)
 {
-    mpImpl->create(p_window);
+    if ( mpImpl->isValid() )
+    {
+        FW_LOG_WARNING("Renderer has already been created.");
+        return true;
+    }
 
-    return mpImpl->isValid();
+    return mpImpl->create(p_window);
 }
 //------------------------------------------------------------------------------
 void Renderer::destroy()
 {
+    if ( !(mpImpl->isValid()) )
+    {
+        FW_LOG_WARNING("Renderer has not been created.");
+        return;
+    }
+
     mpImpl->destroy();
 }
 //------------------------------------------------------------------------------
@@ -180,11 +173,21 @@ void Renderer::destroy()
 //------------------------------------------------------------------------------
 void Renderer::clear()
 {
+    if ( !(mpImpl->isValid()) )
+    {
+        return;
+    }
+
     mpImpl->clear();
 }
 //------------------------------------------------------------------------------
 void Renderer::present()
 {
+    if ( !(mpImpl->isValid()) )
+    {
+        return;
+    }
+
     mpImpl->present();
 }
 //------------------------------------------------------------------------------
