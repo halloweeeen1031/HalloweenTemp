@@ -163,6 +163,7 @@
     <ClInclude Include="inc\SDLFramework\Handle.h" />
     <ClInclude Include="inc\SDLFramework\Passkey.h" />
     <ClInclude Include="inc\SDLFramework\Renderer.h" />
+    <ClInclude Include="inc\SDLFramework\RendererComponent.h" />
     <ClInclude Include="inc\SDLFramework\Singleton.h" />
     <ClInclude Include="pch.h" />
     <ClInclude Include="inc\SDLFramework\Window.h" />
@@ -178,6 +179,7 @@
     <ClCompile Include="src\SDLFramework\Framework.cpp" />
     <ClCompile Include="src\SDLFramework\GraphicsSystem.cpp" />
     <ClCompile Include="src\SDLFramework\Renderer.cpp" />
+    <ClCompile Include="src\SDLFramework\RendererComponent.cpp" />
     <ClCompile Include="src\SDLFramework\Window.cpp" />
   </ItemGroup>
   <ItemGroup>

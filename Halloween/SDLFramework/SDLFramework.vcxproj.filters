@@ -19,6 +19,15 @@
     <Filter Include="ソース ファイル\Debug">
       <UniqueIdentifier>{03e19549-818f-4177-a504-0bd34a0d8347}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\Graphics">
+      <UniqueIdentifier>{bd2a5f9b-74d1-47a0-9daf-edf2279d1c68}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Graphics">
+      <UniqueIdentifier>{adab66e3-51af-47ff-b30d-590772a5470f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Core">
+      <UniqueIdentifier>{245cd257-c433-4170-99b8-edc267e9786b}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -36,22 +45,25 @@
     <ClInclude Include="inc\SDLFramework\DebugMacroDefine.h">
       <Filter>ヘッダー ファイル\Debug</Filter>
     </ClInclude>
-    <ClInclude Include="inc\SDLFramework\Window.h">
+    <ClInclude Include="inc\SDLFramework\RendererComponent.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
     <ClInclude Include="inc\SDLFramework\GraphicsSystem.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="inc\SDLFramework\Handle.h">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>ヘッダー ファイル\Graphics</Filter>
     </ClInclude>
     <ClInclude Include="inc\SDLFramework\Renderer.h">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>ヘッダー ファイル\Graphics</Filter>
     </ClInclude>
     <ClInclude Include="inc\SDLFramework\Passkey.h">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>ヘッダー ファイル\Core</Filter>
     </ClInclude>
     <ClInclude Include="inc\SDLFramework\Singleton.h">
+      <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\SDLFramework\Window.h">
+      <Filter>ヘッダー ファイル\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\SDLFramework\Handle.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
   </ItemGroup>
@@ -65,14 +77,17 @@
     <ClCompile Include="src\SDLFramework\DebugLogger.cpp">
       <Filter>ソース ファイル\Debug</Filter>
     </ClCompile>
-    <ClCompile Include="src\SDLFramework\Window.cpp">
+    <ClCompile Include="src\SDLFramework\RendererComponent.cpp">
       <Filter>ソース ファイル</Filter>
     </ClCompile>
     <ClCompile Include="src\SDLFramework\GraphicsSystem.cpp">
-      <Filter>ソース ファイル</Filter>
+      <Filter>ソース ファイル\Graphics</Filter>
     </ClCompile>
     <ClCompile Include="src\SDLFramework\Renderer.cpp">
-      <Filter>ソース ファイル</Filter>
+      <Filter>ソース ファイル\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SDLFramework\Window.cpp">
+      <Filter>ソース ファイル\Graphics</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
