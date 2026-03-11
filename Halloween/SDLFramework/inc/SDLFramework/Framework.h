@@ -62,8 +62,7 @@ private:
     void generateOutput_();
 
 private:
-    std::unique_ptr<Window>         mpWindow         = nullptr; //! ウィンドウ
-    std::unique_ptr<GraphicsSystem> mpGraphicsSystem = nullptr; //! グラフィックシステム
+    std::unique_ptr<Window> mpWindow = nullptr; //! ウィンドウ
 
     bool mIsRunning = true; //! ゲームループが実行中かどうか
 };

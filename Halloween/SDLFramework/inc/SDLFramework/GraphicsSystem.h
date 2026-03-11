@@ -7,6 +7,9 @@
 //------------------------------------------------------------------------------
 #pragma once
 
+// sdl
+#include "SDLFramework/Singleton.h"
+
 // std
 #include <memory>
 //------------------------------------------------------------------------------
@@ -17,16 +20,7 @@ class Window;
 //------------------------------------------------------------------------------
 class GraphicsSystem final
 {
-public:
-    /*!
-     *  @brief  コンストラクタです。
-     */
-    GraphicsSystem();
-
-    /*!
-     *  @brief  デストラクタです。
-     */
-    ~GraphicsSystem();
+    H_SINGLETON(GraphicsSystem);
 
 public:
     /*!

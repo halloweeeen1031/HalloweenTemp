@@ -23,7 +23,6 @@ namespace halloween {
 //------------------------------------------------------------------------------
 Framework::Framework()
     : mpWindow(std::make_unique<Window>())
-    , mpGraphicsSystem(std::make_unique<GraphicsSystem>())
 {
 }
 //------------------------------------------------------------------------------
@@ -49,7 +48,7 @@ bool Framework::initialize()
         return false;
     }
 
-    if ( !(mpGraphicsSystem->initialize(mpWindow.get())) )
+    if ( !(GraphicsSystem::Get()->initialize(mpWindow.get())) )
     {
         return false;
     }
@@ -72,7 +71,7 @@ void Framework::runLoop()
 //------------------------------------------------------------------------------
 void Framework::shutdown()
 {
-    mpGraphicsSystem->finalize();
+    GraphicsSystem::Get()->finalize();
 
     mpWindow->destroy();
 
@@ -115,7 +114,7 @@ void Framework::updateGame_()
 //------------------------------------------------------------------------------
 void Framework::generateOutput_()
 {
-    mpGraphicsSystem->update();
+    GraphicsSystem::Get()->update();
 }
 //------------------------------------------------------------------------------
 }  //  namespace halloween
