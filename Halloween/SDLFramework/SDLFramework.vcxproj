@@ -155,6 +155,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="inc\SDLFramework\Alias.h" />
     <ClInclude Include="inc\SDLFramework\DebugLogger.h" />
     <ClInclude Include="inc\SDLFramework\DebugLogger.hpp" />
     <ClInclude Include="inc\SDLFramework\Framework.h" />
