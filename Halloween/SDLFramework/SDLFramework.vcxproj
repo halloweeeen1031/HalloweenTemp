@@ -164,6 +164,7 @@
     <ClInclude Include="inc\SDLFramework\GraphicsSystem.h" />
     <ClInclude Include="inc\SDLFramework\Handle.h" />
     <ClInclude Include="inc\SDLFramework\Passkey.h" />
+    <ClInclude Include="inc\SDLFramework\Rect.h" />
     <ClInclude Include="inc\SDLFramework\Renderer.h" />
     <ClInclude Include="inc\SDLFramework\RendererComponent.h" />
     <ClInclude Include="inc\SDLFramework\Singleton.h" />
