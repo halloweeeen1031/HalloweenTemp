@@ -10,16 +10,13 @@
 // framework
 #include "SDLFramework/DebugMacroDefine.h"
 #include "SDLFramework/GraphicsSystem.h"
+#include "SDLFramework/RendererComponent.h"
 #include "SDLFramework/Window.h"
 
 // sdl3
 #include <SDL3/SDL.h>
 //------------------------------------------------------------------------------
 namespace halloween {
-//------------------------------------------------------------------------------
-/*!
- *  フレームワーク
- */
 //------------------------------------------------------------------------------
 Framework::Framework()
     : mpWindow(std::make_unique<Window>())
@@ -109,7 +106,6 @@ void Framework::processInput_()
 //------------------------------------------------------------------------------
 void Framework::updateGame_()
 {
-
 }
 //------------------------------------------------------------------------------
 void Framework::generateOutput_()
