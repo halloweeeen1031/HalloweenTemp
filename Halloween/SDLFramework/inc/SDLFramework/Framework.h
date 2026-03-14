@@ -13,6 +13,7 @@
 namespace halloween {
 //------------------------------------------------------------------------------
 class GraphicsSystem;
+class RendererComponent;
 class Window;
 //------------------------------------------------------------------------------
 class Framework final
@@ -65,6 +66,10 @@ private:
     std::unique_ptr<Window> mpWindow = nullptr; //! ウィンドウ
 
     bool mIsRunning = true; //! ゲームループが実行中かどうか
+
+    // ゲームオブジェクト
+    std::unique_ptr<RendererComponent> mpTopWall    = nullptr; //! 上の壁
+    std::unique_ptr<RendererComponent> mpBottomWall = nullptr; //! 下の壁
 };
 //------------------------------------------------------------------------------
 }  //  namespace halloween

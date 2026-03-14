@@ -16,6 +16,13 @@
 // sdl3
 #include <SDL3/SDL.h>
 //------------------------------------------------------------------------------
+namespace {
+//------------------------------------------------------------------------------
+constexpr halloween::s32 cWindowWidth  = 1280; // ウインドウの横幅
+constexpr halloween::s32 cWindowHeight = 720;  // ウインドウの縦幅
+//------------------------------------------------------------------------------
+}  //  namespace 
+//------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
 Framework::Framework()
@@ -37,9 +44,6 @@ bool Framework::initialize()
         return false;
     }
     
-    constexpr s32 cWindowWidth  = 1280; // ウインドウの横幅
-    constexpr s32 cWindowHeight = 720;  // ウインドウの縦幅
-
     if ( !(mpWindow->create(cWindowWidth, cWindowHeight)) )
     {
         return false;
@@ -49,6 +53,10 @@ bool Framework::initialize()
     {
         return false;
     }
+
+    // NOTE() 仮にここでゲームオブジェクトを生成する
+    mpTopWall    = std::make_unique<RendererComponent>();
+    mpBottomWall = std::make_unique<RendererComponent>();
 
     // SDL ライブラリの初期化に成功
     return true;
@@ -106,6 +114,18 @@ void Framework::processInput_()
 //------------------------------------------------------------------------------
 void Framework::updateGame_()
 {
+    constexpr f32 cWallWidth  = 1280.f;  // 壁の幅
+    constexpr f32 cWallHeight = 15.f;    // 壁の高さ
+
+    Rectf wall_rect{.x = 0.f, .width = cWallWidth, .height = cWallHeight};
+
+    wall_rect.y = (cWindowHeight - wall_rect.height) / 2.f;
+    mpTopWall->setRect(wall_rect);
+    mpTopWall->update();
+
+    wall_rect.y = -(cWindowHeight - wall_rect.height) / 2.f;
+    mpBottomWall->setRect(wall_rect);
+    mpBottomWall->update();
 }
 //------------------------------------------------------------------------------
 void Framework::generateOutput_()
