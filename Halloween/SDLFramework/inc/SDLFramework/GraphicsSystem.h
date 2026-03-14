@@ -7,7 +7,7 @@
 //------------------------------------------------------------------------------
 #pragma once
 
-// sdl
+// framework
 #include "SDLFramework/Passkey.h"
 #include "SDLFramework/Singleton.h"
 

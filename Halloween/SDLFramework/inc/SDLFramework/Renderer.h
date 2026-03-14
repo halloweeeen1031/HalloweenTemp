@@ -7,7 +7,7 @@
 //------------------------------------------------------------------------------
 #pragma once
 
-// sdl
+// framework
 #include "Alias.h"
 #include "Rect.h"
 
