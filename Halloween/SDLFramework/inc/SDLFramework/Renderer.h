@@ -65,7 +65,7 @@ public:
      *  @param[in] rect  矩形
      *  @param[in] color 描画カラー
      */
-    void drawRect(const Rectf& rect, const C4i& color);
+    void drawRect(const Rectf& rect, const C4i& color) const;
 
 private:
     //! レンダラークラスの実体

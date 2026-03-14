@@ -78,7 +78,7 @@ public:
      *  @param[in] rect  矩形
      *  @param[in] color 描画カラー
      */
-    void drawRect(const Rectf& rect, const C4i& color);
+    void drawRect(const Rectf& rect, const C4i& color) const;
 
 private:
     /*!
@@ -166,7 +166,7 @@ void Renderer::Impl::present()
  *  描画
  */
 //------------------------------------------------------------------------------
-void Renderer::Impl::drawRect(const Rectf& rect, const C4i& color)
+void Renderer::Impl::drawRect(const Rectf& rect, const C4i& color) const
 {
     if ( !SDL_SetRenderDrawColor(mpRenderer, color.r, color.g, color.b, color.a) )
     {
@@ -279,7 +279,7 @@ void Renderer::present()
  *  描画
  */
 //------------------------------------------------------------------------------
-void Renderer::drawRect(const Rectf& rect, const C4i& color)
+void Renderer::drawRect(const Rectf& rect, const C4i& color) const
 {
     if ( !(mpImpl->isValid()) )
     {
