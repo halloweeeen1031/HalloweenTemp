@@ -7,6 +7,10 @@
 //------------------------------------------------------------------------------
 #pragma once
 
+// sdl
+#include "Alias.h"
+#include "Rect.h"
+
 // std
 #include <memory>
 //------------------------------------------------------------------------------
@@ -54,6 +58,14 @@ public:
      *  画面を更新します。
      */
     void present();
+
+public:
+    /*!
+     *  @brief     矩形を描画します。
+     *  @param[in] rect  矩形
+     *  @param[in] color 描画カラー
+     */
+    void drawRect(const Rectf& rect, const C4i& color);
 
 private:
     //! レンダラークラスの実体

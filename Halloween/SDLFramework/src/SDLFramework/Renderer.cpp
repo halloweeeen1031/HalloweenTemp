@@ -9,16 +9,13 @@
 
 // framework
 #include "SDLFramework/DebugMacroDefine.h"
+#include "SDLFramework/Vector2.h"
 #include "SDLFramework/Window.h"
 
 // sdl3
 #include <SDL3/SDL_render.h>
 //------------------------------------------------------------------------------
 namespace halloween {
-//------------------------------------------------------------------------------
-/*!
- *  宣言
- */
 //------------------------------------------------------------------------------
 class Renderer::Impl final
 {
@@ -31,7 +28,7 @@ public:
     /*!
      *  @brief  デストラクタです。
      */
-    ~Impl()
+    ~Impl() noexcept
     {
         destroy();
     }
@@ -75,29 +72,52 @@ public:
      */
     void present();
 
+public:
+    /*!
+     *  @brief     矩形を描画します。
+     *  @param[in] rect  矩形
+     *  @param[in] color 描画カラー
+     */
+    void drawRect(const Rectf& rect, const C4i& color);
+
 private:
+    /*!
+     *  @brief  ウインドウサイズを取得します。
+     *  @return ウインドウサイズを返します。
+     */
+    V2f getWindowSize_() const noexcept;
+
+    /*!
+     *  @brief     SDL の矩形情報 (左上が 0, 0) に変換します。
+     *  @param[in] src フレームワークの矩形情報 (ウインドウの中央が 0, 0)
+     *  @return    変換結果を返します。
+     */
+    SDL_FRect convert_(const Rectf& src) const noexcept;
+
+private:
+    SDL_Window*   mpWindow   = nullptr; //! ウインドウ
     SDL_Renderer* mpRenderer = nullptr; //! レンダラー
 };
-//------------------------------------------------------------------------------
-/*!
- *  実装
- */
 //------------------------------------------------------------------------------
 /*!
  *  レンダラーの実体クラス
  */
 //------------------------------------------------------------------------------
+/*!
+  *  生成 / 破棄
+  */
+//------------------------------------------------------------------------------
 bool Renderer::Impl::create(Window* p_window)
 {
-    SDL_Window* p_sdl_window = nullptr;
+    mpWindow = nullptr;
     if ( p_window )
     {
-        p_sdl_window = static_cast<SDL_Window*>(p_window->getHandle());
+        mpWindow = static_cast<SDL_Window*>(p_window->getHandle());
     }
 
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_CreateRenderer
     // 初期化するレンダリングドライバーは SDL に選択させる
-    mpRenderer = SDL_CreateRenderer(p_sdl_window, NULL);
+    mpRenderer = SDL_CreateRenderer(mpWindow, NULL);
 
     FW_LOG_ERROR_UNLESS(mpRenderer, "Failed to create renderer. [{}]", SDL_GetError());
 
@@ -112,10 +132,20 @@ void Renderer::Impl::destroy()
     mpRenderer = nullptr;
 }
 //------------------------------------------------------------------------------
-/*!*/
+/*!
+ *  更新
+ */
 //------------------------------------------------------------------------------
 void Renderer::Impl::clear()
 {
+    constexpr C4i cClearColor{.r = 0, .g = 0, .b = 0, .a = 255}; // クリアするカラー
+
+    // NOTE() https://wiki.libsdl.org/SDL3/SDL_SetRenderDrawColor
+    if ( !SDL_SetRenderDrawColor(mpRenderer, cClearColor.r, cClearColor.g, cClearColor.b, cClearColor.a) )
+    {
+        FW_LOG_ERROR("Failed to set render draw color. [{}]", SDL_GetError());
+    }
+
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_RenderClear
     if ( !SDL_RenderClear(mpRenderer) )
     {
@@ -133,7 +163,57 @@ void Renderer::Impl::present()
 }
 //------------------------------------------------------------------------------
 /*!
+ *  描画
+ */
+//------------------------------------------------------------------------------
+void Renderer::Impl::drawRect(const Rectf& rect, const C4i& color)
+{
+    if ( !SDL_SetRenderDrawColor(mpRenderer, color.r, color.g, color.b, color.a) )
+    {
+        FW_LOG_ERROR("Failed to set render draw color. [{}]", SDL_GetError());
+    }
+
+    const SDL_FRect sdl_rect = convert_(rect);
+    if ( !SDL_RenderFillRect(mpRenderer, &sdl_rect) )
+    {
+        FW_LOG_ERROR("Failed to render fill rect. [{}]", SDL_GetError());
+    }
+}
+//------------------------------------------------------------------------------
+/*!*/
+//------------------------------------------------------------------------------
+V2f Renderer::Impl::getWindowSize_() const noexcept
+{
+    s32 width  = 0;
+    s32 height = 0;
+    if ( !SDL_GetWindowSize(mpWindow, &width, &height) )
+    {
+        FW_LOG_ERROR("Failed to get window size. [{}]", SDL_GetError());
+    }
+
+    const V2f size{.x = static_cast<f32>(width), .y = static_cast<f32>(height)};
+    return size;
+}
+//------------------------------------------------------------------------------
+SDL_FRect Renderer::Impl::convert_(const Rectf& src) const noexcept
+{
+    const auto      window_size = getWindowSize_();
+    const SDL_FRect dst
+    {
+        .x = ((window_size.x - src.width) / 2.f) + src.x,
+        .y = ((window_size.y - src.height) / 2.f) - src.y,
+        .w = src.width,
+        .h = src.height
+    };
+    return dst;
+}
+//------------------------------------------------------------------------------
+/*!
  *  レンダラー
+ */
+//------------------------------------------------------------------------------
+/*!
+ *  コンストラクタ / デストラクタ
  */
 //------------------------------------------------------------------------------
 Renderer::Renderer()
@@ -145,7 +225,9 @@ Renderer::~Renderer()
 {
 }
 //------------------------------------------------------------------------------
-/*!*/
+/*!
+ *  生成 / 破棄
+ */
 //------------------------------------------------------------------------------
 bool Renderer::create(Window* p_window)
 {
@@ -169,7 +251,9 @@ void Renderer::destroy()
     mpImpl->destroy();
 }
 //------------------------------------------------------------------------------
-/*!*/
+/*!
+ *  更新
+ */
 //------------------------------------------------------------------------------
 void Renderer::clear()
 {
@@ -189,6 +273,20 @@ void Renderer::present()
     }
 
     mpImpl->present();
+}
+//------------------------------------------------------------------------------
+/*!
+ *  描画
+ */
+//------------------------------------------------------------------------------
+void Renderer::drawRect(const Rectf& rect, const C4i& color)
+{
+    if ( !(mpImpl->isValid()) )
+    {
+        return;
+    }
+
+    mpImpl->drawRect(rect, color);
 }
 //------------------------------------------------------------------------------
 }  //  namespace halloween
