@@ -7,15 +7,18 @@
 //------------------------------------------------------------------------------
 #pragma once
 
+// sdl
+#include "Concept.h"
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
+template<Arithmetic T>
 struct Rect
 {
-    float x      = 0.f;  //! x 座標
-    float y      = 0.f;  //! y 座標
-    float width  = 0.f;  //! 幅
-    float height = 0.f;  //! 高さ
+    T x      = static_cast<T>(0);  //! x 座標
+    T y      = static_cast<T>(0);  //! y 座標
+    T width  = static_cast<T>(0);  //! 幅
+    T height = static_cast<T>(0);  //! 高さ
 };
 //------------------------------------------------------------------------------
 }  //  namespace halloween
