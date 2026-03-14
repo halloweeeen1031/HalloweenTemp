@@ -157,6 +157,7 @@
   <ItemGroup>
     <ClInclude Include="inc\SDLFramework\Alias.h" />
     <ClInclude Include="inc\SDLFramework\Color.h" />
+    <ClInclude Include="inc\SDLFramework\Concept.h" />
     <ClInclude Include="inc\SDLFramework\DebugLogger.h" />
     <ClInclude Include="inc\SDLFramework\DebugLogger.hpp" />
     <ClInclude Include="inc\SDLFramework\Framework.h" />
@@ -168,6 +169,7 @@
     <ClInclude Include="inc\SDLFramework\Renderer.h" />
     <ClInclude Include="inc\SDLFramework\RendererComponent.h" />
     <ClInclude Include="inc\SDLFramework\Singleton.h" />
+    <ClInclude Include="inc\SDLFramework\Vector2.h" />
     <ClInclude Include="pch.h" />
     <ClInclude Include="inc\SDLFramework\Window.h" />
   </ItemGroup>
