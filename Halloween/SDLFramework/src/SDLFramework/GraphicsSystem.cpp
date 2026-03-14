@@ -9,6 +9,7 @@
 
 // framework
 #include "SDLFramework/Renderer.h"
+#include "SDLFramework/RendererComponent.h"
 #include "SDLFramework/Window.h"
 //------------------------------------------------------------------------------
 namespace halloween {
@@ -43,6 +44,13 @@ void GraphicsSystem::update()
     // TODO() ゲームシーン全体の描画
 
     mpRenderer->present();
+}
+//------------------------------------------------------------------------------
+/*!*/
+//------------------------------------------------------------------------------
+Renderer* GraphicsSystem::getRenderer(PassKey<RendererComponent>) const noexcept
+{
+    return mpRenderer.get();
 }
 //------------------------------------------------------------------------------
 }  //  namespace halloween

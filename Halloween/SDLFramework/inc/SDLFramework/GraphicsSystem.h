@@ -8,6 +8,7 @@
 #pragma once
 
 // sdl
+#include "SDLFramework/Passkey.h"
 #include "SDLFramework/Singleton.h"
 
 // std
@@ -16,6 +17,7 @@
 namespace halloween {
 //------------------------------------------------------------------------------
 class Renderer;
+class RendererComponent;
 class Window;
 //------------------------------------------------------------------------------
 class GraphicsSystem final
@@ -39,6 +41,13 @@ public:
      *  @brief  更新処理です。
      */
     void update();
+
+public:
+    /*!
+     *  @brief  レンダラーを取得します。
+     *  @return レンダラーを返します。
+     */
+    Renderer* getRenderer(PassKey<RendererComponent>) const noexcept;
 
 private:
     std::unique_ptr<Renderer> mpRenderer = nullptr; //! レンダラー
