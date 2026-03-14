@@ -8,8 +8,8 @@
 #pragma once
 
 // framework
-#include "Alias.h"
-#include "Rect.h"
+#include "SDLFramework/Alias.h"
+#include "SDLFramework/Rect.h"
 
 // std
 #include <memory>

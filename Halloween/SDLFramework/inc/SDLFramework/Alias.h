@@ -8,7 +8,7 @@
 #pragma once
 
 // framework
-#include "Color.h"
+#include "SDLFramework/Color.h"
 
 // std
 #include <cstdint>

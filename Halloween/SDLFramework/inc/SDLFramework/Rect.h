@@ -8,8 +8,8 @@
 #pragma once
 
 // framework
-#include "Alias.h"
-#include "Concept.h"
+#include "SDLFramework/Alias.h"
+#include "SDLFramework/Concept.h"
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
