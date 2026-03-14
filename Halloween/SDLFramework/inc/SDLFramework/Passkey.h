@@ -11,13 +11,13 @@
 namespace halloween {
 //------------------------------------------------------------------------------
 template<class T>
-class PassKey final
+class Passkey final
 {
     //! キーを生成するクラス
     friend T;
 
 private:
-    explicit PassKey() = default;
+    explicit Passkey() = default;
 };
 //------------------------------------------------------------------------------
 }  //  namespace halloween
