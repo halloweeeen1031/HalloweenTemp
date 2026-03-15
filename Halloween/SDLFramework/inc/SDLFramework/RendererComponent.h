@@ -38,6 +38,15 @@ public:
 
 public:
     /*!
+     *  @brief  矩形を取得します。
+     *  @return 矩形を返します。
+     */
+    const Rectf& getRect() const noexcept
+    {
+        return mRect;
+    }
+
+    /*!
      *  @brief     矩形を設定します。
      *  @param[in] rect 設定する矩形
      */
