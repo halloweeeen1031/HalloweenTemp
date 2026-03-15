@@ -11,6 +11,7 @@
 #include "SDLFramework/DebugMacroDefine.h"
 #include "SDLFramework/GraphicsSystem.h"
 #include "SDLFramework/RendererComponent.h"
+#include "SDLFramework/TimeSystem.h"
 #include "SDLFramework/Vector2.h"
 #include "SDLFramework/Window.h"
 
@@ -51,6 +52,10 @@ bool Framework::initialize()
     }
 
     if ( !(GraphicsSystem::Get()->initialize(mpWindow.get())) )
+    {
+        return false;
+    }
+    if ( !(TimeSystem::Get()->initialize()) )
     {
         return false;
     }
@@ -97,6 +102,7 @@ void Framework::runLoop()
 //------------------------------------------------------------------------------
 void Framework::shutdown()
 {
+    TimeSystem::Get()->finalize();
     GraphicsSystem::Get()->finalize();
 
     mpWindow->destroy();
@@ -135,6 +141,8 @@ void Framework::processInput_()
 //------------------------------------------------------------------------------
 void Framework::updateGame_()
 {
+    TimeSystem::Get()->update();
+
     mpTopWall->update();
     mpBottomWall->update();
     mpRightWall->update();
