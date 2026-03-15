@@ -70,6 +70,8 @@ private:
     // ゲームオブジェクト
     std::unique_ptr<RendererComponent> mpTopWall    = nullptr; //! 上の壁
     std::unique_ptr<RendererComponent> mpBottomWall = nullptr; //! 下の壁
+    std::unique_ptr<RendererComponent> mpPaddle     = nullptr; //! パドル
+    std::unique_ptr<RendererComponent> mpBall       = nullptr; //! ボール
 };
 //------------------------------------------------------------------------------
 }  //  namespace halloween

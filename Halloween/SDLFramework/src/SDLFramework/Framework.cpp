@@ -11,6 +11,7 @@
 #include "SDLFramework/DebugMacroDefine.h"
 #include "SDLFramework/GraphicsSystem.h"
 #include "SDLFramework/RendererComponent.h"
+#include "SDLFramework/Vector2.h"
 #include "SDLFramework/Window.h"
 
 // sdl3
@@ -57,6 +58,21 @@ bool Framework::initialize()
     // NOTE() 仮にここでゲームオブジェクトを生成する
     mpTopWall    = std::make_unique<RendererComponent>();
     mpBottomWall = std::make_unique<RendererComponent>();
+    mpPaddle     = std::make_unique<RendererComponent>();
+    mpBall       = std::make_unique<RendererComponent>();
+    {
+        constexpr V2f cWallSize{.x = 1280.f, .y = 15.f}; // 壁サイズ
+        constexpr V2f cPaddleSize{.x = 10.f, .y = 100.f}; // パドルサイズ
+        constexpr V2f cBallSize{.x = 15.f, .y = 15.f};   // ボールサイズ
+
+        const f32 top_wall_pos_y = (cWindowHeight - cWallSize.y) / 2.f;
+        mpTopWall->setRect({.x = 0.f, .y = top_wall_pos_y, .width = cWallSize.x, .height = cWallSize.y});
+        mpBottomWall->setRect({.x = 0.f, .y = -top_wall_pos_y, .width = cWallSize.x, .height = cWallSize.y});
+
+        const f32 paddle_pos_x = -(cWindowWidth - cPaddleSize.x) / 2.f;
+        mpPaddle->setRect({.x = paddle_pos_x, .y = 0.f, .width = cPaddleSize.x, .height = cPaddleSize.y});
+        mpBall->setRect({.x = 0.f, .y = 0.f, .width = cBallSize.x, .height = cBallSize.y});
+    }
 
     // SDL ライブラリの初期化に成功
     return true;
@@ -114,18 +130,10 @@ void Framework::processInput_()
 //------------------------------------------------------------------------------
 void Framework::updateGame_()
 {
-    constexpr f32 cWallWidth  = 1280.f;  // 壁の幅
-    constexpr f32 cWallHeight = 15.f;    // 壁の高さ
-
-    Rectf wall_rect{.x = 0.f, .width = cWallWidth, .height = cWallHeight};
-
-    wall_rect.y = (cWindowHeight - wall_rect.height) / 2.f;
-    mpTopWall->setRect(wall_rect);
     mpTopWall->update();
-
-    wall_rect.y = -(cWindowHeight - wall_rect.height) / 2.f;
-    mpBottomWall->setRect(wall_rect);
     mpBottomWall->update();
+    mpPaddle->update();
+    mpBall->update();
 }
 //------------------------------------------------------------------------------
 void Framework::generateOutput_()
