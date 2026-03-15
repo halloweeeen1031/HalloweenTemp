@@ -58,16 +58,21 @@ bool Framework::initialize()
     // NOTE() 仮にここでゲームオブジェクトを生成する
     mpTopWall    = std::make_unique<RendererComponent>();
     mpBottomWall = std::make_unique<RendererComponent>();
+    mpRightWall = std::make_unique<RendererComponent>();
     mpPaddle     = std::make_unique<RendererComponent>();
     mpBall       = std::make_unique<RendererComponent>();
     {
-        constexpr V2f cWallSize{.x = 1280.f, .y = 15.f}; // 壁サイズ
-        constexpr V2f cPaddleSize{.x = 10.f, .y = 100.f}; // パドルサイズ
-        constexpr V2f cBallSize{.x = 15.f, .y = 15.f};   // ボールサイズ
+        constexpr V2f cHorizontalWallSize{.x = cWindowWidth, .y = 15.f}; // 上下にある壁サイズ
+        constexpr V2f cVerticalWallSize{.x = 15.f, .y = cWindowHeight};  // 左右にある壁サイズ
+        constexpr V2f cPaddleSize{.x = 10.f, .y = 100.f};                // パドルサイズ
+        constexpr V2f cBallSize{.x = 15.f, .y = 15.f};                   // ボールサイズ
 
-        const f32 top_wall_pos_y = (cWindowHeight - cWallSize.y) / 2.f;
-        mpTopWall->setRect({.x = 0.f, .y = top_wall_pos_y, .width = cWallSize.x, .height = cWallSize.y});
-        mpBottomWall->setRect({.x = 0.f, .y = -top_wall_pos_y, .width = cWallSize.x, .height = cWallSize.y});
+        const f32 top_wall_pos_y = (cWindowHeight - cHorizontalWallSize.y) / 2.f;
+        mpTopWall->setRect({.x = 0.f, .y = top_wall_pos_y, .width = cHorizontalWallSize.x, .height = cHorizontalWallSize.y});
+        mpBottomWall->setRect({.x = 0.f, .y = -top_wall_pos_y, .width = cHorizontalWallSize.x, .height = cHorizontalWallSize.y});
+
+        const f32 right_wall_pos_x = (cWindowWidth - cVerticalWallSize.x) / 2.f;
+        mpRightWall->setRect({.x = right_wall_pos_x, .y = 0.f, .width = cVerticalWallSize.x, .height = cVerticalWallSize.y});
 
         const f32 paddle_pos_x = -(cWindowWidth - cPaddleSize.x) / 2.f;
         mpPaddle->setRect({.x = paddle_pos_x, .y = 0.f, .width = cPaddleSize.x, .height = cPaddleSize.y});
@@ -132,6 +137,7 @@ void Framework::updateGame_()
 {
     mpTopWall->update();
     mpBottomWall->update();
+    mpRightWall->update();
     mpPaddle->update();
     mpBall->update();
 }
