@@ -20,7 +20,7 @@ class DebugLogger final
 public:
     /*!
      *  @brief     エラーログを出力します。
-     *  @param[in] msg 出力するエラーメッセージ
+     *  @param[in] msg 出力するメッセージ
      */
     static void LogError(const std::string& msg);
 
@@ -35,7 +35,7 @@ public:
 
     /*!
      *  @brief     ワーニングログを出力します。
-     *  @param[in] msg 出力するエラーメッセージ
+     *  @param[in] msg 出力するメッセージ
      */
     static void LogWarning(const std::string& msg);
 
@@ -47,6 +47,21 @@ public:
      */
     template<typename... Args>
     static void LogWarning(std::format_string<Args...> fmt, Args&&... args);
+
+    /*!
+     *  @brief     デバッグログを出力します。
+     *  @param[in] msg 出力するメッセージ
+     */
+    static void LogDebug(const std::string& msg);
+
+    /*!
+     *  @brief     デバッグログを出力します。
+     *  @tparam    Args フォーマット文字列に渡す引数
+     *  @param[in] fmt  出力するログのフォーマット
+     *  @param[in] args フォーマットに渡す引数
+     */
+    template<typename... Args>
+    static void LogDebug(std::format_string<Args...> fmt, Args&&... args);
 };
 //------------------------------------------------------------------------------
 #endif // _DEBUG

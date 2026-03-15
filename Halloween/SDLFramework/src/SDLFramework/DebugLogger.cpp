@@ -26,6 +26,12 @@ void DebugLogger::LogWarning(const std::string& msg)
     SDL_LogWarn(SDL_LOG_CATEGORY_APPLICATION, "%s\n", msg.c_str());
 }
 //------------------------------------------------------------------------------
+void DebugLogger::LogDebug(const std::string& msg)
+{
+    // NOTE() https://wiki.libsdl.org/SDL3/SDL_LogDebug
+    SDL_LogDebug(SDL_LOG_CATEGORY_APPLICATION, "%s\n", msg.c_str());
+}
+//------------------------------------------------------------------------------
 #endif // _DEBUG
 //------------------------------------------------------------------------------
 }  //  namespace halloween
