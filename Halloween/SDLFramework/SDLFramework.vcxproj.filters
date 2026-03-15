@@ -28,6 +28,12 @@
     <Filter Include="ヘッダー ファイル\Core">
       <UniqueIdentifier>{245cd257-c433-4170-99b8-edc267e9786b}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\TIme">
+      <UniqueIdentifier>{3c84c9c9-d6d0-4918-9c54-b07f97e1cc88}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Time">
+      <UniqueIdentifier>{06cf09d4-73b6-4ad8-afa6-6ae209ab15a2}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -81,6 +87,9 @@
     <ClInclude Include="inc\SDLFramework\Vector2.h">
       <Filter>ヘッダー ファイル\Core</Filter>
     </ClInclude>
+    <ClInclude Include="inc\SDLFramework\TimeSystem.h">
+      <Filter>ヘッダー ファイル\Time</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
@@ -103,6 +112,9 @@
     </ClCompile>
     <ClCompile Include="src\SDLFramework\Window.cpp">
       <Filter>ソース ファイル\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SDLFramework\TimeSystem.cpp">
+      <Filter>ソース ファイル\TIme</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
