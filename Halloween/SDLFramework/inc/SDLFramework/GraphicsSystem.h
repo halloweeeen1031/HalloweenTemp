@@ -35,7 +35,7 @@ public:
     /*!
      *  @brief     初期化処理です。
      *  @param[in] p_window 描画先ウインドウ
-     *  @return    成功した場合は true を返し、それ以外は false を返します。
+     *  @return    成功した場合は true を返します。
      */
     bool initialize(Window* p_window);
 
