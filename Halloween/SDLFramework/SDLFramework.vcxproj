@@ -170,7 +170,6 @@
     <ClInclude Include="inc\SDLFramework\RendererComponent.h" />
     <ClInclude Include="inc\SDLFramework\Singleton.h" />
     <ClInclude Include="inc\SDLFramework\TimeSystem.h" />
-    <ClInclude Include="inc\SDLFramework\TransformComponent.h" />
     <ClInclude Include="inc\SDLFramework\Vector2.h" />
     <ClInclude Include="pch.h" />
     <ClInclude Include="inc\SDLFramework\Window.h" />
@@ -188,7 +187,6 @@
     <ClCompile Include="src\SDLFramework\Renderer.cpp" />
     <ClCompile Include="src\SDLFramework\RendererComponent.cpp" />
     <ClCompile Include="src\SDLFramework\TimeSystem.cpp" />
-    <ClCompile Include="src\SDLFramework\TransformComponent.cpp" />
     <ClCompile Include="src\SDLFramework\Window.cpp" />
   </ItemGroup>
   <ItemGroup>
