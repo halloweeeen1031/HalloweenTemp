@@ -7,6 +7,9 @@
 //------------------------------------------------------------------------------
 #pragma once
 
+// framework
+#include "SDLFramework/Alias.h"
+
 // std
 #include <memory>
 //------------------------------------------------------------------------------
@@ -73,6 +76,8 @@ private:
     std::unique_ptr<RendererComponent> mpRightWall  = nullptr; //! 右の壁
     std::unique_ptr<RendererComponent> mpPaddle     = nullptr; //! パドル
     std::unique_ptr<RendererComponent> mpBall       = nullptr; //! ボール
+
+    f32 mPaddleDir = 0.f; //! パドルの移動方向
 };
 //------------------------------------------------------------------------------
 }  //  namespace halloween

@@ -34,6 +34,16 @@ public:
      */
     void update();
 
+public:
+    /*!
+     *  @brief  デルタタイムを取得します。
+     *  @return デルタタイムを返します。
+     */
+    f32 getDeltaTime() const noexcept
+    {
+        return mDeltaTime;
+    }
+
 private:
     static constexpr u64 cSecToNs         = 1'000'000'000;       //! 秒をナノ秒に変換するための係数
     static constexpr u64 cBaseFPS         = 60;                  //! ベースの FPS

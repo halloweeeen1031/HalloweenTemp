@@ -137,11 +137,30 @@ void Framework::processInput_()
     {
         mIsRunning = false;
     }
+
+    // パドルの移動方向を設定
+    mPaddleDir = 0.f;
+    if ( key_states[SDL_SCANCODE_W] )
+    {
+        mPaddleDir = 1.f;
+    }
+    if ( key_states[SDL_SCANCODE_S] )
+    {
+        mPaddleDir = -1.f;
+    }
 }
 //------------------------------------------------------------------------------
 void Framework::updateGame_()
 {
     TimeSystem::Get()->update();
+
+    // パドルを移動
+    Rect paddle_rect = mpPaddle->getRect();
+    {
+        constexpr f32 cMoveSpeed = 300.f; // パドルの移動速度
+        paddle_rect.y += mPaddleDir * cMoveSpeed * TimeSystem::Get()->getDeltaTime();
+    }
+    mpPaddle->setRect(paddle_rect);
 
     mpTopWall->update();
     mpBottomWall->update();
