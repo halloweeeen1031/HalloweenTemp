@@ -90,6 +90,12 @@
     <ClInclude Include="inc\SDLFramework\TimeSystem.h">
       <Filter>ヘッダー ファイル\Time</Filter>
     </ClInclude>
+    <ClInclude Include="inc\SDLFramework\Config.h">
+      <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SDLFramework\internal\WindowImpl.h">
+      <Filter>ヘッダー ファイル\Graphics</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
@@ -115,6 +121,9 @@
     </ClCompile>
     <ClCompile Include="src\SDLFramework\TimeSystem.cpp">
       <Filter>ソース ファイル\TIme</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SDLFramework\internal\WindowImpl.cpp">
+      <Filter>ソース ファイル\Graphics</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
