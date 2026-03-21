@@ -10,6 +10,8 @@
 // framework
 #include "internal/FrameworkImpl.h"
 #include "SDLFramework/GraphicsSystem.h"
+#include "SDLFramework/InputSystem.h"
+#include "SDLFramework/KeyCode.h"
 #include "SDLFramework/TimeSystem.h"
 #include "SDLFramework/Vector2.h"
 #include "SDLFramework/Window.h"
@@ -62,6 +64,10 @@ bool Framework::initialize()
     {
         return false;
     }
+    if ( !(InputSystem::Get()->initialize()) )
+    {
+        return false;
+    }
 
     // SDL ライブラリの初期化に成功
     return true;
@@ -81,6 +87,7 @@ void Framework::runLoop()
 //------------------------------------------------------------------------------
 void Framework::shutdown()
 {
+    InputSystem::Get()->finalize();
     TimeSystem::Get()->finalize();
     GraphicsSystem::Get()->finalize();
 
@@ -100,17 +107,12 @@ void Framework::processInput_()
         mIsRunning = false;
     }
 
-#if 0
+    InputSystem::Get()->update();
 
-    // NOTE() https://wiki.libsdl.org/SDL3/SDL_GetKeyboardState
-    // キーボードイベントをチェック
-    const auto key_states = SDL_GetKeyboardState(NULL);
-    if ( key_states[SDL_SCANCODE_ESCAPE] )
+    if ( InputSystem::Get()->isPressed(EKeyCode::Escape) )
     {
         mIsRunning = false;
     }
-
-#endif // 0
 }
 //------------------------------------------------------------------------------
 void Framework::updateGame_()

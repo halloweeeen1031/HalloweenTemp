@@ -184,7 +184,7 @@
     <ClInclude Include="src\SDLFramework\internal\WindowImpl.h" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="src\InputSystem.cpp" />
+    <ClCompile Include="src\SDLFramework\InputSystem.cpp" />
     <ClCompile Include="src\SDLFramework\internal\DebugLoggerImpl.cpp" />
     <ClCompile Include="src\SDLFramework\internal\FrameworkImpl.cpp" />
     <ClCompile Include="src\SDLFramework\internal\InputSystemImpl.cpp" />

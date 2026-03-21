@@ -194,7 +194,7 @@
     <ClCompile Include="src\SDLFramework\internal\FrameworkImpl.cpp">
       <Filter>ソース ファイル\internal</Filter>
     </ClCompile>
-    <ClCompile Include="src\InputSystem.cpp">
+    <ClCompile Include="src\SDLFramework\InputSystem.cpp">
       <Filter>ソース ファイル\Input</Filter>
     </ClCompile>
     <ClCompile Include="src\SDLFramework\internal\InputSystemImpl.cpp">
