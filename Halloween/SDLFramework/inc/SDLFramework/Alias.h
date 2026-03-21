@@ -11,6 +11,7 @@
 #include "SDLFramework/Color.h"
 
 // std
+#include <cstddef>
 #include <cstdint>
 #include <stdfloat>
 //------------------------------------------------------------------------------
@@ -22,14 +23,15 @@ inline namespace alias {
  *  整数値
  */
 //------------------------------------------------------------------------------
-using s8  = std::int8_t;
-using s16 = std::int16_t;
-using s32 = std::int32_t;
-using s64 = std::int64_t;
-using u8  = std::uint8_t;
-using u16 = std::uint16_t;
-using u32 = std::uint32_t;
-using u64 = std::uint64_t;
+using s8     = std::int8_t;
+using s16    = std::int16_t;
+using s32    = std::int32_t;
+using s64    = std::int64_t;
+using u8     = std::uint8_t;
+using u16    = std::uint16_t;
+using u32    = std::uint32_t;
+using u64    = std::uint64_t;
+using size_t = std::size_t;
 //------------------------------------------------------------------------------
 /*!
  *  浮動小数点数値
@@ -47,6 +49,12 @@ using C4i = Color;
 /*!
  *  キャスト
  */
+//------------------------------------------------------------------------------
+template<typename T>
+constexpr size_t ToSizeT(T value) noexcept
+{
+    return static_cast<size_t>(value);
+}
 //------------------------------------------------------------------------------
 template<typename T>
 constexpr f32 ToF32(T value) noexcept
