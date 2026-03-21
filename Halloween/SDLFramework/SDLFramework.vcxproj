@@ -175,12 +175,14 @@
     <ClInclude Include="pch.h" />
     <ClInclude Include="inc\SDLFramework\Window.h" />
     <ClInclude Include="src\SDLFramework\internal\DebugLoggerImpl.h" />
+    <ClInclude Include="src\SDLFramework\internal\FrameworkImpl.h" />
     <ClInclude Include="src\SDLFramework\internal\RendererImpl.h" />
     <ClInclude Include="src\SDLFramework\internal\TimeSystemImpl.h" />
     <ClInclude Include="src\SDLFramework\internal\WindowImpl.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\SDLFramework\internal\DebugLoggerImpl.cpp" />
+    <ClCompile Include="src\SDLFramework\internal\FrameworkImpl.cpp" />
     <ClCompile Include="src\SDLFramework\internal\RendererImpl.cpp" />
     <ClCompile Include="src\SDLFramework\internal\TimeSystemImpl.cpp" />
     <ClCompile Include="src\SDLFramework\internal\WindowImpl.cpp" />
