@@ -58,6 +58,18 @@
     <Filter Include="ヘッダー ファイル\internal">
       <UniqueIdentifier>{65aa5313-afda-4f46-a265-4dae2c142ec1}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\Input">
+      <UniqueIdentifier>{dcafa3e5-89ed-4bf3-9df3-35274037156f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Input">
+      <UniqueIdentifier>{fc06f443-f2d4-4595-a532-a8151abc5938}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Input\internal">
+      <UniqueIdentifier>{e52f6f4e-f1f1-450f-9eba-b53eae17f2ec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Input\internal">
+      <UniqueIdentifier>{48c5fb51-9da6-4c87-beef-962e1cc634fb}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -132,6 +144,15 @@
     <ClInclude Include="src\SDLFramework\internal\FrameworkImpl.h">
       <Filter>ヘッダー ファイル\internal</Filter>
     </ClInclude>
+    <ClInclude Include="inc\SDLFramework\InputSystem.h">
+      <Filter>ヘッダー ファイル\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\SDLFramework\KeyCode.h">
+      <Filter>ヘッダー ファイル\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SDLFramework\internal\InputSystemImpl.h">
+      <Filter>ヘッダー ファイル\Input\internal</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
@@ -172,6 +193,12 @@
     </ClCompile>
     <ClCompile Include="src\SDLFramework\internal\FrameworkImpl.cpp">
       <Filter>ソース ファイル\internal</Filter>
+    </ClCompile>
+    <ClCompile Include="src\InputSystem.cpp">
+      <Filter>ソース ファイル\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SDLFramework\internal\InputSystemImpl.cpp">
+      <Filter>ソース ファイル\Input\internal</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>

@@ -165,6 +165,8 @@
     <ClInclude Include="inc\SDLFramework\DebugMacroDefine.h" />
     <ClInclude Include="inc\SDLFramework\GraphicsSystem.h" />
     <ClInclude Include="inc\SDLFramework\Handle.h" />
+    <ClInclude Include="inc\SDLFramework\InputSystem.h" />
+    <ClInclude Include="inc\SDLFramework\KeyCode.h" />
     <ClInclude Include="inc\SDLFramework\Passkey.h" />
     <ClInclude Include="inc\SDLFramework\Rect.h" />
     <ClInclude Include="inc\SDLFramework\Renderer.h" />
@@ -176,13 +178,16 @@
     <ClInclude Include="inc\SDLFramework\Window.h" />
     <ClInclude Include="src\SDLFramework\internal\DebugLoggerImpl.h" />
     <ClInclude Include="src\SDLFramework\internal\FrameworkImpl.h" />
+    <ClInclude Include="src\SDLFramework\internal\InputSystemImpl.h" />
     <ClInclude Include="src\SDLFramework\internal\RendererImpl.h" />
     <ClInclude Include="src\SDLFramework\internal\TimeSystemImpl.h" />
     <ClInclude Include="src\SDLFramework\internal\WindowImpl.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="src\InputSystem.cpp" />
     <ClCompile Include="src\SDLFramework\internal\DebugLoggerImpl.cpp" />
     <ClCompile Include="src\SDLFramework\internal\FrameworkImpl.cpp" />
+    <ClCompile Include="src\SDLFramework\internal\InputSystemImpl.cpp" />
     <ClCompile Include="src\SDLFramework\internal\RendererImpl.cpp" />
     <ClCompile Include="src\SDLFramework\internal\TimeSystemImpl.cpp" />
     <ClCompile Include="src\SDLFramework\internal\WindowImpl.cpp" />
