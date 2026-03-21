@@ -19,7 +19,7 @@
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
-u64 TimeSystem::Impl::getNowTimeNs()
+u64 TimeSystem::Impl::GetNowTimeNs()
 {
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_GetTicksNS
     const u64 now_time = SDL_GetTicksNS();

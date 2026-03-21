@@ -23,7 +23,7 @@ public:
      *  @brief  今の時間を取得します。
      *  @return 今の時間 [ns] を返します。
      */
-    static u64 getNowTimeNs();
+    static u64 GetNowTimeNs();
 
 public:
     /*!

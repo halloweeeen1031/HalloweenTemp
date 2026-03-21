@@ -30,7 +30,7 @@ TimeSystem::~TimeSystem()
 //------------------------------------------------------------------------------
 bool TimeSystem::initialize()
 {
-    mLastTimeNs = Impl::getNowTimeNs();
+    mLastTimeNs = Impl::GetNowTimeNs();
 
     return true;
 }
@@ -48,7 +48,7 @@ void TimeSystem::update()
 {
     waitUntilNextFrame_();
 
-    const u64 start_time_ns = Impl::getNowTimeNs(); // 待機後の現在のフレーム開始時間
+    const u64 start_time_ns = Impl::GetNowTimeNs(); // 待機後の現在のフレーム開始時間
     {
         const u64 diff_time_ns = start_time_ns - mLastTimeNs;
         mDeltaTime = ToF32(diff_time_ns) * cNsToSec;
@@ -84,7 +84,7 @@ u64 TimeSystem::calcWaitTimeNs_(u64 now_time_ns, u64 next_time_ns) const noexcep
 //------------------------------------------------------------------------------
 void TimeSystem::waitUntilNextFrame_()
 {
-    const u64 now_time_ns  = Impl::getNowTimeNs();       // 現在の時間
+    const u64 now_time_ns  = Impl::GetNowTimeNs();       // 現在の時間
     const u64 next_time_ns = getNextFrameStartTimeNs_(); // 次のフレーム開始時間
 
     if ( const u64 wait_time_ns = calcWaitTimeNs_(now_time_ns, next_time_ns);
