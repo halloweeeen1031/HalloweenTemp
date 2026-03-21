@@ -45,17 +45,18 @@ public:
     }
 
 private:
-    static constexpr u64 cSecToNs         = 1'000'000'000;       //! 秒をナノ秒に変換するための係数
-    static constexpr u64 cBaseFPS         = 60;                  //! ベースの FPS
-    static constexpr u64 cBaseFrameTimeNs = cSecToNs / cBaseFPS; //! 1 フレームの時間 [ns]
+    /*!
+     *  @brief タイムシステムクラスの実体です。
+     */
+    class Impl;
 
 private:
-    /*!
-     *  @brief  今の時間を取得します。
-     *  @return この処理を呼び出した瞬間の時間 [ns] を返します。
-     */
-    u64 getNowTimeNs_() const;
+    static constexpr f32 cNsToSec = 1.f / 1'000'000'000.f; //! ナノ秒を秒に変換するための係数
 
+    static constexpr u64 cBaseFPS         = 60;                       //! ベースの FPS
+    static constexpr u64 cBaseFrameTimeNs = 1'000'000'000 / cBaseFPS; //! 1 フレームの時間 [ns]
+
+private:
     /*!
      *  @brief  次のフレーム開始時間を取得します。
      *  @return 開始時間 [ns] を返します。
@@ -63,12 +64,14 @@ private:
     u64 getNextFrameStartTimeNs_() const noexcept;
 
     /*!
-     *  @brief     次のフレーム開始までの遅延時間を計算します。
-     *  @param[in] now_time_ns 今の時間 [ns]
+     *  @brief     次の時間までの遅延時間を計算します。
+     *  @param[in] now_time_ns  今の時間 [ns]
+     *  @param[in] next_time_ns 次の時間 [ns]
      *  @return    遅延時間 [ns] を返します。
      */
-    u64 calcDelayTimeNsUntilNextFrame_(u64 now_time_ns) const noexcept;
+    u64 calcWaitTimeNs_(u64 now_time_ns, u64 next_time_ns) const noexcept;
 
+private:
     /*!
      *  @brief 次のフレーム開始まで待ちます。
      */
