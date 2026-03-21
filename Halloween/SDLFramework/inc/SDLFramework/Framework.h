@@ -51,6 +51,12 @@ public:
 
 private:
     /*!
+     *  @brief フレームワークの実装クラスです。
+     */
+    class Impl;
+
+private:
+    /*!
      *  @bried 入力処理を行います。
      */
     void processInput_();

@@ -8,15 +8,13 @@
 #include "SDLFramework/Framework.h"
 
 // framework
-#include "SDLFramework/DebugMacroDefine.h"
+#include "internal/FrameworkImpl.h"
 #include "SDLFramework/GraphicsSystem.h"
-#include "SDLFramework/RendererComponent.h"
 #include "SDLFramework/TimeSystem.h"
 #include "SDLFramework/Vector2.h"
 #include "SDLFramework/Window.h"
 
 // sdl3
-#include <SDL3/SDL.h>
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
@@ -46,11 +44,8 @@ Framework::~Framework()
 //------------------------------------------------------------------------------
 bool Framework::initialize()
 {
-    // NOTE() https://wiki.libsdl.org/SDL3/SDL_Init
-    // TODO() Video の初期からグラフィックシステム側で行う
-    if ( !SDL_Init(SDL_INIT_EVENTS | SDL_INIT_VIDEO) )
+    if ( !Impl::initialize() )
     {
-        FW_LOG_ERROR("Failed to initialize the SDL Lib. [{}]", SDL_GetError());
         return false;
     }
     
@@ -91,8 +86,7 @@ void Framework::shutdown()
 
     mpWindow->destroy();
 
-    // NOTE() https://wiki.libsdl.org/SDL3/SDL_Quit
-    SDL_Quit();
+    Impl::shutdown();
 }
 //------------------------------------------------------------------------------
 /*!
