@@ -8,6 +8,7 @@
 #pragma once
 
 // framework
+#include "SDLFramework/KeyCode.h"
 #include "SDLFramework/Singleton.h"
 
 // std
