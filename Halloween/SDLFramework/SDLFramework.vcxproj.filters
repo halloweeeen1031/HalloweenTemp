@@ -34,6 +34,12 @@
     <Filter Include="ヘッダー ファイル\Time">
       <UniqueIdentifier>{06cf09d4-73b6-4ad8-afa6-6ae209ab15a2}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\Graphics\internal">
+      <UniqueIdentifier>{a7371c1c-11b8-4a93-900e-1a82a23d8c6a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Graphics\internal">
+      <UniqueIdentifier>{e8ea257f-9e04-4a73-ba01-a1b98a2ce761}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -93,8 +99,11 @@
     <ClInclude Include="inc\SDLFramework\Config.h">
       <Filter>ヘッダー ファイル\Core</Filter>
     </ClInclude>
+    <ClInclude Include="src\SDLFramework\internal\RendererImpl.h">
+      <Filter>ヘッダー ファイル\Graphics\internal</Filter>
+    </ClInclude>
     <ClInclude Include="src\SDLFramework\internal\WindowImpl.h">
-      <Filter>ヘッダー ファイル\Graphics</Filter>
+      <Filter>ヘッダー ファイル\Graphics\internal</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
@@ -122,8 +131,11 @@
     <ClCompile Include="src\SDLFramework\TimeSystem.cpp">
       <Filter>ソース ファイル\TIme</Filter>
     </ClCompile>
+    <ClCompile Include="src\SDLFramework\internal\RendererImpl.cpp">
+      <Filter>ソース ファイル\Graphics\internal</Filter>
+    </ClCompile>
     <ClCompile Include="src\SDLFramework\internal\WindowImpl.cpp">
-      <Filter>ソース ファイル\Graphics</Filter>
+      <Filter>ソース ファイル\Graphics\internal</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
