@@ -21,12 +21,12 @@ class Window::Impl final
 {
 public:
     /*!
-     *  @brief  コンストラクタです。
+     *  @brief コンストラクタです。
      */
     Impl() = default;
 
     /*!
-     *  @brief  デストラクタです。
+     *  @brief デストラクタです。
      */
     ~Impl() noexcept;
 
@@ -54,7 +54,7 @@ public:
     /*!
      *  @brief     ウインドウを生成します。
      *  @param[in] size ウインドウのサイズ
-     *  @return    ウインドウの新規生成に成功した場合は true を返します。
+     *  @return    新規生成に成功した場合は true を返します。
      */
     bool create(const V2i& size);
 
