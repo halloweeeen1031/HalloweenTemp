@@ -1,6 +1,6 @@
 ﻿//------------------------------------------------------------------------------
 /*! @file
- *  @brief      SDL グラフィックシステム
+ *  @brief      グラフィックシステム
  *  @author     Halloween
  *  @copyright  (C) Halloween
  */
@@ -28,7 +28,9 @@ class GraphicsSystem final
     H_SINGLETON(GraphicsSystem);
 
 public:
-    //! 描画コマンド
+    /*!
+     *  @brief 描画コマンドの型です。
+     */
     using DrawCommand = std::function<void(const Renderer*)>;
 
 public:
@@ -40,12 +42,12 @@ public:
     bool initialize(Window* p_window);
 
     /*!
-     *  @brief  終了処理です。
+     *  @brief 終了処理です。
      */
     void finalize();
 
     /*!
-     *  @brief  更新処理です。
+     *  @brief 更新処理です。
      */
     void update();
 

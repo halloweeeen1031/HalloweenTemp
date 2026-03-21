@@ -1,6 +1,6 @@
 ﻿//------------------------------------------------------------------------------
 /*! @file
- *  @brief      SDL フレームワーク
+ *  @brief      フレームワーク
  *  @author     Halloween
  *  @copyright  (C) Halloween
  */
@@ -40,28 +40,28 @@ public:
     bool initialize();
 
     /*!
-     *  @brief  ゲームループを実行します。
+     *  @brief ゲームループを実行します。
      */
     void runLoop();
 
     /*!
-     *  @brief  終了します。
+     *  @brief 終了します。
      */
     void shutdown();
 
 private:
     /*!
-     *  @bried  入力処理を行います。
+     *  @bried 入力処理を行います。
      */
     void processInput_();
 
     /*!
-     *  @brief  ゲーム更新を行います。
+     *  @brief ゲーム更新を行います。
      */
     void updateGame_();
 
     /*!
-     *  @brief  出力の生成を行います。
+     *  @brief 出力の生成を行います。
      */
     void generateOutput_();
 

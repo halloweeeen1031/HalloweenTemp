@@ -1,6 +1,6 @@
 ﻿//------------------------------------------------------------------------------
 /*! @file
- *  @brief      SDL タイムシステム
+ *  @brief      タイムシステム
  *  @author     Halloween
  *  @copyright  (C) Halloween
  */
@@ -25,12 +25,12 @@ public:
     bool initialize();
 
     /*!
-     *  @brief  終了処理です。
+     *  @brief 終了処理です。
      */
     void finalize();
 
     /*!
-     *  @brief  更新処理です。
+     *  @brief 更新処理です。
      */
     void update();
 

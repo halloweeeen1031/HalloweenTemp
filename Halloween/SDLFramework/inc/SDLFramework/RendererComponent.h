@@ -21,12 +21,12 @@ class RendererComponent final
 
 public:
     /*!
-     *  @brief  コンストラクタです。
+     *  @brief コンストラクタです。
      */
     RendererComponent();
 
     /*!
-     *  @brief  デストラクタです。
+     *  @brief デストラクタです。
      */
     ~RendererComponent() noexcept;
 

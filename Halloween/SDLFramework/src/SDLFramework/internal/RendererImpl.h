@@ -59,8 +59,7 @@ public:
     bool create(Window* p_window);
 
     /*!
-     *  @brief 
-     レンダラーを破棄します。
+     *  @brief レンダラーを破棄します。
      */
     void destroy();
 

@@ -13,7 +13,9 @@ namespace halloween {
 template<class T>
 class Passkey final
 {
-    //! キーを生成するクラス
+    /*!
+     *  @brief キーを生成するクラスです。
+     */ 
     friend T;
 
 private:

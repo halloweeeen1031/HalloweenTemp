@@ -20,12 +20,12 @@ class Window final
 {
 public:
     /*!
-     *  @brief  コンストラクタです。
+     *  @brief コンストラクタです。
      */
     Window();
 
     /*!
-     *  @brief  デストラクタです。
+     *  @brief デストラクタです。
      */
     ~Window() noexcept;
 
@@ -45,12 +45,14 @@ public:
     bool create(const V2i& size);
 
     /*!
-     *  @brief  ウインドウを破棄します。
+     *  @brief ウインドウを破棄します。
      */
     void destroy();
 
 private:
-    //! ウインドウクラスの実体
+    /*!
+     *  @brief ウインドウクラスの実体です。
+     */
     class Impl;
 
 private:

@@ -1,6 +1,6 @@
 ﻿//------------------------------------------------------------------------------
 /*! @file
- *  @brief      SDL グラフィックシステム
+ *  @brief      グラフィックシステム
  *  @author     Halloween
  *  @copyright  (C) Halloween
  */
@@ -8,7 +8,6 @@
 #include "SDLFramework/GraphicsSystem.h"
 
 // framework
-#include "SDLFramework/DebugMacroDefine.h"
 #include "SDLFramework/Renderer.h"
 #include "SDLFramework/Window.h"
 //------------------------------------------------------------------------------

@@ -22,12 +22,12 @@ class Renderer final
 {
 public:
     /*!
-     *  コンストラクタ
+     *  @brief コンストラクタ
      */
     Renderer();
 
     /*!
-     *  デストラクタ
+     *  @brief デストラクタ
      */
     ~Renderer() noexcept;
 
@@ -40,7 +40,7 @@ public:
     bool create(Window* p_window);
 
     /*!
-     *  @brief  レンダラーを破棄します。
+     *  @brief レンダラーを破棄します。
      */
     void destroy();
 
@@ -53,7 +53,7 @@ public:
     void clear();
 
     /*!
-     *  @brief  バッファを入れ替えます。
+     *  @brief バッファを入れ替えます。
      *
      *  画面を更新します。
      */
@@ -68,7 +68,9 @@ public:
     void draw(const Rectf& rect, const C4i& color);
 
 private:
-    //! レンダラークラスの実体
+    /*!
+     *  @brief レンダラークラスの実体です。
+     */
     class Impl;
 
 private:
