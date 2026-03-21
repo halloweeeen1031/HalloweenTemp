@@ -1,6 +1,6 @@
 ﻿//------------------------------------------------------------------------------
 /*! @file
- *  @brief      SDL レンダラー
+ *  @brief      レンダラー
  *  @author     Halloween
  *  @copyright  (C) Halloween
  */
@@ -29,13 +29,13 @@ public:
     /*!
      *  デストラクタ
      */
-    ~Renderer();
+    ~Renderer() noexcept;
 
 public:
     /*!
      *  @brief     レンダラーを作成します。
      *  @param[in] 描画先ウインドウ
-     *  @return    成功した場合は true を返し、それ以外は false を返します。
+     *  @return    新規生成に成功した場合は true を返します。
      */
     bool create(Window* p_window);
 
@@ -61,11 +61,11 @@ public:
 
 public:
     /*!
-     *  @brief     矩形を描画します。
+     *  @brief     描画します。
      *  @param[in] rect  矩形
      *  @param[in] color 描画カラー
      */
-    void drawRect(const Rectf& rect, const C4i& color) const;
+    void draw(const Rectf& rect, const C4i& color);
 
 private:
     //! レンダラークラスの実体
