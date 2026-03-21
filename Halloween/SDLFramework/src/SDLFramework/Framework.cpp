@@ -95,20 +95,12 @@ void Framework::shutdown()
 //------------------------------------------------------------------------------
 void Framework::processInput_()
 {
-    // NOTE() https://wiki.libsdl.org/SDL3/SDL_PollEvent
-    // TODO() 入力システム側でイベント処理を行う
-    SDL_Event event;
-    while ( SDL_PollEvent(&event) )
+    if ( Impl::isQuit() )
     {
-        switch ( event.type )
-        {
-        case SDL_EVENT_QUIT:
-        {
-            mIsRunning = false;
-        }
-        break;
-        }
+        mIsRunning = false;
     }
+
+#if 0
 
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_GetKeyboardState
     // キーボードイベントをチェック
@@ -117,6 +109,8 @@ void Framework::processInput_()
     {
         mIsRunning = false;
     }
+
+#endif // 0
 }
 //------------------------------------------------------------------------------
 void Framework::updateGame_()

@@ -52,6 +52,12 @@
     <Filter Include="ソース ファイル\TIme\internal">
       <UniqueIdentifier>{1b992338-4045-4762-851f-4f6f0585bcbc}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\internal">
+      <UniqueIdentifier>{8d0a048a-13c0-40dd-9a8e-d8252742bd79}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\internal">
+      <UniqueIdentifier>{65aa5313-afda-4f46-a265-4dae2c142ec1}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -124,7 +130,7 @@
       <Filter>ヘッダー ファイル\Time\internal</Filter>
     </ClInclude>
     <ClInclude Include="src\SDLFramework\internal\FrameworkImpl.h">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>ヘッダー ファイル\internal</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
@@ -165,7 +171,7 @@
       <Filter>ソース ファイル\TIme\internal</Filter>
     </ClCompile>
     <ClCompile Include="src\SDLFramework\internal\FrameworkImpl.cpp">
-      <Filter>ソース ファイル</Filter>
+      <Filter>ソース ファイル\internal</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>

@@ -29,6 +29,13 @@ public:
      *  @brief SDL ライブラリを終了します。
      */
     static void shutdown();
+
+public:
+    /*!
+     *  @brief  ゲームループを終了するか取得します。
+     *  @return 終了する場合は true を返します。
+     */
+    static bool isQuit();
 };
 //------------------------------------------------------------------------------
 }  //  namespace halloween

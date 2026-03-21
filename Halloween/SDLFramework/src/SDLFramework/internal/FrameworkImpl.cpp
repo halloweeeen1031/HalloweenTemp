@@ -19,6 +19,10 @@
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
+/*!
+ *  初期化 / 終了
+ */
+//------------------------------------------------------------------------------
 bool Framework::Impl::initialize()
 {
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_Init
@@ -35,6 +39,29 @@ void Framework::Impl::shutdown()
 {
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_Quit
     SDL_Quit();
+}
+//------------------------------------------------------------------------------
+/*!
+ *  ゲッター
+ */
+//------------------------------------------------------------------------------
+bool Framework::Impl::isQuit()
+{
+    // NOTE() https://wiki.libsdl.org/SDL3/SDL_PollEvent
+    SDL_Event event;
+    while ( SDL_PollEvent(&event) )
+    {
+        switch ( event.type )
+        {
+        case SDL_EVENT_QUIT:
+        {
+            return true;
+        }
+        break;
+        }
+    }
+
+    return false;
 }
 //------------------------------------------------------------------------------
 }  //  namespace halloween
