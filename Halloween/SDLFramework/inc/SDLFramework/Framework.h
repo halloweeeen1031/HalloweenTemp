@@ -35,7 +35,7 @@ public:
 public:
     /*!
      *  @brief  初期化します。
-     *  @return 成功した場合は true を返し、それ以外は false を返します。
+     *  @return 成功した場合は true を返します。
      */
     bool initialize();
 
@@ -69,15 +69,6 @@ private:
     std::unique_ptr<Window> mpWindow = nullptr; //! ウィンドウ
 
     bool mIsRunning = true; //! ゲームループが実行中かどうか
-
-    // ゲームオブジェクト
-    std::unique_ptr<RendererComponent> mpTopWall    = nullptr; //! 上の壁
-    std::unique_ptr<RendererComponent> mpBottomWall = nullptr; //! 下の壁
-    std::unique_ptr<RendererComponent> mpRightWall  = nullptr; //! 右の壁
-    std::unique_ptr<RendererComponent> mpPaddle     = nullptr; //! パドル
-    std::unique_ptr<RendererComponent> mpBall       = nullptr; //! ボール
-
-    f32 mPaddleDir = 0.f; //! パドルの移動方向
 };
 //------------------------------------------------------------------------------
 }  //  namespace halloween

@@ -18,13 +18,18 @@
 // sdl3
 #include <SDL3/SDL.h>
 //------------------------------------------------------------------------------
+namespace halloween {
+//------------------------------------------------------------------------------
 namespace {
 //------------------------------------------------------------------------------
-constexpr halloween::V2i cWindowSize{.x = 1280, .y = 720}; // ウインドウサイズ
+//! ウインドウサイズ
+constexpr V2i cWindowSize{.x = 1280, .y = 720};
 //------------------------------------------------------------------------------
 }  //  namespace 
 //------------------------------------------------------------------------------
-namespace halloween {
+/*!
+ *  @brief コンストラクタ / デストラクタ
+ */
 //------------------------------------------------------------------------------
 Framework::Framework()
     : mpWindow(std::make_unique<Window>())
@@ -34,6 +39,10 @@ Framework::Framework()
 Framework::~Framework()
 {
 }
+//------------------------------------------------------------------------------
+/*!
+ *  初期化 / ゲームループ / 終了
+ */
 //------------------------------------------------------------------------------
 bool Framework::initialize()
 {
@@ -57,30 +66,6 @@ bool Framework::initialize()
     if ( !(TimeSystem::Get()->initialize()) )
     {
         return false;
-    }
-
-    // NOTE() 仮にここでゲームオブジェクトを生成する
-    mpTopWall    = std::make_unique<RendererComponent>();
-    mpBottomWall = std::make_unique<RendererComponent>();
-    mpRightWall  = std::make_unique<RendererComponent>();
-    mpPaddle     = std::make_unique<RendererComponent>();
-    mpBall       = std::make_unique<RendererComponent>();
-    {
-        constexpr V2f cHorizontalWallSize{.x = cWindowSize.x, .y = 15.f}; // 上下にある壁サイズ
-        constexpr V2f cVerticalWallSize{.x = 15.f, .y = cWindowSize.y};  // 左右にある壁サイズ
-        constexpr V2f cPaddleSize{.x = 10.f, .y = 100.f};                // パドルサイズ
-        constexpr V2f cBallSize{.x = 15.f, .y = 15.f};                   // ボールサイズ
-
-        const f32 top_wall_pos_y = (cWindowSize.y - cHorizontalWallSize.y) / 2.f;
-        mpTopWall->setRect({.x = 0.f, .y = top_wall_pos_y, .width = cHorizontalWallSize.x, .height = cHorizontalWallSize.y});
-        mpBottomWall->setRect({.x = 0.f, .y = -top_wall_pos_y, .width = cHorizontalWallSize.x, .height = cHorizontalWallSize.y});
-
-        const f32 right_wall_pos_x = (cWindowSize.x - cVerticalWallSize.x) / 2.f;
-        mpRightWall->setRect({.x = right_wall_pos_x, .y = 0.f, .width = cVerticalWallSize.x, .height = cVerticalWallSize.y});
-
-        const f32 paddle_pos_x = -(cWindowSize.x - cPaddleSize.x) / 2.f;
-        mpPaddle->setRect({.x = paddle_pos_x, .y = 0.f, .width = cPaddleSize.x, .height = cPaddleSize.y});
-        mpBall->setRect({.x = 0.f, .y = 0.f, .width = cBallSize.x, .height = cBallSize.y});
     }
 
     // SDL ライブラリの初期化に成功
@@ -110,7 +95,9 @@ void Framework::shutdown()
     SDL_Quit();
 }
 //------------------------------------------------------------------------------
-/*!*/
+/*!
+ *  ゲームループ内の更新処理
+ */
 //------------------------------------------------------------------------------
 void Framework::processInput_()
 {
@@ -136,36 +123,11 @@ void Framework::processInput_()
     {
         mIsRunning = false;
     }
-
-    // パドルの移動方向を設定
-    mPaddleDir = 0.f;
-    if ( key_states[SDL_SCANCODE_W] )
-    {
-        mPaddleDir = 1.f;
-    }
-    if ( key_states[SDL_SCANCODE_S] )
-    {
-        mPaddleDir = -1.f;
-    }
 }
 //------------------------------------------------------------------------------
 void Framework::updateGame_()
 {
     TimeSystem::Get()->update();
-
-    // パドルを移動
-    Rect paddle_rect = mpPaddle->getRect();
-    {
-        constexpr f32 cMoveSpeed = 300.f; // パドルの移動速度
-        paddle_rect.y += mPaddleDir * cMoveSpeed * TimeSystem::Get()->getDeltaTime();
-    }
-    mpPaddle->setRect(paddle_rect);
-
-    mpTopWall->update();
-    mpBottomWall->update();
-    mpRightWall->update();
-    mpPaddle->update();
-    mpBall->update();
 }
 //------------------------------------------------------------------------------
 void Framework::generateOutput_()
