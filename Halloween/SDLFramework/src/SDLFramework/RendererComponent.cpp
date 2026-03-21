@@ -14,33 +14,45 @@
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
+namespace {
+//------------------------------------------------------------------------------
+//! デフォルトの描画カラー
+constexpr C4i cDefaultColor{.r = 255, .g = 255, .b = 255, .a = 255};
+//------------------------------------------------------------------------------
+}  //  namespace 
+//------------------------------------------------------------------------------
+/*!
+ *  コンストラクタ / デストラクタ
+ */
+//------------------------------------------------------------------------------
 RendererComponent::RendererComponent()
 {
 }
 //------------------------------------------------------------------------------
-RendererComponent::~RendererComponent()
+RendererComponent::~RendererComponent() noexcept
 {
 }
 //------------------------------------------------------------------------------
-/*!*/
+/*!
+ *  更新処理
+ */
 //------------------------------------------------------------------------------
 void RendererComponent::update()
 {
-    // 自信の描画処理をリクエスト
-    const auto cmd = std::bind(&Self::drawRect_, this, std::placeholders::_1);
+    // 自身の描画処理をリクエスト
+    const auto cmd = std::bind(&Self::draw_, this, std::placeholders::_1);
     GraphicsSystem::Get()->registerDraw(cmd, Passkey<RendererComponent>{});
 }
 //------------------------------------------------------------------------------
-/*!*/
+/*!
+ *  描画
+ */
 //------------------------------------------------------------------------------
-void RendererComponent::drawRect_(const Renderer* p_renderer)
+void RendererComponent::draw_(Renderer* p_renderer)
 {
-    // デフォルトの描画カラー
-    constexpr C4i cDefaultCoolor{.r = 255, .g = 255, .b = 255, .a = 255};
-
     if ( p_renderer )
     {
-        p_renderer->drawRect(mRect, cDefaultCoolor);
+        p_renderer->draw(mRect, cDefaultColor);
     }
 }
 //------------------------------------------------------------------------------

@@ -32,7 +32,7 @@ public:
 
 public:
     /*!
-     *  @brief  更新処理です。
+     *  @brief 更新処理です。
      */
     void update();
 
@@ -48,7 +48,7 @@ public:
 
     /*!
      *  @brief     矩形を設定します。
-     *  @param[in] rect 設定する矩形
+     *  @param[in] rect 矩形
      */
     void setRect(const Rectf& rect) noexcept
     {
@@ -57,10 +57,10 @@ public:
 
 private:
     /*!
-     *  @brief     矩形を描画します。
-     *  @param[in] p_renderer レンダラー
+     *  @brief      矩形を描画します。
+     *  @param[out] p_renderer レンダラー
      */
-    void drawRect_(const Renderer* p_renderer);
+    void draw_(Renderer* p_renderer);
 
 private:
     Rectf mRect{}; //! 描画する矩形

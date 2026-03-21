@@ -31,7 +31,7 @@ public:
     /*!
      *  @brief 描画コマンドの型です。
      */
-    using DrawCommand = std::function<void(const Renderer*)>;
+    using DrawCommand = std::function<void(Renderer*)>;
 
 public:
     /*!
