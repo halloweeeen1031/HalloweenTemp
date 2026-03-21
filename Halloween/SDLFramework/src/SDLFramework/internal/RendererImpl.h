@@ -81,7 +81,7 @@ public:
 
 public:
     /*!
-     *  @brief     矩形を描画します。
+     *  @brief     描画します。
      *  @param[in] rect  矩形
      *  @param[in] color 描画カラー
      */

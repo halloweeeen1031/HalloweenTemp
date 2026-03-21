@@ -40,7 +40,7 @@ public:
     /*!
      *  @brief     ウインドウの作成します。
      *  @param[in] size  ウインドウサイズ
-     *  @return    ウインドウの新規生成に成功した場合は true を返します。
+     *  @return    新規生成に成功した場合は true を返します。
      */
     bool create(const V2i& size);
 
