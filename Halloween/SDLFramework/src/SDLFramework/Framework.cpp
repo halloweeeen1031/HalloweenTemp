@@ -44,7 +44,7 @@ Framework::~Framework()
 //------------------------------------------------------------------------------
 bool Framework::initialize()
 {
-    if ( !Impl::initialize() )
+    if ( !Impl::Initialize() )
     {
         return false;
     }
@@ -86,7 +86,7 @@ void Framework::shutdown()
 
     mpWindow->destroy();
 
-    Impl::shutdown();
+    Impl::Shutdown();
 }
 //------------------------------------------------------------------------------
 /*!
@@ -95,7 +95,7 @@ void Framework::shutdown()
 //------------------------------------------------------------------------------
 void Framework::processInput_()
 {
-    if ( Impl::isQuit() )
+    if ( Impl::IsQuit() )
     {
         mIsRunning = false;
     }

@@ -23,7 +23,7 @@ namespace halloween {
  *  初期化 / 終了
  */
 //------------------------------------------------------------------------------
-bool Framework::Impl::initialize()
+bool Framework::Impl::Initialize()
 {
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_Init
     // TODO() Video の初期からグラフィックシステム側で行う
@@ -35,7 +35,7 @@ bool Framework::Impl::initialize()
     return true;
 }
 //------------------------------------------------------------------------------
-void Framework::Impl::shutdown()
+void Framework::Impl::Shutdown()
 {
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_Quit
     SDL_Quit();
@@ -45,7 +45,7 @@ void Framework::Impl::shutdown()
  *  ゲッター
  */
 //------------------------------------------------------------------------------
-bool Framework::Impl::isQuit()
+bool Framework::Impl::IsQuit()
 {
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_PollEvent
     SDL_Event event;

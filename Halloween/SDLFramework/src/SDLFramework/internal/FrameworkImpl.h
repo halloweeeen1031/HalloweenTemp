@@ -23,19 +23,19 @@ public:
      *  @brief SDL ライブラリを初期化します。
      *  @return 成功した場合は true を返します。
      */
-    static bool initialize();
+    static bool Initialize();
 
     /*!
      *  @brief SDL ライブラリを終了します。
      */
-    static void shutdown();
+    static void Shutdown();
 
 public:
     /*!
      *  @brief  ゲームループを終了するか取得します。
      *  @return 終了する場合は true を返します。
      */
-    static bool isQuit();
+    static bool IsQuit();
 };
 //------------------------------------------------------------------------------
 }  //  namespace halloween
