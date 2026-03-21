@@ -20,7 +20,6 @@ namespace halloween {
 GraphicsSystem::GraphicsSystem()
     : mpRenderer(std::make_unique<Renderer>())
 {
-    mRequestedDrawCmds.reserve(cMaxRequestNum);
 }
 //------------------------------------------------------------------------------
 GraphicsSystem::~GraphicsSystem()
@@ -33,11 +32,17 @@ GraphicsSystem::~GraphicsSystem()
 //------------------------------------------------------------------------------
 bool GraphicsSystem::initialize(Window* p_window)
 {
+    // 描画コマンドのリクエストの空きを確保
+    mRequestedDrawCmds.clear();
+    mRequestedDrawCmds.reserve(cMaxRequestNum);
+
     return mpRenderer->create(p_window);
 }
 //------------------------------------------------------------------------------
 void GraphicsSystem::finalize()
 {
+    mRequestedDrawCmds.clear();
+
     mpRenderer->destroy();
 }
 //------------------------------------------------------------------------------
@@ -57,13 +62,15 @@ void GraphicsSystem::update()
     mpRenderer->present();
 }
 //------------------------------------------------------------------------------
-/*!*/
+/*!
+ *  リクエスト
+ */
 //------------------------------------------------------------------------------
 bool GraphicsSystem::registerDraw(DrawCommand cmd, const Passkey<RendererComponent>) noexcept
 {
     if ( isDrawRequestFull_() )
     {
-        FW_LOG_ERROR("リクエストされた描画コマンドがいっぱいです。");
+        FW_LOG_ERROR("Draw command requests are full.");
         return false;
     }
 
