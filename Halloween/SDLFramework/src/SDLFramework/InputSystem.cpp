@@ -27,7 +27,7 @@ InputSystem::~InputSystem()
 //------------------------------------------------------------------------------
 bool InputSystem::initialize()
 {
-    mpImpl->initialize();
+    return mpImpl->initialize();
 }
 //------------------------------------------------------------------------------
 void InputSystem::update()
