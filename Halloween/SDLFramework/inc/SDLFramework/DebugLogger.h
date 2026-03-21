@@ -62,6 +62,12 @@ public:
      */
     template<typename... Args>
     static void LogDebug(std::format_string<Args...> fmt, Args&&... args);
+
+private:
+    /*!
+     *  @brief デバッグロガークラスの実体です。
+     */
+    class Impl;
 };
 //------------------------------------------------------------------------------
 #endif // _DEBUG

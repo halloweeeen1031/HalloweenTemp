@@ -7,8 +7,8 @@
 //------------------------------------------------------------------------------
 #include "SDLFramework/DebugLogger.h"
 
-// sdl3
-#include <SDL3/SDL_log.h>
+// framework
+#include "internal/DebugLoggerImpl.h"
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
@@ -16,20 +16,17 @@ namespace halloween {
 //------------------------------------------------------------------------------
 void DebugLogger::LogError(const std::string& msg)
 {
-    // NOTE() https://wiki.libsdl.org/SDL3/SDL_LogError
-    SDL_LogError(SDL_LOG_CATEGORY_APPLICATION, "%s\n", msg.c_str());
+    Impl::LogError(msg);
 }
 //------------------------------------------------------------------------------
 void DebugLogger::LogWarning(const std::string& msg)
 {
-    // NOTE() https://wiki.libsdl.org/SDL3/SDL_LogWarn
-    SDL_LogWarn(SDL_LOG_CATEGORY_APPLICATION, "%s\n", msg.c_str());
+    Impl::LogWarning(msg);
 }
 //------------------------------------------------------------------------------
 void DebugLogger::LogDebug(const std::string& msg)
 {
-    // NOTE() https://wiki.libsdl.org/SDL3/SDL_LogDebug
-    SDL_Log("%s\n", msg.c_str());
+    Impl::LogDebug(msg);
 }
 //------------------------------------------------------------------------------
 #endif  //  _DEBUG

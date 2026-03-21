@@ -40,6 +40,12 @@
     <Filter Include="ヘッダー ファイル\Graphics\internal">
       <UniqueIdentifier>{e8ea257f-9e04-4a73-ba01-a1b98a2ce761}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\Debug\internal">
+      <UniqueIdentifier>{7803c120-12bc-48ff-b6c0-de9bf13c3eb8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Debug\internal">
+      <UniqueIdentifier>{ba86671f-be6e-42e7-8712-d6083abeb3c6}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -105,6 +111,9 @@
     <ClInclude Include="src\SDLFramework\internal\WindowImpl.h">
       <Filter>ヘッダー ファイル\Graphics\internal</Filter>
     </ClInclude>
+    <ClInclude Include="src\SDLFramework\internal\DebugLoggerImpl.h">
+      <Filter>ヘッダー ファイル\Debug\internal</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
@@ -136,6 +145,9 @@
     </ClCompile>
     <ClCompile Include="src\SDLFramework\internal\WindowImpl.cpp">
       <Filter>ソース ファイル\Graphics\internal</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SDLFramework\internal\DebugLoggerImpl.cpp">
+      <Filter>ソース ファイル\Debug\internal</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
