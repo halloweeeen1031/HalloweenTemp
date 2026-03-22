@@ -102,6 +102,8 @@ void Framework::shutdown()
 //------------------------------------------------------------------------------
 void Framework::processInput_()
 {
+    TimeSystem::Get()->update();
+
     if ( Impl::IsQuit() )
     {
         mIsRunning = false;
@@ -117,7 +119,6 @@ void Framework::processInput_()
 //------------------------------------------------------------------------------
 void Framework::updateGame_()
 {
-    TimeSystem::Get()->update();
 }
 //------------------------------------------------------------------------------
 void Framework::generateOutput_()
