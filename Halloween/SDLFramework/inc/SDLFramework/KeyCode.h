@@ -17,6 +17,10 @@ enum class EKeyCode : u32
     Start = 0,          //! 列挙値の開始値
 
         Escape = Start, //! Escape キー
+        Up,             //! Up キー
+        Down,           //! Down キー
+        Left,           //! Left キー
+        Right,          //! Right キー
 
     End,                //! 列挙値の終了値
     Count = End - Start //! 列挙値の数
