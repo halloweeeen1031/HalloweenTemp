@@ -40,7 +40,8 @@ void InputAction::update(bool is_pressed) noexcept
     {
         mState = mStateUpdateFuncTable.at(mState)(is_pressed);
 
-        FW_LOG_DEBUG("input action update state. [{} -> {}]", current_state, mState);
+        FW_LOG_DEBUG("input action update state. [{} -> {}]", 
+                     ToU32(current_state), ToU32(mState));
     }
 }
 //------------------------------------------------------------------------------
