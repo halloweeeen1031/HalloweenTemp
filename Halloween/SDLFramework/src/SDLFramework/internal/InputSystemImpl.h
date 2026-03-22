@@ -60,11 +60,25 @@ public:
 
 public:
     /*!
-     *  @brief     指定キーが押されているか取得します。
+     *  @brief     指定キーが押されたか取得します。
      *  @param[in] key_code キーコード
-     *  @return    押されている場合は true を返します。
+     *  @return    入力が開始された場合は true を返します。
      */
     bool isPressed(EKeyCode key_code) const noexcept;
+
+    /*!
+     *  @brief     指定キーが押されているか取得します。
+     *  @param[in] key_code キーコード
+     *  @return    入力が継続している場合は true を返します。
+     */
+    bool isHold(EKeyCode key_code) const noexcept;
+
+    /*!
+     *  @brief     指定キーが押されているか取得します。
+     *  @param[in] key_code キーコード
+     *  @return    入力を終了した場合は true を返します。
+     */
+    bool isReleased(EKeyCode key_code) const noexcept;
 
 private:
     /*!

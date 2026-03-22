@@ -88,12 +88,24 @@ void InputSystem::Impl::finalize()
 }
 //------------------------------------------------------------------------------
 /*!
- *  Pressed
+ *  アクション
  */
 //------------------------------------------------------------------------------
 bool InputSystem::Impl::isPressed(EKeyCode key_code) const noexcept
 {
     const bool is_pressed = mActionTable.at(key_code).isPressed();
+    return is_pressed;
+}
+//------------------------------------------------------------------------------
+bool InputSystem::Impl::isHold(EKeyCode key_code) const noexcept
+{
+    const bool is_pressed = mActionTable.at(key_code).isHold();
+    return is_pressed;
+}
+//------------------------------------------------------------------------------
+bool InputSystem::Impl::isReleased(EKeyCode key_code) const noexcept
+{
+    const bool is_pressed = mActionTable.at(key_code).isReleased();
     return is_pressed;
 }
 //------------------------------------------------------------------------------
