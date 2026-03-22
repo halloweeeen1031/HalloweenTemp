@@ -9,7 +9,6 @@
 
 // framework
 #include "SDLFramework/Alias.h"
-#include "SDLFramework/Concept.h"
 
 //------------------------------------------------------------------------------
 #if FW_FEATURE_SDL
@@ -36,13 +35,6 @@ static const std::unordered_map<EKeyCode, std::unordered_set<SDL_Scancode>> cSca
     { EKeyCode::Left,   { SDL_SCANCODE_A, SDL_SCANCODE_LEFT } },
     { EKeyCode::Right,  { SDL_SCANCODE_D, SDL_SCANCODE_RIGHT } }
 };
-//------------------------------------------------------------------------------
-template<Enum T>
-T& operator++(T& value) noexcept
-{
-    value = static_cast<T>(ToU32(value) + 1);
-    return value;
-}
 //------------------------------------------------------------------------------
 }  //  namespace 
 //------------------------------------------------------------------------------

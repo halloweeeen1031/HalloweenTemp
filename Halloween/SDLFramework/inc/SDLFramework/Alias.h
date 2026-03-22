@@ -9,6 +9,7 @@
 
 // framework
 #include "SDLFramework/Color.h"
+#include "SDLFramework/Concept.h"
 
 // std
 #include <cstddef>
@@ -66,6 +67,17 @@ template<typename T>
 constexpr f32 ToF32(T value) noexcept
 {
     return static_cast<f32>(value);
+}
+//------------------------------------------------------------------------------
+/*!
+ *  列挙型
+ */
+//------------------------------------------------------------------------------
+template<Enum T>
+T& operator++(T& value) noexcept
+{
+    value = static_cast<T>(ToU32(value) + 1);
+    return value;
 }
 //------------------------------------------------------------------------------
 }  //  namespace alias
