@@ -19,6 +19,12 @@ namespace halloween {
  */
 template<typename T>
 concept Arithmetic = std::is_arithmetic_v<T>;
+/*!
+ *  @brief  列挙型を要求する
+ *  @tparam T 列挙型
+ */
+template<typename T>
+concept Enum = std::is_enum_v<T>;
 //------------------------------------------------------------------------------
 }  //  namespace halloween
 //------------------------------------------------------------------------------
