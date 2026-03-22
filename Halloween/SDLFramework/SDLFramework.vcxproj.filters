@@ -153,6 +153,12 @@
     <ClInclude Include="src\SDLFramework\internal\InputSystemImpl.h">
       <Filter>ヘッダー ファイル\Input\internal</Filter>
     </ClInclude>
+    <ClInclude Include="inc\SDLFramework\InputAction.h">
+      <Filter>ヘッダー ファイル\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\SDLFramework\InputAction.hpp">
+      <Filter>ヘッダー ファイル\Input</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
@@ -199,6 +205,9 @@
     </ClCompile>
     <ClCompile Include="src\SDLFramework\internal\InputSystemImpl.cpp">
       <Filter>ソース ファイル\Input\internal</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SDLFramework\InputAction.cpp">
+      <Filter>ソース ファイル\Input</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
