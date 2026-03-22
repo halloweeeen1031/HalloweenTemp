@@ -51,6 +51,12 @@ using C4i = Color;
  */
 //------------------------------------------------------------------------------
 template<typename T>
+constexpr u32 ToU32(T value) noexcept
+{
+    return static_cast<u32>(value);
+}
+//------------------------------------------------------------------------------
+template<typename T>
 constexpr size_t ToSizeT(T value) noexcept
 {
     return static_cast<size_t>(value);
