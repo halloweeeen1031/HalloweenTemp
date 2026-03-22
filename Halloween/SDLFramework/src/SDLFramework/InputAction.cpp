@@ -10,6 +10,13 @@
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
+namespace {
+//------------------------------------------------------------------------------
+//! 入力が Hold とみなされるまでの更新回数の閾値
+constexpr u64 cHoldThreshold = 60;
+//------------------------------------------------------------------------------
+}  //  namespace 
+//------------------------------------------------------------------------------
 /*!
  *  コンストラクタ / デストラクタ
  */
@@ -71,11 +78,16 @@ InputAction::EState InputAction::stateNoneUpdate_(bool is_pressed) noexcept
 //------------------------------------------------------------------------------
 InputAction::EState InputAction::statePressedUpdate_(bool is_pressed) noexcept
 {
-    if ( is_pressed )
+    if ( !is_pressed )
+    {
+        return EState::Released;
+    }
+
+    if ( mStateUpdateCount >= cHoldThreshold )
     {
         return EState::Hold;
     }
-    return EState::Released;
+    return EState::Pressed;
 }
 //------------------------------------------------------------------------------
 InputAction::EState InputAction::stateHoldUpdate_(bool is_pressed) noexcept
