@@ -41,12 +41,22 @@ void InputSystem::finalize()
 }
 //------------------------------------------------------------------------------
 /*!
- *  Pressed
+ *  アクション
  */
 //------------------------------------------------------------------------------
 bool InputSystem::isPressed(EKeyCode key_code) const noexcept
 {
     return mpImpl->isPressed(key_code);
+}
+//------------------------------------------------------------------------------
+bool InputSystem::isHold(EKeyCode key_code) const noexcept
+{
+    return mpImpl->isHold(key_code);
+}
+//------------------------------------------------------------------------------
+bool InputSystem::isReleased(EKeyCode key_code) const noexcept
+{
+    return mpImpl->isReleased(key_code);
 }
 //------------------------------------------------------------------------------
 }  //  namespace halloween
