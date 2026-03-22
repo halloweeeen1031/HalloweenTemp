@@ -19,15 +19,29 @@
 #endif // FW_FEATURE_SDL
 //------------------------------------------------------------------------------
 #if FW_FEATURE_SDL
+
+// std
+#include <unordered_map>
+#include <unordered_set>
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
 namespace {
 //------------------------------------------------------------------------------
+//! キーコードとスキャンコードの対応テーブル
+static const std::unordered_map<EKeyCode, std::unordered_set<SDL_Scancode>> cScancodeTable{
+    { EKeyCode::Escape, { SDL_SCANCODE_ESCAPE } },
+    { EKeyCode::Up,     { SDL_SCANCODE_W, SDL_SCANCODE_UP } },
+    { EKeyCode::Down,   { SDL_SCANCODE_S, SDL_SCANCODE_DOWN } },
+    { EKeyCode::Left,   { SDL_SCANCODE_A, SDL_SCANCODE_LEFT } },
+    { EKeyCode::Right,  { SDL_SCANCODE_D, SDL_SCANCODE_RIGHT } }
+};
+//------------------------------------------------------------------------------
 template<Enum T>
-T operator++(T value) noexcept
+T& operator++(T& value) noexcept
 {
-    return static_cast<T>(ToU32(value) + 1);
+    value = static_cast<T>(ToU32(value) + 1);
+    return value;
 }
 //------------------------------------------------------------------------------
 }  //  namespace 
@@ -63,18 +77,18 @@ void InputSystem::Impl::update()
     // NOTE() https://wiki.libsdl.org/SDL3/SDL_GetKeyboardState
     const auto key_states = SDL_GetKeyboardState(NULL);
 
-    for ( SDL_Scancode scancode = SDL_SCANCODE_UNKNOWN; scancode < SDL_SCANCODE_COUNT; ++scancode )
+    for ( auto& [key_code, scancode_set] : cScancodeTable )
     {
-        // スキャンコードをキーコードに変換する
-        EKeyCode key_code = EKeyCode::End;
-        if ( !convert(scancode, &key_code) )
+        // 対応するスキャンコードのいずれかが押されているか
+        bool is_pressed = false;
+        for ( auto&& scancode : scancode_set )
         {
-            continue;
+            is_pressed |= key_states[scancode];
         }
 
         // キーコードに対応するアクションを更新する
         auto& action = mActionTable.at(key_code);
-        action.update(key_states[scancode]);
+        action.update(is_pressed);
     }
 }
 //------------------------------------------------------------------------------
@@ -107,33 +121,6 @@ bool InputSystem::Impl::isReleased(EKeyCode key_code) const noexcept
 {
     const bool is_pressed = mActionTable.at(key_code).isReleased();
     return is_pressed;
-}
-//------------------------------------------------------------------------------
-/*!
- *  ゲッター
- */
-//------------------------------------------------------------------------------
-bool InputSystem::Impl::convert(SDL_Scancode src, EKeyCode* dst) const noexcept
-{
-    if ( !dst )
-    {
-        FW_LOG_ERROR("dst is nullptr.");
-        return false;
-    }
-
-    *dst = EKeyCode::End;
-
-    switch ( src )
-    {
-    case SDL_SCANCODE_ESCAPE:
-    {
-        *dst = EKeyCode::Escape;
-    }
-    break;
-    }
-
-    const bool is_success = (*dst != EKeyCode::End);
-    return is_success;
 }
 //------------------------------------------------------------------------------
 }  //  namespace halloween

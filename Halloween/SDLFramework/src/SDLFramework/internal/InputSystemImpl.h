@@ -81,15 +81,6 @@ public:
     bool isReleased(EKeyCode key_code) const noexcept;
 
 private:
-    /*!
-     *  @brief          SDL ライブラリのスキャンコードをキーコードに変換します。
-     *  @param[in] src  変換元のスキャンコード
-     *  @param[out] dst 変換先のキーコード
-     *  @return         変換に成功した場合は true を返します。
-     */
-    bool convert(SDL_Scancode src, EKeyCode* dst) const noexcept;
-
-private:
     std::unordered_map<EKeyCode, InputAction> mActionTable; //! アクションテーブル
 };
 //------------------------------------------------------------------------------
