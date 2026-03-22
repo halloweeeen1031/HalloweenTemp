@@ -8,8 +8,8 @@
 #pragma once
 
 // framework
-#include "SDLFramework/Alias.h"
 #include "SDLFramework/Config.h"
+#include "SDLFramework/InputAction.h"
 #include "SDLFramework/InputSystem.h"
 #include "SDLFramework/KeyCode.h"
 
@@ -22,7 +22,7 @@
 //------------------------------------------------------------------------------
 
 // std
-#include <bitset>
+#include <unordered_map>
 //------------------------------------------------------------------------------
 #if FW_FEATURE_SDL
 //------------------------------------------------------------------------------
@@ -34,7 +34,7 @@ public:
     /*!
      *  @brief コンストラクタです。
      */
-    Impl() = default;
+    Impl();
 
     /*!
      *  @brief デストラクタです。
@@ -67,8 +67,16 @@ public:
     bool isPressed(EKeyCode key_code) const noexcept;
 
 private:
-    //! キーの状態を保持するビットセット
-    std::bitset<SDL_SCANCODE_COUNT> mKeyFlags{0};
+    /*!
+     *  @brief          SDL ライブラリのスキャンコードをキーコードに変換します。
+     *  @param[in] src  変換元のスキャンコード
+     *  @param[out] dst 変換先のキーコード
+     *  @return         変換に成功した場合は true を返します。
+     */
+    bool convert(SDL_Scancode src, EKeyCode* dst) const noexcept;
+
+private:
+    std::unordered_map<EKeyCode, InputAction> mActionTable; //! アクションテーブル
 };
 //------------------------------------------------------------------------------
 }  //  namespace halloween
