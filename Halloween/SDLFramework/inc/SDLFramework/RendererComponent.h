@@ -8,16 +8,18 @@
 #pragma once
 
 // framework
+#include "SDLFramework/IComponent.h"
 #include "SDLFramework/Rect.h"
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
 class Renderer;
 //------------------------------------------------------------------------------
-class RendererComponent final
+class RendererComponent final : public IComponent
 {
     //! エイリアス
-    using Self = RendererComponent;
+    using Super = IComponent;
+    using Self  = RendererComponent;
 
 public:
     /*!
@@ -28,7 +30,7 @@ public:
     /*!
      *  @brief デストラクタです。
      */
-    ~RendererComponent() noexcept;
+    virtual ~RendererComponent() noexcept;
 
 public:
     /*!
