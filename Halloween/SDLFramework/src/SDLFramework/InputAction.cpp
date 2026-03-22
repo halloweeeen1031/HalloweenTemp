@@ -30,19 +30,30 @@ InputAction::InputAction()
 //------------------------------------------------------------------------------
 void InputAction::reset() noexcept
 {
-    mState = EState::None;
+    mState            = EState::None;
+    mStateUpdateCount = 0;
 }
 //------------------------------------------------------------------------------
 void InputAction::update(bool is_pressed) noexcept
 {
-    if ( const EState current_state = mState; 
-        mStateUpdateFuncTable.contains(current_state))
+    // 更新回数をインクリメント
+    mStateUpdateCount = std::min(mStateUpdateCount, UINT64_MAX - 1) + 1;
+
+    const EState prev_state = mState;
+
+    if ( mStateUpdateFuncTable.contains(prev_state))
     {
         mState = mStateUpdateFuncTable.at(mState)(is_pressed);
-
-        FW_LOG_DEBUG("input action update state. [{} -> {}]", 
-                     ToU32(current_state), ToU32(mState));
     }
+
+    // ステートの Enter 処理
+    if ( mState != prev_state )
+    {
+        mStateUpdateCount = 0;
+    }
+
+    FW_LOG_DEBUG("Input action update state. [{} -> {}]",
+                 ToU32(prev_state), ToU32(mState));
 }
 //------------------------------------------------------------------------------
 /*!

@@ -139,7 +139,8 @@ private:
     //! ステートの更新関数テーブル
     const StateUpdateFuncTable mStateUpdateFuncTable;
 
-    EState mState = EState::None; //! 入力ステート
+    EState mState            = EState::None; //! 入力ステート
+    u64    mStateUpdateCount = 0;            //! ステートの更新回数
 };
 //------------------------------------------------------------------------------
 }  //  namespace halloween
