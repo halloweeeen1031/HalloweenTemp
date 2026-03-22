@@ -70,6 +70,12 @@
     <Filter Include="ソース ファイル\Input\internal">
       <UniqueIdentifier>{48c5fb51-9da6-4c87-beef-962e1cc634fb}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\Component">
+      <UniqueIdentifier>{de8783a8-cc27-4695-8928-fc310b1ba881}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Component">
+      <UniqueIdentifier>{f674f85f-cf96-4b4b-a1db-9255da0bc774}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -86,9 +92,6 @@
     </ClInclude>
     <ClInclude Include="inc\SDLFramework\DebugMacroDefine.h">
       <Filter>ヘッダー ファイル\Debug</Filter>
-    </ClInclude>
-    <ClInclude Include="inc\SDLFramework\RendererComponent.h">
-      <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
     <ClInclude Include="inc\SDLFramework\GraphicsSystem.h">
       <Filter>ヘッダー ファイル\Graphics</Filter>
@@ -159,6 +162,12 @@
     <ClInclude Include="inc\SDLFramework\InputAction.hpp">
       <Filter>ヘッダー ファイル\Input</Filter>
     </ClInclude>
+    <ClInclude Include="inc\SDLFramework\IComponent.h">
+      <Filter>ヘッダー ファイル\Component</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\SDLFramework\RendererComponent.h">
+      <Filter>ヘッダー ファイル\Component</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
@@ -169,9 +178,6 @@
     </ClCompile>
     <ClCompile Include="src\SDLFramework\DebugLogger.cpp">
       <Filter>ソース ファイル\Debug</Filter>
-    </ClCompile>
-    <ClCompile Include="src\SDLFramework\RendererComponent.cpp">
-      <Filter>ソース ファイル</Filter>
     </ClCompile>
     <ClCompile Include="src\SDLFramework\GraphicsSystem.cpp">
       <Filter>ソース ファイル\Graphics</Filter>
@@ -208,6 +214,9 @@
     </ClCompile>
     <ClCompile Include="src\SDLFramework\InputAction.cpp">
       <Filter>ソース ファイル\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SDLFramework\RendererComponent.cpp">
+      <Filter>ソース ファイル\Component</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>

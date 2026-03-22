@@ -165,6 +165,7 @@
     <ClInclude Include="inc\SDLFramework\DebugMacroDefine.h" />
     <ClInclude Include="inc\SDLFramework\GraphicsSystem.h" />
     <ClInclude Include="inc\SDLFramework\Handle.h" />
+    <ClInclude Include="inc\SDLFramework\IComponent.h" />
     <ClInclude Include="inc\SDLFramework\InputAction.hpp" />
     <ClInclude Include="inc\SDLFramework\InputSystem.h" />
     <ClInclude Include="inc\SDLFramework\KeyCode.h" />
