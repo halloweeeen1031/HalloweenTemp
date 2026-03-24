@@ -16,7 +16,11 @@ enum class EComponentId : u64
 {
     //! 更新順に定義してください
 
-    Renderer
+    Renderer = 0,
+
+    End,                //! 列挙値の終了値
+    Start = 0,          //! 列挙値の開始値
+    Count = End - Start //! 列挙値の数
 };
 //------------------------------------------------------------------------------
 }  //  namespace halloween
