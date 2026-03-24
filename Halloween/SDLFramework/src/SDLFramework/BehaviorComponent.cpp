@@ -30,7 +30,14 @@ BehaviorComponent::~BehaviorComponent() noexcept
  //------------------------------------------------------------------------------
 void BehaviorComponent::update()
 {
+    const StateId prev_state = mStateId;
 
+    if ( mStateUpdateFuncTable.contains(prev_state) )
+    {
+        mStateId = mStateUpdateFuncTable.at(prev_state)(mpActor);
+    }
+
+    FW_LOG_DEBUG("Input action update state. [{} -> {}]", prev_state, mStateId);
 }
 //------------------------------------------------------------------------------
 }  //  namespace halloween
