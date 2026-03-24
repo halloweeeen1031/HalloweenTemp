@@ -32,6 +32,7 @@ constexpr V2f cDefaultSize{.x = 5.f, .y = 5.f};
 //------------------------------------------------------------------------------
 RendererComponent::RendererComponent(Actor* p_actor)
     : Super(p_actor)
+    , mpActor(p_actor)
 {
 }
 //------------------------------------------------------------------------------
