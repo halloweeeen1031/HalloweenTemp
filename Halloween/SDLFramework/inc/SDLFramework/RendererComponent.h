@@ -23,9 +23,10 @@ class RendererComponent final : public IComponent
 
 public:
     /*!
-     *  @brief コンストラクタです。
+     *  @brief      コンストラクタです。
+     *  @param[out] p_actor コンポーネントを持つアクター
      */
-    RendererComponent();
+    RendererComponent(Actor* p_actor);
 
     /*!
      *  @brief デストラクタです。

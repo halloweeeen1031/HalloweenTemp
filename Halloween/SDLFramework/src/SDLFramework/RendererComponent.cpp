@@ -25,8 +25,8 @@ constexpr C4i cDefaultColor{.r = 255, .g = 255, .b = 255, .a = 255};
  *  コンストラクタ / デストラクタ
  */
 //------------------------------------------------------------------------------
-RendererComponent::RendererComponent()
-    : Super()
+RendererComponent::RendererComponent(Actor* p_actor)
+    : Super(p_actor)
 {
 }
 //------------------------------------------------------------------------------
