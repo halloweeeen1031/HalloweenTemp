@@ -41,12 +41,20 @@ public:
 
 private:
     /*!
+     *  @brief 矩形を更新します。
+     */
+    void updateRect_();
+
+private:
+    /*!
      *  @brief      矩形を描画します。
      *  @param[out] p_renderer レンダラー
      */
     void draw_(Renderer* p_renderer);
 
 private:
+    Actor* mpActor = nullptr; //! アクター
+
     Rectf mRect{}; //! 描画する矩形
 };
 //------------------------------------------------------------------------------
