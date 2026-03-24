@@ -8,6 +8,7 @@
 #pragma once
 
 // framework
+#include "SDLFramework/Alias.h"
 #include "SDLFramework/IComponent.h"
 
 // std
