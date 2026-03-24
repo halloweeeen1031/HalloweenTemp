@@ -36,7 +36,7 @@ public:
     /*!
      *  @brief 更新処理です。
      */
-    void update();
+    virtual void update() override final;
 
 public:
     /*!

@@ -18,6 +18,12 @@ public:
      */
     virtual ~IComponent() noexcept = default;
 
+public:
+    /*!
+     *  @brief 更新処理です。
+     */
+    virtual void update() = 0;
+
 protected:
     /*!
      *  @brief コンストラクタです。
