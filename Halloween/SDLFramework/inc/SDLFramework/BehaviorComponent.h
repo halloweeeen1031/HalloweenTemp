@@ -61,7 +61,7 @@ private:
     /*!
      *  @brief ステートの更新関数の型です。
      */
-    using StateUpdateFunc = std::function<StateId(Actor*)>;
+    using StateUpdateFunc = std::function<StateId(Actor*, f32)>;
 
     /*!
      *  @brief ステートの更新関数テーブルの型です。

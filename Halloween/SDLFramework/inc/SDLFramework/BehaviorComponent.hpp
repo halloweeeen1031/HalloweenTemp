@@ -25,11 +25,11 @@ void BehaviorComponent::bindUpdateFunc(StateId state_id, T* p_self, StateId(T::*
     using namespace std::placeholders;
     if (!p_self)
     {
-        mStateUpdateFuncTable.emplace(state_id, std::bind(func, p_self, _1));
+        mStateUpdateFuncTable.emplace(state_id, std::bind(func, p_self, _1, _2));
         return;
     }
 
-    mStateUpdateFuncTable.emplace(state_id, std::bind(func, _1));
+    mStateUpdateFuncTable.emplace(state_id, std::bind(func, _1, _2));
 }
 //------------------------------------------------------------------------------
 }  //  namespace halloween

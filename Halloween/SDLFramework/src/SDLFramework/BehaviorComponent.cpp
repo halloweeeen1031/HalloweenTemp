@@ -7,6 +7,8 @@
 //------------------------------------------------------------------------------
 #include "SDLFramework/BehaviorComponent.h"
 
+// framework
+#include "SDLFramework/TimeSystem.h"
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
@@ -30,11 +32,12 @@ BehaviorComponent::~BehaviorComponent() noexcept
  //------------------------------------------------------------------------------
 void BehaviorComponent::update()
 {
+    const f32     delta_time = TimeSystem::Get()->getDeltaTime();
     const StateId prev_state = mStateId;
 
     if ( mStateUpdateFuncTable.contains(prev_state) )
     {
-        mStateId = mStateUpdateFuncTable.at(prev_state)(mpActor);
+        mStateId = mStateUpdateFuncTable.at(prev_state)(mpActor, delta_time);
     }
 
     FW_LOG_DEBUG("Input action update state. [{} -> {}]", prev_state, mStateId);
