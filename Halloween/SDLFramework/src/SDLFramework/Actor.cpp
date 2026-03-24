@@ -7,6 +7,8 @@
 //------------------------------------------------------------------------------
 #include "SDLFramework/Actor.h"
 
+// framework
+#include "SDLFramework/RendererComponent.h"
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
@@ -26,7 +28,7 @@ Actor::~Actor() noexcept
  *  ゲッター
  */
 //------------------------------------------------------------------------------
-IComponent* Actor::getComponent(ComponentID comp_id) const noexcept
+IComponent* Actor::getComponent(EComponentId comp_id) const noexcept
 {
     if ( const bool has_comp = mCompTable.contains(comp_id); !has_comp )
     {
@@ -41,7 +43,7 @@ IComponent* Actor::getComponent(ComponentID comp_id) const noexcept
  *  追加 / 削除
  */
 //------------------------------------------------------------------------------
-bool Actor::removeComponent(ComponentID comp_id) noexcept
+bool Actor::removeComponent(EComponentId comp_id) noexcept
 {
     const bool result = mCompTable.erase(comp_id) > 0;
     return result;

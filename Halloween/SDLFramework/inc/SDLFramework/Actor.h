@@ -9,6 +9,7 @@
 
 // framework
 #include "SDLFramework/Alias.h"
+#include "SDLFramework/EComponentId.h"
 
 // std
 #include <memory>
@@ -17,11 +18,6 @@
 namespace halloween {
 //------------------------------------------------------------------------------
 class IComponent;
-//------------------------------------------------------------------------------
-/*!
- *  @brief コンポーネント ID
- */
-using ComponentID = u64;
 //------------------------------------------------------------------------------
 class Actor
 {
@@ -42,7 +38,7 @@ public:
      *  @param[in] 取得するコンポーネントの ID
      *  @return    コンポーネントが追加されていた場合は 有効なポインタを返します。
      */
-    IComponent* getComponent(ComponentID comp_id) const noexcept;
+    IComponent* getComponent(EComponentId comp_id) const noexcept;
 
     /*!
      *  @brief            コンポーネントを取得します。
@@ -52,7 +48,7 @@ public:
      */
     template<class Component>
         requires std::is_base_of_v<IComponent, Component>
-    Component* getComponent(ComponentID comp_id) const noexcept;
+    Component* getComponent(EComponentId comp_id) const noexcept;
 
 public:
     /*!
@@ -65,7 +61,7 @@ public:
      */
     template<class Component, typename... Args>
         requires std::is_base_of_v<IComponent, Component>
-    bool addComponent(ComponentID comp_id, Args&&... args) noexcept;
+    bool addComponent(EComponentId comp_id, Args&&... args) noexcept;
 
     /*!
      *  @brief             コンポーネントを削除します。
@@ -73,7 +69,7 @@ public:
      *  @param[in] comp_id コンポーネントに割り当てる ID
      *  @return            コンポーネントを削除した場合は true を返します。
      */
-    bool removeComponent(ComponentID comp_id) noexcept;
+    bool removeComponent(EComponentId comp_id) noexcept;
 
 private:
     /*!
@@ -84,7 +80,7 @@ private:
     /*!
      *  @brief コンポーネントテーブルです。
      */
-    using ComponentTable = std::unordered_map<ComponentID, ComponentPtr>;
+    using ComponentTable = std::unordered_map<EComponentId, ComponentPtr>;
 
 private:
     ComponentTable mCompTable; //! コンポーネントテーブル

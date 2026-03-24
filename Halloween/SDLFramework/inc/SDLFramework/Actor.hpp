@@ -20,7 +20,7 @@ namespace halloween {
 //------------------------------------------------------------------------------
 template<class Component>
     requires std::is_base_of_v<IComponent, Component>
-Component* Actor::getComponent(ComponentID comp_id) const noexcept
+Component* Actor::getComponent(EComponentId comp_id) const noexcept
 {
     IComponent* p_comp = getComponent(comp_id);
     return static_cast<Component*>(p_comp);  // or dynamic_cast<>
@@ -32,16 +32,16 @@ Component* Actor::getComponent(ComponentID comp_id) const noexcept
 //------------------------------------------------------------------------------
 template<class Component, typename... Args>
     requires std::is_base_of_v<IComponent, Component>
-bool Actor::addComponent(ComponentID comp_id, Args&&... args) noexcept
+bool Actor::addComponent(EComponentId comp_id, Args&&... args) noexcept
 {
     auto p_comp = std::make_unique<Component>(std::forward<Args>(args)...);
     if (!p_comp)
     {
-        FW_LOG_ERROR("Failed to add component. [{}]", comp_id);
+        FW_LOG_ERROR("Failed to add component. [{}]", ToU64(comp_id));
         return false;
     }
 
-    auto [_, result] = mCompTable.try_emplace(comp_id, p_comp);
+    auto [_, result] = mCompTable.try_emplace(comp_id, std::move(p_comp));
     return result;
 }
 //------------------------------------------------------------------------------
