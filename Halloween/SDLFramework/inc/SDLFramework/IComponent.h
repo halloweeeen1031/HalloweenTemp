@@ -33,6 +33,7 @@ protected:
      */
     IComponent(Actor* p_actor)
     {
+        FW_LOG_ERROR_UNLESS(p_actor, "Actor is nullptr.");
     };
 };
 //------------------------------------------------------------------------------
