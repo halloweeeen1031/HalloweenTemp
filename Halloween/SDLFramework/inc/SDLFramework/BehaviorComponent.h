@@ -55,7 +55,14 @@ public:
      *  @param[in] func     メンバ関数ポインタ
      */
     template<class T>
-    void bindUpdateFunc(StateId state_id, T* p_self, StateId(T::* func)(Actor*));
+    void bindUpdateFunc(StateId state_id, T* p_self, StateId(T::* func)(Actor*, f32));
+
+    /*!
+     *  @brief     ステートの更新関数をバインドします。
+     *  @param[in] state_id ステート ID
+     *  @param[in] func     関数ポインタ
+     */
+    void bindUpdateFunc(StateId state_id, StateId(* func)(Actor*, f32));
 
 private:
     /*!
