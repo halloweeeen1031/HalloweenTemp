@@ -42,6 +42,12 @@ public:
 
 public:
     /*!
+     *  @brief 更新処理です。
+     */
+    virtual void update() override final;
+
+public:
+    /*!
      *  @brief  ステート ID を取得します。
      *  @return 現在のステート ID を返します。
      */
@@ -49,12 +55,6 @@ public:
     {
         return mStateId;
     }
-
-public:
-    /*!
-     *  @brief 更新処理です。
-     */
-    virtual void update() override final;
 
 public:
     /*!
