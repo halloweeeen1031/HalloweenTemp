@@ -33,6 +33,12 @@ public:
 
 public:
     /*!
+     *  @brief  更新処理です。
+     */
+    virtual void update() override;
+
+public:
+    /*!
      *  @brief  表示位置を取得します。
      *  @return 現在の表示位置を返します。
      */
