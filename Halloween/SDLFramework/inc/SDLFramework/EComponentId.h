@@ -16,8 +16,9 @@ enum class EComponentId : u64
 {
     //! 更新順に定義してください
 
-    Transform = 0, //! トランスフォーム
-    Renderer,      //! レンダラー
+    Behavior,  //! ビヘイビア
+    Transform, //! トランスフォーム
+    Renderer,  //! レンダラー
 
     End,                //! 列挙値の終了値
     Start = 0,          //! 列挙値の開始値

@@ -1,0 +1,81 @@
+﻿//------------------------------------------------------------------------------
+/*! @file
+ *  @brief      ビヘイビアコンポーネント
+ *  @author     Halloween
+ *  @copyright  (C) Halloween
+ */
+//------------------------------------------------------------------------------
+#pragma once
+
+// framework
+#include "SDLFramework/IComponent.h"
+
+// std
+#include <functional>
+#include <unordered_map>
+//------------------------------------------------------------------------------
+namespace halloween {
+//------------------------------------------------------------------------------
+class BehaviorComponent final : public IComponent
+{
+    //! エイリアス
+    using Super = IComponent;
+    using Self  = BehaviorComponent;
+
+public:
+    /*!
+     *  @brief ステート ID
+     */
+    using StateId = u64;
+
+public:
+    /*!
+     *  @brief      コンストラクタです。
+     *  @param[out] p_actor コンポーネントを持つアクター
+     */
+    BehaviorComponent(Actor* p_actor);
+
+    /*!
+     *  @brief デストラクタです。
+     */
+    virtual ~BehaviorComponent() noexcept;
+
+public:
+    /*!
+     *  @brief 更新処理です。
+     */
+    virtual void update() override final;
+
+public:
+    /*!
+     *  @brief     ステートの更新関数をバインドします。
+     *  @tparam T  クラス型
+     *  @param[in] state_id ステート ID
+     *  @param[in] p_self   バインドする処理を持つインスタンス
+     *  @param[in] func     メンバ関数ポインタ
+     */
+    template<class T>
+    void bindUpdateFunc(StateId state_id, T* p_self, StateId(T::* func)(Actor*));
+
+private:
+    /*!
+     *  @brief ステートの更新関数の型です。
+     */
+    using StateUpdateFunc = std::function<StateId(Actor*, f32)>;
+
+    /*!
+     *  @brief ステートの更新関数テーブルの型です。
+     */
+    using StateUpdateFuncTable = std::unordered_map<StateId, StateUpdateFunc>;
+
+private:
+    Actor* mpActor = nullptr; //! アクター
+
+    StateUpdateFuncTable mStateUpdateFuncTable; //! ステートの更新関数テーブル
+    StateId              mStateId = 0;          //! 現在のステート
+};
+//------------------------------------------------------------------------------
+}  //  namespace halloween
+//------------------------------------------------------------------------------
+#include "SDLFramework/BehaviorComponent.hpp"
+//------------------------------------------------------------------------------

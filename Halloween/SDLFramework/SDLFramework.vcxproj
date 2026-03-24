@@ -158,6 +158,7 @@
     <ClInclude Include="inc\SDLFramework\Actor.h" />
     <ClInclude Include="inc\SDLFramework\ActorSystem.h" />
     <ClInclude Include="inc\SDLFramework\Alias.h" />
+    <ClInclude Include="inc\SDLFramework\BehaviorComponent.hpp" />
     <ClInclude Include="inc\SDLFramework\Color.h" />
     <ClInclude Include="inc\SDLFramework\Concept.h" />
     <ClInclude Include="inc\SDLFramework\Config.h" />
@@ -183,6 +184,7 @@
     <ClInclude Include="inc\SDLFramework\InputAction.h" />
     <ClInclude Include="pch.h" />
     <ClInclude Include="inc\SDLFramework\Window.h" />
+    <ClInclude Include="inc\SDLFramework\BehaviorComponent.h" />
     <ClInclude Include="src\SDLFramework\internal\DebugLoggerImpl.h" />
     <ClInclude Include="src\SDLFramework\internal\FrameworkImpl.h" />
     <ClInclude Include="src\SDLFramework\internal\InputSystemImpl.h" />
@@ -194,6 +196,7 @@
     <ClInclude Include="inc\SDLFramework\Actor.hpp" />
     <ClCompile Include="src\SDLFramework\Actor.cpp" />
     <ClCompile Include="src\SDLFramework\ActorSystem.cpp" />
+    <ClCompile Include="src\SDLFramework\BehaviorComponent.cpp" />
     <ClCompile Include="src\SDLFramework\InputAction.cpp" />
     <ClCompile Include="src\SDLFramework\InputSystem.cpp" />
     <ClCompile Include="src\SDLFramework\internal\DebugLoggerImpl.cpp" />
