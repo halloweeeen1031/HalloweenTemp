@@ -50,7 +50,7 @@ void InputAction::update(bool is_pressed) noexcept
 
     if ( mStateUpdateFuncTable.contains(prev_state))
     {
-        mState = mStateUpdateFuncTable.at(mState)(is_pressed);
+        mState = mStateUpdateFuncTable.at(prev_state)(is_pressed);
     }
 
     // ステートの Enter 処理
