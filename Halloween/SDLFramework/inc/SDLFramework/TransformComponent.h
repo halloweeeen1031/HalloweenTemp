@@ -24,7 +24,7 @@ public:
      *  @brief      コンストラクタです。
      *  @param[out] p_actor コンポーネントを持つアクター
      */
-    TransformComponent(Actor* p_actor);
+    explicit TransformComponent(Actor* p_actor);
 
     /*!
      *  @brief デストラクタです。

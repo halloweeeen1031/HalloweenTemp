@@ -34,7 +34,7 @@ public:
      *  @brief      コンストラクタです。
      *  @param[out] p_actor コンポーネントを持つアクター
      */
-    BehaviourComponent(Actor* p_actor);
+    explicit BehaviourComponent(Actor* p_actor);
 
     /*!
      *  @brief デストラクタです。
