@@ -34,14 +34,14 @@ template<class Component, typename... Args>
     requires std::is_base_of_v<IComponent, Component>
 bool Actor::addComponent(EComponentId comp_id, Args&&... args) noexcept
 {
-    auto p_comp = std::make_unique<Component>(this, std::forward<Args>(args)...);
-    if (!p_comp)
+    auto comp = std::make_unique<Component>(this, std::forward<Args>(args)...);
+    if (!comp)
     {
         FW_LOG_ERROR("Failed to add component. [{}]", ToU64(comp_id));
         return false;
     }
 
-    auto [_, result] = mCompTable.try_emplace(comp_id, std::move(p_comp));
+    auto [_, result] = mCompTable.try_emplace(comp_id, std::move(comp));
     return result;
 }
 //------------------------------------------------------------------------------
