@@ -8,7 +8,7 @@
 #include "SDLFramework/Actor.h"
 
 // framework
-#include "SDLFramework/RendererComponent.h"
+#include "SDLFramework/ActorSystem.h"
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
@@ -18,10 +18,12 @@ namespace halloween {
 //------------------------------------------------------------------------------
 Actor::Actor()
 {
+    ActorSystem::Get()->registerActor(this, Passkey<Actor>{});
 }
 //------------------------------------------------------------------------------
 Actor::~Actor() noexcept
 {
+    ActorSystem::Get()->unregisterActor(this, Passkey<Actor>{});
 }
 //------------------------------------------------------------------------------
 /*!*/
