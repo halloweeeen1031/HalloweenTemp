@@ -5,7 +5,7 @@
  *  @copyright  (C) Halloween
  */
 //------------------------------------------------------------------------------
-#include "SDLFramework/BehaviorComponent.h"
+#include "SDLFramework/BehaviourComponent.h"
 
 // framework
 #include "SDLFramework/TimeSystem.h"
@@ -15,14 +15,14 @@ namespace halloween {
 /*!
  *  コンストラクタ / デストラクタ
  */
- //------------------------------------------------------------------------------
-BehaviorComponent::BehaviorComponent(Actor* p_actor)
+//------------------------------------------------------------------------------
+BehaviourComponent::BehaviourComponent(Actor* p_actor)
     : Super(p_actor)
     , mpActor(p_actor)
 {
 }
 //------------------------------------------------------------------------------
-BehaviorComponent::~BehaviorComponent() noexcept
+BehaviourComponent::~BehaviourComponent() noexcept
 {
 }
 //------------------------------------------------------------------------------
@@ -30,7 +30,7 @@ BehaviorComponent::~BehaviorComponent() noexcept
  *  更新処理
  */
 //------------------------------------------------------------------------------
-void BehaviorComponent::update()
+void BehaviourComponent::update()
 {
     const f32     delta_time = TimeSystem::Get()->getDeltaTime();
     const StateId prev_state = mStateId;
@@ -47,7 +47,7 @@ void BehaviorComponent::update()
  *  バインド
  */
 //------------------------------------------------------------------------------
-void BehaviorComponent::bindUpdateFunc(StateId state_id, StateId(*func)(Actor*, f32))
+void BehaviourComponent::bindUpdateFunc(StateId state_id, StateId(*func)(Actor*, f32))
 {
     if ( mStateUpdateFuncTable.contains(state_id) )
     {

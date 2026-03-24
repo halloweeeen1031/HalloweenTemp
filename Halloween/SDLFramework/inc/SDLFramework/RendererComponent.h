@@ -26,7 +26,7 @@ public:
      *  @brief      コンストラクタです。
      *  @param[out] p_actor コンポーネントを持つアクター
      */
-    RendererComponent(Actor* p_actor);
+    explicit RendererComponent(Actor* p_actor);
 
     /*!
      *  @brief デストラクタです。

@@ -8,6 +8,7 @@
 #pragma once
 
 // framework
+#include "SDLFramework/Alias.h"
 #include "SDLFramework/IComponent.h"
 
 // std
@@ -16,11 +17,11 @@
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
-class BehaviorComponent final : public IComponent
+class BehaviourComponent final : public IComponent
 {
     //! エイリアス
     using Super = IComponent;
-    using Self  = BehaviorComponent;
+    using Self  = BehaviourComponent;
 
 public:
     /*!
@@ -33,18 +34,28 @@ public:
      *  @brief      コンストラクタです。
      *  @param[out] p_actor コンポーネントを持つアクター
      */
-    BehaviorComponent(Actor* p_actor);
+    explicit BehaviourComponent(Actor* p_actor);
 
     /*!
      *  @brief デストラクタです。
      */
-    virtual ~BehaviorComponent() noexcept;
+    virtual ~BehaviourComponent() noexcept;
 
 public:
     /*!
      *  @brief 更新処理です。
      */
     virtual void update() override final;
+
+public:
+    /*!
+     *  @brief  ステート ID を取得します。
+     *  @return 現在のステート ID を返します。
+     */
+    StateId getStateId() const noexcept
+    {
+        return mStateId;
+    }
 
 public:
     /*!
@@ -84,5 +95,5 @@ private:
 //------------------------------------------------------------------------------
 }  //  namespace halloween
 //------------------------------------------------------------------------------
-#include "SDLFramework/BehaviorComponent.hpp"
+#include "SDLFramework/BehaviourComponent.hpp"
 //------------------------------------------------------------------------------

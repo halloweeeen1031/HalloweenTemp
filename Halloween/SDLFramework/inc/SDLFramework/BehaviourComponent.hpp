@@ -8,13 +8,13 @@
 #pragma once
 
 // framework
-#include "SDLFramework/BehaviorComponent.h"
+#include "SDLFramework/BehaviourComponent.h"
 #include "SDLFramework/DebugMacroDefine.h"
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
 template<class T>
-void BehaviorComponent::bindUpdateFunc(StateId state_id, T* p_self, StateId(T::* func)(Actor*, f32))
+void BehaviourComponent::bindUpdateFunc(StateId state_id, T* p_self, StateId(T::* func)(Actor*, f32))
 {
     if ( mStateUpdateFuncTable.contains(state_id) )
     {

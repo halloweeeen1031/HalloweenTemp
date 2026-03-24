@@ -31,7 +31,7 @@ protected:
      *  @brief      コンストラクタです。
      *  @param[out] p_actor コンポーネントを持つアクター
      */
-    IComponent(Actor* p_actor)
+    explicit IComponent(Actor* p_actor)
     {
         FW_LOG_ERROR_UNLESS(p_actor, "Actor is nullptr.");
     }

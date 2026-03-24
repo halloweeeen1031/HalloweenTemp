@@ -189,10 +189,16 @@
     <ClInclude Include="inc\SDLFramework\TransformComponent.h">
       <Filter>ヘッダー ファイル\Component</Filter>
     </ClInclude>
-    <ClInclude Include="inc\SDLFramework\BehaviorComponent.h">
+    <ClInclude Include="inc\SDLFramework\BehaviourComponent.h">
       <Filter>ヘッダー ファイル\Component</Filter>
     </ClInclude>
-    <ClInclude Include="inc\SDLFramework\BehaviorComponent.hpp">
+    <ClInclude Include="inc\SDLFramework\BehaviourComponent.hpp">
+      <Filter>ヘッダー ファイル\Component</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\SDLFramework\StateMachineComponent.h">
+      <Filter>ヘッダー ファイル\Component</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\SDLFramework\StateMachineComponent.hpp">
       <Filter>ヘッダー ファイル\Component</Filter>
     </ClInclude>
   </ItemGroup>
@@ -254,7 +260,7 @@
     <ClCompile Include="src\SDLFramework\TransformComponent.cpp">
       <Filter>ソース ファイル\Component</Filter>
     </ClCompile>
-    <ClCompile Include="src\SDLFramework\BehaviorComponent.cpp">
+    <ClCompile Include="src\SDLFramework\BehaviourComponent.cpp">
       <Filter>ソース ファイル\Component</Filter>
     </ClCompile>
   </ItemGroup>
