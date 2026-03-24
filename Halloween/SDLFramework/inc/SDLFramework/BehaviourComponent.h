@@ -17,11 +17,11 @@
 //------------------------------------------------------------------------------
 namespace halloween {
 //------------------------------------------------------------------------------
-class BehaviorComponent final : public IComponent
+class BehaviourComponent final : public IComponent
 {
     //! エイリアス
     using Super = IComponent;
-    using Self  = BehaviorComponent;
+    using Self  = BehaviourComponent;
 
 public:
     /*!
@@ -34,12 +34,12 @@ public:
      *  @brief      コンストラクタです。
      *  @param[out] p_actor コンポーネントを持つアクター
      */
-    BehaviorComponent(Actor* p_actor);
+    BehaviourComponent(Actor* p_actor);
 
     /*!
      *  @brief デストラクタです。
      */
-    virtual ~BehaviorComponent() noexcept;
+    virtual ~BehaviourComponent() noexcept;
 
 public:
     /*!
@@ -95,5 +95,5 @@ private:
 //------------------------------------------------------------------------------
 }  //  namespace halloween
 //------------------------------------------------------------------------------
-#include "SDLFramework/BehaviorComponent.hpp"
+#include "SDLFramework/BehaviourComponent.hpp"
 //------------------------------------------------------------------------------
