@@ -9,6 +9,7 @@
 
 // framework
 #include "internal/FrameworkImpl.h"
+#include "SDLFramework/ActorSystem.h"
 #include "SDLFramework/GraphicsSystem.h"
 #include "SDLFramework/InputSystem.h"
 #include "SDLFramework/KeyCode.h"
@@ -68,6 +69,10 @@ bool Framework::initialize()
     {
         return false;
     }
+    if ( !(ActorSystem::Get()->initialize()) )
+    {
+        return false;
+    }
 
     // SDL ライブラリの初期化に成功
     return true;
@@ -87,6 +92,7 @@ void Framework::runLoop()
 //------------------------------------------------------------------------------
 void Framework::shutdown()
 {
+    ActorSystem::Get()->finalize();
     InputSystem::Get()->finalize();
     TimeSystem::Get()->finalize();
     GraphicsSystem::Get()->finalize();
@@ -119,6 +125,7 @@ void Framework::processInput_()
 //------------------------------------------------------------------------------
 void Framework::updateGame_()
 {
+    ActorSystem::Get()->update();
 }
 //------------------------------------------------------------------------------
 void Framework::generateOutput_()
