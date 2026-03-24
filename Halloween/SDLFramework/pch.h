@@ -9,6 +9,8 @@
 #define PCH_H
 
 // framework
+#include "SDLFramework/Alias.h"
+#include "SDLFramework/Concept.h"
 #include "SDLFramework/Config.h"
 #include "SDLFramework/DebugMacroDefine.h"
 
