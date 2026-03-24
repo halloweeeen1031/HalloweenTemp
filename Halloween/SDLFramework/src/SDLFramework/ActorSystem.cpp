@@ -16,6 +16,18 @@
 namespace halloween {
 //------------------------------------------------------------------------------
 /*!
+ *  コンストラクタ / デストラクタ
+ */
+//------------------------------------------------------------------------------
+ActorSystem::ActorSystem()
+{
+}
+//------------------------------------------------------------------------------
+ActorSystem::~ActorSystem()
+{
+}
+//------------------------------------------------------------------------------
+/*!
  *  初期化 / 終了
  */
 //------------------------------------------------------------------------------
@@ -44,7 +56,7 @@ void ActorSystem::update()
 //------------------------------------------------------------------------------
 /*!*/
 //------------------------------------------------------------------------------
-bool ActorSystem::registerActor(Actor* p_actor, Passkey<Actor>)
+bool ActorSystem::registerActor(Actor* p_actor, Passkey<Actor>) noexcept
 {
     FW_LOG_ERROR_UNLESS(p_actor, "Actor to be registered is nullptr.");
 
@@ -61,7 +73,7 @@ bool ActorSystem::registerActor(Actor* p_actor, Passkey<Actor>)
     return true;
 }
 //------------------------------------------------------------------------------
-void ActorSystem::unregisterActor(Actor* p_actor, Passkey<Actor>)
+void ActorSystem::unregisterActor(Actor* p_actor, Passkey<Actor>) noexcept
 {
     FW_LOG_ERROR_UNLESS(p_actor, "Actor to be unregistered is nullptr.");
 
