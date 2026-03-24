@@ -16,7 +16,7 @@ enum class EComponentId : u64
 {
     //! 更新順に定義してください
 
-    Behavior,  //! ビヘイビア
+    Behaviour, //! ビヘイビア
     Transform, //! トランスフォーム
     Renderer,  //! レンダラー
 
