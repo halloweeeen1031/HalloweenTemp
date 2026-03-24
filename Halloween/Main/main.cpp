@@ -27,6 +27,7 @@ int main(int argc, char* argv[])
         {
             // 横軸の端
             constexpr f32 cMaxPosX = 640.f;
+            constexpr f32 cMinPosX = -640.f;
 
             // 縦軸の端
             constexpr f32 cMaxPosY = 360.f;
@@ -59,6 +60,25 @@ int main(int argc, char* argv[])
                 auto* p_transform = right_wall->getComponent<TransformComponent>(EComponentId::Transform);
                 p_transform->setPos({.x = cMaxPosX - 7.5f, .y = 0.f});
                 p_transform->setScale({.x = 3.f, .y = 152.f});
+            }
+
+            auto ball_wall = std::make_unique<Actor>();
+            {
+                ball_wall->addComponent<RendererComponent>(EComponentId::Renderer);
+                ball_wall->addComponent<TransformComponent>(EComponentId::Transform);
+
+                auto* p_transform = ball_wall->getComponent<TransformComponent>(EComponentId::Transform);
+                p_transform->setScale({.x = 2.f, .y = 2.f});
+            }
+
+            auto paddle_wall = std::make_unique<Actor>();
+            {
+                paddle_wall->addComponent<RendererComponent>(EComponentId::Renderer);
+                paddle_wall->addComponent<TransformComponent>(EComponentId::Transform);
+
+                auto* p_transform = paddle_wall->getComponent<TransformComponent>(EComponentId::Transform);
+                p_transform->setPos({.x = cMinPosX + 5.f, .y = 0.f});
+                p_transform->setScale({.x = 2.f, .y = 15.f});
             }
 
             p_framework->runLoop();
