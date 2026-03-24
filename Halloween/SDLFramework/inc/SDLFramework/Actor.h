@@ -34,6 +34,12 @@ public:
 
 public:
     /*!
+     *  @brief 更新処理です。
+     */
+    void update();
+
+public:
+    /*!
      *  @brief     コンポーネントを取得します。
      *  @param[in] 取得するコンポーネントの ID
      *  @return    コンポーネントが追加されていた場合は 有効なポインタを返します。

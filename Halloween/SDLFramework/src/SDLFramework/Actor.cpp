@@ -24,6 +24,19 @@ Actor::~Actor() noexcept
 {
 }
 //------------------------------------------------------------------------------
+/*!*/
+//------------------------------------------------------------------------------
+void Actor::update()
+{
+    for ( EComponentId comp_id = EComponentId::Start; comp_id < EComponentId::End; ++comp_id )
+    {
+        if ( mCompTable.contains(comp_id) )
+        {
+            mCompTable.at(comp_id)->update();
+        }
+    }
+}
+//------------------------------------------------------------------------------
 /*!
  *  ゲッター
  */
