@@ -158,6 +158,7 @@
     <ClInclude Include="inc\SDLFramework\Actor.h" />
     <ClInclude Include="inc\SDLFramework\ActorSystem.h" />
     <ClInclude Include="inc\SDLFramework\Alias.h" />
+    <ClInclude Include="inc\SDLFramework\BehaviorComponent.hpp" />
     <ClInclude Include="inc\SDLFramework\Color.h" />
     <ClInclude Include="inc\SDLFramework\Concept.h" />
     <ClInclude Include="inc\SDLFramework\Config.h" />
