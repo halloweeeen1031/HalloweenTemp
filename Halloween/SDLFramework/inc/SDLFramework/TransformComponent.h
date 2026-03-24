@@ -63,7 +63,7 @@ public:
      *  @brief     スケールを設定します。
      *  @param[in] scale スケール
      */
-    void setPos(const V2f& scale) noexcept
+    void setScale(const V2f& scale) noexcept
     {
         mScale = scale;
     }
