@@ -172,6 +172,7 @@
     <ClInclude Include="inc\SDLFramework\IComponent.h" />
     <ClInclude Include="inc\SDLFramework\InputAction.hpp" />
     <ClInclude Include="inc\SDLFramework\InputSystem.h" />
+    <ClInclude Include="inc\SDLFramework\IState.h" />
     <ClInclude Include="inc\SDLFramework\KeyCode.h" />
     <ClInclude Include="inc\SDLFramework\Passkey.h" />
     <ClInclude Include="inc\SDLFramework\Rect.h" />
