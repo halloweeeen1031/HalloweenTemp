@@ -32,8 +32,9 @@ public:
      *  @brief      ステートの更新処理です。
      *  @param[out] p_actor    ステート持つアクター
      *  @param[in]  delta_time デルタタイム
+     *  @return     次のステートを返します。
      */
-    virtual void update(Actor* p_actor, f32 delta_time) = 0;
+    virtual u64 update(Actor* p_actor, f32 delta_time) = 0;
 
     /*!
      *  @brief ステートの退場処理です。
