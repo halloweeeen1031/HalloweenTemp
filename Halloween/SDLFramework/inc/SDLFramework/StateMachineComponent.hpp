@@ -5,13 +5,14 @@
  *  @copyright  (C) Halloween
  */
 //------------------------------------------------------------------------------
-#pragma
+#pragma once
 
 // framework
 #include "SDLFramework/Actor.h"
 #include "SDLFramework/BehaviourComponent.h"
 #include "SDLFramework/DebugMacroDefine.h"
 #include "SDLFramework/EComponentId.h"
+#include "SDLFramework/IState.h"
 #include "SDLFramework/StateMachineComponent.h"
 //------------------------------------------------------------------------------
 namespace halloween {
@@ -46,28 +47,20 @@ StateMachineComponent<T>::~StateMachineComponent()
 template<Enum T>
 void StateMachineComponent<T>::update()
 {
-    const EStateId next_state = getStateId();
+    const EStateId current_state = getStateId();
 
-    if ( mPrevState.has_value() && (next_state != mPrevState.value()) )
+    if ( !hasStateChanged_(current_state) )
     {
-        if ( mStateTable.contains(mPrevState.value()) )
-        {
-            // 次の新規ステートに入場する前に、直前のステートを退場させる
-            mStateTable.at(mPrevState.value())->exit();
-        }
+        return;
     }
 
-    if ( !(mPrevState.has_value()) || (next_state != mPrevState.value()) )
+    // 次のステートに入場する前に、直前のステートを退場させる
+    if ( mPrevState.has_value() )
     {
-        if ( mStateTable.contains(next_state) )
-        {
-            // 次の新規ステートに入場する
-            mStateTable.at(next_state)->enter();
-        }
+        exit(mPrevState.value());
     }
 
-    mPrevState = next_state;
-    mStateTable.at(mPrevState.value())->update();
+    enter(current_state);
 }
 //------------------------------------------------------------------------------
 /*!
@@ -86,8 +79,7 @@ T StateMachineComponent<T>::getStateId() const noexcept
  */
  //------------------------------------------------------------------------------
 template<Enum T>
-template<class State, typename... Args>
-    requires std::is_base_of_v<IState, State>
+template<std::derived_from<IState> State, typename... Args>
 void StateMachineComponent<T>::createState(T state_id, Args&&... args) noexcept
 {
     if ( mStateTable.contains(state_id) )
@@ -97,7 +89,11 @@ void StateMachineComponent<T>::createState(T state_id, Args&&... args) noexcept
     }
 
     auto state = std::make_unique<State>(mpActor, std::forward<Args>(args)...);
-    mStateTable.emplace(state_id, std::move(p_state));
+    {
+        const auto id = static_cast<BehaviourComponent::StateId>(state_id);
+        getBehaviour_()->bindUpdateFunc(id, state.get(), &State::update);
+    }
+    mStateTable.emplace(state_id, std::move(state));
 }
 //------------------------------------------------------------------------------
 /*!
@@ -111,6 +107,53 @@ BehaviourComponent* StateMachineComponent<T>::getBehaviour_() const noexcept
     FW_LOG_ERROR_UNLESS(p_behaviour, "Behaviour is nullptr.");
 
     return p_behaviour;
+}
+//------------------------------------------------------------------------------
+template<Enum T>
+bool StateMachineComponent<T>::hasStateChanged_(EStateId state_id) const noexcept
+{
+    if ( !(mPrevState.has_value()) )
+    {
+        // 引数のステート ID が新規ステートになるため
+        return true;
+    }
+
+    const bool has_changed = (state_id != mPrevState.value());
+    return has_changed;
+}
+//------------------------------------------------------------------------------
+/*!
+ *  入場 / 退場
+ */
+//------------------------------------------------------------------------------
+template<Enum T>
+void StateMachineComponent<T>::enter(EStateId state_id) noexcept
+{
+    // NOTE() 入場してから設定したほうがよい？
+    mPrevState = state_id;
+
+    if (const bool has_state = mStateTable.contains(state_id); !has_state)
+    {
+        // 入場させるステートがない
+        return;
+    }
+
+    mStateTable.at(state_id)->enter();
+}
+//------------------------------------------------------------------------------
+template<Enum T>
+void StateMachineComponent<T>::exit(EStateId state_id) noexcept
+{
+    // NOTE() 退場してからリセットしたほうがよい？
+    mPrevState.reset();
+
+    if (const bool has_state = mStateTable.contains(state_id); !has_state)
+    {
+        // 退場させるステートがない
+        return;
+    }
+
+    mStateTable.at(state_id)->exit();
 }
 //------------------------------------------------------------------------------
 }  //  namespace halloween
