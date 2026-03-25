@@ -9,7 +9,6 @@
 
 // framework
 #include "SDLFramework/Concept.h"
-#include "SDLFramework/DebugMacroDefine.h"
 #include "SDLFramework/IComponent.h"
 
 // std
@@ -21,43 +20,7 @@ namespace halloween {
 //------------------------------------------------------------------------------
 class Actor;
 class BehaviourComponent;
-//------------------------------------------------------------------------------
-/*!
- *  @brief ステート
- */
-class IState
-{
-public:
-    /*!
-     *  @brief デストラクタです。
-     */
-    virtual ~IState() noexcept = default;
-
-public:
-    /*!
-     *  @brief ステートの入場処理です。
-     */
-    virtual void enter() = 0;
-
-    /*!
-     *  @brief ステートの更新処理です。
-     */
-    virtual void update() = 0;
-
-    /*!
-     *  @brief ステートの退場処理です。
-     */
-    virtual void exit() = 0;
-
-protected:
-    /*!
-     *  @brief コンストラクタ
-     */
-    explicit IState(Actor* p_actor)
-    {
-        FW_LOG_ERROR_UNLESS(p_actor, "Actor is nullptr.");
-    };
-};
+class IState;
 //------------------------------------------------------------------------------
 template<Enum T>
 class StateMachineComponent final : public IComponent
@@ -71,7 +34,7 @@ public:
      *  @brief      コンストラクタです。
      *  @param[out] p_actor コンポーネントを持つアクター
      */
-    StateMachineComponent(Actor* p_actor);
+    explicit StateMachineComponent(Actor* p_actor);
 
     /*!
      *  @brief デストラクタです。
@@ -97,25 +60,19 @@ public:
      *  @tparam State 生成するステートクラス
      *  @tparam Args  ステートクラスのコンストラクタの引数
      */
-    template<class State, typename... Args>
-        requires std::is_base_of_v<IState, State>
+    template<std::derived_from<IState> State, typename... Args>
     void createState(T state_id, Args&&... args) noexcept;
 
 private:
     /*!
-     *  @brief ステート ID
+     *  @brief ステート ID です。
      */
     using EStateId = T;
 
     /*!
-     *  @brief ステートクラスのポインタ
+     *  @brief ステートテーブルです。
      */
-    using StatePtr = std::unique_ptr<IState>;
-
-    /*!
-     *  @brief ステートテーブル
-     */
-    using StateTable = std::unordered_map<EStateId, StatePtr>;
+    using StateTable = std::unordered_map<EStateId, std::unique_ptr<IState>>;
 
 private:
     /*!
@@ -123,6 +80,26 @@ private:
      *  @return アクターが持つビヘイビアコンポーネントを返します。
      */
     BehaviourComponent* getBehaviour_() const noexcept;
+
+    /*!
+     *  @brief     ステートが変更したか取得します。
+     *  @param[in] 変更後のステート ID
+     *  @return    直前のステートから変更した場合は true を返します。
+     */
+    bool hasStateChanged_(EStateId state_id) const noexcept;
+
+private:
+    /*!
+     *  @brief     指定ステートを入場させます。
+     *  @param[in] state_id 入場させるステート ID
+     */
+    void enter(EStateId state_id) noexcept;
+
+    /*!
+     *  @brief     指定ステートを退場させます。
+     *  @param[in] state_id 退場させるステート ID
+     */
+    void exit(EStateId state_id) noexcept;
 
 private:
     Actor* mpActor = nullptr; //! アクター
