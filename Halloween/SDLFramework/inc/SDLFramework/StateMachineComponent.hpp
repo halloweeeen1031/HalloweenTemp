@@ -29,7 +29,7 @@ StateMachineComponent<T>::StateMachineComponent(Actor* p_actor)
 }
 //------------------------------------------------------------------------------
 template<Enum T>
-StateMachineComponent<T>::~StateMachineComponent()
+StateMachineComponent<T>::~StateMachineComponent() noexcept
 {
     if ( mPrevState.has_value() )
     {
@@ -88,7 +88,7 @@ void StateMachineComponent<T>::createState(T state_id, Args&&... args) noexcept
         return;
     }
 
-    auto state = std::make_unique<State>(mpActor, std::forward<Args>(args)...);
+    auto state = std::make_unique<State>(std::forward<Args>(args)...);
     {
         const auto id = static_cast<BehaviourComponent::StateId>(state_id);
         getBehaviour_()->bindUpdateFunc(id, state.get(), &State::update);
