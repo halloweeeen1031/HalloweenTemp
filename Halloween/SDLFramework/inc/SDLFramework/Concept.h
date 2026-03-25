@@ -14,13 +14,13 @@
 namespace halloween {
 //------------------------------------------------------------------------------
 /*!
- *  @brief  算術型を要求する
+ *  @brief  算術型を要求します。
  *  @tparam T 算術型
  */
 template<typename T>
 concept Arithmetic = std::is_arithmetic_v<T>;
 /*!
- *  @brief  列挙型を要求する
+ *  @brief  列挙型を要求します。
  *  @tparam T 列挙型
  */
 template<typename T>
