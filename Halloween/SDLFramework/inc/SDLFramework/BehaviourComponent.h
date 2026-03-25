@@ -25,7 +25,7 @@ class BehaviourComponent final : public IComponent
 
 public:
     /*!
-     *  @brief ステート ID
+     *  @brief ステート ID です。
      */
     using StateId = u64;
 
