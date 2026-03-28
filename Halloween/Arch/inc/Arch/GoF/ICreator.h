@@ -22,10 +22,10 @@ concept Abstract = std::is_abstract_v<T>;
 //------------------------------------------------------------------------------
 /*!
  *  @brief  プロダクトを生成するためのインターフェースです。
- *  @tparam ProductId 生成するプロダクトの ID
+ *  @tparam ProductID 生成するプロダクトの ID
  *  @tparam Product   生成するプロダクト
  */
-template<typename ProductId, Abstract IProduct>
+template<typename ProductID, Abstract IProduct>
 class ICreator
 {
 public:
@@ -45,7 +45,7 @@ public:
      *  @brief     プロダクトを生成します。
      *  @param[in] 生成するプロダクトの ID
      */
-    virtual create(const ProductId id) const = 0;
+    virtual Product create(const ProductID id) const = 0;
 };
 //------------------------------------------------------------------------------
 }  //  namespace halloween::creational
