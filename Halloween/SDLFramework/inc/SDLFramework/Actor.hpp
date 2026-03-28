@@ -18,20 +18,18 @@ namespace halloween {
  *  ゲッター
  */
 //------------------------------------------------------------------------------
-template<class Component>
-    requires std::is_base_of_v<IComponent, Component>
+template<std::derived_from<IComponent> Component>
 Component* Actor::getComponent(EComponentId comp_id) const noexcept
 {
     IComponent* p_comp = getComponent(comp_id);
-    return static_cast<Component*>(p_comp);  // or dynamic_cast<>
+    return dynamic_cast<Component*>(p_comp); // static_cast<>
 }
 //------------------------------------------------------------------------------
 /*!
  *  追加 / 削除
  */
 //------------------------------------------------------------------------------
-template<class Component, typename... Args>
-    requires std::is_base_of_v<IComponent, Component>
+template<std::derived_from<IComponent> Component, typename... Args>
 bool Actor::addComponent(EComponentId comp_id, Args&&... args) noexcept
 {
     auto comp = std::make_unique<Component>(this, std::forward<Args>(args)...);

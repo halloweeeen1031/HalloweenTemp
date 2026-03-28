@@ -52,8 +52,7 @@ public:
      *  @param[in]        取得するコンポーネントの ID
      *  @return           コンポーネントが追加されていた場合は 有効なポインタを返します。
      */
-    template<class Component>
-        requires std::is_base_of_v<IComponent, Component>
+    template<std::derived_from<IComponent> Component>
     Component* getComponent(EComponentId comp_id) const noexcept;
 
 public:
@@ -65,8 +64,7 @@ public:
      *  @param[in] args    コンポーネントのコンストラクタに渡す引数
      *  @return            コンポーネントを新規追加した場合は true を返します。
      */
-    template<class Component, typename... Args>
-        requires std::is_base_of_v<IComponent, Component>
+    template<std::derived_from<IComponent> Component, typename... Args>
     bool addComponent(EComponentId comp_id, Args&&... args) noexcept;
 
     /*!
@@ -79,14 +77,9 @@ public:
 
 private:
     /*!
-     *  @brief コンポーネントのポインタ
-     */
-    using ComponentPtr = std::unique_ptr<IComponent>;
-
-    /*!
      *  @brief コンポーネントテーブルです。
      */
-    using ComponentTable = std::unordered_map<EComponentId, ComponentPtr>;
+    using ComponentTable = std::unordered_map<EComponentId, std::unique_ptr<IComponent>>;
 
 private:
     ComponentTable mCompTable; //! コンポーネントテーブル
