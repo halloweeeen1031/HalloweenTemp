@@ -13,11 +13,29 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
-    <Filter Include="ソース ファイル\Scene">
+    <Filter Include="ソース ファイル\System">
+      <UniqueIdentifier>{fb8fb714-2d5f-49f6-8b9e-5e214ae8b5e4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\System\Scene">
       <UniqueIdentifier>{d3bd4677-9a4b-49a4-a659-c4691d67d9a1}</UniqueIdentifier>
     </Filter>
-    <Filter Include="ヘッダー ファイル\Scene">
+    <Filter Include="ヘッダー ファイル\System">
+      <UniqueIdentifier>{a1b270c8-d1bf-4d28-be8e-7418386428e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\System\Scene">
       <UniqueIdentifier>{dcdfe1d8-4163-466f-94df-15247b31c4d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\GoF">
+      <UniqueIdentifier>{66d0ba60-eb17-460b-a52a-a3cde3d306fe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\GoF">
+      <UniqueIdentifier>{2c54eed1-4343-42b7-a9df-63225d5c5944}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\GoF\Creational">
+      <UniqueIdentifier>{b3bdbc46-2663-4cb3-8510-a3415a9e305f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\GoF\Creational">
+      <UniqueIdentifier>{96afc73d-3652-4d43-a7f0-6ab731d5b974}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
@@ -25,13 +43,16 @@
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
     <ClInclude Include="inc\Arch\Scene\IScene.h">
-      <Filter>ヘッダー ファイル\Scene</Filter>
+      <Filter>ヘッダー ファイル\System\Scene</Filter>
     </ClInclude>
     <ClInclude Include="inc\Arch\Scene\SceneId.h">
-      <Filter>ヘッダー ファイル\Scene</Filter>
+      <Filter>ヘッダー ファイル\System\Scene</Filter>
     </ClInclude>
     <ClInclude Include="inc\Arch\Scene\SceneSystem.h">
-      <Filter>ヘッダー ファイル\Scene</Filter>
+      <Filter>ヘッダー ファイル\System\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\GoF\ICreator.h">
+      <Filter>ヘッダー ファイル\GoF\Creational</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
@@ -39,7 +60,7 @@
       <Filter>ソース ファイル</Filter>
     </ClCompile>
     <ClCompile Include="src\Arch\Scene\SceneSystem.cpp">
-      <Filter>ソース ファイル\Scene</Filter>
+      <Filter>ソース ファイル\System\Scene</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>

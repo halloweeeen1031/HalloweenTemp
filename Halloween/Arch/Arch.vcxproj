@@ -151,6 +151,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="inc\Arch\GoF\ICreator.h" />
     <ClInclude Include="inc\Arch\Scene\IScene.h" />
     <ClInclude Include="inc\Arch\Scene\SceneId.h" />
     <ClInclude Include="inc\Arch\Scene\SceneSystem.h" />
