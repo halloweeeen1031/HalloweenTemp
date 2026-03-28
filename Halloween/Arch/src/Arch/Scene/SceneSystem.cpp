@@ -18,13 +18,13 @@ void SceneSystem::update(float delta_time)
 {
     if ( mpCurrentScene )
     {
-        mpCurrentScene->update();
+        mpCurrentScene->update(delta_time);
     }
 }
 //------------------------------------------------------------------------------
 /*!*/
 //------------------------------------------------------------------------------
-void SceneSystem::changeScene(const SceneId& scene_id)
+void SceneSystem::changeScene(const SceneID scene_id)
 {
 #if 0
 

@@ -15,7 +15,7 @@ namespace halloween::system {
 /*!
  *  @brief シーン ID です。
  */
-using SceneId = std::string;
+using SceneID = std::string;
 //------------------------------------------------------------------------------
 }  //  namespace halloween::system
 //------------------------------------------------------------------------------

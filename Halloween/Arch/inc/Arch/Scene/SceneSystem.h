@@ -8,7 +8,7 @@
 #pragma once
 
 // arch
-#include "Scene/SceneId.h"
+#include "Scene/SceneID.h"
 
 // std
 #include <memory>
@@ -31,7 +31,7 @@ public:
      *  @brief     シーンの切り替えを行います。
      *  @param[in] scene_id 切り替え先のシーン ID
      */
-    void changeScene(const SceneId& scene_id);
+    void changeScene(const SceneID scene_id);
 
 private:
     std::unique_ptr<IScene> mpCurrentScene = nullptr; //! 現在のシーン
