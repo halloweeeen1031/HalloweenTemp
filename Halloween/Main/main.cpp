@@ -7,9 +7,9 @@
 //------------------------------------------------------------------------------
 
 // arch
-#include <Arch/Scene/IScene.h>
-#include <Arch/Scene/SceneID.h>
-#include <Arch/Scene/SceneCreator.h>
+#include <Scene/IScene.h>
+#include <Scene/SceneID.h>
+#include <Scene/SceneCreator.h>
 
 //! アプリ層のシーン ID
 enum AppSceneID : halloween::system::SceneID
@@ -17,7 +17,7 @@ enum AppSceneID : halloween::system::SceneID
     SCENE_ID_TITLE = 0 //! タイトルシーン
 };
 
-class TitleScene final : halloween::system::IScene
+class TitleScene final : public halloween::system::IScene
 {
 public:
     virtual void update(float delta_time) override
@@ -29,7 +29,7 @@ public:
 //------------------------------------------------------------------------------
 int main(int argc, char* argv[])
 {
-    auto* p_scene_creator = new halloween::system::SceneCreator();
+    auto* p_scene_creator = new halloween::system::SceneCreator(1);
     return 0;
 }
 //------------------------------------------------------------------------------
