@@ -7,6 +7,12 @@
 //------------------------------------------------------------------------------
 #include "Scene/SceneFactory.h"
 
+// arch
+#include "GoF/ICreator.h"
+#include "Scene/SceneFactoryRegistry.h"
+
+// std
+#include <cassert>
 //------------------------------------------------------------------------------
 namespace halloween::system {
 //------------------------------------------------------------------------------
@@ -14,13 +20,21 @@ namespace halloween::system {
 //------------------------------------------------------------------------------
 SceneFactory::Product SceneFactory::create(const SceneID id) const
 {
-    // TODO() レジストリから生成クラスを取得して生成する
+    assert(mpRegistry);
+
+    if ( const auto* p_creator = mpRegistry->get(id) )
+    {
+        return p_creator->create();
+    }
+
+    // シーン生成クラスがないため
     return nullptr;
 }
 //------------------------------------------------------------------------------
 /*!*/
 //------------------------------------------------------------------------------
-SceneFactory::SceneFactory()
+SceneFactory::SceneFactory(const SceneFactoryRegistry* p_registry)
+    : mpRegistry(p_registry)
 {
 }
 //------------------------------------------------------------------------------

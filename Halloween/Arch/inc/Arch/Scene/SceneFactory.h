@@ -8,8 +8,6 @@
 #pragma once
 
 // arch
-#include "GoF/ICreator.h"
-#include "Scene/IScene.h"
 #include "Scene/SceneID.h"
 
 // std
@@ -17,6 +15,8 @@
 //------------------------------------------------------------------------------
 namespace halloween::system {
 //------------------------------------------------------------------------------
+class IScene;
+class SceneFactoryRegistry;
 class SceneSystem;
 //------------------------------------------------------------------------------
 /*!
@@ -29,14 +29,9 @@ class SceneFactory final
 
 public:
     /*!
-     *  @brief シーン生成クラスです。
-     */
-    using Creator = creational::ICreator<std::unique_ptr<IScene>>;
-
-    /*!
      *  @brief 生成するシーンの型です。
      */
-    using Product = Creator::Product;
+    using Product = std::unique_ptr<IScene>;
 
 public:
     /*!
@@ -48,9 +43,13 @@ public:
 
 public:
      /*!
-     *  @brief コンストラクタです。
+     *  @brief     コンストラクタです。
+     *  @param[in] p_registry シーン生成クラスのレジストリ
      */
-    explicit SceneFactory();
+    explicit SceneFactory(const SceneFactoryRegistry* p_registry);
+
+private:
+    const SceneFactoryRegistry* mpRegistry = nullptr; //! シーン生成クラスのレジストリ
 };
 //------------------------------------------------------------------------------
 }  //  namespace halloween::system
