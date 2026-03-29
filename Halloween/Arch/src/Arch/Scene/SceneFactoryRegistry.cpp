@@ -7,24 +7,16 @@
 //------------------------------------------------------------------------------
 #include "Scene/SceneFactoryRegistry.h"
 
-// arch
-#include "GoF/ICreator.h"
 //------------------------------------------------------------------------------
 namespace halloween::system {
 //------------------------------------------------------------------------------
 /*!*/
 //------------------------------------------------------------------------------
-SceneFactoryRegistry::SceneFactoryRegistry()
-{
-}
-//------------------------------------------------------------------------------
-/*!*/
-//------------------------------------------------------------------------------
-const SceneFactoryRegistry::Creator* SceneFactoryRegistry::get(SceneID id) const noexcept
+const ISceneCreator* SceneFactoryRegistry::get(SceneID id) const noexcept
 {
     if ( auto itr = mCreatorTable.find(id); itr != mCreatorTable.end() )
     {
-        return &(itr->second);
+        return itr->second.get();
     }
 
     // 指定 ID のシーン生成クラスが存在しないため
@@ -33,7 +25,14 @@ const SceneFactoryRegistry::Creator* SceneFactoryRegistry::get(SceneID id) const
 //------------------------------------------------------------------------------
 /*!*/
 //------------------------------------------------------------------------------
-bool SceneFactoryRegistry::registerCreator_(const SceneID id, std::unique_ptr<Creator>&& creator) noexcept
+SceneFactoryRegistry::SceneFactoryRegistry()
+    : mCreatorTable()
+{
+}
+//------------------------------------------------------------------------------
+/*!*/
+//------------------------------------------------------------------------------
+bool SceneFactoryRegistry::registerCreator_(const SceneID id, std::unique_ptr<ISceneCreator>&& creator) noexcept
 {
     if ( mCreatorTable.contains(id) )
     {

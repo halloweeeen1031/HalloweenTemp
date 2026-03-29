@@ -15,12 +15,9 @@
 //------------------------------------------------------------------------------
 namespace halloween::system {
 //------------------------------------------------------------------------------
-class IScene;
-class SceneSystem;
-//------------------------------------------------------------------------------
 /*!*/
 //------------------------------------------------------------------------------
-template<std::derived_from<SceneFactoryRegistry::Creator> T, typename... Args>
+template<std::derived_from<ISceneCreator> T, typename... Args>
 bool SceneFactoryRegistry::registerCreator(const SceneID id, Args&&... args) noexcept
 {
     return registerCreator_(id, std::make_unique<T>(std::forward<Args>(args)...));
