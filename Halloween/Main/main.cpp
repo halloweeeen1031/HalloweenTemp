@@ -9,7 +9,7 @@
 // arch
 #include <Scene/IScene.h>
 #include <Scene/SceneID.h>
-#include <Scene/SceneCreator.h>
+#include <Scene/SceneFactory.h>
 
 //! アプリ層のシーン ID
 enum AppSceneID : halloween::system::SceneID
@@ -29,7 +29,7 @@ public:
 //------------------------------------------------------------------------------
 int main(int argc, char* argv[])
 {
-    auto* p_scene_creator = new halloween::system::SceneCreator(1);
+    halloween::system::SceneFactory scene_factory{};
     return 0;
 }
 //------------------------------------------------------------------------------

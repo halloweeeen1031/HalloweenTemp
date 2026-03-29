@@ -54,10 +54,7 @@
     <ClInclude Include="inc\Arch\GoF\ICreator.h">
       <Filter>ヘッダー ファイル\GoF\Creational</Filter>
     </ClInclude>
-    <ClInclude Include="inc\Arch\Scene\SceneCreator.h">
-      <Filter>ヘッダー ファイル\System\Scene</Filter>
-    </ClInclude>
-    <ClInclude Include="inc\Arch\Scene\CreateSceneFunction.h">
+    <ClInclude Include="inc\Arch\Scene\SceneFactory.h">
       <Filter>ヘッダー ファイル\System\Scene</Filter>
     </ClInclude>
   </ItemGroup>
@@ -68,7 +65,7 @@
     <ClCompile Include="src\Arch\Scene\SceneSystem.cpp">
       <Filter>ソース ファイル\System\Scene</Filter>
     </ClCompile>
-    <ClCompile Include="src\Arch\Scene\SceneCreator.cpp">
+    <ClCompile Include="src\Arch\Scene\SceneFactory.cpp">
       <Filter>ソース ファイル\System\Scene</Filter>
     </ClCompile>
   </ItemGroup>
