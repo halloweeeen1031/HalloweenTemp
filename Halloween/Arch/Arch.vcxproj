@@ -152,6 +152,8 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="inc\Arch\GoF\ICreator.h" />
+    <ClInclude Include="inc\Arch\Scene\CreateSceneFunction.h" />
+    <ClInclude Include="inc\Arch\Scene\SceneCreateFunctionRegister.h" />
     <ClInclude Include="inc\Arch\Scene\SceneCreator.h" />
     <ClInclude Include="inc\Arch\Scene\IScene.h" />
     <ClInclude Include="inc\Arch\Scene\SceneID.h" />
@@ -159,6 +161,7 @@
     <ClInclude Include="pch.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="src\Arch\Scene\SceneCreateFunctionRegister.cpp" />
     <ClCompile Include="src\Arch\Scene\SceneCreator.cpp" />
     <ClCompile Include="pch.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>

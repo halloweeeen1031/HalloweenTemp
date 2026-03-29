@@ -57,6 +57,12 @@
     <ClInclude Include="inc\Arch\Scene\SceneCreator.h">
       <Filter>ヘッダー ファイル\System\Scene</Filter>
     </ClInclude>
+    <ClInclude Include="inc\Arch\Scene\CreateSceneFunction.h">
+      <Filter>ヘッダー ファイル\System\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\Scene\SceneCreateFunctionRegister.h">
+      <Filter>ヘッダー ファイル\System\Scene</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
@@ -66,6 +72,9 @@
       <Filter>ソース ファイル\System\Scene</Filter>
     </ClCompile>
     <ClCompile Include="src\Arch\Scene\SceneCreator.cpp">
+      <Filter>ソース ファイル\System\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Arch\Scene\SceneCreateFunctionRegister.cpp">
       <Filter>ソース ファイル\System\Scene</Filter>
     </ClCompile>
   </ItemGroup>
