@@ -12,11 +12,17 @@ namespace halloween::creational {
 //------------------------------------------------------------------------------
 /*!
  *  @brief  プロダクトを生成するためのインターフェースです。
- *  @tparam Product 生成するプロダクト
+ *  @tparam T 生成するプロダクト
  */
-template<class Product>
+template<class T>
 class ICreator
 {
+public:
+    /*!
+     *  @brief 生成するプロダクトの型です。
+     */
+    using Product = T;
+
 public:
     /*!
      *  @brief デストラクタです。
