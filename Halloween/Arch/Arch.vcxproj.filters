@@ -57,6 +57,12 @@
     <ClInclude Include="inc\Arch\Scene\SceneFactory.h">
       <Filter>ヘッダー ファイル\System\Scene</Filter>
     </ClInclude>
+    <ClInclude Include="inc\Arch\Scene\SceneFactoryRegistry.h">
+      <Filter>ヘッダー ファイル\System\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\Scene\SceneFactoryRegistry.hpp">
+      <Filter>ヘッダー ファイル\System\Scene</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
@@ -66,6 +72,9 @@
       <Filter>ソース ファイル\System\Scene</Filter>
     </ClCompile>
     <ClCompile Include="src\Arch\Scene\SceneFactory.cpp">
+      <Filter>ソース ファイル\System\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Arch\Scene\SceneFactoryRegistry.cpp">
       <Filter>ソース ファイル\System\Scene</Filter>
     </ClCompile>
   </ItemGroup>

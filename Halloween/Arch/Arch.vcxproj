@@ -154,6 +154,8 @@
     <ClInclude Include="inc\Arch\GoF\ICreator.h" />
     <ClInclude Include="inc\Arch\Scene\SceneFactory.h" />
     <ClInclude Include="inc\Arch\Scene\IScene.h" />
+    <ClInclude Include="inc\Arch\Scene\SceneFactoryRegistry.h" />
+    <ClInclude Include="inc\Arch\Scene\SceneFactoryRegistry.hpp" />
     <ClInclude Include="inc\Arch\Scene\SceneID.h" />
     <ClInclude Include="inc\Arch\Scene\SceneSystem.h" />
     <ClInclude Include="pch.h" />
@@ -166,6 +168,7 @@
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
     </ClCompile>
+    <ClCompile Include="src\Arch\Scene\SceneFactoryRegistry.cpp" />
     <ClCompile Include="src\Arch\Scene\SceneSystem.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
