@@ -37,5 +37,5 @@ private:
     std::unique_ptr<IScene> mpCurrentScene = nullptr; //! 現在のシーン
 };
 //------------------------------------------------------------------------------
-}  //  namespace halloween::system
+} // namespace halloween::system
 //------------------------------------------------------------------------------

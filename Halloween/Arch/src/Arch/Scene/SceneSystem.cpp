@@ -41,5 +41,5 @@ void SceneSystem::changeScene(const SceneID scene_id)
 #endif // 0
 }
 //------------------------------------------------------------------------------
-}  //  namespace halloween::system
+} // namespace halloween::system
 //------------------------------------------------------------------------------

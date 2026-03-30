@@ -26,5 +26,5 @@ public:
     virtual void update(float delta_time) = 0;
 };
 //------------------------------------------------------------------------------
-}  //  namespace halloween::system
+} // namespace halloween::system
 //------------------------------------------------------------------------------

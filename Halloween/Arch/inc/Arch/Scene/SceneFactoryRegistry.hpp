@@ -23,5 +23,5 @@ bool SceneFactoryRegistry::registerCreator(const SceneID id, Args&&... args) noe
     return registerCreator_(id, std::make_unique<T>(std::forward<Args>(args)...));
 }
 //------------------------------------------------------------------------------
-}  //  namespace halloween::system
+} // namespace halloween::system
 //------------------------------------------------------------------------------

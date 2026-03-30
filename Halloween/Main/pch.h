@@ -12,4 +12,4 @@
 #include <cassert>
 #include <iostream>
 
-#endif  //  PCH_H
+#endif // PCH_H

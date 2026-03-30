@@ -17,5 +17,5 @@ namespace halloween::system {
  */
 using SceneID = std::uint64_t;
 //------------------------------------------------------------------------------
-}  //  namespace halloween::system
+} // namespace halloween::system
 //------------------------------------------------------------------------------

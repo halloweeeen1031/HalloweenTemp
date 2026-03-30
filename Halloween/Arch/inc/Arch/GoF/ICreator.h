@@ -37,5 +37,5 @@ public:
     virtual Product create() const = 0;
 };
 //------------------------------------------------------------------------------
-}  // namespace halloween::creational
+} // namespace halloween::creational
 //------------------------------------------------------------------------------

@@ -21,5 +21,5 @@ namespace halloween::system {
  */
 using ISceneCreator = creational::ICreator<std::unique_ptr<IScene>>;
 //------------------------------------------------------------------------------
-}  //  namespace halloween::system
+} // namespace halloween::system
 //------------------------------------------------------------------------------
