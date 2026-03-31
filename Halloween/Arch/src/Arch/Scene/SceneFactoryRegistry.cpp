@@ -19,7 +19,7 @@ SceneFactoryRegistry::SceneFactoryRegistry()
 //------------------------------------------------------------------------------
 /*!*/
 //------------------------------------------------------------------------------
-const ISceneCreator* SceneFactoryRegistry::get(SceneID id) const noexcept
+const ISceneCreator* SceneFactoryRegistry::find(SceneID id) const noexcept
 {
     if ( auto itr = mCreatorTable.find(id); itr != mCreatorTable.end() )
     {

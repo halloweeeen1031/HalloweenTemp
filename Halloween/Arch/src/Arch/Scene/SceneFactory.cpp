@@ -29,7 +29,7 @@ SceneFactory::Product SceneFactory::create(const SceneID id) const
 {
     assert(mpRegistry && "Scene Factory Registry is nullptr.");
 
-    if ( const auto* p_creator = mpRegistry->get(id) )
+    if ( const auto* p_creator = mpRegistry->find(id) )
     {
         return p_creator->create();
     }

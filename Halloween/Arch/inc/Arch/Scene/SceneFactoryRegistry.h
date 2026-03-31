@@ -32,12 +32,11 @@ public:
 
 public:
     /*!
-     *  @brief シーン生成クラスを取得します。
+     *  @brief シーン生成クラスを探します。
      *  @param[in] id 生成するシーンの ID
-     *  @return    指定 ID のシーン生成クラスを返します。
-     *             指定 ID が登録されていない場合は nullptr を返します。
+     *  @return    指定 ID が登録されている場合は、シーン生成クラスを返します。
      */
-    const ISceneCreator* get(SceneID id) const noexcept;
+    const ISceneCreator* find(SceneID id) const noexcept;
 
 public:
     /*!
