@@ -12,6 +12,13 @@ namespace halloween::system {
 //------------------------------------------------------------------------------
 /*!*/
 //------------------------------------------------------------------------------
+SceneFactoryRegistry::SceneFactoryRegistry()
+    : mCreatorTable()
+{
+}
+//------------------------------------------------------------------------------
+/*!*/
+//------------------------------------------------------------------------------
 const ISceneCreator* SceneFactoryRegistry::get(SceneID id) const noexcept
 {
     if ( auto itr = mCreatorTable.find(id); itr != mCreatorTable.end() )
@@ -21,13 +28,6 @@ const ISceneCreator* SceneFactoryRegistry::get(SceneID id) const noexcept
 
     // 指定 ID のシーン生成クラスが存在しないため
     return nullptr;
-}
-//------------------------------------------------------------------------------
-/*!*/
-//------------------------------------------------------------------------------
-SceneFactoryRegistry::SceneFactoryRegistry()
-    : mCreatorTable()
-{
 }
 //------------------------------------------------------------------------------
 /*!*/
@@ -45,5 +45,5 @@ bool SceneFactoryRegistry::registerCreator_(const SceneID id, std::unique_ptr<IS
     return result;
 }
 //------------------------------------------------------------------------------
-}  //  namespace halloween::system
+} // namespace halloween::system
 //------------------------------------------------------------------------------

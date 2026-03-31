@@ -12,13 +12,11 @@
 #include "Scene/SceneID.h"
 
 // std
+#include <concepts>
 #include <memory>
-#include <type_traits>
 #include <unordered_map>
 //------------------------------------------------------------------------------
 namespace halloween::system {
-//------------------------------------------------------------------------------
-class SceneSystem;
 //------------------------------------------------------------------------------
 /*!
  *  シーン生成クラスのレジストリです。
@@ -26,15 +24,18 @@ class SceneSystem;
 //------------------------------------------------------------------------------
 class SceneFactoryRegistry final
 {
-    //! システム側でしか構築できないようにする
-    friend SceneSystem;
+public:
+    /*!
+     *  @brief コンストラクタです。
+     */
+    explicit SceneFactoryRegistry();
 
 public:
     /*!
      *  @brief シーン生成クラスを取得します。
      *  @param[in] id 生成するシーンの ID
      *  @return    指定 ID のシーン生成クラスを返します。
-     *             指定 ID のシーン生成クラスが存在しない場合は nullptr を返します。
+     *             指定 ID が登録されていない場合は nullptr を返します。
      */
     const ISceneCreator* get(SceneID id) const noexcept;
 
@@ -54,12 +55,6 @@ private:
      */
     using CreatorTable = std::unordered_map<SceneID, std::unique_ptr<ISceneCreator>>;
 
-public:
-    /*!
-     *  @brief コンストラクタです。
-     */
-    explicit SceneFactoryRegistry();
-
 private:
     /*!
      *  @brief     シーン生成クラスを登録します。
@@ -73,7 +68,7 @@ private:
     CreatorTable mCreatorTable; //! シーン生成クラステーブル
 };
 //------------------------------------------------------------------------------
-}  //  namespace halloween::system
+} // namespace halloween::system
 //------------------------------------------------------------------------------
 #include "Scene/SceneFactoryRegistry.hpp"
 //------------------------------------------------------------------------------
