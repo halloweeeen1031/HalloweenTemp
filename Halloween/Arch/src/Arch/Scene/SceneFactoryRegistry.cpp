@@ -13,7 +13,7 @@ namespace halloween::system {
 /*!*/
 //------------------------------------------------------------------------------
 SceneFactoryRegistry::SceneFactoryRegistry()
-    : mCreatorTable()
+    : mCreatorTable{}
 {
 }
 //------------------------------------------------------------------------------

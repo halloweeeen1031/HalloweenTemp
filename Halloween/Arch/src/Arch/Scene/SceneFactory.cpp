@@ -19,7 +19,7 @@ namespace halloween::system {
 /*!*/
 //------------------------------------------------------------------------------
 SceneFactory::SceneFactory(const SceneFactoryRegistry* p_registry)
-    : mpRegistry(p_registry)
+    : mpRegistry{p_registry}
 {
 }
 //------------------------------------------------------------------------------
