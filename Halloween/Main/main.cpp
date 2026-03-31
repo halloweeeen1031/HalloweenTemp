@@ -10,8 +10,7 @@
 #include <GoF/ICreator.h>
 #include <Scene/IScene.h>
 #include <Scene/SceneID.h>
-#include <Scene/SceneFactory.h>
-#include <Scene/SceneFactoryRegistry.h>
+#include <Scene/SceneSystem.h>
 
 //! アプリ層のシーン ID
 enum AppSceneID : halloween::system::SceneID
@@ -30,7 +29,7 @@ public:
     }
 };
 
-class TitleSceneCreator final : public halloween::creational::ICreator<std::unique_ptr<halloween::system::IScene>>
+class TitleSceneCreator final : public halloween::system::ISceneCreator
 {
 public:
     virtual Product create() const override
@@ -42,15 +41,13 @@ public:
 //------------------------------------------------------------------------------
 int main(int argc, char* argv[])
 {
-    halloween::system::SceneFactoryRegistry scene_factory_registry{};
+    halloween::system::SceneSystem scene_system{};
     {
-        scene_factory_registry.registerCreator<TitleSceneCreator>(SCENE_ID_TITLE);
-    }
+        scene_system.registerCreator<TitleSceneCreator>(SCENE_ID_TITLE);
 
-    halloween::system::SceneFactory scene_factory{&scene_factory_registry};
-    {
-        auto title_scene = scene_factory.create(SCENE_ID_TITLE);
-        title_scene->update(0.0f);
+        scene_system.changeScene(SCENE_ID_TITLE);
+
+        scene_system.update(0.0f);
     }
 
     return 0;
