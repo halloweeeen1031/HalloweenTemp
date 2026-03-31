@@ -18,9 +18,16 @@ namespace halloween::system {
 //------------------------------------------------------------------------------
 /*!*/
 //------------------------------------------------------------------------------
+SceneFactory::SceneFactory(const SceneFactoryRegistry* p_registry)
+    : mpRegistry(p_registry)
+{
+}
+//------------------------------------------------------------------------------
+/*!*/
+//------------------------------------------------------------------------------
 SceneFactory::Product SceneFactory::create(const SceneID id) const
 {
-    assert(mpRegistry);
+    assert(mpRegistry && "Scene Factory Registry is nullptr.");
 
     if ( const auto* p_creator = mpRegistry->get(id) )
     {
@@ -31,12 +38,5 @@ SceneFactory::Product SceneFactory::create(const SceneID id) const
     return nullptr;
 }
 //------------------------------------------------------------------------------
-/*!*/
-//------------------------------------------------------------------------------
-SceneFactory::SceneFactory(const SceneFactoryRegistry* p_registry)
-    : mpRegistry(p_registry)
-{
-}
-//------------------------------------------------------------------------------
-}  //  namespace halloween::system
+} // namespace halloween::system
 //------------------------------------------------------------------------------
