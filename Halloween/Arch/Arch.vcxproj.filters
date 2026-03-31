@@ -66,6 +66,9 @@
     <ClInclude Include="inc\Arch\Scene\ISceneCreator.h">
       <Filter>ヘッダー ファイル\System\Scene</Filter>
     </ClInclude>
+    <ClInclude Include="inc\Arch\Scene\SceneSystem.hpp">
+      <Filter>ヘッダー ファイル\System\Scene</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">

@@ -159,6 +159,7 @@
     <ClInclude Include="inc\Arch\Scene\SceneFactoryRegistry.hpp" />
     <ClInclude Include="inc\Arch\Scene\SceneID.h" />
     <ClInclude Include="inc\Arch\Scene\SceneSystem.h" />
+    <ClInclude Include="inc\Arch\Scene\SceneSystem.hpp" />
     <ClInclude Include="pch.h" />
   </ItemGroup>
   <ItemGroup>

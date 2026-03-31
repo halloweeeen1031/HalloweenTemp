@@ -9,8 +9,24 @@
 
 // arch
 #include "Scene/IScene.h"
+#include "Scene/SceneFactory.h"
+#include "Scene/SceneFactoryRegistry.h"
 //------------------------------------------------------------------------------
 namespace halloween::system {
+//------------------------------------------------------------------------------
+/*!
+ *  コンストラクタ / デストラクタ
+ */
+//------------------------------------------------------------------------------
+SceneSystem::SceneSystem()
+{
+    mpSceneFactoryRegistry = std::make_unique<SceneFactoryRegistry>();
+    mpSceneFactory         = std::make_unique<SceneFactory>(mpSceneFactoryRegistry.get());
+}
+//------------------------------------------------------------------------------
+SceneSystem::~SceneSystem() noexcept
+{
+}
 //------------------------------------------------------------------------------
 /*!*/
 //------------------------------------------------------------------------------
@@ -26,19 +42,15 @@ void SceneSystem::update(float delta_time)
 //------------------------------------------------------------------------------
 void SceneSystem::changeScene(const SceneID scene_id)
 {
-#if 0
-
-    // HACK() 生成責任を持つ
-    if ( scene_id == "Title" )
+    auto next_scene = mpSceneFactory->create(scene_id);
+    if ( !next_scene )
     {
-        mpCurrentScene = std::make_unique<TitleScene>();
-    }
-    else if ( scene_id == "Game" )
-    {
-        mpCurrentScene = std::make_unique<GameScene>();
+        // 遷移先のシーンがないため
+        return;
     }
 
-#endif // 0
+    // NOTE() 現状はシーンの切り替えを即座に行う
+    mpCurrentScene = std::move(next_scene);
 }
 //------------------------------------------------------------------------------
 } // namespace halloween::system
