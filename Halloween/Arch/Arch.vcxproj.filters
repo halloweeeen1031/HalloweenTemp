@@ -37,6 +37,12 @@
     <Filter Include="ヘッダー ファイル\GoF\Creational">
       <UniqueIdentifier>{96afc73d-3652-4d43-a7f0-6ab731d5b974}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\ECS">
+      <UniqueIdentifier>{18780438-2e2d-4950-927f-fb4cf23ddbf8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ECS">
+      <UniqueIdentifier>{2369daa6-9b0c-4fce-8c9d-43f2c1c4f7fe}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -68,6 +74,9 @@
     </ClInclude>
     <ClInclude Include="inc\Arch\Scene\SceneSystem.hpp">
       <Filter>ヘッダー ファイル\System\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\ECS\Entity.h">
+      <Filter>ヘッダー ファイル\ECS</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
