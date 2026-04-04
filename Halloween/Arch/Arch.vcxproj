@@ -151,6 +151,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="inc\Arch\ECS\ComponentDefine.h" />
     <ClInclude Include="inc\Arch\ECS\EntityMgr.h" />
     <ClInclude Include="inc\Arch\ECS\Entity.h" />
     <ClInclude Include="inc\Arch\GoF\ICreator.h" />

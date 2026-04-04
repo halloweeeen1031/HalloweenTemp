@@ -78,8 +78,11 @@
     <ClInclude Include="inc\Arch\ECS\Entity.h">
       <Filter>ヘッダー ファイル\ECS</Filter>
     </ClInclude>
+    <ClInclude Include="inc\Arch\ECS\ComponentDefine.h">
+      <Filter>ヘッダー ファイル\ECS</Filter>
+    </ClInclude>
     <ClInclude Include="inc\Arch\ECS\EntityMgr.h">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>ヘッダー ファイル\ECS</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
@@ -96,7 +99,7 @@
       <Filter>ソース ファイル\System\Scene</Filter>
     </ClCompile>
     <ClCompile Include="src\Arch\ECS\EntityMgr.cpp">
-      <Filter>ソース ファイル</Filter>
+      <Filter>ソース ファイル\ECS</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
