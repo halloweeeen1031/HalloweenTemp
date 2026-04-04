@@ -7,47 +7,16 @@
 //------------------------------------------------------------------------------
 
 // arch
-#include <GoF/ICreator.h>
-#include <Scene/IScene.h>
-#include <Scene/SceneID.h>
-#include <Scene/SceneSystem.h>
-
-//! アプリ層のシーン ID
-enum AppSceneID : halloween::system::SceneID
-{
-    SCENE_ID_TITLE = 0 //! タイトルシーン
-};
-
-class TitleScene final : public halloween::system::IScene
-{
-public:
-    virtual void update(float delta_time) override
-    {
-        std::cout << "Title Scene update." << std::endl;
-
-        std::cin.get();
-    }
-};
-
-class TitleSceneCreator final : public halloween::system::ISceneCreator
-{
-public:
-    virtual Product create() const override
-    {
-        return std::make_unique<TitleScene>();
-    }
-};
+#include "ECS/EntityMgr.h"
 
 //------------------------------------------------------------------------------
 int main(int argc, char* argv[])
 {
-    halloween::system::SceneSystem scene_system{};
+    halloween::ecs::EntityMgr entity_mgr{};
     {
-        scene_system.registerCreator<TitleSceneCreator>(SCENE_ID_TITLE);
-
-        scene_system.changeScene(SCENE_ID_TITLE);
-
-        scene_system.update(0.0f);
+        const auto entity1 = entity_mgr.createEntity();
+        const auto entity2 = entity_mgr.createEntity();
+        const auto entity3 = entity_mgr.createEntity();
     }
 
     return 0;
