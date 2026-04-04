@@ -151,6 +151,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="inc\Arch\ECS\EntityMgr.h" />
     <ClInclude Include="inc\Arch\ECS\Entity.h" />
     <ClInclude Include="inc\Arch\GoF\ICreator.h" />
     <ClInclude Include="inc\Arch\Scene\ISceneCreator.h" />
@@ -164,6 +165,7 @@
     <ClInclude Include="pch.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="src\Arch\ECS\EntityMgr.cpp" />
     <ClCompile Include="src\Arch\Scene\SceneFactory.cpp" />
     <ClCompile Include="pch.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
