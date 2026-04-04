@@ -84,6 +84,12 @@
     <ClInclude Include="inc\Arch\ECS\EntityMgr.h">
       <Filter>ヘッダー ファイル\ECS</Filter>
     </ClInclude>
+    <ClInclude Include="inc\Arch\ECS\ComponentMgr.h">
+      <Filter>ヘッダー ファイル\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\ECS\ComponentMgr.hpp">
+      <Filter>ヘッダー ファイル\ECS</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
