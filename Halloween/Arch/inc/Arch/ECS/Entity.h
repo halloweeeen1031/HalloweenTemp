@@ -10,11 +10,14 @@
 // std
 #include <compare>
 #include <cstdint>
+#include <functional>
 //------------------------------------------------------------------------------
 namespace halloween::ecs {
 //------------------------------------------------------------------------------
 struct Entity
 {
+    friend struct ::std::hash<Entity>;
+
 public:
     /*!
      *  @brief エンティティ ID の型です。
@@ -39,18 +42,36 @@ public:
      */
     auto operator<=>(const Entity& other) const = default;
 
-    /*!
-     *  @brief  エンティティ ID への変換演算子です。
-     *  @return エンティティ ID を返します。
-     */
-    explicit constexpr operator IDType() const noexcept
-    {
-        return mId;
-    }
-
 private:
     const IDType mId{0}; //! エンティティ ID
 };
 //------------------------------------------------------------------------------
 } // namespace halloween::ecs
+//------------------------------------------------------------------------------
+namespace std {
+//------------------------------------------------------------------------------
+/*!
+ *  @brief エンティティのハッシュ関数です。
+ */
+struct hash<halloween::ecs::Entity>
+{
+public:
+    /*!
+     *  @brief     エンティティのハッシュ値を計算します。
+     *  @param[in] entity ハッシュ値を計算するエンティティ
+     *  @return    エンティティのハッシュ値を返します。
+     */
+    std::size_t operator()(const halloween::ecs::Entity& entity) const noexcept
+    {
+        return EntityIdHash{}(entity.mId);
+    }
+
+private:
+    /*!
+     *  @brief エンティティ ID のハッシュ関数です。
+     */
+    using EntityIdHash = std::hash<halloween::ecs::Entity::IDType>;
+};
+//------------------------------------------------------------------------------
+} // namespace std
 //------------------------------------------------------------------------------
