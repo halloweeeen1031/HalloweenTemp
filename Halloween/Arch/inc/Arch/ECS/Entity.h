@@ -53,6 +53,7 @@ namespace std {
 /*!
  *  @brief エンティティのハッシュ関数です。
  */
+template<>
 struct hash<halloween::ecs::Entity>
 {
 public:
