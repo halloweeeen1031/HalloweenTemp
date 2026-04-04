@@ -39,6 +39,15 @@ public:
      */
     auto operator<=>(const Entity& other) const = default;
 
+    /*!
+     *  @brief  エンティティ ID への変換演算子です。
+     *  @return エンティティ ID を返します。
+     */
+    explicit constexpr operator IDType() const noexcept
+    {
+        return mId;
+    }
+
 private:
     const IDType mId{0}; //! エンティティ ID
 };
