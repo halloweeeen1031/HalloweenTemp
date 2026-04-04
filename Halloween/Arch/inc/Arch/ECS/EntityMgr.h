@@ -28,7 +28,7 @@ public:
     Entity createEntity() noexcept;
 
 private:
-    std::atomic<Entity::IDType> mNextId = 0; //! 次に生成するエンティティの ID
+    std::atomic<Entity::IDType> mNextId{0}; //! 次に生成するエンティティの ID
 };
 //------------------------------------------------------------------------------
 } // namespace halloween::ecs

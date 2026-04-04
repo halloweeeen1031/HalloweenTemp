@@ -40,7 +40,7 @@ public:
     auto operator<=>(const Entity& other) const = default;
 
 private:
-    const IDType mId = 0; //! エンティティ ID
+    const IDType mId{0}; //! エンティティ ID
 };
 //------------------------------------------------------------------------------
 } // namespace halloween::ecs
