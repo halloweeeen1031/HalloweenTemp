@@ -7,38 +7,56 @@
 //------------------------------------------------------------------------------
 
 // arch
+#include "ECS/Component/Position.h"
+#include "ECS/Component/Velocity.h"
 #include "ECS/ComponentMgr.h"
 #include "ECS/EntityMgr.h"
+#include "ECS/Move2DSys.h"
 
-struct Vector3
-{
-    float x = 0.0f;
-    float y = 0.0f;
-    float z = 0.0f;
-};
+//------------------------------------------------------------------------------
+namespace halloween::ecs {
+//------------------------------------------------------------------------------
+using Position2DfComponentMgr = ComponentMgr<Position2D<float>>;
+using Velocity2DfComponentMgr = ComponentMgr<Velocity2D<float>>;
+//------------------------------------------------------------------------------
+} // namespace halloween::ecs
+//------------------------------------------------------------------------------
 
 //------------------------------------------------------------------------------
 int main(int argc, char* argv[])
 {
-    halloween::ecs::EntityMgr entity_mgr{};
-    const auto entity1 = entity_mgr.createEntity();
-    const auto entity2 = entity_mgr.createEntity();
-    const auto entity3 = entity_mgr.createEntity();
+    using namespace halloween::ecs;
 
-    halloween::ecs::ComponentMgr<Vector3> cmp_mgr{};
+    std::vector<Entity> entities{};
+    EntityMgr           entity_mgr{};
 
-    bool is_result = cmp_mgr.addComponent(entity1, 1.f, 2.f, 3.f);
+    // エンティティを生成
+    auto entity = entity_mgr.createEntity();
     {
-        is_result = cmp_mgr.addComponent(entity1, 4.f, 5.f, 6.f);
-        is_result = cmp_mgr.hasComponent(entity1);
-        is_result = cmp_mgr.removeComponent(entity1);
-        is_result = cmp_mgr.hasComponent(entity1);
+        entities.push_back(entity);
     }
-    auto* p_vec = cmp_mgr.findComponent(entity1);
+
+    Position2DfComponentMgr pos_comp_mgr{};
+    
+    // 位置コンポーネントを追加
     {
-        is_result = cmp_mgr.addComponent(entity1, 4.f, 5.f, 6.f);
-        p_vec = cmp_mgr.findComponent(entity1);
+        pos_comp_mgr.addComponent(entity, 0.0f, 0.0f);
     }
+
+    Velocity2DfComponentMgr vel_comp_mgr{};
+
+    // 速度コンポーネントを追加
+    {
+        vel_comp_mgr.addComponent(entity, 1.0f, 1.0f);
+    }
+
+    // 2D 移動システムを生成
+    Move2DSys move_sys{&pos_comp_mgr, &vel_comp_mgr};
+    {
+        // 2D 移動システムを更新
+        move_sys.update(entities, 1.0f / 60.f);
+    }
+
     return std::cin.get();
 }
 //------------------------------------------------------------------------------
