@@ -49,6 +49,18 @@
     <Filter Include="ソース ファイル\ECS\Component">
       <UniqueIdentifier>{3596c1ce-2af0-4331-9eb6-76eeda9c7d92}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\ECS\System">
+      <UniqueIdentifier>{beb2a10a-aabe-4172-a4f8-2ea2d33a00cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ECS\System">
+      <UniqueIdentifier>{5f7706da-78a1-4912-8470-17eee4a38467}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\ECS\Entity">
+      <UniqueIdentifier>{4d5dd81e-920e-47ab-9f6b-57fcc9e1cdba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ECS\Entity">
+      <UniqueIdentifier>{741a2837-d9f3-4869-81e5-74d3ed4a0deb}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -81,26 +93,29 @@
     <ClInclude Include="inc\Arch\Scene\SceneSystem.hpp">
       <Filter>ヘッダー ファイル\System\Scene</Filter>
     </ClInclude>
-    <ClInclude Include="inc\Arch\ECS\Entity.h">
-      <Filter>ヘッダー ファイル\ECS</Filter>
+    <ClInclude Include="inc\Arch\ECS\Component\Position.h">
+      <Filter>ヘッダー ファイル\ECS\Component</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\ECS\Component\Velocity.h">
+      <Filter>ヘッダー ファイル\ECS\Component</Filter>
     </ClInclude>
     <ClInclude Include="inc\Arch\ECS\ComponentDefine.h">
-      <Filter>ヘッダー ファイル\ECS</Filter>
-    </ClInclude>
-    <ClInclude Include="inc\Arch\ECS\EntityMgr.h">
-      <Filter>ヘッダー ファイル\ECS</Filter>
+      <Filter>ヘッダー ファイル\ECS\Component</Filter>
     </ClInclude>
     <ClInclude Include="inc\Arch\ECS\ComponentMgr.h">
-      <Filter>ヘッダー ファイル\ECS</Filter>
+      <Filter>ヘッダー ファイル\ECS\Component</Filter>
     </ClInclude>
     <ClInclude Include="inc\Arch\ECS\ComponentMgr.hpp">
-      <Filter>ヘッダー ファイル\ECS</Filter>
-    </ClInclude>
-    <ClInclude Include="inc\Arch\ECS\Componet\Position.h">
       <Filter>ヘッダー ファイル\ECS\Component</Filter>
     </ClInclude>
-    <ClInclude Include="inc\Arch\ECS\Componet\Velocity.h">
-      <Filter>ヘッダー ファイル\ECS\Component</Filter>
+    <ClInclude Include="inc\Arch\ECS\Entity.h">
+      <Filter>ヘッダー ファイル\ECS\Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\ECS\EntityMgr.h">
+      <Filter>ヘッダー ファイル\ECS\Entity</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\ECS\Move2DSys.h">
+      <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
@@ -117,7 +132,10 @@
       <Filter>ソース ファイル\System\Scene</Filter>
     </ClCompile>
     <ClCompile Include="src\Arch\ECS\EntityMgr.cpp">
-      <Filter>ソース ファイル\ECS</Filter>
+      <Filter>ソース ファイル\ECS\Entity</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Arch\ECS\Move2DSys.cpp">
+      <Filter>ソース ファイル</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
