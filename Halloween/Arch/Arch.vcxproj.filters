@@ -43,6 +43,12 @@
     <Filter Include="ヘッダー ファイル\ECS">
       <UniqueIdentifier>{2369daa6-9b0c-4fce-8c9d-43f2c1c4f7fe}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ヘッダー ファイル\ECS\Component">
+      <UniqueIdentifier>{794c5e62-a16b-47c5-b3a7-7f637ca52f25}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\ECS\Component">
+      <UniqueIdentifier>{3596c1ce-2af0-4331-9eb6-76eeda9c7d92}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -89,6 +95,12 @@
     </ClInclude>
     <ClInclude Include="inc\Arch\ECS\ComponentMgr.hpp">
       <Filter>ヘッダー ファイル\ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\ECS\Componet\Position.h">
+      <Filter>ヘッダー ファイル\ECS\Component</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\ECS\Componet\Velocity.h">
+      <Filter>ヘッダー ファイル\ECS\Component</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
