@@ -61,6 +61,12 @@
     <Filter Include="ソース ファイル\ECS\Entity">
       <UniqueIdentifier>{741a2837-d9f3-4869-81e5-74d3ed4a0deb}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\Core">
+      <UniqueIdentifier>{25bed19f-2535-4c03-8674-5e9415e57187}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Core">
+      <UniqueIdentifier>{f23661ec-f4b7-4b90-b6e2-0885a171c085}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -114,8 +120,17 @@
     <ClInclude Include="inc\Arch\ECS\EntityMgr.h">
       <Filter>ヘッダー ファイル\ECS\Entity</Filter>
     </ClInclude>
-    <ClInclude Include="inc\Arch\ECS\Move2DSys.h">
+    <ClInclude Include="inc\Arch\RPG\ValueObject\HitPoint.h">
       <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\RPG\ValueObject\HitPoint.hpp">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\ECS\Move2DSys.h">
+      <Filter>ヘッダー ファイル\ECS\System</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\Core\Alias.h">
+      <Filter>ヘッダー ファイル\Core</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
@@ -135,7 +150,7 @@
       <Filter>ソース ファイル\ECS\Entity</Filter>
     </ClCompile>
     <ClCompile Include="src\Arch\ECS\Move2DSys.cpp">
-      <Filter>ソース ファイル</Filter>
+      <Filter>ソース ファイル\ECS\System</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
