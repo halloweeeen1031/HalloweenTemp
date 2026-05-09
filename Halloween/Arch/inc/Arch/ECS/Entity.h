@@ -7,9 +7,11 @@
 //------------------------------------------------------------------------------
 #pragma once
 
+// arch
+#include "Core/Alias.h"
+
 // std
 #include <compare>
-#include <cstdint>
 #include <functional>
 //------------------------------------------------------------------------------
 namespace halloween::ecs {
@@ -22,7 +24,7 @@ public:
     /*!
      *  @brief エンティティ ID の型です。
      */
-    using IDType = std::uint64_t;
+    using IDType = u64;
 
 public:
     /*!

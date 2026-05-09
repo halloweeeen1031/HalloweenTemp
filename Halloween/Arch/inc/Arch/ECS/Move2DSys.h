@@ -25,10 +25,10 @@ class Move2DSys final
 {
 public:
     //! 位置コンポーネント管理
-    using PositionComponentMgr = ComponentMgr<Position2D<float>>;
+    using PositionComponentMgr = ComponentMgr<Position2D<f32>>;
 
     //! 速度コンポーネント管理
-    using VelocityComponentMgr = ComponentMgr<Velocity2D<float>>;
+    using VelocityComponentMgr = ComponentMgr<Velocity2D<f32>>;
 
 public:
     /*!
@@ -44,7 +44,7 @@ public:
      *  @param[in] entities   エンティティリスト
      *  @param[in] delta_time 経過時間
      */
-    void update(const std::vector<Entity>& entities,  float delta_time) noexcept;
+    void update(const std::vector<Entity>& entities,  f32 delta_time) noexcept;
 
 private:
     PositionComponentMgr*       mpPosCompMgr{nullptr}; //! 位置コンポーネント管理

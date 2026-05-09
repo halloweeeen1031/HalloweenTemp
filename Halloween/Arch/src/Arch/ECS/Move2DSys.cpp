@@ -25,7 +25,7 @@ Move2DSys::Move2DSys(PositionComponentMgr* p_pos_comp_mgr, const VelocityCompone
 {
 }
 //------------------------------------------------------------------------------
-void Move2DSys::update(const std::vector<Entity>& entities, float delta_time) noexcept
+void Move2DSys::update(const std::vector<Entity>& entities, f32 delta_time) noexcept
 {
     assert((mpPosCompMgr != nullptr) && "Position component manager is nullptr.");
     assert((mpVelCompMgr != nullptr) && "Velocity component manager is nullptr.");

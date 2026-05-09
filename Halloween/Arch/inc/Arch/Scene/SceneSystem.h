@@ -39,7 +39,7 @@ public:
      *  @brief     更新処理です。
      *  @param[in] delta_time デルタタイム
      */
-    void update(float delta_time);
+    void update(f32 delta_time);
 
 public:
     /*!
