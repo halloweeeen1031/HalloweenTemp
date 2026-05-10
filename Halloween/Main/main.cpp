@@ -23,13 +23,15 @@ int main(int argc, char* argv[])
         constexpr auto is_full = hp.isMax();
     }
     {
-        constexpr auto hp      = HitPoint<u8>{2}.apply(4);
+        constexpr auto damage  = Damage<u8>{4};
+        constexpr auto hp      = HitPoint<u8>{2}.apply(damage);
         constexpr auto rate    = hp.rate();
         constexpr auto is_dead = hp.isZero();
         constexpr auto is_full = hp.isMax();
     }
     {
-        constexpr auto hp      = HitPoint<u8>{8}.apply(4);
+        constexpr auto damage  = Damage<u8>{4};
+        constexpr auto hp      = HitPoint<u8>{8}.apply(damage);
         constexpr auto rate    = hp.rate();
         constexpr auto is_dead = hp.isZero();
     }
