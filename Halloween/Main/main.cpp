@@ -33,6 +33,16 @@ int main(int argc, char* argv[])
         constexpr auto rate    = hp.rate();
         constexpr auto is_dead = hp.isZero();
     }
+    {
+        constexpr auto hp_1 = HitPoint<u8>{8};
+        constexpr auto hp_2 = HitPoint<u8>{7};
+        static_assert(hp_1 == hp_2 == false);
+        static_assert(hp_1 != hp_2);
+        static_assert(hp_1 < hp_2 == false);
+        static_assert(hp_1 <= hp_2 == false);
+        static_assert(hp_1 > hp_2);
+        static_assert(hp_1 >= hp_2);
+    }
 
     return 0;
 }
