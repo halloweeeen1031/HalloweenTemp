@@ -67,6 +67,18 @@
     <Filter Include="ヘッダー ファイル\Core">
       <UniqueIdentifier>{f23661ec-f4b7-4b90-b6e2-0885a171c085}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\RPG">
+      <UniqueIdentifier>{68676bb7-a99f-409c-80c2-4525c8950a94}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\RPG">
+      <UniqueIdentifier>{4a8fb823-3911-4899-a36a-d600f6b9cf5d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\RPG\ValueObject">
+      <UniqueIdentifier>{5c278a83-52cb-46ac-a548-412e0438a493}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\RPG\ValueObject">
+      <UniqueIdentifier>{528a270e-3410-41fe-9c0b-5d6db652e131}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -120,17 +132,14 @@
     <ClInclude Include="inc\Arch\ECS\EntityMgr.h">
       <Filter>ヘッダー ファイル\ECS\Entity</Filter>
     </ClInclude>
-    <ClInclude Include="inc\Arch\RPG\ValueObject\HitPoint.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
-    <ClInclude Include="inc\Arch\RPG\ValueObject\HitPoint.hpp">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
     <ClInclude Include="inc\Arch\ECS\Move2DSys.h">
       <Filter>ヘッダー ファイル\ECS\System</Filter>
     </ClInclude>
     <ClInclude Include="inc\Arch\Core\Alias.h">
       <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\RPG\ValueObject\HitPoint.h">
+      <Filter>ヘッダー ファイル\RPG\ValueObject</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

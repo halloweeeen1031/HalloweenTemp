@@ -162,7 +162,6 @@
     <ClInclude Include="inc\Arch\ECS\Move2DSys.h" />
     <ClInclude Include="inc\Arch\GoF\ICreator.h" />
     <ClInclude Include="inc\Arch\RPG\ValueObject\HitPoint.h" />
-    <ClInclude Include="inc\Arch\RPG\ValueObject\HitPoint.hpp" />
     <ClInclude Include="inc\Arch\Scene\ISceneCreator.h" />
     <ClInclude Include="inc\Arch\Scene\SceneFactory.h" />
     <ClInclude Include="inc\Arch\Scene\IScene.h" />
