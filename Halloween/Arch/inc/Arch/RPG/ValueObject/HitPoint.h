@@ -101,6 +101,67 @@ public:
         return is_max;
     }
 
+public:
+    /*!
+     *  @brief     == 演算子です。
+     *  @param[in] other 比較対象
+     *  @return    比較対象と等しい場合は true 、それ以外の場合は false を返します。
+     */
+    constexpr bool operator==(const HitPoint<T> other) const noexcept
+    {
+        return value() == other.value();
+    }
+
+    /*!
+     *  @brief     != 演算子です。
+     *  @param[in] other 比較対象
+     *  @return    比較対象と等しくない場合は true 、それ以外の場合は false を返します。
+     */
+    constexpr bool operator!=(const HitPoint<T> other) const noexcept
+    {
+        return !(*this == other);
+    }
+
+    /*!
+     *  @brief     < 演算子です。
+     *  @param[in] other 比較対象
+     *  @return    比較対象より小さい場合は true 、それ以外の場合は false を返します。
+     */
+    constexpr bool operator<(const HitPoint<T> other) const noexcept
+    {
+        return value() < other.value();
+    }
+
+    /*!
+     *  @brief     <= 演算子です。
+     *  @param[in] other 比較対象
+     *  @return    比較対象以下の場合は true 、それ以外の場合は false を返します。
+     */
+    constexpr bool operator<=(const HitPoint<T> other) const noexcept
+    {
+        return value() <= other.value();
+    }
+
+    /*!
+     *  @brief     > 演算子です。
+     *  @param[in] other 比較対象
+     *  @return    比較対象より大きい場合は true 、それ以外の場合は false を返します。
+     */
+    constexpr bool operator>(const HitPoint<T> other) const noexcept
+    {
+        return !(*this <= other);
+    }
+
+    /*!
+     *  @brief     >= 演算子です。
+     *  @param[in] other 比較対象
+     *  @return    比較対象以上の場合は true 、それ以外の場合は false を返します。
+     */
+    constexpr bool operator>=(const HitPoint<T> other) const noexcept
+    {
+        return !(*this < other);
+    }
+
 private:
     const T mMax{0};     //! 最大 HP
     T       mCurrent{0}; //! 現在 HP
