@@ -9,6 +9,7 @@
 
 // arch
 #include "Core/Alias.h"
+#include "RPG/ValueObject/Damage.h"
 
 // std
 #include <algorithm>
@@ -70,12 +71,10 @@ public:
      */
     constexpr HitPoint& apply(Damage<T> damage) noexcept
     {
-        assert(damage >= 0 && "Damage must be non-negative.");
-
         // NOTE() アンダーフロー対策
-        damage = std::min(damage, value());
+        const T damage_val = std::min(damage.value(), value());
 
-        mCurrent -= damage;
+        mCurrent -= damage_val;
         return *this;
     }
 
