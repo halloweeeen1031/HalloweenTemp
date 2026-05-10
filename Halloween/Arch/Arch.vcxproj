@@ -152,6 +152,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="inc\Arch\Core\Alias.h" />
+    <ClInclude Include="inc\Arch\RPG\ValueObject\Damage.h" />
     <ClInclude Include="inc\Arch\ECS\ComponentDefine.h" />
     <ClInclude Include="inc\Arch\ECS\ComponentMgr.h" />
     <ClInclude Include="inc\Arch\ECS\ComponentMgr.hpp" />
