@@ -70,7 +70,7 @@ public:
      *  @param[in] damage ダメージ
      *  @return    ダメージを適用した自身の参照を返します。
      */
-    constexpr HitPoint& apply(Damage<T> damage) noexcept
+    constexpr HitPoint& apply(const Damage<T>& damage) noexcept
     {
         // NOTE() アンダーフロー対策
         const T damage_val = std::min<T>(damage.value(), value());
@@ -108,7 +108,7 @@ public:
      *  @return    ダメージを適用した HP を返します。
      */
     [[nodiscard]]
-    constexpr HitPoint operator-(Damage<T> damage) const noexcept
+    constexpr HitPoint operator-(const Damage<T>& damage) const noexcept
     {
         HitPoint<T> result{*this};
         {
@@ -122,7 +122,7 @@ public:
      *  @param[in] damage ダメージ
      *  @return    ダメージを適用した自身の参照を返します。
      */
-    constexpr HitPoint operator-=(Damage<T> damage) noexcept
+    constexpr HitPoint& operator-=(const Damage<T>& damage) noexcept
     {
         return apply(damage);
     }
@@ -134,7 +134,7 @@ public:
      *  @return    比較対象と等しい場合は true 、それ以外の場合は false を返します。
      */
     [[nodiscard]]
-    constexpr bool operator==(const HitPoint other) const noexcept
+    constexpr bool operator==(const HitPoint& other) const noexcept
     {
         return value() == other.value();
     }
@@ -145,7 +145,7 @@ public:
      *  @return    比較対象と等しくない場合は true 、それ以外の場合は false を返します。
      */
     [[nodiscard]]
-    constexpr bool operator!=(const HitPoint other) const noexcept
+    constexpr bool operator!=(const HitPoint& other) const noexcept
     {
         return !(*this == other);
     }
@@ -156,7 +156,7 @@ public:
      *  @return    比較対象より小さい場合は true 、それ以外の場合は false を返します。
      */
     [[nodiscard]]
-    constexpr bool operator<(const HitPoint other) const noexcept
+    constexpr bool operator<(const HitPoint& other) const noexcept
     {
         return value() < other.value();
     }
@@ -167,7 +167,7 @@ public:
      *  @return    比較対象以下の場合は true 、それ以外の場合は false を返します。
      */
     [[nodiscard]]
-    constexpr bool operator<=(const HitPoint other) const noexcept
+    constexpr bool operator<=(const HitPoint& other) const noexcept
     {
         return value() <= other.value();
     }
@@ -177,7 +177,7 @@ public:
      *  @param[in] other 比較対象
      *  @return    比較対象より大きい場合は true 、それ以外の場合は false を返します。
      */
-    constexpr bool operator>(const HitPoint other) const noexcept
+    constexpr bool operator>(const HitPoint& other) const noexcept
     {
         return !(*this <= other);
     }
@@ -188,7 +188,7 @@ public:
      *  @return    比較対象以上の場合は true 、それ以外の場合は false を返します。
      */
     [[nodiscard]]
-    constexpr bool operator>=(const HitPoint other) const noexcept
+    constexpr bool operator>=(const HitPoint& other) const noexcept
     {
         return !(*this < other);
     }
