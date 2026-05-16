@@ -34,7 +34,7 @@ public:
     explicit constexpr Damage(T x)
         : mValue(std::max<T>(x, 0))
     {
-        assert(x >= 0 && "Damage must be non-negative.");
+        assert(x >= 0 && "damage must be non-negative.");
     }
 
 public:

@@ -30,7 +30,7 @@ public:
         : mMax(max_hp)
         , mCurrent(max_hp)
     {
-        assert(max() > 0 && "Max hp must be greater than 0.");
+        assert(max() > 0 && "max hp must be greater than 0.");
     }
 
 public:
