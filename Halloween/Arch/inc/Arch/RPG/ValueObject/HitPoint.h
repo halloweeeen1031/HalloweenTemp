@@ -64,7 +64,7 @@ public:
 public:
     /*!
      *  @brief     ダメージを適用します。
-     *  @param[in] damage ダメージ量
+     *  @param[in] damage ダメージ
      *  @return    ダメージを適用した自身の参照を返します。
      */
     constexpr HitPoint& apply(Damage<T> damage) noexcept
@@ -96,6 +96,31 @@ public:
     {
         const bool is_max{value() == max()};
         return is_max;
+    }
+
+public:
+    /*!
+     *  @brief     - 演算子です。
+     *  @param[in] damage ダメージ
+     *  @return    ダメージを適用した HP を返します。
+     */
+    constexpr HitPoint<T> operator-(Damage<T> damage) const noexcept
+    {
+        HitPoint<T> result{*this};
+        {
+            result.apply(damage);
+        }
+        return result;
+    }
+
+    /*!
+     *  @brief     -= 演算子です。
+     *  @param[in] damage ダメージ
+     *  @return    ダメージを適用した自身の参照を返します。
+     */
+    constexpr HitPoint<T> operator-=(Damage<T> damage) noexcept
+    {
+        return apply(damage);
     }
 
 public:
