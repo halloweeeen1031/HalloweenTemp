@@ -18,7 +18,7 @@
 //------------------------------------------------------------------------------
 namespace halloween::rpg {
 //------------------------------------------------------------------------------
-template<std::integral T>
+template<std::unsigned_integral T>
 class HitPoint final
 {
 public:
@@ -70,7 +70,7 @@ public:
     constexpr HitPoint& apply(Damage<T> damage) noexcept
     {
         // NOTE() アンダーフロー対策
-        const T damage_val = std::min(damage.value(), value());
+        const T damage_val = std::min<T>(damage.value(), value());
 
         mCurrent -= damage_val;
         return *this;
@@ -193,7 +193,9 @@ private:
  *  エイリアス
  */
 //------------------------------------------------------------------------------
-using HPs32 = HitPoint<s32>;
+using HPu8  = HitPoint<u8>;
+using HPu16 = HitPoint<u16>;
+using HPu32 = HitPoint<u32>;
 using HPu64 = HitPoint<u64>;
 //------------------------------------------------------------------------------
 } // namespace halloween::rpg
