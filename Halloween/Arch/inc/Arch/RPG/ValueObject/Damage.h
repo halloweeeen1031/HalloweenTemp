@@ -29,12 +29,12 @@ public:
 
     /*!
      *  @brief     コンストラクタです。
-     *  @param[in] value ダメージ量
+     *  @param[in] x ダメージ量
      */
-    explicit constexpr Damage(T value)
-        : mValue(std::max<T>(value, 0))
+    explicit constexpr Damage(T x)
+        : mValue(std::max<T>(x, 0))
     {
-        assert(value() >= 0 && "Damage must be non-negative.");
+        assert(x >= 0 && "Damage must be non-negative.");
     }
 
 public:
@@ -51,7 +51,7 @@ public:
     /*!
      *  @brief     三方比較演算子です。
      *  @param[in] other 比較対象
-     *  @return    比較結果を返します。。
+     *  @return    比較結果を返します。
      */
     constexpr auto operator<=>(const Damage<T>& other) const noexcept = default;
 
