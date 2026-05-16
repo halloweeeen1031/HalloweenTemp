@@ -18,7 +18,7 @@
 //------------------------------------------------------------------------------
 namespace halloween::rpg {
 //------------------------------------------------------------------------------
-template<std::integral T>
+template<std::unsigned_integral T>
 class Damage final
 {
 public:
@@ -32,7 +32,7 @@ public:
      *  @param[in] damage ダメージ量
      */
     explicit constexpr Damage(T damage)
-        : mValue(std::max<T>(damage, 0))
+        : mValue(damage)
     {
         assert(damage >= 0 && "damage must be non negative.");
     }
@@ -42,6 +42,7 @@ public:
      *  @brief  現在のダメージ量を取得します。
      *  @return 現在のダメージ量を返します。
      */
+    [[nodiscard]]
     constexpr T value() const noexcept
     {
         return mValue;
@@ -53,6 +54,7 @@ public:
      *  @param[in] other 比較対象
      *  @return    比較結果を返します。
      */
+    [[nodiscard]]
     constexpr auto operator<=>(const Damage& other) const noexcept = default;
 
 private:
@@ -63,7 +65,9 @@ private:
  *  エイリアス
  */
 //------------------------------------------------------------------------------
-using Damages32 = Damage<s32>;
+using Damageu8  = Damage<u8>;
+using Damageu16 = Damage<u16>;
+using Damageu32 = Damage<u32>;
 using Damageu64 = Damage<u64>;
 //------------------------------------------------------------------------------
 } // namespace halloween::rpg
