@@ -32,7 +32,7 @@ public:
      *  @param[in] damage ダメージ量
      */
     explicit constexpr Damage(T damage)
-        : mValue(damage)
+        : mValue{damage}
     {
         assert(damage >= 0 && "damage must be non negative.");
     }
