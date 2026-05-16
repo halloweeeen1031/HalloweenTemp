@@ -86,8 +86,7 @@ public:
     [[nodiscard]]
     constexpr bool isZero() const noexcept
     {
-        const bool is_zero{value() <= 0};
-        return is_zero;
+        return value() <= 0;
     }
 
     /*!
@@ -97,8 +96,7 @@ public:
     [[nodiscard]]
     constexpr bool isMax() const noexcept
     {
-        const bool is_max{value() == max()};
-        return is_max;
+        return value() == max();
     }
 
 public:
