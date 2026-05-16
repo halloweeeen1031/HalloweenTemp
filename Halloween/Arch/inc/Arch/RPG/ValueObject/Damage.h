@@ -29,12 +29,12 @@ public:
 
     /*!
      *  @brief     コンストラクタです。
-     *  @param[in] x ダメージ量
+     *  @param[in] damage ダメージ量
      */
-    explicit constexpr Damage(T x)
-        : mValue(std::max<T>(x, 0))
+    explicit constexpr Damage(T damage)
+        : mValue(std::max<T>(damage, 0))
     {
-        assert(x >= 0 && "damage must be non negative.");
+        assert(damage >= 0 && "damage must be non negative.");
     }
 
 public:
