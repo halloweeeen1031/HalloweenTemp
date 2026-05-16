@@ -27,8 +27,8 @@ public:
      *  @param[in] max_hp 最大 HP
      */
     explicit constexpr HitPoint(T max_hp)
-        : mMax(max_hp)
-        , mCurrent(max_hp)
+        : mMax{max_hp}
+        , mCurrent{max_hp}
     {
         assert(max_hp > 0 && "max hp must be greater than 0.");
     }
@@ -73,7 +73,7 @@ public:
     constexpr HitPoint& apply(const Damage<T>& damage) noexcept
     {
         // NOTE() アンダーフロー対策
-        const T damage_val = std::min<T>(damage.value(), value());
+        const auto damage_val = std::min<T>(damage.value(), value());
 
         mCurrent -= damage_val;
         return *this;
