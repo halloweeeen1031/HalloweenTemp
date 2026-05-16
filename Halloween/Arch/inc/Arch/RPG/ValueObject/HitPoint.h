@@ -58,8 +58,6 @@ public:
      */
     constexpr f32 rate() const noexcept
     {
-        assert(max() > 0 && "Max hp must be greater than 0.");
-
         return ToF32(value()) / ToF32(max());
     }
 
