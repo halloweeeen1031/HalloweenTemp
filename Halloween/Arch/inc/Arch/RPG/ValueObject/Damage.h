@@ -53,7 +53,7 @@ public:
      *  @param[in] other 比較対象
      *  @return    比較結果を返します。
      */
-    constexpr auto operator<=>(const Damage<T>& other) const noexcept = default;
+    constexpr auto operator<=>(const Damage& other) const noexcept = default;
 
 private:
     T mValue{0}; //! ダメージ量
