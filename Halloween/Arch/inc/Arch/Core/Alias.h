@@ -34,7 +34,7 @@ using f64 = double;
 /*!
  *  @brief     s8 型にキャストします。
  *  @param[in] value キャストする値
- *  @return    キャストされた値
+ *  @return    キャストされた値を返します。
  */
 template<typename T>
 static inline constexpr s32 ToS32(T value) noexcept
@@ -44,12 +44,22 @@ static inline constexpr s32 ToS32(T value) noexcept
 /*!
  *  @brief     f32 型にキャストします。
  *  @param[in] value キャストする値
- *  @return    キャストされた値
+ *  @return    キャストされた値を返します。
  */
 template<typename T>
 static inline constexpr f32 ToF32(T value) noexcept
 {
     return static_cast<f32>(value);
+}
+/*!
+ *  @brief     f64 型にキャストします。
+ *  @param[in] value キャストする値
+ *  @return    キャストされた値を返します。
+ */
+template<typename T>
+static inline constexpr f64 ToF64(T value) noexcept
+{
+    return static_cast<f64>(value);
 }
 //------------------------------------------------------------------------------
 }} // namespace halloween::alias
