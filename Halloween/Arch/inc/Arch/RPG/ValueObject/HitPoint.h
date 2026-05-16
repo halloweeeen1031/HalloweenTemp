@@ -38,6 +38,7 @@ public:
      *  @brief  現在の HP を取得します。
      *  @return 現在の HP を返します。
      */
+    [[nodiscard]]
     constexpr T value() const noexcept
     {
         return mCurrent;
@@ -47,6 +48,7 @@ public:
      *  @brief  最大 HP を取得します。
      *  @return 最大 HP を返します。
      */
+    [[nodiscard]]
     constexpr T max() const noexcept
     {
         return mMax;
@@ -56,6 +58,7 @@ public:
      *  @brief  現在の HP の割合を取得します。
      *  @return 最大 HP に対する現在の HP の割合を返します。
      */
+    [[nodiscard]]
     constexpr f32 rate() const noexcept
     {
         return ToF32(value()) / ToF32(max());
@@ -104,6 +107,7 @@ public:
      *  @param[in] damage ダメージ
      *  @return    ダメージを適用した HP を返します。
      */
+    [[nodiscard]]
     constexpr HitPoint operator-(Damage<T> damage) const noexcept
     {
         HitPoint<T> result{*this};
@@ -129,6 +133,7 @@ public:
      *  @param[in] other 比較対象
      *  @return    比較対象と等しい場合は true 、それ以外の場合は false を返します。
      */
+    [[nodiscard]]
     constexpr bool operator==(const HitPoint other) const noexcept
     {
         return value() == other.value();
@@ -139,6 +144,7 @@ public:
      *  @param[in] other 比較対象
      *  @return    比較対象と等しくない場合は true 、それ以外の場合は false を返します。
      */
+    [[nodiscard]]
     constexpr bool operator!=(const HitPoint other) const noexcept
     {
         return !(*this == other);
@@ -149,6 +155,7 @@ public:
      *  @param[in] other 比較対象
      *  @return    比較対象より小さい場合は true 、それ以外の場合は false を返します。
      */
+    [[nodiscard]]
     constexpr bool operator<(const HitPoint other) const noexcept
     {
         return value() < other.value();
@@ -159,6 +166,7 @@ public:
      *  @param[in] other 比較対象
      *  @return    比較対象以下の場合は true 、それ以外の場合は false を返します。
      */
+    [[nodiscard]]
     constexpr bool operator<=(const HitPoint other) const noexcept
     {
         return value() <= other.value();
@@ -179,6 +187,7 @@ public:
      *  @param[in] other 比較対象
      *  @return    比較対象以上の場合は true 、それ以外の場合は false を返します。
      */
+    [[nodiscard]]
     constexpr bool operator>=(const HitPoint other) const noexcept
     {
         return !(*this < other);
