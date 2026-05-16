@@ -88,8 +88,8 @@ public:
     }
 
     /*!
-     *  @brief  HP が満タンか取得します。
-     *  @return HP が満タンの場合は true 、それ以外の場合は false を返します。
+     *  @brief  HP が最大値か取得します。
+     *  @return HP が最大値の場合は true 、それ以外の場合は false を返します。
      */
     [[nodiscard]]
     constexpr bool isMax() const noexcept
