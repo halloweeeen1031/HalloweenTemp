@@ -27,8 +27,8 @@ public:
      *  @param[in] max_hp 最大 HP
      */
     explicit constexpr HitPoint(T max_hp)
-        : mMax(std::max<T>(max_hp, 0))
-        , mCurrent(std::max<T>(max_hp, 0))
+        : mMax(max_hp)
+        , mCurrent(max_hp)
     {
         assert(max_hp > 0 && "max hp must be greater than 0.");
     }
