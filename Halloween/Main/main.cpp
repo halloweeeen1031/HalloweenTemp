@@ -7,43 +7,29 @@
 //------------------------------------------------------------------------------
 
 // arch
-#include "RPG/ValueObject/HitPoint.h"
+#include "RPG/ValueObject/AttackPower.h"
 //------------------------------------------------------------------------------
-int main(int argc, char* argv[])
+int main(int argc, char* arg)
 {
     using namespace halloween::alias;
     using namespace halloween::rpg;
 
-    {
-        constexpr HitPoint<u8> hp{2};
+    constexpr auto atk_value{u8(10) / u8(2)};
 
-        constexpr auto current = hp.value();
-        constexpr auto max     = hp.max();
-        constexpr auto rate    = hp.rate();
-        constexpr auto is_full = hp.isMax();
-    }
     {
-        constexpr auto damage  = Damage<u8>{4};
-        constexpr auto hp      = HitPoint<u8>{2}.apply(damage);
-        constexpr auto rate    = hp.rate();
-        constexpr auto is_dead = hp.isZero();
-        constexpr auto is_full = hp.isMax();
-    }
-    {
-        constexpr auto damage  = Damage<u8>{4};
-        constexpr auto hp      = HitPoint<u8>{8}.apply(damage);
-        constexpr auto rate    = hp.rate();
-        constexpr auto is_dead = hp.isZero();
-    }
-    {
-        constexpr auto hp_1 = HitPoint<u8>{8};
-        constexpr auto hp_2 = HitPoint<u8>{7};
-        static_assert(hp_1 == hp_2 == false);
-        static_assert(hp_1 != hp_2);
-        static_assert(hp_1 < hp_2 == false);
-        static_assert(hp_1 <= hp_2 == false);
-        static_assert(hp_1 > hp_2);
-        static_assert(hp_1 >= hp_2);
+        constexpr ATKu8 atk{3};
+    
+        constexpr auto current = atk.value();
+        static_assert(current == 3);
+    
+        constexpr auto atk_1 = atk * 2;
+        static_assert(atk_1.value() == 6);
+    
+        constexpr auto atk_2 = atk / 2;
+        static_assert(atk_2.value() == 1);
+
+        auto atk_3 = atk * 1.6;
+        assert(atk_3.value() == 5);
     }
 
     return 0;
