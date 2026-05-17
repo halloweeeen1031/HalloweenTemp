@@ -144,6 +144,9 @@
     <ClInclude Include="inc\Arch\RPG\ValueObject\Damage.h">
       <Filter>ヘッダー ファイル\RPG\ValueObject</Filter>
     </ClInclude>
+    <ClInclude Include="inc\Arch\RPG\ValueObject\AttackPower.h">
+      <Filter>ヘッダー ファイル\RPG\ValueObject</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
