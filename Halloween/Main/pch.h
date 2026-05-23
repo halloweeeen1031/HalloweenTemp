@@ -12,4 +12,7 @@
 #include <cassert>
 #include <iostream>
 
+// NOTE() Windows API の min/max マクロは使用しない
+#define NOMINMAX
+
 #endif // PCH_H
