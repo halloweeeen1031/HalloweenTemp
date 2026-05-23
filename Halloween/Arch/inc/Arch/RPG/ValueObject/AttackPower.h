@@ -222,10 +222,10 @@ private:
  *  エイリアス
  */
 //------------------------------------------------------------------------------
-using ATKu8  = AttackPower<u8>;
-using ATKu16 = AttackPower<u16>;
-using ATKu32 = AttackPower<u32>;
-using ATKu64 = AttackPower<u64>;
+using AtkU8  = AttackPower<u8>;
+using AtkU16 = AttackPower<u16>;
+using AtkU32 = AttackPower<u32>;
+using AtkU64 = AttackPower<u64>;
 //------------------------------------------------------------------------------
 } // namespace halloween::rpg
 //------------------------------------------------------------------------------

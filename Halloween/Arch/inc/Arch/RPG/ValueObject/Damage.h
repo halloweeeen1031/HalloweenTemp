@@ -65,10 +65,10 @@ private:
  *  エイリアス
  */
 //------------------------------------------------------------------------------
-using Damageu8  = Damage<u8>;
-using Damageu16 = Damage<u16>;
-using Damageu32 = Damage<u32>;
-using Damageu64 = Damage<u64>;
+using DmgU8  = Damage<u8>;
+using DmgU16 = Damage<u16>;
+using DmgU32 = Damage<u32>;
+using DmgU64 = Damage<u64>;
 //------------------------------------------------------------------------------
 } // namespace halloween::rpg
 //------------------------------------------------------------------------------

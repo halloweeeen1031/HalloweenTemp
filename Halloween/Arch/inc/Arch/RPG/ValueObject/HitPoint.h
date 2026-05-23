@@ -200,10 +200,10 @@ private:
  *  エイリアス
  */
 //------------------------------------------------------------------------------
-using HPu8  = HitPoint<u8>;
-using HPu16 = HitPoint<u16>;
-using HPu32 = HitPoint<u32>;
-using HPu64 = HitPoint<u64>;
+using HPU8  = HitPoint<u8>;
+using HPU16 = HitPoint<u16>;
+using HPU32 = HitPoint<u32>;
+using HPU64 = HitPoint<u64>;
 //------------------------------------------------------------------------------
 } // namespace halloween::rpg
 //------------------------------------------------------------------------------
