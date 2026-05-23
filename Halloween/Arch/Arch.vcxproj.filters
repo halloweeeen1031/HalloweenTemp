@@ -79,6 +79,12 @@
     <Filter Include="ヘッダー ファイル\RPG\ValueObject">
       <UniqueIdentifier>{528a270e-3410-41fe-9c0b-5d6db652e131}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ヘッダー ファイル\Math">
+      <UniqueIdentifier>{d6d89f27-12a0-4f67-9591-ec3611f7307d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Math">
+      <UniqueIdentifier>{98ff6ec3-5c55-4677-9b5b-dd8e4a132bae}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -147,14 +153,20 @@
     <ClInclude Include="inc\Arch\RPG\ValueObject\AttackPower.h">
       <Filter>ヘッダー ファイル\RPG\ValueObject</Filter>
     </ClInclude>
-    <ClInclude Include="inc\Arch\RPG\ValueObject\AttributeMixin.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
     <ClInclude Include="inc\Arch\Core\Concept.h">
       <Filter>ヘッダー ファイル\Core</Filter>
     </ClInclude>
     <ClInclude Include="inc\Arch\Core\Attribute.h">
       <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\RPG\ValueObject\AttributeMixin.h">
+      <Filter>ヘッダー ファイル\RPG\ValueObject</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\Core\Macro.h">
+      <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\Math\Math.h">
+      <Filter>ヘッダー ファイル\Math</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
