@@ -26,9 +26,8 @@ constexpr bool Math<T>::isEqual(T a, T b, T e) noexcept
     // https://github.com/Unity-Technologies/UnityCsReference/blob/master/Runtime/Export/Math/Mathf.cs
     if constexpr (std::is_floating_point_v<T>)
     {
-        return std::abs(a - b) <= 
-            max(e * max(std::abs(a), std::abs(b)), // 相対誤差
-                e);                                // 絶対誤差
+        // 差分　<= max(相対誤差、絶対誤差)
+        return abs(a - b) <= max(e * max(abs(a), abs(b)), e);
     }
     else
     {
@@ -41,7 +40,7 @@ constexpr bool Math<T>::isZero(T value, T e) noexcept
 {
     if constexpr (std::is_floating_point_v<T>)
     {
-        return std::abs(value) <= e;
+        return abs(value) <= e;
     }
     else
     {
