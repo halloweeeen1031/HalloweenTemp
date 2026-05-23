@@ -63,6 +63,23 @@ public:
      *  @details   整数型の場合は、単純な等値比較を行います。
      */
     static constexpr bool isZero(T value, T e = cEpsilon) noexcept;
+
+public:
+    /*!
+     *  @brief     最大値を取得します。
+     *  @param[in] a 比較対象の値
+     *  @param[in] b 比較対象の値
+     *  @return    a と b のうち、値が大きい方を返します。
+     */
+    static constexpr T max(T a, T b) noexcept;
+
+    /*!
+     *  @brief     最小値を取得します。
+     *  @param[in] a 比較対象の値
+     *  @param[in] b 比較対象の値
+     *  @return    a と b のうち、値が小さい方を返します。
+     */
+    static constexpr T min(T a, T b) noexcept;
 };
 //------------------------------------------------------------------------------
 } // namespace halloween::math

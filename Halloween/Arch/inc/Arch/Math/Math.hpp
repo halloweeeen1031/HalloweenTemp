@@ -15,6 +15,10 @@
 //------------------------------------------------------------------------------
 namespace halloween::math {
 //------------------------------------------------------------------------------
+/*!
+ *  比較
+ */
+//------------------------------------------------------------------------------
 template<Arithmetics T>
 constexpr bool Math<T>::isEqual(T a, T b, T e) noexcept
 {
@@ -23,8 +27,8 @@ constexpr bool Math<T>::isEqual(T a, T b, T e) noexcept
     if constexpr (std::is_floating_point_v<T>)
     {
         return std::abs(a - b) <= 
-            std::max(e * std::max(std::abs(a), std::abs(b)), // 相対誤差
-                     e);                                     // 絶対誤差
+            max(e * max(std::abs(a), std::abs(b)), // 相対誤差
+                e);                                // 絶対誤差
     }
     else
     {
@@ -43,6 +47,24 @@ constexpr bool Math<T>::isZero(T value, T e) noexcept
     {
         return value == cZero;
     }
+}
+//------------------------------------------------------------------------------
+/*!
+ *  ゲッター
+ */
+//------------------------------------------------------------------------------
+template<Arithmetics T>
+constexpr T Math<T>::max(T a, T b) noexcept
+{
+    // NOTE() std::max() をラッピングするか検討
+    return a > b ? a : b;
+}
+//------------------------------------------------------------------------------
+template<Arithmetics T>
+constexpr T Math<T>::min(T a, T b) noexcept
+{
+    // NOTE() std::min() をラッピングするか検討
+    return a < b ? a : b;
 }
 //------------------------------------------------------------------------------
 } // namespace halloween::math
