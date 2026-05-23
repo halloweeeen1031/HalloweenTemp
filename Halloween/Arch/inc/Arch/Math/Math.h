@@ -29,6 +29,11 @@ public:
      */
     static constexpr auto epsilon = std::numeric_limits<T>::epsilon();
 
+    /*!
+     *  @brief 0 を表す定数です。
+     */
+    static constexpr auto zero = static_cast<T>(0);
+
 public:
     /*!
      *  @brief     2 つの値が等しいか取得します。
@@ -39,6 +44,15 @@ public:
      *  @details   整数型の場合は、単純な等値比較を行います。
      */
     static constexpr bool isEqual(T a, T b, T e = epsilon) noexcept;
+
+    /*!
+     *  @brief     値が 0 か取得します。
+     *  @param[in] value 比較対象の値
+     *  @param[in] e 許容誤差
+     *  @return    0 と等しい場合は true 、それ以外の場合は false を返します。
+     *  @details   整数型の場合は、単純な等値比較を行います。
+     */
+    static constexpr bool isZero(T value, T e = epsilon) noexcept;
 };
 //------------------------------------------------------------------------------
 } // namespace halloween::math

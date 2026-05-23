@@ -32,5 +32,18 @@ constexpr bool Math<T>::isEqual(T a, T b, T e) noexcept
     }
 }
 //------------------------------------------------------------------------------
+template<Arithmetics T>
+constexpr bool Math<T>::isZero(T value, T e) noexcept
+{
+    if constexpr (std::is_floating_point_v<T>)
+    {
+        return std::abs(value) <= e;
+    }
+    else
+    {
+        return value == zero;
+    }
+}
+//------------------------------------------------------------------------------
 } // namespace halloween::math
 //------------------------------------------------------------------------------
