@@ -35,6 +35,11 @@ public:
     static constexpr auto cZero = static_cast<T>(0);
 
     /*!
+     *  @brief 1 を表す定数です。
+     */
+    static constexpr auto cOne = static_cast<T>(1);
+
+    /*!
      *  @brief 最小値を表す定数です。
      */
     static constexpr auto cMin = std::numeric_limits<T>::lowest();
