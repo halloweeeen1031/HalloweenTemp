@@ -80,6 +80,13 @@ public:
      *  @return    a と b のうち、値が小さい方を返します。
      */
     static constexpr T min(T a, T b) noexcept;
+
+    /*!
+     *  @brief     絶対値を取得します。
+     *  @param[in] value 値
+     *  @return    引数の絶対値を返します。
+     */
+    static constexpr T abs(T value) noexcept;
 };
 //------------------------------------------------------------------------------
 } // namespace halloween::math

@@ -67,5 +67,12 @@ constexpr T Math<T>::min(T a, T b) noexcept
     return a < b ? a : b;
 }
 //------------------------------------------------------------------------------
+template<Arithmetics T>
+constexpr T Math<T>::abs(T value) noexcept
+{
+    // NOTE() std::abs() をラッピングするか検討
+    return value < cZero ? -value : value;
+}
+//------------------------------------------------------------------------------
 } // namespace halloween::math
 //------------------------------------------------------------------------------
