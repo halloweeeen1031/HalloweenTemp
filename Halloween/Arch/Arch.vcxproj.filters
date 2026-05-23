@@ -147,6 +147,12 @@
     <ClInclude Include="inc\Arch\RPG\ValueObject\AttackPower.h">
       <Filter>ヘッダー ファイル\RPG\ValueObject</Filter>
     </ClInclude>
+    <ClInclude Include="inc\Arch\RPG\ValueObject\AttributeMixin.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\Core\Concept.h">
+      <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
