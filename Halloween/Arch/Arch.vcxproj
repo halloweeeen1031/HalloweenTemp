@@ -152,6 +152,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="inc\Arch\Core\Alias.h" />
+    <ClInclude Include="inc\Arch\Core\Attribute.h" />
     <ClInclude Include="inc\Arch\Core\Concept.h" />
     <ClInclude Include="inc\Arch\RPG\ValueObject\AttackPower.h" />
     <ClInclude Include="inc\Arch\RPG\ValueObject\AttributeMixin.h" />
