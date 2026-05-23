@@ -41,7 +41,7 @@ constexpr bool Math<T>::isZero(T value, T e) noexcept
     }
     else
     {
-        return value == zero;
+        return value == cZero;
     }
 }
 //------------------------------------------------------------------------------

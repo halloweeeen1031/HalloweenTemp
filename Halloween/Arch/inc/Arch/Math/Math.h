@@ -27,12 +27,22 @@ public:
     /*!
      *  @brief イプシロン (許容誤差) を表す定数です。
      */
-    static constexpr auto epsilon = std::numeric_limits<T>::epsilon();
+    static constexpr auto cEpsilon = std::numeric_limits<T>::epsilon();
 
     /*!
      *  @brief 0 を表す定数です。
      */
-    static constexpr auto zero = static_cast<T>(0);
+    static constexpr auto cZero = static_cast<T>(0);
+
+    /*!
+     *  @brief 最小値を表す定数です。
+     */
+    static constexpr auto cMin = std::numeric_limits<T>::lowest();
+
+    /*!
+     *  @brief 最大値を表す定数です。
+     */
+    static constexpr auto cMax = std::numeric_limits<T>::max();
 
 public:
     /*!
@@ -43,7 +53,7 @@ public:
      *  @return    2 つの値が等しい場合は true 、それ以外の場合は false を返します。
      *  @details   整数型の場合は、単純な等値比較を行います。
      */
-    static constexpr bool isEqual(T a, T b, T e = epsilon) noexcept;
+    static constexpr bool isEqual(T a, T b, T e = cEpsilon) noexcept;
 
     /*!
      *  @brief     値が 0 か取得します。
@@ -52,7 +62,7 @@ public:
      *  @return    0 と等しい場合は true 、それ以外の場合は false を返します。
      *  @details   整数型の場合は、単純な等値比較を行います。
      */
-    static constexpr bool isZero(T value, T e = epsilon) noexcept;
+    static constexpr bool isZero(T value, T e = cEpsilon) noexcept;
 };
 //------------------------------------------------------------------------------
 } // namespace halloween::math
