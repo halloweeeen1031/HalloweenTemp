@@ -168,6 +168,9 @@
     <ClInclude Include="inc\Arch\Math\Math.h">
       <Filter>ヘッダー ファイル\Math</Filter>
     </ClInclude>
+    <ClInclude Include="inc\Arch\Math\Math.hpp">
+      <Filter>ヘッダー ファイル\Math</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
