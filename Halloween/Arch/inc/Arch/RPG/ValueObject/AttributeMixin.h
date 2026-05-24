@@ -20,8 +20,6 @@ class AttributeMixin
     //! エイリアス
     using Self = AttributeMixin<T, Derived>;
 
-    static_assert(std::is_base_of_v<Self, Derived>, "AttributeMixin must be base of Derived.");
-
 public:
     /*!
      *  @brief  現在の値を取得します。
