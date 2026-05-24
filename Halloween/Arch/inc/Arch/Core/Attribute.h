@@ -15,6 +15,16 @@ namespace halloween {
  *  @details 関数の戻り値を破棄した場合に警告するための属性です。
  */
 #define HW_NODISCARD [[nodiscard]]
+/*!
+ *  @brief   [[likely]] 属性を表すマクロです。
+ *  @details 条件分岐先のうち、実行させる可能性が高いことを示すための属性です。
+ */
+#define HW_LIKELY [[likely]]
+/*!
+ *  @brief   [[unlikely]] 属性を表すマクロです。
+ *  @details 条件分岐先のうち、実行させる可能性が低いことを示すための属性です。
+ */
+#define HW_UNLIKELY [[unlikely]] 
 //------------------------------------------------------------------------------
 } // namespace halloween
 //------------------------------------------------------------------------------
