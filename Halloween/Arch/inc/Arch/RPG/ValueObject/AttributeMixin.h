@@ -74,11 +74,7 @@ protected:
      */
     ~AttributeMixin() = default;
 
-private:
-    //! 算術演算
-    using Math = math::Math<T>;
-
-private:
+protected:
     /*!
      *  @brief  派生クラスへの参照を取得します。
      *  @return 派生クラスへの参照を返します。
@@ -90,6 +86,10 @@ private:
      *  @return 派生クラスへの参照を返します。
      */
     constexpr const Derived& derived_() const noexcept;
+
+private:
+    //! 算術演算
+    using Math = math::Math<T>;
 
 private:
     T mValue{Math::cZero}; //! ステータス値
