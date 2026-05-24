@@ -8,6 +8,7 @@
 #pragma once
 
 // std
+#include <concepts>
 #include <type_traits>
 //------------------------------------------------------------------------------
 namespace halloween {
