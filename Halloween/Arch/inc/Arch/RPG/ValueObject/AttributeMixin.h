@@ -17,7 +17,10 @@ namespace halloween::rpg {
 template<Arithmetics T, class Derived>
 class AttributeMixin
 {
-    static_assert(std::derived_from<Derived, AttributeMixin>, "Derived must be derived from AttributeMixin.");
+    //! エイリアス
+    using Self = AttributeMixin<T, Derived>;
+
+    static_assert(std::is_base_of_v<Self, Derived>, "AttributeMixin must be base of Derived.");
 
 public:
     /*!
@@ -61,7 +64,7 @@ public:
      *  @param[in] other 比較対象
      *  @return    比較結果を返します。
      */
-    HW_NODISCARD constexpr auto operator<=>(const AttributeMixin& other) const noexcept = default;
+    HW_NODISCARD constexpr auto operator<=>(const Self& other) const noexcept = default;
 
 protected:
     /*!
