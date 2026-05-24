@@ -51,15 +51,13 @@ constexpr bool Math<T>::isZero(T value, T e) noexcept
 template<Arithmetics T>
 constexpr bool Math<T>::isNaN(T value) noexcept
 {
-    if consteval
-    {
-        // NOTE() C++20 以前では std::isnan() が constexpr ではないため
-        return value != value;
-    }
-    else
-    {
-        return std::isnan(value);
-    }
+    return std::isnan(value);
+}
+//------------------------------------------------------------------------------
+template<Arithmetics T>
+constexpr bool Math<T>::isInfinity(T value) noexcept
+{
+    return std::isinf(value);
 }
 //------------------------------------------------------------------------------
 /*!

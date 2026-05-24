@@ -65,19 +65,26 @@ public:
 
     /*!
      *  @brief     値が 0 か取得します。
-     *  @param[in] value 比較対象の値
+     *  @param[in] value 値
      *  @param[in] e 許容誤差
-     *  @return    0 と等しい場合は true 、それ以外の場合は false を返します。
+     *  @return    値が 0 と等しい場合は true 、それ以外の場合は false を返します。
      *  @details   整数型の場合は、単純な等値比較を行います。
      */
     static constexpr bool isZero(T value, T e = cEpsilon) noexcept;
 
     /*!
      *  @brief     値が NaN か取得します。
-     *  @param[in] value 比較対象の値
+     *  @param[in] value 値
      *  @return    値が NaN の場合は true 、それ以外の場合は false を返します。
      */
     static constexpr bool isNaN(T value) noexcept;
+
+    /*!
+     *  @brief     値が無限大か取得します。
+     *  @param[in] value 値
+     *  @return    値が無限大の場合は true 、それ以外の場合は false を返します。
+     */
+    static constexpr bool isInfinity(T value) noexcept;
 
 public:
     /*!
