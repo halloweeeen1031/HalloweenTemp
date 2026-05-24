@@ -77,7 +77,7 @@ public:
      *  @param[in] value 比較対象の値
      *  @return    値が NaN の場合は true 、それ以外の場合は false を返します。
      */
-    static constexpr bool isNan(T value) noexcept;
+    static constexpr bool isNaN(T value) noexcept;
 
 public:
     /*!

@@ -49,7 +49,7 @@ constexpr bool Math<T>::isZero(T value, T e) noexcept
 }
 //------------------------------------------------------------------------------
 template<Arithmetics T>
-constexpr bool Math<T>::isNan(T value) noexcept
+constexpr bool Math<T>::isNaN(T value) noexcept
 {
     if consteval
     {
