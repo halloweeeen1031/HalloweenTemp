@@ -9,6 +9,9 @@
 //------------------------------------------------------------------------------
 #pragma once
 
+// NOTE() Windows API の min/max マクロは使用しない
+#define NOMINMAX
+
 // arch
 #include "Core/Concept.h"
 #include "Core/Macro.h"
