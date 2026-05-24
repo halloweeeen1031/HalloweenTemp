@@ -69,6 +69,7 @@ public:
 protected:
     /*!
      *  @brief コンストラクタです。
+     *  @param[in] val 初期値
      */
     explicit constexpr AttributeMixin(T val);
 
