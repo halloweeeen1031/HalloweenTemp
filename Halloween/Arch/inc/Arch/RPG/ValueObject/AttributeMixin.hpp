@@ -25,12 +25,6 @@ constexpr T AttributeMixin<T, Derived>::value() const noexcept
     return mValue;
 }
 //------------------------------------------------------------------------------
-template<Arithmetics T, class Derived>
-constexpr T* AttributeMixin<T, Derived>::valuePtr() noexcept
-{
-    return &mValue;
-}
-//------------------------------------------------------------------------------
 /*!
  *  算術演算子のオーバーライド
  */
@@ -97,6 +91,14 @@ constexpr AttributeMixin<T, Derived>::AttributeMixin(T val)
     : mValue{Math::max(val, Math::cZero)}
 {
     assert((val >= Math::cZero) && "value must be non negative.");
+}
+//------------------------------------------------------------------------------
+/*!*/
+//------------------------------------------------------------------------------
+template<Arithmetics T, class Derived>
+constexpr T* AttributeMixin<T, Derived>::valuePtr_() noexcept
+{
+    return &mValue;
 }
 //------------------------------------------------------------------------------
 /*!*/
