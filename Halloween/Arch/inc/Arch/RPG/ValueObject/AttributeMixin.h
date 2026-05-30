@@ -17,7 +17,6 @@ namespace halloween::rpg {
 template<Arithmetics T, class Derived>
 class AttributeMixin
 {
-
     //! エイリアス
     using Self = AttributeMixin<T, Derived>;
 

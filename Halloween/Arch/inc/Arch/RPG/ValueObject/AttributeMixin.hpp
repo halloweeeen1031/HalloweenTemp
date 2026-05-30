@@ -34,7 +34,7 @@ constexpr Derived& AttributeMixin<T, Derived>::operator*=(T mul) noexcept
 {
     if (mul < Math::cZero) HW_UNLIKELY
     {
-        assert(false && "multiplier must be non negative.");
+        assert(false && "mul must be non negative.");
         return derived_();
     }
 
@@ -70,7 +70,7 @@ constexpr Derived& AttributeMixin<T, Derived>::operator/=(T div) noexcept
 {    
     if (div <= Math::cZero) HW_UNLIKELY
     {
-        assert(false && "divisor must be greater than 0.");
+        assert(false && "div must be greater than 0.");
         return derived_();
     }
 
@@ -96,7 +96,7 @@ template<Arithmetics T, class Derived>
 constexpr AttributeMixin<T, Derived>::AttributeMixin(T val)
     : mValue{Math::max(val, Math::cZero)}
 {
-    assert((val >= Math::cZero) && "value must be non negative.");
+    assert((val >= Math::cZero) && "val must be non negative.");
 }
 //------------------------------------------------------------------------------
 /*!*/
@@ -112,6 +112,8 @@ constexpr T* AttributeMixin<T, Derived>::valuePtr_() noexcept
 template<Arithmetics T, class Derived>
 constexpr Derived& AttributeMixin<T, Derived>::derived_() noexcept
 {
+    static_assert(std::derived_from<Derived, Self>, "Derived must derive from AttributeMixin.");
+
     auto* derived = static_cast<Derived*>(this);
     return *derived;
 }
@@ -119,6 +121,8 @@ constexpr Derived& AttributeMixin<T, Derived>::derived_() noexcept
 template<Arithmetics T, class Derived>
 constexpr const Derived& AttributeMixin<T, Derived>::derived_() const noexcept
 {
+    static_assert(std::derived_from<Derived, Self>, "Derived must derive from AttributeMixin.");
+
     const auto* derived = static_cast<const Derived*>(this);
     return *derived;
 }
