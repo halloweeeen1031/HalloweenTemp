@@ -16,22 +16,19 @@
 namespace halloween::rpg {
 //------------------------------------------------------------------------------
 /*!
- *  コンストラクタ
+ *  ゲッター
  */
-//------------------------------------------------------------------------------
-template<Arithmetics T, class Derived>
-constexpr AttributeMixin<T, Derived>::AttributeMixin(T val)
-    : mValue{Math::max(val, Math::cZero)}
-{
-    assert((val >= Math::cZero) && "value must be non negative.");
-}
-//------------------------------------------------------------------------------
-/*!*/
 //------------------------------------------------------------------------------
 template<Arithmetics T, class Derived>
 constexpr T AttributeMixin<T, Derived>::value() const noexcept
 {
     return mValue;
+}
+//------------------------------------------------------------------------------
+template<Arithmetics T, class Derived>
+constexpr T* AttributeMixin<T, Derived>::valuePtr() noexcept
+{
+    return &mValue;
 }
 //------------------------------------------------------------------------------
 /*!
@@ -71,11 +68,10 @@ constexpr Derived AttributeMixin<T, Derived>::operator*(T mul) const noexcept
 //------------------------------------------------------------------------------
 template<Arithmetics T, class Derived>
 constexpr Derived& AttributeMixin<T, Derived>::operator/=(T div) noexcept
-{
-    const bool is_zero = Math::isZero(div);
-    assert(!is_zero && "divisor must be greater than 0.");
+{    
+    assert(!(Math::isZero(div)) && "divisor must be greater than 0.");
 
-    if (!is_zero) HW_LIKELY
+    if (!(Math::isZero(div))) HW_LIKELY
     {
         mValue /= div;
     }
@@ -90,6 +86,17 @@ constexpr Derived AttributeMixin<T, Derived>::operator/(T div) const noexcept
         result /= div;
     }
     return result;
+}
+//------------------------------------------------------------------------------
+/*!
+ *  コンストラクタ
+ */
+//------------------------------------------------------------------------------
+template<Arithmetics T, class Derived>
+constexpr AttributeMixin<T, Derived>::AttributeMixin(T val)
+    : mValue{Math::max(val, Math::cZero)}
+{
+    assert((val >= Math::cZero) && "value must be non negative.");
 }
 //------------------------------------------------------------------------------
 /*!*/

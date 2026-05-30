@@ -27,6 +27,12 @@ public:
      */
     HW_NODISCARD constexpr T value() const noexcept;
 
+    /*!
+     *  @brief  現在の値へのポインタを取得します。
+     *  @return 現在の値へのポインタを返します。
+     */
+    HW_NODISCARD constexpr T* valuePtr() noexcept;
+
 public:
     /*!
      *  @brief     *= 演算子です。
