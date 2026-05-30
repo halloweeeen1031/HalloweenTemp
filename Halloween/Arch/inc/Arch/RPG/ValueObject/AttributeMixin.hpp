@@ -32,13 +32,19 @@ constexpr T AttributeMixin<T, Derived>::value() const noexcept
 template<Arithmetics T, class Derived>
 constexpr Derived& AttributeMixin<T, Derived>::operator*=(T mul) noexcept
 {
-    assert((mul >= Math::cZero) && "multiplier must be non negative.");
+    if (mul < Math::cZero) HW_UNLIKELY
+    {
+        assert(false && "multiplier must be non negative.");
+        return derived_();
+    }
 
-    if (mul <= Math::cZero) HW_UNLIKELY
+    if (Math::isZero(mul)) HW_UNLIKELY
     {
         mValue = Math::cZero;
+        return derived_();
     }
-    else if (const auto val = (Math::cMax / mul); mValue > val) HW_UNLIKELY
+
+    if (const auto val = (Math::cMax / mul); mValue > val) HW_UNLIKELY
     {
         // 取りうる最大値を超えないように制限
         mValue = Math::cMax;
@@ -63,12 +69,13 @@ constexpr Derived AttributeMixin<T, Derived>::operator*(T mul) const noexcept
 template<Arithmetics T, class Derived>
 constexpr Derived& AttributeMixin<T, Derived>::operator/=(T div) noexcept
 {    
-    assert(!(Math::isZero(div)) && "divisor must be greater than 0.");
-
-    if (!(Math::isZero(div))) HW_LIKELY
+    if (div <= Math::cZero) HW_UNLIKELY
     {
-        mValue /= div;
+        assert(false && "divisor must be greater than 0.");
+        return derived_();
     }
+
+    mValue /= div;
     return derived_();
 }
 //------------------------------------------------------------------------------
