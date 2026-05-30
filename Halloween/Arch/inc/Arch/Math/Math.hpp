@@ -51,13 +51,36 @@ constexpr bool Math<T>::isZero(T value, T e) noexcept
 template<Arithmetics T>
 constexpr bool Math<T>::isNaN(T value) noexcept
 {
-    return std::isnan(value);
+    if constexpr (std::integral<T>)
+    {
+        return false;
+    }
+    else if consteval
+    {
+        return value != value;
+    }
+    else
+    {
+        return std::isnan(value);
+    }
 }
 //------------------------------------------------------------------------------
 template<Arithmetics T>
 constexpr bool Math<T>::isInfinity(T value) noexcept
 {
-    return std::isinf(value);
+    if constexpr (std::integral<T>)
+    {
+        return false;
+    }
+    else if consteval
+    {
+        constexpr auto infinity = std::numeric_limits<T>::infinity();
+        return (value == infinity) || (value == -infinity);
+    }
+    else
+    {
+        return std::isinf(value);
+    }
 }
 //------------------------------------------------------------------------------
 /*!
