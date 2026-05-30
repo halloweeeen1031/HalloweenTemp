@@ -48,11 +48,10 @@ constexpr Derived& AttributeMixin<T, Derived>::operator*=(T mul) noexcept
     {
         // 取りうる最大値を超えないように制限
         mValue = Math::cMax;
+        return derived_();
     }
-    else HW_LIKELY
-    {
-        mValue *= mul;
-    }
+
+    mValue *= mul;
     return derived_();
 }
 //------------------------------------------------------------------------------
