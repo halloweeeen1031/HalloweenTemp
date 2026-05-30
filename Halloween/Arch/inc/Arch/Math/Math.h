@@ -52,6 +52,11 @@ public:
      */
     static constexpr auto cMax = std::numeric_limits<T>::max();
 
+    /*!
+     *  @brief 誤差なく表現できる 10 進数の最大桁数を表す定数です。
+     */
+    static constexpr s32 cSafeDecimalDigits = std::numeric_limits<T>::digits10;
+
 public:
     /*!
      *  @brief     2 つの値が等しいか取得します。
