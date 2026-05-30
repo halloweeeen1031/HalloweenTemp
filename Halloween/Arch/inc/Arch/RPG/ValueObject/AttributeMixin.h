@@ -17,6 +17,7 @@ namespace halloween::rpg {
 template<Arithmetics T, class Derived>
 class AttributeMixin
 {
+
     //! エイリアス
     using Self = AttributeMixin<T, Derived>;
 
@@ -74,7 +75,7 @@ protected:
     /*!
      *  @brief デストラクタです。
      */
-    virtual ~AttributeMixin() = default;
+    ~AttributeMixin() = default;
 
     /*!
      *  @brief  現在の値へのポインタを取得します。
