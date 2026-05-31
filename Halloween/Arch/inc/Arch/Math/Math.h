@@ -114,6 +114,13 @@ public:
      *  @return    引数の絶対値を返します。
      */
     static constexpr T abs(T value) noexcept;
+
+    /*!
+     *  @brief     四捨五入した値を取得します。
+     *  @param[in] value 値
+     *  @return    四捨五入した値を返します。
+     */
+    static constexpr T round(T value) noexcept;
 };
 //------------------------------------------------------------------------------
 } // namespace halloween::math

@@ -108,5 +108,40 @@ constexpr T Math<T>::abs(T value) noexcept
     return value < cZero ? -value : value;
 }
 //------------------------------------------------------------------------------
+template<Arithmetics T>
+constexpr T Math<T>::round(T value) noexcept
+{
+    if constexpr (std::integral<T>)
+    {
+        return value;
+    }
+    else if consteval
+    {
+        // 無効値の場合は、四捨五入できないため
+        if (isNaN(value) || isInfinity(value))
+        {
+            return value;
+        }
+
+        using MathIntMax = Math<std::intmax_t>;
+
+        // 整数型が表現できる範囲を超える場合は、丸め処理を行えないため
+        if ((value >= static_cast<T>(MathIntMax::cMax)) ||
+            (value <= static_cast<T>(MathIntMax::cMin)))
+        {
+            return value;
+        }
+
+        constexpr auto cHalf = static_cast<T>(0.5);
+        return (value >= cZero) 
+            ? static_cast<T>(static_cast<std::intmax_t>(value + cHalf)) 
+            : static_cast<T>(static_cast<std::intmax_t>(value - cHalf));
+    }
+    else
+    {
+        return std::round(value);
+    }
+}
+//------------------------------------------------------------------------------
 } // namespace halloween::math
 //------------------------------------------------------------------------------
