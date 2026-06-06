@@ -102,6 +102,12 @@ constexpr T Math<T>::min(T a, T b) noexcept
 }
 //------------------------------------------------------------------------------
 template<Arithmetics T>
+constexpr T Math<T>::clamp(T value, T min_val, T max_val) noexcept
+{
+    return max(min_val, min(value, max_val));
+}
+//------------------------------------------------------------------------------
+template<Arithmetics T>
 constexpr T Math<T>::abs(T value) noexcept
 {
     // NOTE() std::abs() をラッピングするか検討

@@ -104,6 +104,15 @@ public:
     static constexpr T min(T a, T b) noexcept;
 
     /*!
+     *  @brief     指定範囲にクランプした値を取得します。
+     *  @param[in] value 値
+     *  @param[in] min_val 最小値
+     *  @param[in] max_val 最大値
+     *  @return    value を min_val と max_val の範囲にクランプした値を返します。
+     */
+    static constexpr T clamp(T value, T min_val, T max_val) noexcept;
+
+    /*!
      *  @brief     絶対値を取得します。
      *  @param[in] value 値
      *  @return    引数の絶対値を返します。
