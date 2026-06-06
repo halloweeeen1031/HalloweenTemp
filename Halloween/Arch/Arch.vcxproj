@@ -172,7 +172,9 @@
     <ClInclude Include="inc\Arch\ECS\Entity.h" />
     <ClInclude Include="inc\Arch\ECS\Move2DSys.h" />
     <ClInclude Include="inc\Arch\GoF\ICreator.h" />
-    <ClInclude Include="inc\Arch\RPG\ValueObject\DefencePower.h" />
+    <ClInclude Include="inc\Arch\RPG\System\DamageCalculator.h" />
+    <ClInclude Include="inc\Arch\RPG\System\DamageCalculator.hpp" />
+    <ClInclude Include="inc\Arch\RPG\ValueObject\DefensePower.h" />
     <ClInclude Include="inc\Arch\RPG\ValueObject\HitPoint.h" />
     <ClInclude Include="inc\Arch\RPG\ValueObject\HitPoint.hpp" />
     <ClInclude Include="inc\Arch\RPG\ValueObject\RangeAttributeMixin.h" />

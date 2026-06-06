@@ -85,6 +85,9 @@
     <Filter Include="ソース ファイル\Math">
       <UniqueIdentifier>{98ff6ec3-5c55-4677-9b5b-dd8e4a132bae}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ヘッダー ファイル\RPG\System">
+      <UniqueIdentifier>{c3553ccf-e6ce-46bc-9819-0fe01fcb3647}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -189,8 +192,14 @@
     <ClInclude Include="inc\Arch\RPG\ValueObject\HitPoint.hpp">
       <Filter>ヘッダー ファイル\RPG\ValueObject</Filter>
     </ClInclude>
-    <ClInclude Include="inc\Arch\RPG\ValueObject\DefencePower.h">
+    <ClInclude Include="inc\Arch\RPG\ValueObject\DefensePower.h">
       <Filter>ヘッダー ファイル\RPG\ValueObject</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\RPG\System\DamageCalculator.h">
+      <Filter>ヘッダー ファイル\RPG\System</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\RPG\System\DamageCalculator.hpp">
+      <Filter>ヘッダー ファイル\RPG\System</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

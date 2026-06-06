@@ -14,18 +14,17 @@
 namespace halloween::rpg {
 //------------------------------------------------------------------------------
 template<std::unsigned_integral T>
-class DefencePower final : public AttributeIntegerMixin<T, DefencePower<T>>
+class DefensePower final : public AttributeIntegerMixin<T, DefensePower<T>>
 {
     //! エイリアス
-    using Super = AttributeIntegerMixin<T, DefencePower<T>>;
-    using Self  = DefencePower<T>;
-
+    using Super = AttributeIntegerMixin<T, DefensePower<T>>;
+    using Self  = DefensePower<T>;
 public:
     /*!
      *  @brief     コンストラクタです。
      *  @param[in] defence_power 防御力
      */
-    explicit constexpr DefencePower(T defence_power)
+    explicit constexpr DefensePower(T defence_power)
         : Super(defence_power)
     {
     }
@@ -35,10 +34,10 @@ public:
  *  エイリアス
  */
 //------------------------------------------------------------------------------
-using DefU8  = DefencePower<u8>;
-using DefU16 = DefencePower<u16>;
-using DefU32 = DefencePower<u32>;
-using DefU64 = DefencePower<u64>;
+using DefU8  = DefensePower<u8>;
+using DefU16 = DefensePower<u16>;
+using DefU32 = DefensePower<u32>;
+using DefU64 = DefensePower<u64>;
 //------------------------------------------------------------------------------
 } // namespace halloween::rpg
 //------------------------------------------------------------------------------
