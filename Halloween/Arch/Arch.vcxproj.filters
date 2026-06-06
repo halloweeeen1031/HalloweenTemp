@@ -180,6 +180,12 @@
     <ClInclude Include="inc\Arch\RPG\ValueObject\AttributeIntegerMixin.hpp">
       <Filter>ヘッダー ファイル\RPG\ValueObject</Filter>
     </ClInclude>
+    <ClInclude Include="inc\Arch\RPG\ValueObject\RangeAttributeMixin.h">
+      <Filter>ヘッダー ファイル\RPG\ValueObject</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\RPG\ValueObject\RangeAttributeMixin.hpp">
+      <Filter>ヘッダー ファイル\RPG\ValueObject</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
