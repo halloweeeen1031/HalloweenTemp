@@ -55,11 +55,20 @@ public:
 
 public:
     /*!
+     *  @brief     比較演算子です。
+     *  @param[in] other 比較対象
+     *  @return    比較対象と等しい場合は true 、それ以外の場合は false を返します。
+     *  @details   現在値を比較します。
+     */
+    HW_NODISCARD constexpr bool operator==(const Self& other) const noexcept;
+
+    /*!
      *  @brief     三方比較演算子です。
      *  @param[in] other 比較対象
      *  @return    比較結果を返します。
+     *  @details   現在値を比較します。
      */
-    HW_NODISCARD constexpr auto operator<=>(const Self& other) const noexcept = default;
+    HW_NODISCARD constexpr auto operator<=>(const Self& other) const noexcept;
 
 protected:
     /*!

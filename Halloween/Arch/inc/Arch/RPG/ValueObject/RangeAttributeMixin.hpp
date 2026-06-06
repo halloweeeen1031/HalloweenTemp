@@ -55,6 +55,22 @@ constexpr bool RangeAttributeMixin<T, Derived>::isMax() const noexcept
 }
 //------------------------------------------------------------------------------
 /*!
+ *  演算子のオーバーライド
+ */
+//------------------------------------------------------------------------------
+template<Arithmetics T, class Derived>
+constexpr bool RangeAttributeMixin<T, Derived>::operator==(const Self& other) const noexcept
+{
+    return Math::isEqual(current(), other.current());
+}
+//------------------------------------------------------------------------------
+template<Arithmetics T, class Derived>
+constexpr auto RangeAttributeMixin<T, Derived>::operator<=>(const Self& other) const noexcept
+{
+    return current() <=> other.current();
+}
+//------------------------------------------------------------------------------
+/*!
  *  コンストラクタ
  */
 //------------------------------------------------------------------------------
@@ -72,8 +88,6 @@ constexpr RangeAttributeMixin<T, Derived>::RangeAttributeMixin(T max_val)
 template<Arithmetics T, class Derived>
 constexpr void RangeAttributeMixin<T, Derived>::setCurrent_(T value) noexcept
 {
-    assert((value >= Math::cZero) && "value must be non negative.");
-
     mCurrent = Math::clamp(value, Math::cZero, max());
 }
 //------------------------------------------------------------------------------
