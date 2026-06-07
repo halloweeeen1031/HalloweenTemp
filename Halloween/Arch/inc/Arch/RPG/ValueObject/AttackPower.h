@@ -13,7 +13,7 @@
 //------------------------------------------------------------------------------
 namespace halloween::rpg {
 //------------------------------------------------------------------------------
-template<std::unsigned_integral T>
+template<std::integral T>
 class AttackPower final : public AttributeIntegerMixin<T, AttackPower<T>>
 {
     //! エイリアス
@@ -35,6 +35,10 @@ public:
  *  エイリアス
  */
 //------------------------------------------------------------------------------
+using AtkS8  = AttackPower<s8>;
+using AtkS16 = AttackPower<s16>;
+using AtkS32 = AttackPower<s32>;
+using AtkS64 = AttackPower<s64>;
 using AtkU8  = AttackPower<u8>;
 using AtkU16 = AttackPower<u16>;
 using AtkU32 = AttackPower<u32>;
