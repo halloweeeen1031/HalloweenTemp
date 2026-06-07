@@ -111,8 +111,8 @@ private:
     using Math = math::Math<T>;
 
 private:
-    const T mMax{Math::cZero};      //! 最大値
-    T       mCurrent{Math::cZero};  //! 現在値
+    T mMax{Math::cZero};      //! 最大値
+    T mCurrent{Math::cZero};  //! 現在値
 };
 //------------------------------------------------------------------------------
 } // namespace halloween::rpg
