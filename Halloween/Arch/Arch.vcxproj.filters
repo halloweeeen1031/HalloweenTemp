@@ -222,6 +222,9 @@
     <ClInclude Include="inc\Arch\RPG\Core\RPGConcept.h">
       <Filter>ヘッダー ファイル\RPG\Core</Filter>
     </ClInclude>
+    <ClInclude Include="inc\Arch\RPG\Core\RPGIOStream.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">

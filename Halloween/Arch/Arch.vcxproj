@@ -158,6 +158,7 @@
     <ClInclude Include="inc\Arch\Math\Math.h" />
     <ClInclude Include="inc\Arch\Math\Math.hpp" />
     <ClInclude Include="inc\Arch\RPG\Core\RPGConcept.h" />
+    <ClInclude Include="inc\Arch\RPG\Core\RPGIOStream.h" />
     <ClInclude Include="inc\Arch\RPG\Sample\DamageCalculatorSimulatorScene.h" />
     <ClInclude Include="inc\Arch\RPG\ValueObject\AttackPower.h" />
     <ClInclude Include="inc\Arch\RPG\ValueObject\AttributeIntegerMixin.h" />
