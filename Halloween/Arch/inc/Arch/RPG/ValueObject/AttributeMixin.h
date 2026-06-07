@@ -21,6 +21,10 @@ class AttributeMixin
     using Self = AttributeMixin<T, Derived>;
 
 public:
+    //! 値の型
+    using ValueType = T;
+
+public:
     /*!
      *  @brief  現在の値を取得します。
      *  @return 現在の値を返します。

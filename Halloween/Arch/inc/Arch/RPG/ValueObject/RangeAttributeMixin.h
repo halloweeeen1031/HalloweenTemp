@@ -21,6 +21,10 @@ class RangeAttributeMixin
     using Self = RangeAttributeMixin<T, Derived>;
 
 public:
+    //! 値の型
+    using ValueType = T;
+
+public:
     /*!
      *  @brief  現在値を取得します。
      *  @return 現在値を返します。
