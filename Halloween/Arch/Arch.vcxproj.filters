@@ -88,6 +88,21 @@
     <Filter Include="ヘッダー ファイル\RPG\System">
       <UniqueIdentifier>{c3553ccf-e6ce-46bc-9819-0fe01fcb3647}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ヘッダー ファイル\RPG\Sample">
+      <UniqueIdentifier>{424bd605-27b1-4a37-bbd8-4a2cdd923a5b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\RPG\System">
+      <UniqueIdentifier>{13f7c3bf-7148-4491-84e1-2fea4938e662}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\RPG\Sample">
+      <UniqueIdentifier>{64b88452-3942-430e-8e36-5e09034bf9f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\RPG\Core">
+      <UniqueIdentifier>{9b3cccb2-a90b-47e7-b4e6-67870131dbf8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\RPG\Core">
+      <UniqueIdentifier>{4d7fed97-59a5-4d3a-b178-6975ad875ac8}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -200,6 +215,12 @@
     </ClInclude>
     <ClInclude Include="inc\Arch\RPG\System\DamageCalculator.hpp">
       <Filter>ヘッダー ファイル\RPG\System</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\RPG\Sample\DamageCalculatorSimulatorScene.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\RPG\Core\RPGConcept.h">
+      <Filter>ヘッダー ファイル\RPG\Core</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
