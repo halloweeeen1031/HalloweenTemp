@@ -13,7 +13,7 @@
 //------------------------------------------------------------------------------
 namespace halloween::rpg {
 //------------------------------------------------------------------------------
-template<std::unsigned_integral T>
+template<std::integral T>
 class Damage final : public AttributeIntegerMixin<T, Damage<T>>
 {
     //! エイリアス
@@ -35,6 +35,10 @@ public:
  *  エイリアス
  */
 //------------------------------------------------------------------------------
+using DmgS8  = Damage<s8>;
+using DmgS16 = Damage<s16>;
+using DmgS32 = Damage<s32>;
+using DmgS64 = Damage<s64>;
 using DmgU8  = Damage<u8>;
 using DmgU16 = Damage<u16>;
 using DmgU32 = Damage<u32>;
