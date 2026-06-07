@@ -59,6 +59,10 @@ public:
  *  エイリアス
  */
 //------------------------------------------------------------------------------
+using HPS8  = HitPoint<s8>;
+using HPS16 = HitPoint<s16>;
+using HPS32 = HitPoint<s32>;
+using HPS64 = HitPoint<s64>;
 using HPU8  = HitPoint<u8>;
 using HPU16 = HitPoint<u16>;
 using HPU32 = HitPoint<u32>;
