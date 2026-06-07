@@ -42,21 +42,18 @@ void SceneSystem::update(float delta_time)
 //------------------------------------------------------------------------------
 void SceneSystem::changeScene(const SceneID scene_id)
 {
-    auto next_scene = mpSceneFactory->create(scene_id);
-    if ( !next_scene )
+    if ( mpCurrentScene )
     {
-        // 遷移先のシーンがないため
-        return;
-    }
-
-    // 現在のシーンを終了
-    if( mpCurrentScene )
-    {
+        // 現在のシーンを終了
         mpCurrentScene->finalize();
     }
 
-    // 次のシーンを初期化
-    next_scene->initialize();
+    auto next_scene = mpSceneFactory->create(scene_id);
+    if ( next_scene )
+    {
+        // 次のシーンを初期化
+        next_scene->initialize();
+    }
 
     // NOTE() 現状はシーンの切り替えを即座に行う
     mpCurrentScene = std::move(next_scene);
