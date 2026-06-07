@@ -22,10 +22,20 @@ public:
 
 public:
     /*!
+     *  @brief 初期化処理です。
+     */
+    virtual void initialize() = 0;
+
+    /*!
      *  @brief     更新処理です。
      *  @param[in] delta_time デルタタイム
      */
     virtual void update(f32 delta_time) = 0;
+
+    /*!
+     *  @brief 終了処理です。
+     */
+    virtual void finalize() = 0;
 };
 //------------------------------------------------------------------------------
 } // namespace halloween::system
