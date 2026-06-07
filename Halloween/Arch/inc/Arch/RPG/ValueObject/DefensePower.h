@@ -13,7 +13,7 @@
 //------------------------------------------------------------------------------
 namespace halloween::rpg {
 //------------------------------------------------------------------------------
-template<std::unsigned_integral T>
+template<std::integral T>
 class DefensePower final : public AttributeIntegerMixin<T, DefensePower<T>>
 {
     //! エイリアス
@@ -34,6 +34,10 @@ public:
  *  エイリアス
  */
 //------------------------------------------------------------------------------
+using DefS8  = DefensePower<s8>;
+using DefS16 = DefensePower<s16>;
+using DefS32 = DefensePower<s32>;
+using DefS64 = DefensePower<s64>;
 using DefU8  = DefensePower<u8>;
 using DefU16 = DefensePower<u16>;
 using DefU32 = DefensePower<u32>;
