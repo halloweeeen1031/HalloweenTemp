@@ -49,6 +49,15 @@ void SceneSystem::changeScene(const SceneID scene_id)
         return;
     }
 
+    // 現在のシーンを終了
+    if( mpCurrentScene )
+    {
+        mpCurrentScene->finalize();
+    }
+
+    // 次のシーンを初期化
+    next_scene->initialize();
+
     // NOTE() 現状はシーンの切り替えを即座に行う
     mpCurrentScene = std::move(next_scene);
 }
