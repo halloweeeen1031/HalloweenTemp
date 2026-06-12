@@ -23,11 +23,6 @@ constexpr Derived& AttributeIntegerMixin<T, Derived>::operator*=(U mul) noexcept
     using MathU = math::Math<U>;
 
     // 引数が不正値の場合は、そのまま返す
-    if (mul < MathU::cZero) HW_UNLIKELY
-    {
-        assert(false && "mul must be non negative.");
-        return Super::derived_();
-    }
     if (MathU::isNaN(mul)) HW_UNLIKELY
     {
         assert(false && "mul must not be NaN.");
@@ -36,6 +31,11 @@ constexpr Derived& AttributeIntegerMixin<T, Derived>::operator*=(U mul) noexcept
     if (MathU::isInfinity(mul)) HW_UNLIKELY
     {
         assert(false && "mul must not be infinity.");
+        return Super::derived_();
+    }
+    if (mul < MathU::cZero) HW_UNLIKELY
+    {
+        assert(false && "mul must be non negative.");
         return Super::derived_();
     }
 
@@ -70,11 +70,6 @@ constexpr Derived& AttributeIntegerMixin<T, Derived>::operator/=(U div) noexcept
     using MathU = math::Math<U>;
 
     // 引数が不正値の場合は、そのまま返す
-    if (div <= MathU::cZero) HW_UNLIKELY
-    {
-        assert(false && "div must be greater than 0.");
-        return Super::derived_();
-    }
     if (MathU::isNaN(div)) HW_UNLIKELY
     {
         assert(false && "div must not be NaN.");
@@ -83,6 +78,11 @@ constexpr Derived& AttributeIntegerMixin<T, Derived>::operator/=(U div) noexcept
     if (MathU::isInfinity(div)) HW_UNLIKELY
     {
         assert(false && "div must not be infinity.");
+        return Super::derived_();
+    }
+    if (div <= MathU::cZero) HW_UNLIKELY
+    {
+        assert(false && "div must be greater than 0.");
         return Super::derived_();
     }
 
@@ -133,11 +133,11 @@ constexpr T AttributeIntegerMixin<T, Derived>::saturateCast_(From from) noexcept
     {
         return MathTo::cMax;
     }
-    if (from >= static_cast<From>(MathTo::cMin)) HW_LIKELY
+    if (from < static_cast<From>(MathTo::cMin)) HW_UNLIKELY
     {
-        return static_cast<T>(from);
+        return MathTo::cMin;
     }
-    return MathTo::cMin;
+    return static_cast<T>(from);
 }
 //------------------------------------------------------------------------------
 } // namespace halloween::rpg
