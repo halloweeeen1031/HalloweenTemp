@@ -216,14 +216,14 @@
     <ClInclude Include="inc\Arch\RPG\System\DamageCalculator.hpp">
       <Filter>ヘッダー ファイル\RPG\System</Filter>
     </ClInclude>
-    <ClInclude Include="inc\Arch\RPG\Sample\DamageCalculatorSimulatorScene.h">
-      <Filter>ヘッダー ファイル</Filter>
-    </ClInclude>
     <ClInclude Include="inc\Arch\RPG\Core\RPGConcept.h">
       <Filter>ヘッダー ファイル\RPG\Core</Filter>
     </ClInclude>
     <ClInclude Include="inc\Arch\RPG\Core\RPGIOStream.h">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>ヘッダー ファイル\RPG\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\RPG\Sample\DamageCalculatorSimulatorScene.h">
+      <Filter>ヘッダー ファイル\RPG\Sample</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
@@ -244,6 +244,9 @@
     </ClCompile>
     <ClCompile Include="src\Arch\ECS\Move2DSys.cpp">
       <Filter>ソース ファイル\ECS\System</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Arch\RPG\Sample\DamageCalculatorSimulatorScene.cpp">
+      <Filter>ソース ファイル\RPG\Sample</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>

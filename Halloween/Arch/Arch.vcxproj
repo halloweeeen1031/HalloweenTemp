@@ -195,6 +195,7 @@
   <ItemGroup>
     <ClCompile Include="src\Arch\ECS\EntityMgr.cpp" />
     <ClCompile Include="src\Arch\ECS\Move2DSys.cpp" />
+    <ClCompile Include="src\Arch\RPG\Sample\DamageCalculatorSimulatorScene.cpp" />
     <ClCompile Include="src\Arch\Scene\SceneFactory.cpp" />
     <ClCompile Include="pch.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
