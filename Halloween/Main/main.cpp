@@ -6,18 +6,22 @@
  */
 //------------------------------------------------------------------------------
 
-#include "RPG/ValueObject/HitPoint.h"
-#include "RPG/ValueObject/Damage.h"
+// arch
+#include "Scene/SceneSystem.h"
+#include "RPG/Sample/DamageCalculatorSimulatorScene.h"
 //------------------------------------------------------------------------------
 int main(int argc, char* arg)
 {
-    using namespace halloween::rpg;
+    halloween::system::SceneSystem scene_sys{};
     {
-        constexpr DmgU16 damage{100};
-        constexpr HPU16 hp{200};
-        constexpr auto zero_hp = hp - damage * 3;
-        constexpr auto remain_hp = hp - damage * 1.5;
+        scene_sys.registerCreator<halloween::rpg::DamageCalculatorSimulatorSceneCreator>(0);
     }
+
+    scene_sys.changeScene(0);
+    
+    scene_sys.update(1.f / 60.f);
+
+    scene_sys.changeScene(-1);
 
     return 0;
 }
