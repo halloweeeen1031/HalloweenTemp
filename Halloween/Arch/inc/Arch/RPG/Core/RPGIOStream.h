@@ -60,7 +60,7 @@ template<RangeAttribute T>
 std::ostream& operator<<(std::ostream& os, const T& attribute)
 {
     os << std::format("{}/{} ", attribute.current(), attribute.max());
-    os << std::format("[{:.2f} %]", attribute.ratio<f32>() * 100.0);
+    os << std::format("[{:.2f} %]", attribute.ratio<f32>() * 100.f);
     return os;
 }
 //------------------------------------------------------------------------------
