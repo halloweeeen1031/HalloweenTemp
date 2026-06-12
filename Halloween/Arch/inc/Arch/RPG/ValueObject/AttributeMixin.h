@@ -80,11 +80,12 @@ protected:
      */
     ~AttributeMixin() = default;
 
+protected:
     /*!
-     *  @brief  現在の値へのポインタを取得します。
-     *  @return 現在の値へのポインタを返します。
+     *  @brief  現在値を設定します。
+     *  @param[in] val 設定する値
      */
-    HW_NODISCARD constexpr T* valuePtr_() noexcept;
+    constexpr void setValue_(T val) noexcept;
 
 protected:
     /*!

@@ -102,9 +102,11 @@ constexpr AttributeMixin<T, Derived>::AttributeMixin(T val)
 /*!*/
 //------------------------------------------------------------------------------
 template<Arithmetics T, class Derived>
-constexpr T* AttributeMixin<T, Derived>::valuePtr_() noexcept
+constexpr void AttributeMixin<T, Derived>::setValue_(T val) noexcept
 {
-    return &mValue;
+    assert((val >= Math::cZero) && "val must be non negative.");
+
+    mValue = Math::max(val, Math::cZero);
 }
 //------------------------------------------------------------------------------
 /*!*/

@@ -39,7 +39,7 @@ constexpr Derived& AttributeIntegerMixin<T, Derived>::operator*=(U mul) noexcept
         return Super::derived_();
     }
 
-    T& val{*(Super::valuePtr_())};
+    auto val = Super::value();
     {
         U result{static_cast<U>(val) * mul};
         {
@@ -47,6 +47,8 @@ constexpr Derived& AttributeIntegerMixin<T, Derived>::operator*=(U mul) noexcept
         }
         val = saturateCast_(result);
     }
+    Super::setValue_(val);
+
     return Super::derived_();
 }
 //------------------------------------------------------------------------------
@@ -84,7 +86,7 @@ constexpr Derived& AttributeIntegerMixin<T, Derived>::operator/=(U div) noexcept
         return Super::derived_();
     }
 
-    T& val{*(Super::valuePtr_())};
+    auto val = Super::value();
     {
         U result{static_cast<U>(val) / div};
         {
@@ -92,6 +94,8 @@ constexpr Derived& AttributeIntegerMixin<T, Derived>::operator/=(U div) noexcept
         }
         val = saturateCast_(result);
     }
+    Super::setValue_(val);
+
     return Super::derived_();
 }
 //------------------------------------------------------------------------------
@@ -123,7 +127,7 @@ constexpr T AttributeIntegerMixin<T, Derived>::saturateCast_(From from) noexcept
     if (MathFrom::isInfinity(from)) HW_UNLIKELY
     {
         // 無限は最大値/最小値を超えている扱いのため
-        return (from > 0) ? MathTo::cMax : MathTo::cMin;
+        return (from > MathFrom::cZero) ? MathTo::cMax : MathTo::cMin;
     }
     if (from > static_cast<From>(MathTo::cMax)) HW_UNLIKELY
     {
