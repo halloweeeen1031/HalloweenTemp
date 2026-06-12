@@ -30,9 +30,14 @@ SceneSystem::~SceneSystem() noexcept
 //------------------------------------------------------------------------------
 /*!*/
 //------------------------------------------------------------------------------
-void SceneSystem::update(float delta_time)
+void SceneSystem::update(f32 delta_time)
 {
-    if ( mpCurrentScene )
+    if ( !mpCurrentScene )
+    {
+        return;
+    }
+
+    while ( mpCurrentScene->isRunning() )
     {
         mpCurrentScene->update(delta_time);
     }
