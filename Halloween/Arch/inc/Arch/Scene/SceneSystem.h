@@ -49,13 +49,13 @@ public:
      *  @return    登録に成功した場合は true を返します。
      */
     template<std::derived_from<ISceneCreator> T, typename... Args>
-    bool registerCreator(const SceneID id, Args&&... args) noexcept;
+    bool registerCreator(SceneID id, Args&&... args) noexcept;
 
     /*!
      *  @brief     シーンの切り替えを行います。
      *  @param[in] scene_id 切り替え先のシーン ID
      */
-    void changeScene(const SceneID scene_id);
+    void changeScene(SceneID scene_id);
 
 private:
     std::unique_ptr<SceneFactory>         mpSceneFactory{nullptr};         //! シーンファクトリー

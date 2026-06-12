@@ -46,7 +46,7 @@ public:
      *  @return    登録に成功した場合は true を返します。
      */
     template<std::derived_from<ISceneCreator> T, typename... Args>
-    bool registerCreator(const SceneID id, Args&&... args) noexcept;
+    bool registerCreator(SceneID id, Args&&... args) noexcept;
 
 private:
     /*!
@@ -64,7 +64,7 @@ private:
     bool registerCreator_(const SceneID id, std::unique_ptr<ISceneCreator>&& creator) noexcept;
 
 private:
-    CreatorTable mCreatorTable; //! シーン生成クラステーブル
+    CreatorTable mCreatorTable{}; //! シーン生成クラステーブル
 };
 //------------------------------------------------------------------------------
 } // namespace halloween::system

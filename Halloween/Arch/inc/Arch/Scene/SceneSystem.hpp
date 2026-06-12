@@ -17,7 +17,7 @@
 namespace halloween::system {
 //------------------------------------------------------------------------------
 template<std::derived_from<ISceneCreator> T, typename... Args>
-bool SceneSystem::registerCreator(const SceneID id, Args&&... args) noexcept
+bool SceneSystem::registerCreator(SceneID id, Args&&... args) noexcept
 {
     if (!mpSceneFactoryRegistry)
     {
