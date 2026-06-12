@@ -77,10 +77,9 @@ constexpr auto RangeAttributeMixin<T, Derived>::operator<=>(const Self& other) c
 template<Arithmetics T, class Derived>
 constexpr RangeAttributeMixin<T, Derived>::RangeAttributeMixin(T max_val)
     : mMax{Math::max(max_val, Math::cOne)}
+    , mCurrent{mMax}
 {
     assert((max_val > Math::cZero) && "val must be greater than zero.");
-
-    mCurrent = mMax;
 }
 //------------------------------------------------------------------------------
 /*!*/
