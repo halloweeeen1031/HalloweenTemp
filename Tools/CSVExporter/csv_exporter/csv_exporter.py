@@ -41,7 +41,7 @@ class CSVExporter:
         except Exception as e:
             print(f"[ERROR] Excel ファイルのロードに失敗しました。\n >> {e}")
 
-    def export(self, sheet_name: str, dst_dir: Path) -> None:
+    def export(self, sheet_name: str, dst_dir: Path) -> str | None:
         """シートを csv ファイルへエキスポートします。
 
         Args:
@@ -49,33 +49,28 @@ class CSVExporter:
             dst_dir (str)    : エキスポート先のディレクトリ (絶対パス or カレントディレクトリからの相対パス)
 
         Returns:
-            str: CSV 形式の文字列
+            str | None: CSV 形式の文字列 (エキスポートに失敗した場合は None)
 
         """
 
-        worksheet: pd.DataFrame = None # CSV として出力するシート
-        try:
-            worksheet = self.worksheets[sheet_name]
-
-        except Exception as e:
-            pass
-
-        if worksheet is None:
-            print(f"[ERROR] エキスポートする Excel ファイルのシートが存在しません。")
-            return None
-        
         if not dst_dir.is_dir():
             print(f"[ERROR] エキスポート先がディレクトリではないようです。[{dst_dir}]")
             return None
 
-        dst_path: Path = dst_dir / f"[{sheet_name}]{self.xlsx_name}.csv" # エキスポート先のパス
-
-        csv: str = ""
+        worksheet: pd.DataFrame = None # CSV として出力するシート
         try:
-            csv = worksheet.to_csv(dst_path, mode="w", index=False)
+            worksheet = self.worksheets[sheet_name] 
+        except:
+            print(f"[ERROR] エキスポートする Excel ファイルのシートが存在しません。[{sheet_name}]")
+            return None
+
+        dst_path: Path = dst_dir / f"[{sheet_name}]{self.xlsx_name}.csv" # エキスポート先のパス
+        try:
+            csv: str = worksheet.to_csv(dst_path, mode="w", index=False)
+
+            print(f"[INFO] CSV のエキスポートに成功しました。[{dst_path}]")
+            return csv
 
         except Exception as e:
             print(f"[ERROR] CSV のエキスポートに失敗しました。[{sheet_name} {dst_path}]\n >> {e}")
-
-        print(f"[INFO] CSV のエキスポートに成功しました。[{dst_path}]")
-        return csv
+            return None
