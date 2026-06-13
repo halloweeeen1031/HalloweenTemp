@@ -14,8 +14,8 @@ def main() -> None:
 
     path: Path = "D:\\project\\Framework\\Halloween\\Data\\Excel\\CharactorStatus.xlsx"
 
-    exporter: CSVExporter = CSVExporter(path, "Master")
-    exporter.export()
+    exporter: CSVExporter = CSVExporter(path)
+    exporter.export("Master")
 
 if __name__ == "__main__":
     main()
