@@ -14,13 +14,13 @@ import pandas as pd
 from pathlib import Path
 # ------------------------------------------------------------------------------
 class CSVExporter:
-    """CSV 形式へエキスポートするクラス
+    """CSV 形式へエクスポートするクラス
 
     .xlsx を .csv へ変換します。
 
     Attributes:
         xlsx_name (str) Excel ファイルの名前 (拡張子を除く)
-        worksheets (dict[str, pd.DataFrame]) エキスポート元の Excel ファイル
+        worksheets (dict[str, pd.DataFrame]) エクスポート元の Excel ファイル
 
     """
 
@@ -28,12 +28,12 @@ class CSVExporter:
         """コンストラクタです。
 
         Args:
-            xlsx_path (Path) : エキスポート元の .xlsx パス
+            xlsx_path (Path) : エクスポート元の .xlsx パス
 
         """
 
-        self.xlsx_name: str                      = xlsx_path.stem 
-        self.worksheets: dict[str, pd.DataFrame] = None
+        self._xlsx_name: str                     = xlsx_path.stem 
+        self.worksheets: dict[str, pd.DataFrame] = {}
 
         try:
             self.worksheets = pd.read_excel(xlsx_path, sheet_name=None)
@@ -41,36 +41,38 @@ class CSVExporter:
         except Exception as e:
             print(f"[ERROR] Excel ファイルのロードに失敗しました。\n >> {e}")
 
-    def export(self, sheet_name: str, dst_dir: Path) -> str | None:
-        """シートを csv ファイルへエキスポートします。
+    def export(self, sheet_name: str, dst_dir: Path) -> bool:
+        """シートを CSV ファイルへエクスポートします。
 
         Args:
-            sheet_name (str) : エキスポートするシート名
-            dst_dir (str)    : エキスポート先のディレクトリ (絶対パス or カレントディレクトリからの相対パス)
+            sheet_name (str) : エクスポートするシート名
+            dst_dir (Path)   : エクスポート先のディレクトリ (絶対パス or カレントディレクトリからの相対パス)
 
         Returns:
-            str | None: CSV 形式の文字列 (エキスポートに失敗した場合は None)
+            bool: CSV ファイルのエクスポートに成功した場合は True , それ以外の場合は False
 
         """
 
         if not dst_dir.is_dir():
-            print(f"[ERROR] エキスポート先がディレクトリではないようです。[{dst_dir}]")
-            return None
+            print(f"[ERROR] エクスポート先がディレクトリではないようです。[{dst_dir}]")
+            return False
 
-        worksheet: pd.DataFrame = None # CSV として出力するシート
+        if not self.worksheets:
+            print(f"[ERROR] Excel ファイルがロードできていません。[{self._xlsx_name}]")
+            return False
+
+        worksheet: pd.DataFrame | None = self.worksheets.get(sheet_name) # CSV として出力するシート
+        if worksheet is None:
+            print(f"[ERROR] エクスポートする Excel ファイルのシートが存在しません。[{sheet_name}]")
+            return False
+
+        dst_path: Path = dst_dir / f"[{sheet_name}]{self._xlsx_name}.csv" # エクスポート先のパス
         try:
-            worksheet = self.worksheets[sheet_name] 
-        except:
-            print(f"[ERROR] エキスポートする Excel ファイルのシートが存在しません。[{sheet_name}]")
-            return None
+            worksheet.to_csv(dst_path, mode="w", index=False)
 
-        dst_path: Path = dst_dir / f"[{sheet_name}]{self.xlsx_name}.csv" # エキスポート先のパス
-        try:
-            csv: str = worksheet.to_csv(dst_path, mode="w", index=False)
-
-            print(f"[INFO] CSV のエキスポートに成功しました。[{dst_path}]")
-            return csv
+            print(f"[INFO] CSV のエクスポートに成功しました。[{dst_path}]")
+            return True
 
         except Exception as e:
-            print(f"[ERROR] CSV のエキスポートに失敗しました。[{sheet_name} {dst_path}]\n >> {e}")
-            return None
+            print(f"[ERROR] CSV のエクスポートに失敗しました。[{sheet_name} {dst_path}]\n >> {e}")
+            return False
