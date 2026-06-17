@@ -37,12 +37,6 @@ class BinaryConverter:
         "u64": ("<Q", int)
     }
 
-    def __init__(self) -> None:
-        """コンストラクタです。
-        """
-
-        pass
-
     @staticmethod
     def _try_load_csv(csv_path: Path) -> pd.DataFrame | None:
         """CSV ファイルを読み込みます。
@@ -111,9 +105,9 @@ class BinaryConverter:
                 # データ型の次の行から読み込む
                 for row in df.iloc[1:].itertuples(index=False):
                     for i, value in enumerate(row):
-                        data_type: str = str(data_types[i]).strip().lower()
 
                         # サポートされている型かチェック
+                        data_type: str = str(data_types[i]).strip().lower()
                         if data_type not in self.TYPE_INFO:
                             raise TypeError(f"サポートされていないデータ型です。[{df.columns[i]}: {data_type}]")
 
