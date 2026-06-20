@@ -41,7 +41,7 @@ class CSVExporter:
         except Exception as e:
             print(f"[ERROR] Excel ファイルのロードに失敗しました。\n >> {e}")
 
-    def export(self, sheet_name: str, dst_dir: Path) -> tuple[bool, Path | None]:
+    def export(self, sheet_name: str, dst_dir: Path) -> Path | None:
         """シートを CSV ファイルへエクスポートします。
 
         Args:
@@ -49,31 +49,30 @@ class CSVExporter:
             dst_dir (Path)   : エクスポート先のディレクトリ (絶対パス or カレントディレクトリからの相対パス)
 
         Returns:
-            tuple[bool, Path | None]:   CSV ファイルのエクスポートに成功した場合は True , それ以外の場合は False
-                                        エクスポートした CSV ファイルのフルパス
+            Path | None: エクスポートに成功した場合は CSV ファイルのフルパス、それ以外の場合は None
 
         """
 
         if not dst_dir.is_dir():
             print(f"[ERROR] エクスポート先がディレクトリではないようです。[{dst_dir}]")
-            return False, None
+            return None
 
         if not self.worksheets:
             print(f"[ERROR] Excel ファイルがロードできていません。[{self._xlsx_name}]")
-            return False, None
+            return None
 
         worksheet: pd.DataFrame | None = self.worksheets.get(sheet_name) # CSV として出力するシート
         if worksheet is None:
             print(f"[ERROR] エクスポートする Excel ファイルのシートが存在しません。[{sheet_name}]")
-            return False, None
+            return None
 
         dst_path: Path = dst_dir / f"[{sheet_name}]{self._xlsx_name}.csv" # エクスポート先のパス
         try:
             worksheet.to_csv(dst_path, mode="w", index=False)
 
             print(f"[INFO] CSV のエクスポートに成功しました。[{dst_path}]")
-            return True, dst_path
+            return dst_path
 
         except Exception as e:
             print(f"[ERROR] CSV のエクスポートに失敗しました。[{sheet_name} {dst_path}]\n >> {e}")
-            return False, None
+            return None
