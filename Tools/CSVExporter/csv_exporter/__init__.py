@@ -6,7 +6,8 @@ Copyright (C) Halloween
 # バージョン情報
 __version__ = "1.0.0"
 
-from .csv_exporter     import CSVExporter
 from .binary_converter import BinaryConverter
+from .csv_exporter     import CSVExporter
+from .thread           import ParallelExecutor
 
-__all__ = ["CSVExporter", "BinaryConverter"]
+__all__ = ["BinaryConverter", "CSVExporter", "ParallelExecutor"]
