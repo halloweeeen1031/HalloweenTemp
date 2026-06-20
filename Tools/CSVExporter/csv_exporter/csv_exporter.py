@@ -41,7 +41,7 @@ class CSVExporter:
         except Exception as e:
             print(f"[ERROR] Excel ファイルのロードに失敗しました。\n >> {e}")
 
-    def export(self, sheet_name: str, dst_dir: Path) -> bool:
+    def export(self, sheet_name: str, dst_dir: Path) -> tuple[bool, Path | None]:
         """シートを CSV ファイルへエクスポートします。
 
         Args:
@@ -49,8 +49,8 @@ class CSVExporter:
             dst_dir (Path)   : エクスポート先のディレクトリ (絶対パス or カレントディレクトリからの相対パス)
 
         Returns:
-            bool:        CSV ファイルのエクスポートに成功した場合は True , それ以外の場合は False
-            Path | None: エクスポートした CSV ファイルのフルパス
+            tuple[bool, Path | None]:   CSV ファイルのエクスポートに成功した場合は True , それ以外の場合は False
+                                        エクスポートした CSV ファイルのフルパス
 
         """
 
