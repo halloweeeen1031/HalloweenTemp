@@ -40,7 +40,10 @@ concept DefaultConstructible = std::is_default_constructible_v<T>;
  *  @tparam T タプルとして見なせる型
  */
 template<typename T>
-concept TupleLike = std::tuple_size<std::remove_cvref_t<T>>::type;
+concept TupleLike = requires 
+{
+    typename std::tuple_size<std::remove_cvref_t<T>>::type;
+};
 //------------------------------------------------------------------------------
 } // namespace halloween
 //------------------------------------------------------------------------------
