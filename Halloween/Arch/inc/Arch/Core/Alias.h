@@ -33,8 +33,9 @@ using size_t = std::size_t;
 /*!
  *  キャスト
  */
+//------------------------------------------------------------------------------
 /*!
- *  @brief     s8 型にキャストします。
+ *  @brief     s32 型にキャストします。
  *  @param[in] value キャストする値
  *  @return    キャストされた値を返します。
  */
@@ -43,6 +44,7 @@ static inline constexpr s32 ToS32(T value) noexcept
 {
     return static_cast<s32>(value);
 }
+//------------------------------------------------------------------------------
 /*!
  *  @brief     f32 型にキャストします。
  *  @param[in] value キャストする値
@@ -53,6 +55,7 @@ static inline constexpr f32 ToF32(T value) noexcept
 {
     return static_cast<f32>(value);
 }
+//------------------------------------------------------------------------------
 /*!
  *  @brief     f64 型にキャストします。
  *  @param[in] value キャストする値
