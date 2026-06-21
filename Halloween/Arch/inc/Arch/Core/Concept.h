@@ -24,7 +24,7 @@ concept Arithmetics = std::is_arithmetic_v<T>;
  *  @tparam T トリビアルコピー可能な型
  */
 template<typename T>
-concept TriviallyConstructible = std::is_trivially_constructible_v<T>;
+concept TriviallyCopyable = std::is_trivially_copyable_v<T>;
 //------------------------------------------------------------------------------
 } // namespace halloween
 //------------------------------------------------------------------------------
