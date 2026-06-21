@@ -237,6 +237,12 @@
     <ClInclude Include="inc\Arch\File\BinaryReader.hpp">
       <Filter>ヘッダー ファイル\System\File</Filter>
     </ClInclude>
+    <ClInclude Include="inc\Arch\File\TableDataLoader.h">
+      <Filter>ヘッダー ファイル\System\File</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\File\TableDataLoader.hpp">
+      <Filter>ヘッダー ファイル\System\File</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">

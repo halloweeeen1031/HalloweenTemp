@@ -157,6 +157,8 @@
     <ClInclude Include="inc\Arch\Core\Macro.h" />
     <ClInclude Include="inc\Arch\File\BinaryReader.h" />
     <ClInclude Include="inc\Arch\File\BinaryReader.hpp" />
+    <ClInclude Include="inc\Arch\File\TableDataLoader.h" />
+    <ClInclude Include="inc\Arch\File\TableDataLoader.hpp" />
     <ClInclude Include="inc\Arch\Math\Math.h" />
     <ClInclude Include="inc\Arch\Math\Math.hpp" />
     <ClInclude Include="inc\Arch\RPG\Core\RPGConcept.h" />
