@@ -9,6 +9,7 @@
 
 // std
 #include <concepts>
+#include <tuple>
 #include <type_traits>
 //------------------------------------------------------------------------------
 namespace halloween {
@@ -33,6 +34,13 @@ concept TriviallyCopyable = std::is_trivially_copyable_v<T>;
  */
 template<typename T>
 concept DefaultConstructible = std::is_default_constructible_v<T>;
+//------------------------------------------------------------------------------
+/*!
+ *  @brief  タプルとして見なせる型であることを表すコンセプトです。
+ *  @tparam T タプルとして見なせる型
+ */
+template<typename T>
+concept TupleLike = std::tuple_size<std::remove_cvref_t<T>>::type;
 //------------------------------------------------------------------------------
 } // namespace halloween
 //------------------------------------------------------------------------------
