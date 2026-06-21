@@ -46,6 +46,17 @@ static inline constexpr s32 ToS32(T value) noexcept
 }
 //------------------------------------------------------------------------------
 /*!
+ *  @brief     u64 型にキャストします。
+ *  @param[in] value キャストする値
+ *  @return    キャストされた値を返します。
+ */
+template<typename T>
+static inline constexpr u64 ToU64(T value) noexcept
+{
+    return static_cast<u64>(value);
+}
+//------------------------------------------------------------------------------
+/*!
  *  @brief     f32 型にキャストします。
  *  @param[in] value キャストする値
  *  @return    キャストされた値を返します。
