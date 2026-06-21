@@ -103,6 +103,12 @@
     <Filter Include="ヘッダー ファイル\RPG\Core">
       <UniqueIdentifier>{4d7fed97-59a5-4d3a-b178-6975ad875ac8}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\System\File">
+      <UniqueIdentifier>{ff94cb3d-b0e9-4cab-bfe0-8c3cb14c6346}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\System\File">
+      <UniqueIdentifier>{e9e7929d-505b-49d4-a99d-4feb89caba04}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -225,6 +231,18 @@
     <ClInclude Include="inc\Arch\RPG\Sample\DamageCalculatorSimulatorScene.h">
       <Filter>ヘッダー ファイル\RPG\Sample</Filter>
     </ClInclude>
+    <ClInclude Include="inc\Arch\File\BinaryReader.h">
+      <Filter>ヘッダー ファイル\System\File</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\File\BinaryReader.hpp">
+      <Filter>ヘッダー ファイル\System\File</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\File\TableDataLoader.h">
+      <Filter>ヘッダー ファイル\System\File</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\File\TableDataLoader.hpp">
+      <Filter>ヘッダー ファイル\System\File</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
@@ -247,6 +265,9 @@
     </ClCompile>
     <ClCompile Include="src\Arch\RPG\Sample\DamageCalculatorSimulatorScene.cpp">
       <Filter>ソース ファイル\RPG\Sample</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Arch\File\BinaryReader.cpp">
+      <Filter>ソース ファイル\System\File</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>

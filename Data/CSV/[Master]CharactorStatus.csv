@@ -1,0 +1,4 @@
+ID,HP,AttackPower,DefensePower
+u64,s32,s32,s32
+10001,90,8,40
+10002,30,40,8
