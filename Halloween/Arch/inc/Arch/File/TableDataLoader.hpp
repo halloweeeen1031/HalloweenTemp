@@ -41,7 +41,7 @@ std::vector<T> TableDataLoader::loadAll(const std::filesystem::path& file_path) 
         using ValueType = std::remove_reference_t<decltype(var)>;
         if (const auto value = reader.read<ValueType>())
         {
-            member = *value;
+            var = *value;
         }
     };
 
