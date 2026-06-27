@@ -66,7 +66,7 @@ class CSVExporter:
             print(f"[ERROR] エクスポートする Excel ファイルのシートが存在しません。[{sheet_name}]")
             return None
 
-        dst_path: Path = dst_dir / f"[{sheet_name}]{self._xlsx_name}.csv" # エクスポート先のパス
+        dst_path: Path = dst_dir / f"{self._xlsx_name}{sheet_name}.csv" # エクスポート先のパス
         try:
             worksheet.to_csv(dst_path, mode="w", index=False)
 
