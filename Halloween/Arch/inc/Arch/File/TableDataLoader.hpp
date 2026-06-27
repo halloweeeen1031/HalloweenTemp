@@ -35,11 +35,11 @@ std::vector<T> TableDataLoader::loadAll(const std::filesystem::path& file_path) 
         return {};
     }
 
-    const auto load_member_func = [&reader](auto& member) {
+    const auto load_var_func = [&reader](auto& var) {
 
         // 読み込んだバイナリデータをメンバ変数に設定する
-        using Member = std::remove_reference_t<decltype(member)>;
-        if (const auto value = reader.read<Member>())
+        using ValueType = std::remove_reference_t<decltype(var)>;
+        if (const auto value = reader.read<ValueType>())
         {
             member = *value;
         }
@@ -48,16 +48,16 @@ std::vector<T> TableDataLoader::loadAll(const std::filesystem::path& file_path) 
     std::vector<T> data_list{ToU64(*data_num)};
     for (auto& data : data_list)
     {
-        Self::forEach_(data.members(), load_member_func);
+        Self::forEach_(data.variables(), load_var_func);
     }
 
     return data_list;
 }
 //------------------------------------------------------------------------------
 template<typename Tuple, typename Func>
-void TableDataLoader::forEach_(Tuple&& members, Func&& func)
+void TableDataLoader::forEach_(Tuple&& vars, Func&& func)
 {
-    std::apply([&](auto&&... args) { (func(args), ...); }, members);
+    std::apply([&](auto&&... args) { (func(args), ...); }, vars);
 }
 //------------------------------------------------------------------------------
 } // namespace halloween::system
