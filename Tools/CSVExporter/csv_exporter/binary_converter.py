@@ -73,24 +73,24 @@ class BinaryConverter:
         it: Iterator = df.itertuples(index=False)
         return next(it)
 
-    def convert(self, csv_path: Path, dst_dir: Path) -> None:
+    def convert(self, csv_path: Path, root_dir: Path) -> None:
         """CSV ファイルをバイナリファイルへコンバートします。
 
         Args:
             csv_path (Path) : バイナリへ変換する CSV ファイルのパス
-            dst_dir (Path)  : コンバート先のディレクトリ (絶対パス or カレントディレクトリからの相対パス)
+            root_dir (Path) : バイナリファイルのコンバート先のルートディレクトリ
 
         """
 
-        if not dst_dir.is_dir():
-            print(f"[ERROR] コンバート先がディレクトリではないようです。")
+        if not root_dir.is_dir():
+            print(f"[ERROR] バイナリファイルのコンバート先が見つかりません。")
             return
 
         df: pd.DataFrame | None = self._try_load_csv(csv_path)
         if df is None:
             return
 
-        dst_path: Path = dst_dir / f"{csv_path.stem}.bin" # バイナリのパス
+        dst_path: Path = root_dir / f"Binary\{csv_path.stem}.bin" # バイナリのパス
         try:
             with open(dst_path, "wb") as fp:
 
