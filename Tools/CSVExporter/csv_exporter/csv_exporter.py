@@ -41,20 +41,20 @@ class CSVExporter:
         except Exception as e:
             print(f"[ERROR] Excel ファイルのロードに失敗しました。\n >> {e}")
 
-    def export(self, sheet_name: str, dst_dir: Path) -> Path | None:
+    def export(self, sheet_name: str, root_dir: Path) -> Path | None:
         """シートを CSV ファイルへエクスポートします。
 
         Args:
             sheet_name (str) : エクスポートするシート名
-            dst_dir (Path)   : エクスポート先のディレクトリ (絶対パス or カレントディレクトリからの相対パス)
+            root_dir (Path)  : CSV ファイルのコンバート先のルートディレクトリ
 
         Returns:
             Path | None: エクスポートに成功した場合は CSV ファイルのフルパス、それ以外の場合は None
 
         """
 
-        if not dst_dir.is_dir():
-            print(f"[ERROR] エクスポート先がディレクトリではないようです。[{dst_dir}]")
+        if not root_dir.is_dir():
+            print(f"[ERROR] CSV ファイルのエクスポート先が見つかりません。")
             return None
 
         if not self.worksheets:
@@ -66,7 +66,7 @@ class CSVExporter:
             print(f"[ERROR] エクスポートする Excel ファイルのシートが存在しません。[{sheet_name}]")
             return None
 
-        dst_path: Path = dst_dir / f"{self._xlsx_name}{sheet_name}.csv" # エクスポート先のパス
+        dst_path: Path = root_dir / f"CSV\{self._xlsx_name}{sheet_name}.csv" # エクスポート先のパス
         try:
             worksheet.to_csv(dst_path, mode="w", index=False)
 
