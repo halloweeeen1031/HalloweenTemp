@@ -8,6 +8,7 @@ Copyright (C) Halloween
 import pandas as pd
 
 from pathlib import Path
+from typing  import Final
 # ------------------------------------------------------------------------------
 class CSVLoader:
     """CSV ファイルのロードを制御するクラス
@@ -54,3 +55,23 @@ class CSVLoader:
         except Exception as e:
             print(f"[ERROR] CSV ファイルのロードに失敗しました。\n >> {e}")
             return None
+
+# ------------------------------------------------------------------------------
+if __name__ == "__main__":
+
+    CSV_FILE_DIR: Final[Path] = Path(r"..\..\..\Data\Arch\CSV") # CSV ファイルが格納されているディレクトリ
+
+    loader: CSVLoader = CSVLoader()
+
+    # 存在しない CSV ファイルをロードしようとした場合
+    loader.try_load(CSV_FILE_DIR / "Test.csv")
+
+    print("")
+
+    df: pd.DataFrame = loader.try_load(CSV_FILE_DIR / "CharactorStatusMaster.csv")
+    print(df)
+
+    print("")
+
+    df = loader.try_load(CSV_FILE_DIR / "CharactorStatusMaster.csv")
+    print(df)
