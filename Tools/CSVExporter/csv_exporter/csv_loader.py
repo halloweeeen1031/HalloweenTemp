@@ -5,7 +5,9 @@ note:
         https://zenn.dev/enken/articles/enken-python-struct
     ・Python3.7以上のデータ格納はdataclassを活用しよう #Python - Qiita
         https://qiita.com/ttyszk/items/01934dc42cbd4f6665d2
-        
+    ・Python: アンパック代入に対応したクラスを作る #Python - Qiita
+        https://qiita.com/tk0miya/items/9e9e2414c0f3336f5c69
+
 Copyright (C) Halloween
 """
 
@@ -13,7 +15,7 @@ import pandas as pd
 
 from dataclasses import dataclass
 from pathlib     import Path
-from typing      import Any, Final
+from typing      import Any, Final, Generator
 # ------------------------------------------------------------------------------
 @dataclass(frozen=True)
 class ColumnSchema:
@@ -27,6 +29,16 @@ class ColumnSchema:
 
     data_type: str = "None"
     data_name: str = "None"
+
+    def __iter__(self) -> Generator[str, Any, None]:
+        """変数のアンパックをサポートします。
+
+        Yields:
+            Generator[str, Any, None]: データ型、データ名
+        """
+
+        yield self.data_type
+        yield self.data_name
 
 class CSVLoader:
     """CSV ファイルのロードを制御するクラス
