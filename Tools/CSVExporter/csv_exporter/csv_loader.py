@@ -10,6 +10,12 @@ import pandas as pd
 from pathlib import Path
 # ------------------------------------------------------------------------------
 class CSVLoader:
+    """CSV ファイルのロードを制御するクラス
+
+    Attributes:
+        _loaded_df_dic (dict[Path, pd.DataFrame]): ロードに成功した CSV ファイル辞書
+
+    """
 
     def __init__(self) -> None:
         """コンストラクタです。
