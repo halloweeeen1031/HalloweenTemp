@@ -17,68 +17,44 @@ note:
 Copyright (C) Halloween
 """
 
+from csv_loader import ColumnSchema, CSVLoader
+
 import pandas as pd
 import struct
 
-from pathlib import Path
-from typing  import Any, Final, Iterator
+from pathlib     import Path
+from typing      import Final
 # ------------------------------------------------------------------------------
 class BinaryConverter:
     """バイナリ形式へコンバートするクラス
 
     .csv を .bin へ変換します。
 
+    Attributes:
+        _csv_loader (CSVLoader): CSV ファイルをロードするクラス
+
     """
 
     # C++ データ型に紐づくフォーマット文字列と Python データ型
     TYPE_INFO: Final[dict[str, tuple[str, type]]] = {
+
         # note() Windows はリトルエンディアンが基本のため
         "s32": ("<i", int),
         "u64": ("<Q", int)
     }
 
-    @staticmethod
-    def _try_load_csv(csv_path: Path) -> pd.DataFrame | None:
-        """CSV ファイルを読み込みます。
-
-        Args:
-            csv_path (Path): 読み込む CSV ファイルのパス
-
-        Returns:
-            pd.DataFrame | None: 読み込みに成功した場合はそのデータ、失敗した場合は None
-        
+    def __init__(self) -> None:
+        """コンストラクタです。
         """
 
-        try:
-            return pd.read_csv(csv_path)
+        self._csv_loader: CSVLoader = CSVLoader()
 
-        except Exception as e:
-            print(f"[ERROR] CSV の読み込みに失敗しました。[{csv_path}]\n >> {e}")
-            return None
-        
-    @staticmethod
-    def _get_data_types(df: pd.DataFrame) -> tuple[str, ...]:
-        """各列のデータ型を取得します。
-
-        Args:
-            df (pd.DataFrame): CSV ファイルのデータ
-
-        Returns:
-            tuple[str, ...]: 各列のデータ型
-        """
-
-        if len(df) < 1:
-            raise ValueError("データ型の定義が存在しません。")
-
-        it: Iterator = df.itertuples(index=False)
-        return next(it)
-
-    def convert(self, csv_path: Path, root_dir: Path) -> None:
+    def convert(self, csv_file_path: Path, root_dir: Path) -> None:
         """CSV ファイルをバイナリファイルへコンバートします。
 
         Args:
-            csv_path (Path) : バイナリへ変換する CSV ファイルのパス
-            root_dir (Path) : バイナリファイルのコンバート先のルートディレクトリ
+            csv_file_path (Path) : バイナリへ変換する CSV ファイルのパス
+            root_dir (Path)      : バイナリファイルのコンバート先のルートディレクトリ
 
         """
 
@@ -86,35 +62,49 @@ class BinaryConverter:
             print(f"[ERROR] バイナリファイルのコンバート先が見つかりません。")
             return
 
-        df: pd.DataFrame | None = self._try_load_csv(csv_path)
+        df: pd.DataFrame | None = self._csv_loader.try_load(file_path=csv_file_path)
         if df is None:
             return
 
-        dst_path: Path = root_dir / f"Binary\{csv_path.stem}.bin" # バイナリのパス
+        binary_file_path: Path = root_dir / f"Binary\{csv_file_path.stem}.bin" # コンバートするバイナリファイルのパス
         try:
-            with open(dst_path, "wb") as fp:
+            with open(binary_file_path, "wb") as f:
 
-                data_num: int = len(df) - 1 # データ数 (型情報を除く)
-                if data_num < 1:
-                    raise ValueError(f"データ行がありません。[{csv_path}]")
+                tuples: list[tuple] = self._csv_loader.get_tuples(csv_file_path=csv_file_path)
+                if len(tuples) < 1:
+                    raise ValueError(f"実データがありません。")
 
-                fp.write(struct.pack("<I", data_num))
+                # バイナリの先頭に実データ数を追加
+                f.write(struct.pack("<I", len(tuples)))
                 
-                data_types: tuple[Any, ...] = self._get_data_types(df)
-                
-                # データ型の次の行から読み込む
-                for row in df.iloc[1:].itertuples(index=False):
-                    for i, value in enumerate(row):
+                column_schemata: list[ColumnSchema] = self._csv_loader.get_schemata(csv_file_path=csv_file_path)
+                rows: list[dict[str, str]]          = [row._asdict() for row in tuples]
+                for row in rows:
+                    for data_type, data_name in column_schemata:
 
                         # サポートされている型かチェック
-                        data_type: str = str(data_types[i]).strip().lower()
                         if data_type not in self.TYPE_INFO:
-                            raise TypeError(f"サポートされていないデータ型です。[{df.columns[i]}: {data_type}]")
+                            raise TypeError(f"サポートされていないデータ型です。[{data_type}: {data_name}]")
 
                         fmt, value_type = self.TYPE_INFO[data_type]
-                        fp.write(struct.pack(fmt, value_type(value)))
+                        f.write(struct.pack(fmt, value_type(row[data_name])))
 
-            print(f"[INFO] バイナリ変換に成功しました。[{dst_path}]")
+            print(f"[INFO] バイナリ変換に成功しました。[{binary_file_path}]")
 
         except Exception as e:
-            print(f"[ERROR] バイナリ変換に失敗しました。[{dst_path}]\n >> {e}")
+            print(f"[ERROR] バイナリ変換に失敗しました。[{binary_file_path}]\n >> {e}")
+
+# ------------------------------------------------------------------------------
+if __name__ == "__main__":
+
+    CSV_FILE_DIR: Final[Path]  = Path(r"..\..\..\Data\Arch\CSV") # CSV ファイルが格納されているディレクトリ
+    CSV_FILE_PATH: Final[Path] = CSV_FILE_DIR / "CharactorStatusMaster.csv"
+
+    converter: BinaryConverter = BinaryConverter()
+
+    # 存在しない CSV ファイルを元にコンバートしようとした場合
+    converter.convert(csv_file_path=CSV_FILE_DIR / "Test.csv", root_dir=CSV_FILE_DIR.parent)
+
+    print("")
+
+    converter.convert(csv_file_path=CSV_FILE_PATH, root_dir=CSV_FILE_DIR.parent)
