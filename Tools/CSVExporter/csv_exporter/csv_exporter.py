@@ -12,6 +12,7 @@ Copyright (C) Halloween
 import pandas as pd
 
 from pathlib import Path
+from typing  import Final
 # ------------------------------------------------------------------------------
 class CSVExporter:
     """CSV 形式へエクスポートするクラス
@@ -36,7 +37,7 @@ class CSVExporter:
         self.worksheets: dict[str, pd.DataFrame] = {}
 
         try:
-            self.worksheets = pd.read_excel(xlsx_path, sheet_name=None)
+            self.worksheets = pd.read_excel(io=xlsx_path, sheet_name=None)
 
         except Exception as e:
             print(f"[ERROR] Excel ファイルのロードに失敗しました。\n >> {e}")
@@ -54,7 +55,7 @@ class CSVExporter:
         """
 
         if not root_dir.is_dir():
-            print(f"[ERROR] CSV ファイルのエクスポート先が見つかりません。")
+            print(f"[ERROR] CSV ファイルのエクスポート先が見つかりません。[{root_dir}]")
             return None
 
         if not self.worksheets:
@@ -66,13 +67,37 @@ class CSVExporter:
             print(f"[ERROR] エクスポートする Excel ファイルのシートが存在しません。[{sheet_name}]")
             return None
 
-        dst_path: Path = root_dir / f"CSV\{self._xlsx_name}{sheet_name}.csv" # エクスポート先のパス
+        csv_file_path: Path = root_dir / f"CSV\{self._xlsx_name}{sheet_name}.csv" # エクスポート先のパス
         try:
-            worksheet.to_csv(dst_path, mode="w", index=False)
+            worksheet.to_csv(path_or_buf=csv_file_path, mode="w", index=False)
 
-            print(f"[INFO] CSV のエクスポートに成功しました。[{dst_path}]")
-            return dst_path
+            print(f"[INFO] CSV のエクスポートに成功しました。[{csv_file_path}]")
+            return csv_file_path
 
         except Exception as e:
-            print(f"[ERROR] CSV のエクスポートに失敗しました。[{sheet_name} {dst_path}]\n >> {e}")
+            print(f"[ERROR] CSV のエクスポートに失敗しました。[{sheet_name} {csv_file_path}]\n >> {e}")
             return None
+        
+# ------------------------------------------------------------------------------
+if __name__ == "__main__":
+
+    XLSX_FILE_DIR: Final[Path]  = Path(r"..\..\..\Data\Arch\Excel") # Excel ファイルが格納されているディレクトリ
+    XLSX_FILE_PATH: Final[Path] = XLSX_FILE_DIR / "CharactorStatus.xlsx"
+
+    # 存在しない Excel ファイルをロードしようとした場合
+    exporter: CSVExporter = CSVExporter(xlsx_path=XLSX_FILE_DIR / "Test.xlsx")
+
+    print("")
+
+    # 存在しないシート名をロードしようとした場合
+    exporter = CSVExporter(xlsx_path=XLSX_FILE_PATH)
+    exporter.export(sheet_name="Test", root_dir=XLSX_FILE_DIR)
+
+    print("")
+
+    # エクスポート先がディレクトリではない場合
+    exporter.export(sheet_name="Master", root_dir=XLSX_FILE_PATH)
+
+    print("")
+
+    exporter.export(sheet_name="Master", root_dir=XLSX_FILE_DIR.parent)
