@@ -1,15 +1,33 @@
 """CSV ファイルをロードするためのモジュール
 
 note: 
+    ・Pythonで構造体みたいなデータを扱いたいときに標準で使える候補
+        https://zenn.dev/enken/articles/enken-python-struct
+    ・Python3.7以上のデータ格納はdataclassを活用しよう #Python - Qiita
+        https://qiita.com/ttyszk/items/01934dc42cbd4f6665d2
         
 Copyright (C) Halloween
 """
 
 import pandas as pd
 
-from pathlib import Path
-from typing  import Final
+from dataclasses import dataclass
+from pathlib     import Path
+from typing      import Any, Final, Iterator
 # ------------------------------------------------------------------------------
+@dataclass(frozen=True)
+class ColumnSchema:
+    """テーブルデータの列のスキーマ
+
+    Attributes:
+        data_type (str): データ型名
+        data_name (str): データ名
+
+    """
+
+    data_type: str = "None"
+    data_name: str = "None"
+
 class CSVLoader:
     """CSV ファイルのロードを制御するクラス
 
@@ -37,7 +55,9 @@ class CSVLoader:
             pd.DataFrame | None: ロードに成功した場合は DataFrame 、それ以外の場合は None
         """
 
+        # キーは必ずフルパスにする
         file_path = file_path.resolve()
+
         if not file_path.is_file():
             print(f"[ERROR] ロードする CSV ファイルが見つかりません。\n >> {file_path}")
             return None
@@ -55,6 +75,31 @@ class CSVLoader:
         except Exception as e:
             print(f"[ERROR] CSV ファイルのロードに失敗しました。\n >> {e}")
             return None
+        
+    def get_schemata(self, csv_file_path: Path) -> list[ColumnSchema]:
+        """テーブルデータの列のスキーマを取得
+
+        Args:
+            csv_file_path (Path): CSV ファイルのパス
+
+        Returns:
+            list[ColumnSchema]: テーブルデータの列のスキーマリスト
+        """
+
+        # キーがフルパスのため
+        csv_file_path = csv_file_path.resolve()
+
+        df: pd.DataFrame | None = self._loaded_df_dic.get(csv_file_path)
+        if (df is None) or (df.empty):
+            print(f"[ERROR] テーブルデータがロードできていません。\n >> {csv_file_path}")
+            return []
+
+        schema_tuple      = next(df.itertuples(index=False))
+        schema_items: list[tuple[str, str]] = schema_tuple._asdict().items()
+        return [
+            ColumnSchema(data_type=data_type, data_name=data_name) 
+            for data_name, data_type in schema_items
+        ]
 
 # ------------------------------------------------------------------------------
 if __name__ == "__main__":
@@ -75,3 +120,8 @@ if __name__ == "__main__":
 
     df = loader.try_load(CSV_FILE_DIR / "CharactorStatusMaster.csv")
     print(df)
+
+    print("")
+
+    schemata: list[ColumnSchema] = loader.get_schemata(CSV_FILE_DIR / "CharactorStatusMaster.csv")
+    print(schemata)
