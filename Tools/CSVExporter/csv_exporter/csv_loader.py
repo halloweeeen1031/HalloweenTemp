@@ -13,7 +13,7 @@ import pandas as pd
 
 from dataclasses import dataclass
 from pathlib     import Path
-from typing      import Any, Final, Iterator
+from typing      import Any, Final
 # ------------------------------------------------------------------------------
 @dataclass(frozen=True)
 class ColumnSchema:
@@ -100,11 +100,36 @@ class CSVLoader:
             ColumnSchema(data_type=data_type, data_name=data_name) 
             for data_name, data_type in schema_items
         ]
+    
+    def get_tuples(self, csv_file_path: Path) -> list[tuple]:
+        """テーブルデータの実データのリストを取得します。
+
+        データ型の行を除いた実データ (1 行分のデータ) のリストを返します。
+
+        Args:
+            csv_file_path (Path): CSV ファイルのパス
+
+        Returns:
+            list[tuple]: 実データのリスト
+        """
+
+        # キーがフルパスのため
+        csv_file_path = csv_file_path.resolve()
+
+        df: pd.DataFrame | None = self._loaded_df_dic.get(csv_file_path)
+        if (df is None) or (len(df) <= 1):
+            print(f"[ERROR] テーブルデータがロードできていません。\n >> {csv_file_path}")
+            return []
+
+        # データ型の次の行から走査
+        tuples: list[tuple] = list(df.iloc[1:].itertuples(index=False))
+        return tuples
 
 # ------------------------------------------------------------------------------
 if __name__ == "__main__":
 
-    CSV_FILE_DIR: Final[Path] = Path(r"..\..\..\Data\Arch\CSV") # CSV ファイルが格納されているディレクトリ
+    CSV_FILE_DIR: Final[Path]  = Path(r"..\..\..\Data\Arch\CSV") # CSV ファイルが格納されているディレクトリ
+    CSV_FILE_PATH: Final[Path] = CSV_FILE_DIR / "CharactorStatusMaster.csv"
 
     loader: CSVLoader = CSVLoader()
 
@@ -113,15 +138,20 @@ if __name__ == "__main__":
 
     print("")
 
-    df: pd.DataFrame = loader.try_load(CSV_FILE_DIR / "CharactorStatusMaster.csv")
+    df: pd.DataFrame = loader.try_load(file_path=CSV_FILE_PATH)
     print(df)
 
     print("")
 
-    df = loader.try_load(CSV_FILE_DIR / "CharactorStatusMaster.csv")
+    df = loader.try_load(file_path=CSV_FILE_PATH)
     print(df)
 
     print("")
 
-    schemata: list[ColumnSchema] = loader.get_schemata(CSV_FILE_DIR / "CharactorStatusMaster.csv")
+    schemata: list[ColumnSchema] = loader.get_schemata(csv_file_path=CSV_FILE_PATH)
     print(schemata)
+
+    print("")
+
+    tuples: list[tuple] = loader.get_tuples(csv_file_path=CSV_FILE_PATH)
+    print(tuples)
