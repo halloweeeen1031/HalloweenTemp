@@ -47,7 +47,10 @@ class CSVLoader:
         # 新規で CSV ファイルをロードする
         try:
             self._loaded_df_dic[file_path] = pd.read_csv(filepath_or_buffer=file_path)
+            
+            print(f"[Info] CSV ファイルのロードに成功しました。[{file_path}]")
+            return self._loaded_df_dic[file_path]
+
         except Exception as e:
             print(f"[ERROR] CSV ファイルのロードに失敗しました。\n >> {e}")
-
-        return self._loaded_df_dic.get(file_path)
+            return None
