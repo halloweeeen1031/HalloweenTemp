@@ -15,7 +15,7 @@ from pathlib import Path
 from typing  import Final
 # ------------------------------------------------------------------------------
 class CSVExporter:
-    """CSV 形式へエクスポートするクラス
+    """CSV ファイルへエクスポートするクラス
 
     .xlsx を .csv へ変換します。
 
@@ -71,11 +71,11 @@ class CSVExporter:
         try:
             worksheet.to_csv(path_or_buf=csv_file_path, mode="w", index=False)
 
-            print(f"[INFO] CSV のエクスポートに成功しました。[{csv_file_path}]")
+            print(f"[INFO] CSV ファイルのエクスポートに成功しました。[{csv_file_path}]")
             return csv_file_path
 
         except Exception as e:
-            print(f"[ERROR] CSV のエクスポートに失敗しました。[{sheet_name} {csv_file_path}]\n >> {e}")
+            print(f"[ERROR] CSV ファイルのエクスポートに失敗しました。[{sheet_name} {csv_file_path}]\n >> {e}")
             return None
         
 # ------------------------------------------------------------------------------
