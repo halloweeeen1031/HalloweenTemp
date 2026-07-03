@@ -55,7 +55,7 @@ class CSVLoader:
         # 各変数を初期化
         self._loaded_df_dic: dict[Path, pd.DataFrame] = {}
 
-    def try_load(self, file_path: Path) -> pd.DataFrame | None:
+    def try_load(self, csv_file_path: Path) -> pd.DataFrame | None:
         """CSV ファイルをロードします。
 
         ロード済みの CSV ファイルはキャッシュを返します。
@@ -68,7 +68,7 @@ class CSVLoader:
         """
 
         # キーは必ずフルパスにする
-        file_path = file_path.resolve()
+        file_path = csv_file_path.resolve()
 
         if not file_path.is_file():
             print(f"[ERROR] ロードする CSV ファイルが見つかりません。\n >> {file_path}")
@@ -81,7 +81,7 @@ class CSVLoader:
         try:
             self._loaded_df_dic[file_path] = pd.read_csv(filepath_or_buffer=file_path)
             
-            print(f"[Info] CSV ファイルのロードに成功しました。[{file_path}]")
+            print(f"[INFO] CSV ファイルのロードに成功しました。[{file_path}]")
             return self._loaded_df_dic[file_path]
 
         except Exception as e:
@@ -146,16 +146,16 @@ if __name__ == "__main__":
     loader: CSVLoader = CSVLoader()
 
     # 存在しない CSV ファイルをロードしようとした場合
-    loader.try_load(CSV_FILE_DIR / "Test.csv")
+    loader.try_load(csv_file_path=CSV_FILE_DIR / "Test.csv")
 
     print("")
 
-    df: pd.DataFrame = loader.try_load(file_path=CSV_FILE_PATH)
+    df: pd.DataFrame = loader.try_load(csv_file_path=CSV_FILE_PATH)
     print(df)
 
     print("")
 
-    df = loader.try_load(file_path=CSV_FILE_PATH)
+    df = loader.try_load(csv_file_path=CSV_FILE_PATH)
     print(df)
 
     print("")
