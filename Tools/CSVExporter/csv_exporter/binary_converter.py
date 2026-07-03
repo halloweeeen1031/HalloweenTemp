@@ -62,7 +62,7 @@ class BinaryConverter:
             print(f"[ERROR] バイナリファイルのコンバート先が見つかりません。")
             return
 
-        df: pd.DataFrame | None = self._csv_loader.try_load(file_path=csv_file_path)
+        df: pd.DataFrame | None = self._csv_loader.try_load(csv_file_path=csv_file_path)
         if df is None:
             return
 
