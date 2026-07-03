@@ -17,7 +17,7 @@ note:
 Copyright (C) Halloween
 """
 
-from csv_loader import ColumnSchema, CSVLoader
+from .csv_loader import ColumnSchema, CSVLoader
 
 import pandas as pd
 import struct
