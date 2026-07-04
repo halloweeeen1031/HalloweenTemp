@@ -177,7 +177,7 @@ class SourceFileGenerator:
         """
 
         # CSV ファイルとバイナリファイルは同じ親ディレクトリを想定している
-        binary_file_path: Path = csv_file_path.parent / "Binary" / f"{csv_file_path.stem}.bin"
+        binary_file_path: Path = csv_file_path.parent.parent / "Binary" / f"{csv_file_path.stem}.bin"
         relative_path: Path    = binary_file_path.relative_to(other=layer_dir, walk_up=True)
         return relative_path.as_posix()
 

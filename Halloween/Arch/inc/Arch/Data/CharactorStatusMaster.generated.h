@@ -20,7 +20,7 @@ namespace halloween::tabledata {
 class CharactorStatusMaster final
 {
 public:
-    static constexpr std::string_view cFilePath{"../../Data/Arch/CSV/Binary/CharactorStatusMaster.bin"};
+    static constexpr std::string_view cFilePath{"../../Data/Arch/Binary/CharactorStatusMaster.bin"};
 
 public:
     explicit constexpr CharactorStatusMaster() = default;
