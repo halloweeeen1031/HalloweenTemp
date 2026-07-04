@@ -3,24 +3,15 @@ root = true
 
 [*.{c++,cc,cpp,cppm,cxx,h,h++,hh,hpp,hxx,inl,ipp,ixx,tlh,tli}]
 
-# Visual C++ コード スタイルの設定
+charset = utf-8-bom
 
+# Visual C++ コード スタイルの設定
 cpp_generate_documentation_comments = doxygen_slash_star
 
-[*.h]
-charset = utf-8-bom
-
-[*.hpp]
-charset = utf-8-bom
-
-[*.cpp]
-charset = utf-8-bom
-
 # Visual C++ の書式設定
-
-indent_style = spaces
+indent_style = space
 indent_size = 4
-tab_width= 4
+tab_width = 4
 
 # https://learn.microsoft.com/ja-jp/visualstudio/ide/cpp-editorconfig-properties?view=vs-2022
 
