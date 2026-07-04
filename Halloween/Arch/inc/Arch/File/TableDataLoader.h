@@ -43,6 +43,13 @@ public:
     template<TableData T>
     std::vector<T> loadAll(const std::filesystem::path& file_path) const;
 
+    /*!
+     *  @brief     全てのテーブルデータを読み込みます。
+     *  @return    読み込んだテーブルデータのリストを返します。
+     */
+    template<TableData T>
+    std::vector<T> loadAll() const;
+
 private:
     /*!
      *  @brief     各メンバ変数に対する for each 処理です。

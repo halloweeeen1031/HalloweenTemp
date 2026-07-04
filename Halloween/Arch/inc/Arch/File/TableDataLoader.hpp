@@ -54,6 +54,12 @@ std::vector<T> TableDataLoader::loadAll(const std::filesystem::path& file_path) 
     return data_list;
 }
 //------------------------------------------------------------------------------
+template<TableData T>
+std::vector<T> TableDataLoader::loadAll() const
+{
+    return Self::loadAll<T>(T::cFilePath);
+}
+//------------------------------------------------------------------------------
 template<typename Tuple, typename Func>
 void TableDataLoader::forEach_(Tuple&& members, Func&& func)
 {
