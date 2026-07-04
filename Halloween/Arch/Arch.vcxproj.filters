@@ -243,6 +243,9 @@
     <ClInclude Include="inc\Arch\File\TableDataLoader.hpp">
       <Filter>ヘッダー ファイル\System\File</Filter>
     </ClInclude>
+    <ClInclude Include="inc\Arch\Data\CharactorStatusMaster.generated.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
