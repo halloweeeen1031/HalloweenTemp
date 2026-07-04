@@ -23,7 +23,7 @@ namespace halloween::system {
 template<class T>
 concept TableData = DefaultConstructible<T> && requires(T t)
 {
-    requires TupleLike<decltype(std::declval<T>().members())>;
+    requires TupleLike<decltype(std::declval<T>().variables())>;
 };
 //------------------------------------------------------------------------------
 /*!
@@ -59,7 +59,7 @@ private:
      *  @param[in] func    各メンバ変数に対する処理
      */
     template<typename Tuple, typename Func>
-    static void forEach_(Tuple&& members, Func&& func);
+    static void forEach_(Tuple&& vars, Func&& func);
 };
 //------------------------------------------------------------------------------
 } // namespace halloween::system

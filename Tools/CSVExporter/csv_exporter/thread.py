@@ -26,8 +26,8 @@ class ParallelExecutor:
     複数のスレッドで処理を行います。
 
     Attributes:
-        tasks: list[Callable[..., Any]]: 並列で実行するタスクのリスト
-        lock: threading.Lock:            ロック
+        _tasks: list[Callable[[], Any]]: 並列で実行するタスクのリスト
+        _lock: threading.Lock:           ロック
 
     """
 
@@ -36,51 +36,33 @@ class ParallelExecutor:
 
         """
 
-        self.tasks: list[Callable[..., Any]] = []
-        self.lock: threading.Lock            = threading.Lock()
+        self._tasks: list[Callable[[], Any]] = []
+        self._lock: threading.Lock           = threading.Lock()
 
     @staticmethod
-    def _try_get_result(future: concurrent.futures.Future, timeout_sec: float = 60.0) -> Any:
+    def _try_get_result(future: concurrent.futures.Future) -> Any:
         """タスクの実行結果を取得します。
 
         Args:
             future (concurrent.futures.Future): 非同期実行するタスク
-            timeout_sec (float, optional):      待機時間 (デフォルトは 60 秒)
 
         Returns:
             Any: タスクの戻り値
         """
 
         try:
-            return future.result(timeout=timeout_sec)
-
-        except concurrent.futures.TimeoutError as e:
-            print(f"[ERROR] タイムアウトしました。\n >> {future}")
+            return future.result()
         
         except Exception as e:
             print(f"[ERROR] 例外が発生しました。\n >> {e}")
 
         return None
         
-    @staticmethod
-    def _search_unfinished_tasks(futures: list[concurrent.futures.Future]) -> list[concurrent.futures.Future]:
-        """終了していないタスクのリストを返します。
-
-        Args:
-            futures (list[concurrent.futures.Future]): 実行するタスクのリスト
-
-        Returns:
-            list[concurrent.futures.Future]: 完了していないタスクのリスト
-        """
-
-        unfinished_list: list[concurrent.futures.Future] = [future for future in futures if not future.done()]
-        return unfinished_list
-
-    def reserve(self, task: Callable[..., Any]) -> None:
+    def reserve(self, task: Callable[[], Any]) -> None:
         """タスクを予約します。
 
         Args:
-            task (Callable[..., Any]): 並列で行いたいタスク
+            task (Callable[[], Any]): 並列で行いたいタスク
 
         Raises:
             TypeError: 呼び出し可能なタスクが渡されていない場合
@@ -89,8 +71,8 @@ class ParallelExecutor:
         if not callable(task):
             raise TypeError(f"[ERROR] 呼び出し可能なタスクを予約してください。\n >> arg: {task}")
 
-        with self.lock:
-            self.tasks.append(task)
+        with self._lock:
+            self._tasks.append(task)
 
     def execute_all(self, thread_num: int = 5, timeout_sec: float = 60.0) -> None:
         """予約したタスクを全て実行します。
@@ -107,10 +89,10 @@ class ParallelExecutor:
             raise ValueError("使用するスレッド数は 0 より大きい値にしてください。")
 
         # 予約したタスクを取り出す
-        tasks: list[Callable[..., Any]] = []
-        with self.lock:
-            tasks = list(self.tasks)
-            self.tasks.clear()
+        tasks: list[Callable[[], Any]] = []
+        with self._lock:
+            tasks = list(self._tasks)
+            self._tasks.clear()
 
         if not tasks:
             print("[INFO] 実行するタスクがありません。")
@@ -125,14 +107,8 @@ class ParallelExecutor:
 
             except concurrent.futures.TimeoutError:
                 
-                unfinished_tasks: list[concurrent.futures.Future] = self._search_unfinished_tasks(futures)
+                unfinished_tasks: list[concurrent.futures.Future] = [f for f in futures if not f.done()]
                 print(f"[ERROR] タイムアウトしました。\n >> 未完了なタスクは {len(unfinished_tasks)} つです。")
 
-                for future in unfinished_tasks:
-                    if future.cancel():
-                        print(f"[INFO] タスクをキャンセルします。\n >> {future}")
-                    else:
-                        print(f"[WARNING] タスクがキャンセルできませんでした。\n >> {future}")
-
             except Exception as e:
-                print(f"[ERROR] 例外が発生しました。{e}")
+                print(f"[ERROR] 例外が発生しました。{e} {future}")
