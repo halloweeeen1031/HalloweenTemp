@@ -155,6 +155,7 @@
     <ClInclude Include="inc\Arch\Core\Attribute.h" />
     <ClInclude Include="inc\Arch\Core\Concept.h" />
     <ClInclude Include="inc\Arch\Core\Macro.h" />
+    <ClInclude Include="inc\Arch\Data\CharactorStatusMaster.generated.h" />
     <ClInclude Include="inc\Arch\File\BinaryReader.h" />
     <ClInclude Include="inc\Arch\File\BinaryReader.hpp" />
     <ClInclude Include="inc\Arch\File\TableDataLoader.h" />
