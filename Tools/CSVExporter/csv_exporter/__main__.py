@@ -5,107 +5,129 @@ note:
         https://note.nkmk.me/python-pathlib-mkdir-rmdir/
     ・Python: functools.partial() で関数やメソッドを部分適用する - CUBE SUGAR CONTAINER
         https://blog.amedama.jp/entry/2015/11/28/000432
+    ・Python, pathlibでファイル一覧を取得（glob, iterdir） | note.nkmk.me
+        https://note.nkmk.me/python-pathlib-iterdir-glob/
 
 Copyright (C) Halloween
 """
 
-from .binary_converter import BinaryConverter
-from .csv_exporter     import CSVExporter 
-from .thread           import ParallelExecutor
+from .binary_converter      import BinaryConverter
+from .csv_exporter          import CSVExporter
+from .source_file_generator import SourceFileGenerator
+from .thread                import ParallelExecutor
+
+import pandas as pd
 
 from functools import partial
 from pathlib import Path
 # ------------------------------------------------------------------------------
 
 class Converter:
-    """Excel ファイルをバイナリファイルへコンバートするクラスです。
+    """Excel ファイルを必要なファイルへコンバートするクラスです。
+
+    Excel ファイルのシートをもとに、以下のファイルが自動生成されます。
+    ・CSV ファイル
+    ・バイナリファイル
+    ・ヘッダーファイル
 
     Attributes:
-        exporter (CSVExporter):      CSV ファイルへエクスポートするクラス
-        converter (BinaryConverter): バイナリファイルへコンバートするクラス
-        xlsx_path (Path):            Excel ファイルのパス
-        csv_dir (Path):              CSV ファイルを出力するディレクトリ
-        binary_dir (Path):           バイナリファイルを出力するディレクトリ
+        _exporter (CSVExporter):          CSV ファイルへエクスポートするクラス
+        _converter (BinaryConverter):     バイナリファイルへコンバートするクラス
+        _generator (SourceFileGenerator): ヘッダーファイルを自動生成するクラス
+        _executor (ParallelExecutor):     並列実行するクラス
+        _root_dir (Path):                 作業ディレクトリのルート
 
     """
 
-    def __init__(self, xlsx_path: Path, output_dir: Path) -> None:
+    def __init__(self, xlsx_path: Path, root_dir: Path) -> None:
         """コンストラクタです。
 
-        必要に応じて、作業ディレクトリを作成します。
-
         Args:
-            xlsx_path (Path):  コンバート元の Excel ファイルのフルパス
-            output_dir (Path): コンバート先のディレクトリ
+            xlsx_path (Path): コンバート元の Excel ファイルのフルパス
+            root_dir (Path):  作業ディレクトリのルート
 
         Raises:
-            FileExistsError: コンバート元となる Excel ファイルがない場合
+            FileNotFoundError: コンバート元となる Excel ファイルがない場合 or 作業ディレクトリがない場合
 
         """
 
-        if not xlsx_path.exists() or not xlsx_path.is_file():
+        if not (xlsx_path.exists() and xlsx_path.is_file()):
             raise FileNotFoundError(f"コンバート元の Excel ファイルが見つかりません。\n >> {xlsx_path}")
 
-        # ファイル出力の準備
-        self.exporter: CSVExporter      = CSVExporter(xlsx_path)
-        self.converter: BinaryConverter = BinaryConverter()
+        if not (root_dir.exists() and root_dir.is_dir()):
+            raise FileNotFoundError(f"作業ディレクトリが見つかりません。\n >> {root_dir}")
 
-        # 各ファイルの出力先
-        self.xlsx_path: Path  = xlsx_path
-        self.csv_dir: Path    = output_dir / "CSV"
-        self.binary_dir: Path = output_dir / "Binary"
+        self._exporter: CSVExporter          = CSVExporter(xlsx_path=xlsx_path)
+        self._converter: BinaryConverter     = BinaryConverter()
+        self._generator: SourceFileGenerator = SourceFileGenerator()
+        self._executor: ParallelExecutor     = ParallelExecutor()
 
-        # コンバート先となるサブディレクトリを作成する
-        self.csv_dir.mkdir(parents=True, exist_ok=True)
-        self.binary_dir.mkdir(parents=True, exist_ok=True)
+        self._root_dir: Path = root_dir
 
     def _convert(self, sheet_name: str) -> None:
-        """Excel ファイルのシートをバイナリファイルへコンバートします。
-
+        """Excel ファイルのシートを C++ で扱えるように、必要なファイルを自動生成します。
+        
         Args:
             sheet_name (str): Excel ファイルに含まれるシートの名前
 
         """
 
-        # Excel ファイルを CSV ファイルへエクスポート
-        csv_path: Path | None = self.exporter.export(sheet_name, self.csv_dir)
-        if (csv_path is None) or (not csv_path.exists()):
-            raise RuntimeError(f"CSV ファイルのエクスポートに失敗しました。\n >> {self.xlsx_path}: {sheet_name}")
+        # 中間ファイルを自動生成
+        csv_path: Path | None = self._exporter.export(sheet_name=sheet_name, root_dir=self._root_dir)
+        if csv_path is None:
+            return
 
-        # CSV ファイルをバイナリファイルへコンバート
-        self.converter.convert(csv_path, self.binary_dir)
+        # バイナリデータを自動生成
+        self._converter.convert(csv_file_path=csv_path, root_dir=self._root_dir)
 
-        print(f"[INFO] コンバートに成功しました。{self.xlsx_path}: {sheet_name}")
+        # C++ で自動生成したバイナリデータを扱えるようにソースファイルを自動生成
+        self._generator.generate(csv_file_path=csv_path, root_dir=self._root_dir)
+
+        print(f"[INFO] コンバートに成功しました。[{sheet_name}]")
 
     def convert_all(self, sheet_names: list[str]) -> None:
-        """各シートをバイナリファイルへコンバートします。
+        """各シートをコンバートします。
 
         Args:
             sheet_names (list[str]): コンバートする Excel ファイルのシート名のリスト
         """
 
-        executor: ParallelExecutor = ParallelExecutor()
-
         for sheet_name in sheet_names:
-            executor.reserve(partial(self._convert, sheet_name))
+            self._executor.reserve(partial(self._convert, sheet_name))
 
-        executor.execute_all()
+        self._executor.execute_all()
 
 def main() -> None:
     """メイン関数
     """
 
-    try:
-        xlsx_path: Path   = Path(r"D:\project\Framework\Halloween\Data\Excel\CharactorStatus.xlsx")
-        output_path: Path = xlsx_path.parent.parent
+    # ライブラリ側が想定しているディレクトリ構成
+    data_dir: Path = Path(Path.cwd() / "../../Data").resolve()
+    xlsx_dir: Path = data_dir / "Arch" / "Excel"
 
-        converter: Converter = Converter(xlsx_path, output_path)
-        
-        sheet_name: str = "Master"
-        converter.convert_all([sheet_name])
-    
-    except Exception as e:
-        print(f"[ERROR] 例外が発生しました。\n >> {e}")
+    # Excel ディレクトリから Excel ファイルのパスを取得
+    xlsx_file_paths: list[Path] = list(xlsx_dir.glob("*.xlsx"))
+    if not xlsx_file_paths:
+        print("[ERROR] Excel ファイルが見つかりません。")
+        return
+
+    for xlsx_path in xlsx_file_paths:
+
+        print(f"[INFO] コンバートを開始します。[{xlsx_path}]\n")
+
+        try:
+            excel_file: pd.ExcelFile = pd.ExcelFile(path_or_buffer=xlsx_path)
+
+            # 各ライブラリ層のデータが格納されているディレクトリを取得
+            layer_data_dir: Path = xlsx_path.parent.parent
+
+            converter: Converter = Converter(xlsx_path=xlsx_path, root_dir=layer_data_dir)
+            converter.convert_all(sheet_names=excel_file.sheet_names)
+
+        except Exception as e:
+            print(f"[ERROR] 例外が発生しました。\n >> {e}")
+
+        print(f"\n[INFO] コンバートを完了しました。")
 
 if __name__ == "__main__":
     main()
