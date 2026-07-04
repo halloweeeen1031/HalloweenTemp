@@ -12,12 +12,16 @@
 #include <Core/Alias.h>
 
 // std
+#include <string_view>
 #include <tuple>
 //------------------------------------------------------------------------------
 namespace halloween::tabledata {
 //------------------------------------------------------------------------------
 class $class_name final
 {
+public:
+    static constexpr std::string_view cFilePath{"$bin_file_path"};
+
 public:
     explicit constexpr $class_name() = default;
 
