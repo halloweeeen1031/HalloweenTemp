@@ -19,6 +19,7 @@ enum class EKeyCode : u32
     Down,       //! 下 キー
     Left,       //! 左 キー
     Right,      //! 右 キー
+    Enter,      //! Enter キー
 
     End,                //! 列挙値の終了値
     Start = 0,          //! 列挙値の開始値
