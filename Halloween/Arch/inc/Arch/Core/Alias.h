@@ -78,5 +78,16 @@ static inline constexpr f64 ToF64(T value) noexcept
     return static_cast<f64>(value);
 }
 //------------------------------------------------------------------------------
+/*!
+ *  @brief     size_t 型にキャストします。
+ *  @param[in] value キャストする値
+ *  @return    キャストされた値を返します。
+ */
+template<typename T>
+static inline constexpr size_t ToSizeT(T value) noexcept
+{
+    return static_cast<size_t>(value);
+}
+//------------------------------------------------------------------------------
 }} // namespace halloween::alias
 //------------------------------------------------------------------------------
