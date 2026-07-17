@@ -109,6 +109,15 @@
     <Filter Include="ヘッダー ファイル\System\File">
       <UniqueIdentifier>{e9e7929d-505b-49d4-a99d-4feb89caba04}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ヘッダー ファイル\Data">
+      <UniqueIdentifier>{7316b76d-b833-42d2-9ec0-f50ab45e713a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\System\Input">
+      <UniqueIdentifier>{0500c237-64a3-4058-8082-adeacdc2e0e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\System\Input">
+      <UniqueIdentifier>{a88aefda-3e1e-4092-a7b9-cc8a6d889fdd}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -244,7 +253,16 @@
       <Filter>ヘッダー ファイル\System\File</Filter>
     </ClInclude>
     <ClInclude Include="inc\Arch\Data\CharactorStatusMaster.generated.h">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>ヘッダー ファイル\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\Input\InputAction.h">
+      <Filter>ヘッダー ファイル\System\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\Input\InputSystem.h">
+      <Filter>ヘッダー ファイル\System\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\Input\KeyCode.h">
+      <Filter>ヘッダー ファイル\System\Input</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
@@ -271,6 +289,12 @@
     </ClCompile>
     <ClCompile Include="src\Arch\File\BinaryReader.cpp">
       <Filter>ソース ファイル\System\File</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Arch\Input\InputAction.cpp">
+      <Filter>ソース ファイル\System\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Arch\Input\InputSystem.cpp">
+      <Filter>ソース ファイル\System\Input</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>

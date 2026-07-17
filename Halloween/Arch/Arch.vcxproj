@@ -160,6 +160,9 @@
     <ClInclude Include="inc\Arch\File\BinaryReader.hpp" />
     <ClInclude Include="inc\Arch\File\TableDataLoader.h" />
     <ClInclude Include="inc\Arch\File\TableDataLoader.hpp" />
+    <ClInclude Include="inc\Arch\Input\InputAction.h" />
+    <ClInclude Include="inc\Arch\Input\InputSystem.h" />
+    <ClInclude Include="inc\Arch\Input\KeyCode.h" />
     <ClInclude Include="inc\Arch\Math\Math.h" />
     <ClInclude Include="inc\Arch\Math\Math.hpp" />
     <ClInclude Include="inc\Arch\RPG\Core\RPGConcept.h" />
@@ -201,6 +204,8 @@
     <ClCompile Include="src\Arch\File\BinaryReader.cpp" />
     <ClCompile Include="src\Arch\ECS\EntityMgr.cpp" />
     <ClCompile Include="src\Arch\ECS\Move2DSys.cpp" />
+    <ClCompile Include="src\Arch\Input\InputAction.cpp" />
+    <ClCompile Include="src\Arch\Input\InputSystem.cpp" />
     <ClCompile Include="src\Arch\RPG\Sample\DamageCalculatorSimulatorScene.cpp" />
     <ClCompile Include="src\Arch\Scene\SceneFactory.cpp" />
     <ClCompile Include="pch.cpp">
