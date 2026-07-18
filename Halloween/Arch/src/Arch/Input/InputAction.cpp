@@ -12,29 +12,9 @@
 
 // std
 #include <cassert>
+#include <functional>
 //------------------------------------------------------------------------------
 namespace halloween::system {
-//------------------------------------------------------------------------------
-namespace {
-//------------------------------------------------------------------------------
-//! 入力が Hold とみなされるまでの更新回数の閾値
-constexpr u32 cHoldThreshold = 60;
-//------------------------------------------------------------------------------
-}  //  namespace 
-//------------------------------------------------------------------------------
-/*!
- *  コンストラクタ
- */
-//------------------------------------------------------------------------------
-InputAction::InputAction()
-    : mStateUpdateFuncTable{
-          [this](bool is_pressed) { return updateInNone_(is_pressed); },
-          [this](bool is_pressed) { return updateInPressed_(is_pressed); },
-          [this](bool is_pressed) { return updateInHold_(is_pressed); },
-          [this](bool is_pressed) { return updateInReleased_(is_pressed); }
-    }
-{
-}
 //------------------------------------------------------------------------------
 /*!
  *  更新
@@ -42,32 +22,27 @@ InputAction::InputAction()
 //------------------------------------------------------------------------------
 void InputAction::reset() noexcept
 {
-    mState       = EState::None;
-    mUpdateCount = 0;
+    // 初期ステートに入場する
+    changeState_(EState::None);
 }
 //------------------------------------------------------------------------------
 void InputAction::update(const bool is_pressed) noexcept
 {
-    // オーバーフロー対策
-    if ( mUpdateCount < math::Math<u32>::cMax )
-    {
-        ++mUpdateCount;
-    }
+    incrementUpdateCount_();
     
-    const EState next_state = mStateUpdateFuncTable[ToSizeT(mState)](is_pressed);
+    const EState next_state = std::invoke(cStateUpdateFuncTable[ToSizeT(mState)], this, is_pressed);
     if (next_state == mState)
     {
         // ステート遷移が発生していない
         return;
     }
 
-    // 新しいステートの更新を開始するため
-    mUpdateCount = 0;
-    mState       = next_state;
+    // 新しいステートに入場する
+    changeState_(next_state);
 }
 //------------------------------------------------------------------------------
 /*!
- *  ステート更新
+ *  各ステートの更新
  */
 //------------------------------------------------------------------------------
 InputAction::EState InputAction::updateInNone_(const bool is_pressed) const noexcept
@@ -82,7 +57,10 @@ InputAction::EState InputAction::updateInPressed_(const bool is_pressed) const n
         return EState::Released;
     }
 
-    const bool is_hold = mUpdateCount >= cHoldThreshold; // 長押ししているか
+    //! 入力が Hold とみなされるまでの更新回数の閾値
+    constexpr u32 cHoldThreshold = 60;
+
+    const bool is_hold = (mUpdateCount >= cHoldThreshold); // 長押ししているか
     return is_hold ? EState::Hold : EState::Pressed;
 }
 //------------------------------------------------------------------------------
@@ -94,6 +72,28 @@ InputAction::EState InputAction::updateInHold_(const bool is_pressed) const noex
 InputAction::EState InputAction::updateInReleased_(const bool is_pressed) const noexcept
 {
     return is_pressed ? EState::Pressed : EState::None;
+}
+//------------------------------------------------------------------------------
+/*!
+ *  ステート共通の処理
+ */
+//------------------------------------------------------------------------------
+void InputAction::incrementUpdateCount_() noexcept
+{
+    using Math = math::Math<decltype(mUpdateCount)>;
+    if (mUpdateCount >= Math::cMax)
+    {
+        // オーバーフロー対策
+        return;
+    }
+
+    ++mUpdateCount;
+}
+//------------------------------------------------------------------------------
+void InputAction::changeState_(const EState state) noexcept
+{
+    mState       = state;
+    mUpdateCount = 0;
 }
 //------------------------------------------------------------------------------
 } // namespace halloween::system

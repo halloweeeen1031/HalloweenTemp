@@ -13,7 +13,6 @@
 
 // std
 #include <array>
-#include <functional>
 //------------------------------------------------------------------------------
 namespace halloween::system {
 //------------------------------------------------------------------------------
@@ -21,12 +20,6 @@ class InputAction final
 {
     //! エイリアス
     using Self = InputAction;
-
-public:
-    /*!
-     *  @brief コンストラクタ
-     */
-    explicit InputAction();
 
 public:
     /*!
@@ -86,7 +79,7 @@ private:
     /*!
      *  @brief ステート更新の関数型です。
      */
-    using StateUpdateFunc = std::function<EState(bool)>;
+    using StateUpdateFunc = EState(Self::*)(bool) const noexcept;
 
     /*!
      *  @brief ステート更新の関数テーブル型です。
@@ -123,8 +116,28 @@ private:
     EState updateInReleased_(bool is_pressed) const noexcept;
 
 private:
-    const StateUpdateFuncTable mStateUpdateFuncTable; //! ステート更新の関数テーブル
+    /*!
+     *  @brief ステートの更新回数をインクリメントします。
+     */
+    void incrementUpdateCount_() noexcept;
 
+    /*!
+     *  @brief     ステートを変更します。
+     *  @param[in] state 変更するステート
+     */
+    void changeState_(EState state) noexcept;
+
+private:
+    //! ステート更新の関数テーブル
+    static constexpr StateUpdateFuncTable cStateUpdateFuncTable =
+    {
+        &Self::updateInNone_,
+        &Self::updateInPressed_,
+        &Self::updateInHold_,
+        &Self::updateInReleased_
+    };
+
+private:
     EState mState       = EState::None;  //! 現在の入力ステート
     u32    mUpdateCount = 0;             //! ステートの更新回数
 };
