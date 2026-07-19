@@ -33,6 +33,15 @@ std::istream& operator>>(std::istream& is, T& attribute)
     {
         attribute = T{input_val};
     }
+    // 想定していない値が入力された
+    else
+    {
+        // エラーフラグをクリア
+        is.clear();
+
+        // バッファもクリア
+        is.ignore(math::Math<std::streamsize>::cMax, '\n');
+    }
 
     return is;
 }
