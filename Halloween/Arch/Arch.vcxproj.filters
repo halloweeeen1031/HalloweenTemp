@@ -118,6 +118,12 @@
     <Filter Include="ソース ファイル\System\Input">
       <UniqueIdentifier>{a88aefda-3e1e-4092-a7b9-cc8a6d889fdd}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\System\Input\Console">
+      <UniqueIdentifier>{4251c319-ad73-496c-9d53-125cd32c771b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\System\Input\Console">
+      <UniqueIdentifier>{33dbc8a1-9909-4cf3-9baa-83c0c4d3e8cd}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -264,6 +270,18 @@
     <ClInclude Include="inc\Arch\Input\KeyCode.h">
       <Filter>ヘッダー ファイル\System\Input</Filter>
     </ClInclude>
+    <ClInclude Include="src\Arch\internal\Console\Input\InputSystemImpl.h">
+      <Filter>ヘッダー ファイル\System\Input\Console</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\Arch\Core\Config.h">
+      <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Arch\internal\Console\Input\Scancode.h">
+      <Filter>ヘッダー ファイル\System\Input\Console</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Arch\internal\Console\Input\ScancodeSet.h">
+      <Filter>ヘッダー ファイル\System\Input\Console</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
@@ -295,6 +313,9 @@
     </ClCompile>
     <ClCompile Include="src\Arch\Input\InputSystem.cpp">
       <Filter>ソース ファイル\System\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Arch\internal\Console\Input\InputSystemImpl.cpp">
+      <Filter>ソース ファイル\System\Input\Console</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>

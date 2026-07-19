@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup Label="ProjectConfigurations">
     <ProjectConfiguration Include="Debug|Win32">
@@ -154,6 +154,7 @@
     <ClInclude Include="inc\Arch\Core\Alias.h" />
     <ClInclude Include="inc\Arch\Core\Attribute.h" />
     <ClInclude Include="inc\Arch\Core\Concept.h" />
+    <ClInclude Include="inc\Arch\Core\Config.h" />
     <ClInclude Include="inc\Arch\Core\Macro.h" />
     <ClInclude Include="inc\Arch\Data\CharactorStatusMaster.generated.h" />
     <ClInclude Include="inc\Arch\File\BinaryReader.h" />
@@ -199,6 +200,9 @@
     <ClInclude Include="inc\Arch\Scene\SceneSystem.h" />
     <ClInclude Include="inc\Arch\Scene\SceneSystem.hpp" />
     <ClInclude Include="pch.h" />
+    <ClInclude Include="src\Arch\internal\Console\Input\InputSystemImpl.h" />
+    <ClInclude Include="src\Arch\internal\Console\Input\Scancode.h" />
+    <ClInclude Include="src\Arch\internal\Console\Input\ScancodeSet.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\Arch\File\BinaryReader.cpp" />
@@ -206,6 +210,7 @@
     <ClCompile Include="src\Arch\ECS\Move2DSys.cpp" />
     <ClCompile Include="src\Arch\Input\InputAction.cpp" />
     <ClCompile Include="src\Arch\Input\InputSystem.cpp" />
+    <ClCompile Include="src\Arch\internal\Console\Input\InputSystemImpl.cpp" />
     <ClCompile Include="src\Arch\RPG\Sample\DamageCalculatorSimulatorScene.cpp" />
     <ClCompile Include="src\Arch\Scene\SceneFactory.cpp" />
     <ClCompile Include="pch.cpp">
