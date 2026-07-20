@@ -30,8 +30,8 @@ using ScancodeSet = std::unordered_set<Scancode>;
  *  @brief キーコードに対応するスキャンコードのテーブルです。
  */
 inline static const std::array<ScancodeSet, ToSizeT(EKeyCode::Count)> cScancodeTable{
-    ScancodeSet{ Scancode::Enter },             //! Enter キー
     ScancodeSet{ Scancode::Escape },            //! Esc キー
+    ScancodeSet{ Scancode::Enter },             //! Enter キー
     ScancodeSet{ Scancode::W, Scancode::Up },   //! 上 キー
     ScancodeSet{ Scancode::S, Scancode::Down }, //! 下 キー
     ScancodeSet{ Scancode::A, Scancode::Left }, //! 左 キー
