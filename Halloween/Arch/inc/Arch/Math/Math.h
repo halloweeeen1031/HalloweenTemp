@@ -13,6 +13,7 @@
 #define NOMINMAX
 
 // arch
+#include "Core/Alias.h"
 #include "Core/Concept.h"
 #include "Core/Macro.h"
 
@@ -126,6 +127,21 @@ public:
      */
     static constexpr T round(T value) noexcept;
 };
+//------------------------------------------------------------------------------
+/*!
+ *  エイリアス
+ */
+ //------------------------------------------------------------------------------
+using MathS8  = Math<s8>;
+using MathS16 = Math<s16>;
+using MathS32 = Math<s32>;
+using MathS64 = Math<s64>;
+using MathU8  = Math<u8>;
+using MathU16 = Math<u16>;
+using MathU32 = Math<u32>;
+using MathU64 = Math<u64>;
+using MathF32 = Math<f32>;
+using MathF64 = Math<f64>;
 //------------------------------------------------------------------------------
 } // namespace halloween::math
 //------------------------------------------------------------------------------
