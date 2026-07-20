@@ -34,6 +34,7 @@ enum class Scancode : ScancodeType
 {
     // NOTE() https://learn.microsoft.com/ja-jp/previous-versions/visualstudio/visual-studio-6.0/aa299374(v=vs.60)
 
+    Enter  = 0x0D, //! Enter キー
     Escape = 0x1B, //! Esc キー
 
     A      = 'a', //! A キー
