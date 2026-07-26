@@ -55,7 +55,7 @@ public:
      *  @param [in] other 比較対象です。
      *  @return           比較結果を返します。
      */
-    auto operator<=> (const Vector2& other) const noexcept = default;
+    auto operator<=>(const Vector2& other) const noexcept = default;
 
 public:
     /*!
@@ -66,7 +66,9 @@ public:
     [[nodiscard]]
     constexpr Vector2 operator+(const Vector2& other) const noexcept
     {
-        return {.x = x + other.x, .y = y + other.y};
+        Vector2 ret = *this;
+        ret += other;
+        return ret;
     }
 
     /*!
@@ -77,7 +79,9 @@ public:
     [[nodiscard]]
     constexpr Vector2 operator-(const Vector2& other) const noexcept
     {
-        return {.x = x - other.x, .y = y - other.y};
+        Vector2 ret = *this;
+        ret -= other;
+        return ret;
     }
 
     /*!
@@ -113,7 +117,9 @@ public:
     [[nodiscard]]
     constexpr Vector2 operator*(ValueType scalar) const noexcept
     {
-        return {.x = x * scalar, .y = y * scalar};
+        Vector2 ret = *this;
+        ret *= scalar;
+        return ret;
     }
 
     /*!
@@ -124,7 +130,9 @@ public:
     [[nodiscard]]
     constexpr Vector2 operator/(ValueType scalar) const noexcept
     {
-        return {.x = x / scalar, .y = y / scalar};
+        Vector2 ret = *this;
+        ret /= scalar;
+        return ret;
     }
 
     /*!
