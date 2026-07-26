@@ -23,10 +23,6 @@ namespace halloween::math {
 template<std::floating_point T>
 struct Position2 final
 {
-private:
-    //! エイリアス
-    using Self = Position2;
-
 public:
     /*!
      *  @brief 値の型です。
@@ -37,12 +33,6 @@ public:
      *  @brief 移動量の型です。
      */
     using Vector = Vector2<ValueType>;
-
-public:
-    /*!
-     *  @brief 原点 (x: 0, y: 0) です。
-     */
-    static constexpr Self cZero{};
 
 public:
     /*!
@@ -64,7 +54,7 @@ public:
      *  @param [in] other 比較対象です。
      *  @return           比較結果を返します。
      */
-    auto <=> (const Self& other) const noexcept = default;
+    auto operator<=> (const Position2& other) const noexcept = default;
 
 public:
     /*!
@@ -73,7 +63,7 @@ public:
      *  @return     加算結果の位置を返します。
      */
     [[nodiscard]]
-    constexpr Self operator+(const Vector& vec) const noexcept
+    constexpr Position2 operator+(const Vector& vec) const noexcept
     {
         return {.x = x + vec.x, .y = y + vec.y};
     }
@@ -84,7 +74,7 @@ public:
      *  @return     減算結果の位置を返します。
      */
     [[nodiscard]]
-    constexpr Self operator-(const Vector& vec) const noexcept
+    constexpr Position2 operator-(const Vector& vec) const noexcept
     {
         return {.x = x - vec.x, .y = y - vec.y};
     }
@@ -94,7 +84,7 @@ public:
      *  @param [in] vec 移動量
      *  @return     加算結果の自身の参照を返します。
      */
-    constexpr Self& operator+=(const Vector& vec) noexcept
+    constexpr Position2& operator+=(const Vector& vec) noexcept
     {
         x += vec.x;
         y += vec.y;
@@ -106,7 +96,7 @@ public:
      *  @param [in] vec 移動量
      *  @return     減算結果の自身の参照を返します。
      */
-    constexpr Self& operator-=(const Vector& vec) noexcept
+    constexpr Position2& operator-=(const Vector& vec) noexcept
     {
         x -= vec.x;
         y -= vec.y;
@@ -120,7 +110,7 @@ public:
      *  @return     比較対象から自身への移動量を返します。
      */
     [[nodiscard]]
-    constexpr Vector operator-(const Self& other) const noexcept
+    constexpr Vector operator-(const Position2& other) const noexcept
     {
         return {.x = x - other.x, .y = y - other.y};
     }
