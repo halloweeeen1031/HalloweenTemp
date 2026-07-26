@@ -7,6 +7,9 @@
 //------------------------------------------------------------------------------
 #pragma once
 
+// math
+#include "Length.h"
+
 // std
 #include <concepts>
 #include <compare>
@@ -29,6 +32,11 @@ public:
      *  @brief 値の型です。
      */
     using ValueType = T;
+
+    /*!
+     *  @brief ベクトルの長さの型です。
+     */
+    using Length = math::Length<ValueType>
 
 public:
     /*!
@@ -161,6 +169,17 @@ public:
     constexpr Self operator-() const noexcept
     {
         return {.x = -x, .y = -y};
+    }
+
+public:
+    /*!
+     *  @brief  ベクトルの長さを取得します。
+     *  @return ベクトルの長さを返します。
+     */
+    [[nodiscard]]
+    constexpr Length length() const noexcept
+    {
+        return {.value = std::sqrt((x * x) + (y * y))};
     }
 
 public:
