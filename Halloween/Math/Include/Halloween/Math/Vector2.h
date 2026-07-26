@@ -82,29 +82,6 @@ public:
     }
 
     /*!
-     *  @brief      * 演算子です。
-     *  @param [in] scalar スカラー
-     *  @return     乗算結果の移動量を返します。
-     */
-    [[nodiscard]]
-    constexpr Self operator*(ValueType scalar) const noexcept
-    {
-        return {.x = x * scalar, .y = y * scalar};
-    }
-
-    /*!
-     *  @brief      / 演算子です。
-     *  @param [in] scalar スカラー
-     *  @return     除算結果の移動量を返します。
-     */
-    [[nodiscard]]
-    constexpr Self operator/(ValueType scalar) const noexcept
-    {
-        return {.x = x / scalar, .y = y / scalar};
-    }
-
-public:
-    /*!
      *  @brief      += 演算子です。
      *  @param [in] other 移動量
      *  @return     加算結果の自身の参照を返します。
@@ -126,6 +103,29 @@ public:
         x -= other.x;
         y -= other.y;
         return *this;
+    }
+
+public:
+    /*!
+     *  @brief      * 演算子です。
+     *  @param [in] scalar スカラー
+     *  @return     乗算結果の移動量を返します。
+     */
+    [[nodiscard]]
+    constexpr Self operator*(ValueType scalar) const noexcept
+    {
+        return {.x = x * scalar, .y = y * scalar};
+    }
+
+    /*!
+     *  @brief      / 演算子です。
+     *  @param [in] scalar スカラー
+     *  @return     除算結果の移動量を返します。
+     */
+    [[nodiscard]]
+    constexpr Self operator/(ValueType scalar) const noexcept
+    {
+        return {.x = x / scalar, .y = y / scalar};
     }
 
     /*!
