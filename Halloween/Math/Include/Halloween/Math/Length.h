@@ -8,7 +8,6 @@
 #pragma once
 
 // std
-#include <cmath>
 #include <concepts>
 #include <compare>
 //------------------------------------------------------------------------------
