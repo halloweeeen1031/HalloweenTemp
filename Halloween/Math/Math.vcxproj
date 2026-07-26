@@ -169,6 +169,7 @@
   <ItemGroup>
     <ClInclude Include="Include\Halloween\Math\Position2.h" />
     <ClInclude Include="pch.h" />
+    <ClInclude Include="Include\Halloween\Math\Vector2.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
