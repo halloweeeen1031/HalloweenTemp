@@ -89,7 +89,6 @@ public:
         return {.x = x - vec.x, .y = y - vec.y};
     }
 
-public:
     /*!
      *  @brief      += 演算子です。
      *  @param [in] vec 移動量
@@ -112,6 +111,18 @@ public:
         x -= vec.x;
         y -= vec.y;
         return *this;
+    }
+
+public:
+    /*!
+     *  @brief      - 演算子です。
+     *  @param [in] other 比較対象
+     *  @return     比較対象から自身への移動量を返します。
+     */
+    [[nodiscard]]
+    constexpr Vector operator-(const Self& other) const noexcept
+    {
+        return {.x = x - other.x, .y = y - other.y};
     }
 
 public:
