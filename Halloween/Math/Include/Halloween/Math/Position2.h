@@ -54,7 +54,7 @@ public:
      *  @param [in] other 比較対象です。
      *  @return           比較結果を返します。
      */
-    auto operator<=> (const Position2& other) const noexcept = default;
+    auto operator<=>(const Position2& other) const noexcept = default;
 
 public:
     /*!
@@ -65,7 +65,9 @@ public:
     [[nodiscard]]
     constexpr Position2 operator+(const Vector& vec) const noexcept
     {
-        return {.x = x + vec.x, .y = y + vec.y};
+        Position2 ret = *this;
+        ret += vec;
+        return ret;
     }
 
     /*!
@@ -76,7 +78,9 @@ public:
     [[nodiscard]]
     constexpr Position2 operator-(const Vector& vec) const noexcept
     {
-        return {.x = x - vec.x, .y = y - vec.y};
+        Position2 ret = *this;
+        ret -= vec;
+        return ret;
     }
 
     /*!
