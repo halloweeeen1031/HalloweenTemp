@@ -174,6 +174,15 @@ public:
     }
 
 public:
+    /*!
+     *  @brief 正規化します。
+     */
+    void normalize() noexcept
+    {
+        *this /= length().value;
+    }
+
+public:
     ValueType x = static_cast<ValueType>(0);  //!< X 成分
     ValueType y = static_cast<ValueType>(0);  //!< Y 成分
 };
