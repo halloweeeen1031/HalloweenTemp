@@ -11,6 +11,7 @@
 #include "Length.h"
 
 // std
+#include <cmath>
 #include <concepts>
 #include <compare>
 //------------------------------------------------------------------------------
@@ -23,10 +24,6 @@ namespace halloween::math {
 template<std::floating_point T>
 struct Vector2 final
 {
-private:
-    //! エイリアス
-    using Self = Vector2;
-
 public:
     /*!
      *  @brief 値の型です。
@@ -36,13 +33,7 @@ public:
     /*!
      *  @brief ベクトルの長さの型です。
      */
-    using Length = math::Length<ValueType>
-
-public:
-    /*!
-     *  @brief ゼロベクトル (x: 0, y: 0) です。
-     */
-    static constexpr Self cZero{};
+    using Length = math::Length<ValueType>;
 
 public:
     /*!
@@ -64,7 +55,7 @@ public:
      *  @param [in] other 比較対象です。
      *  @return           比較結果を返します。
      */
-    auto <=> (const Self & other) const noexcept = default;
+    auto operator<=> (const Vector2& other) const noexcept = default;
 
 public:
     /*!
@@ -73,7 +64,7 @@ public:
      *  @return     加算結果の移動量を返します。
      */
     [[nodiscard]]
-    constexpr Self operator+(const Self& other) const noexcept
+    constexpr Vector2 operator+(const Vector2& other) const noexcept
     {
         return {.x = x + other.x, .y = y + other.y};
     }
@@ -84,7 +75,7 @@ public:
      *  @return     減算結果の移動量を返します。
      */
     [[nodiscard]]
-    constexpr Self operator-(const Self& other) const noexcept
+    constexpr Vector2 operator-(const Vector2& other) const noexcept
     {
         return {.x = x - other.x, .y = y - other.y};
     }
@@ -94,7 +85,7 @@ public:
      *  @param [in] other 移動量
      *  @return     加算結果の自身の参照を返します。
      */
-    constexpr Self& operator+=(const Self& other) noexcept
+    constexpr Vector2& operator+=(const Vector2& other) noexcept
     {
         x += other.x;
         y += other.y;
@@ -106,7 +97,7 @@ public:
      *  @param [in] other 移動量
      *  @return     減算結果の自身の参照を返します。
      */
-    constexpr Self& operator-=(const Self& other) noexcept
+    constexpr Vector2& operator-=(const Vector2& other) noexcept
     {
         x -= other.x;
         y -= other.y;
@@ -120,7 +111,7 @@ public:
      *  @return     乗算結果の移動量を返します。
      */
     [[nodiscard]]
-    constexpr Self operator*(ValueType scalar) const noexcept
+    constexpr Vector2 operator*(ValueType scalar) const noexcept
     {
         return {.x = x * scalar, .y = y * scalar};
     }
@@ -131,7 +122,7 @@ public:
      *  @return     除算結果の移動量を返します。
      */
     [[nodiscard]]
-    constexpr Self operator/(ValueType scalar) const noexcept
+    constexpr Vector2 operator/(ValueType scalar) const noexcept
     {
         return {.x = x / scalar, .y = y / scalar};
     }
@@ -141,7 +132,7 @@ public:
      *  @param [in] scalar スカラー
      *  @return     乗算結果の自身の参照を返します。
      */
-    constexpr Self& operator*=(ValueType scalar) noexcept
+    constexpr Vector2& operator*=(ValueType scalar) noexcept
     {
         x *= scalar;
         y *= scalar;
@@ -153,7 +144,7 @@ public:
      *  @param [in] scalar スカラー
      *  @return     除算結果の自身の参照を返します。
      */
-    constexpr Self& operator/=(ValueType scalar) noexcept
+    constexpr Vector2& operator/=(ValueType scalar) noexcept
     {
         x /= scalar;
         y /= scalar;
@@ -166,7 +157,7 @@ public:
      *  @return 逆の移動量を返します。
      */
     [[nodiscard]]
-    constexpr Self operator-() const noexcept
+    constexpr Vector2 operator-() const noexcept
     {
         return {.x = -x, .y = -y};
     }
@@ -179,7 +170,7 @@ public:
     [[nodiscard]]
     constexpr Length length() const noexcept
     {
-        return {.value = std::sqrt((x * x) + (y * y))};
+        return Length{std::sqrt((x * x) + (y * y))};
     }
 
 public:
