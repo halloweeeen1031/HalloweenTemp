@@ -20,21 +20,11 @@ namespace halloween::math {
 template<std::floating_point T>
 struct Length final
 {
-private:
-    //! エイリアス
-    using Self = Length;
-
 public:
     /*!
      *  @brief 値の型です。
      */
     using ValueType = T;
-
-public:
-    /*!
-     *  @brief ゼロです。
-     */
-    static constexpr Self cZero{};
 
 public:
     /*!
@@ -55,7 +45,7 @@ public:
      *  @param [in] other 比較対象です。
      *  @return           比較結果を返します。
      */
-    auto <=> (const Self& other) const noexcept = default;
+    auto operator<=> (const Length& other) const noexcept = default;
 
 public:
     /*!
@@ -64,9 +54,9 @@ public:
      *  @return     加算結果の長さを返します。
      */
     [[nodiscard]]
-    constexpr Self operator+(const Self& other) const noexcept
+    constexpr Length operator+(const Length& other) const noexcept
     {
-        Self ret = *this;
+        Length ret = *this;
         ret += other;
         return ret;
     }
@@ -77,9 +67,9 @@ public:
      *  @return     減算結果の長さを返します。
      */
     [[nodiscard]]
-    constexpr Self operator-(const Self& other) const noexcept
+    constexpr Length operator-(const Length& other) const noexcept
     {
-        Self ret = *this;
+        Length ret = *this;
         ret -= other;
         return ret;
     }
@@ -89,7 +79,7 @@ public:
      *  @param [in] other 長さ
      *  @return     加算結果の自身の参照を返します。
      */
-    constexpr Self& operator+=(const Self& other) noexcept
+    constexpr Length& operator+=(const Length& other) noexcept
     {
         value += other.value;
         return *this;
@@ -100,7 +90,7 @@ public:
      *  @param [in] other 長さ
      *  @return     減算結果の自身の参照を返します。
      */
-    constexpr Self& operator-=(const Self& other) noexcept
+    constexpr Length& operator-=(const Length& other) noexcept
     {
         value -= other.value;
         return *this;
@@ -113,9 +103,9 @@ public:
      *  @return     乗算結果の長さを返します。
      */
     [[nodiscard]]
-    constexpr Self operator*(ValueType scalar) const noexcept
+    constexpr Length operator*(ValueType scalar) const noexcept
     {
-        Self ret = *this;
+        Length ret = *this;
         ret *= scalar;
         return ret;
     }
@@ -126,9 +116,9 @@ public:
      *  @return     除算結果の長さを返します。
      */
     [[nodiscard]]
-    constexpr Self operator/(ValueType scalar) const noexcept
+    constexpr Length operator/(ValueType scalar) const noexcept
     {
-        Self ret = *this;
+        Length ret = *this;
         ret /= scalar;
         return ret;
     }
@@ -138,7 +128,7 @@ public:
      *  @param [in] scalar スカラー
      *  @return     乗算結果の長さの参照を返します。
      */
-    constexpr Self& operator*=(ValueType scalar) noexcept
+    constexpr Length& operator*=(ValueType scalar) noexcept
     {
         value *= scalar;
         return *this;
@@ -149,7 +139,7 @@ public:
      *  @param [in] scalar スカラー
      *  @return     除算結果の長さの参照を返します。
      */
-    constexpr Self& operator/=(ValueType scalar) noexcept
+    constexpr Length& operator/=(ValueType scalar) noexcept
     {
         value /= scalar;
         return *this;
