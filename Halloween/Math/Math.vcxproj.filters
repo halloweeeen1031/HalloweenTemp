@@ -30,6 +30,9 @@
     <ClInclude Include="Include\Halloween\Math\Vector2.h">
       <Filter>ヘッダー ファイル\Vector</Filter>
     </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\Length.h">
+      <Filter>ヘッダー ファイル\Vector</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
