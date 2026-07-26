@@ -7,6 +7,9 @@
 //------------------------------------------------------------------------------
 #pragma once
 
+// math
+#include "Vector2.h"
+
 // std
 #include <concepts>
 #include <compare>
@@ -29,6 +32,11 @@ public:
      *  @brief 値の型です。
      */
     using ValueType = T;
+
+    /*!
+     *  @brief 移動量の型です。
+     */
+    using Vector = Vector2<ValueType>;
 
 public:
     /*!
@@ -58,6 +66,54 @@ public:
      *  @return           比較結果を返します。
      */
     auto <=> (const Self& other) const noexcept = default;
+
+public:
+    /*!
+     *  @brief      + 演算子です。
+     *  @param [in] vec 移動量
+     *  @return     加算結果の位置を返します。
+     */
+    [[nodiscard]]
+    constexpr Self operator+(const Vector& vec) const noexcept
+    {
+        return {.x = x + vec.x, .y = y + vec.y};
+    }
+
+    /*!
+     *  @brief      - 演算子です。
+     *  @param [in] vec 移動量
+     *  @return     減算結果の位置を返します。
+     */
+    [[nodiscard]]
+    constexpr Self operator-(const Vector& vec) const noexcept
+    {
+        return {.x = x - vec.x, .y = y - vec.y};
+    }
+
+public:
+    /*!
+     *  @brief      += 演算子です。
+     *  @param [in] vec 移動量
+     *  @return     加算結果の自身の参照を返します。
+     */
+    constexpr Self& operator+=(const Vector& vec) noexcept
+    {
+        x += vec.x;
+        y += vec.y;
+        return *this;
+    }
+
+    /*!
+     *  @brief      -= 演算子です。
+     *  @param [in] vec 移動量
+     *  @return     減算結果の自身の参照を返します。
+     */
+    constexpr Self& operator-=(const Vector& vec) noexcept
+    {
+        x -= vec.x;
+        y -= vec.y;
+        return *this;
+    }
 
 public:
     T x = static_cast<T>(0);  //!< X 座標
