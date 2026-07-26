@@ -53,11 +53,10 @@ public:
     /*!
      *  @brief コンストラクタです。
      */
-    explicit constexpr Position2(T x_, T y_) noexcept
+    explicit constexpr Position2(ValueType x_, ValueType y_) noexcept
         : x{x_}
         , y{y_}
-    {
-    }
+    {}
 
 public:
     /*!
@@ -116,8 +115,8 @@ public:
     }
 
 public:
-    T x = static_cast<T>(0);  //!< X 座標
-    T y = static_cast<T>(0);  //!< Y 座標
+    ValueType x = static_cast<ValueType>(0);  //!< X 座標
+    ValueType y = static_cast<ValueType>(0);  //!< Y 座標
 };
 //------------------------------------------------------------------------------
 /*!

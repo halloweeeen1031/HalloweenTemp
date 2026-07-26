@@ -164,8 +164,8 @@ public:
     }
 
 public:
-    ValueType x = static_cast<T>(0);  //!< X 成分
-    ValueType y = static_cast<T>(0);  //!< Y 成分
+    ValueType x = static_cast<ValueType>(0);  //!< X 成分
+    ValueType y = static_cast<ValueType>(0);  //!< Y 成分
 };
 //------------------------------------------------------------------------------
 /*!
