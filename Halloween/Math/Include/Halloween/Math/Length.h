@@ -45,7 +45,7 @@ public:
      *  @param [in] other 比較対象です。
      *  @return           比較結果を返します。
      */
-    auto operator<=> (const Length& other) const noexcept = default;
+    auto operator<=>(const Length& other) const noexcept = default;
 
 public:
     /*!
