@@ -38,6 +38,11 @@ public:
      */
     using RowType = Vector4<ValueType>;
 
+    /*!
+     *  @brief ベクトルの型です。
+     */
+    using Vector4Type = Vector4<ValueType>;
+
 public:
     /*!
      *  @brief   コンストラクタです。
@@ -110,6 +115,24 @@ public:
      *  @return           等しい場合は true 、それ以外の場合は false を返します。
      */
     auto operator==(const Matrix4x4& other) const noexcept = default;
+
+public:
+    /*!
+     *  @brief          * 演算子です。
+     *  @param [in] vec 乗算するベクトルです。
+     *  @return         乗算結果のベクトルを返します。
+     */
+    constexpr Vector4Type operator*(const Vector4Type& v const noexcept
+    {
+        Vector4Type vec
+        {
+            .x = v.x * m_0_0 + v.y * m_0_1 + v.z * m_0_2 + v.w * m_0_3,
+            .y = v.x * m_1_0 + v.y * m_1_1 + v.z * m_1_2 + v.w * m_1_3,
+            .z = v.x * m_2_0 + v.y * m_2_1 + v.z * m_2_2 + v.w * m_2_3,
+            .w = v.x * m_3_0 + v.y * m_3_1 + v.z * m_3_2 + v.w * m_3_3
+        };
+        return vec;
+    }
 
 public:
     ValueType m_0_0 = static_cast<ValueType>(1);  //!< 0 行 0 列の成分
