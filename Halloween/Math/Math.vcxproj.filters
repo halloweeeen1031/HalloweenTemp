@@ -19,6 +19,9 @@
     <Filter Include="ヘッダー ファイル\Vector">
       <UniqueIdentifier>{45e6f3eb-f741-40e0-81e9-79cb8702417a}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ヘッダー ファイル\Matrix">
+      <UniqueIdentifier>{5db6e571-1c40-42df-8f10-6f247afc8c84}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -34,7 +37,10 @@
       <Filter>ヘッダー ファイル\Vector</Filter>
     </ClInclude>
     <ClInclude Include="Include\Halloween\Math\Vector4.h">
-      <Filter>ヘッダー ファイル\Vector</Filter>
+      <Filter>ヘッダー ファイル\Matrix</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\Matrix4x4.h">
+      <Filter>ヘッダー ファイル\Matrix</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
