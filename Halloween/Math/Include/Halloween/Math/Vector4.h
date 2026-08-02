@@ -175,6 +175,20 @@ public:
     }
 
 public:
+    /*!
+     *  @brief ベクトルを正規化します。
+     */
+    constexpr void normalize() const noexcept
+    {
+        const LengthType len = length();
+
+        x /= len.value;
+        y /= len.value;
+        z /= len.value;
+        w /= len.value;
+    }
+
+public:
     ValueType x = static_cast<ValueType>(0);  //!< X 成分
     ValueType y = static_cast<ValueType>(0);  //!< Y 成分
     ValueType z = static_cast<ValueType>(0);  //!< Z 成分
