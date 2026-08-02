@@ -141,6 +141,21 @@ public:
 
 public:
     /*!
+     *  @brief  単位マトリクスを取得します。
+     *  @return 単位マトリクスを返します。
+     */
+    [[nodiscard]]
+    static constexpr Matrix4x4 Identity() noexcept
+    {
+        // Matrix4x4 mtx{};
+        // {
+        //     mtx.m_0_0 = mtx.m_1_1 = mtx.m_2_2 = mtx.m_3_3 = static_cast<ValueType>(1);
+        // }
+        return {};
+    }
+
+public:
+    /*!
      *  @brief        スケーリングマトリクスを取得します。
      *  @param [in] x X 軸のスケーリング値
      *  @param [in] y Y 軸のスケーリング値
