@@ -189,6 +189,54 @@ public:
     }
 
 public:
+    /*!
+     *  @brief            内積を計算します。
+     *  @param [in] other 内積を計算するベクトルです。
+     *  @return           内積の値を返します。
+     */
+    [[nodiscard]]
+    constexpr ValueType dot(const Vector4& other) const noexcept
+    {
+        const ValueType d = (x * other.x) + (y * other.y) + (z * other.z) + (w * other.w);
+        return d;
+    }
+
+    /*!
+     *  @brief            外積を計算します。
+     *  @param [in] other 外積を計算するベクトルです。
+     *  @return           外積の値を返します。
+     */
+    [[nodiscard]]
+    constexpr Vector4 cross(const Vector4& other) const noexcept
+    {
+        const Vector4 c
+        {
+            VectorTag{},
+            (y * other.z) - (z * other.y),
+            (z * other.x) - (x * other.z),
+            (x * other.y) - (y * other.x)
+        };
+        return c;
+    }
+
+    /*!
+     *  @brief          三点から外積を計算します。
+     *  @param [in] p_0 第一の座標です。
+     *  @param [in] p_1 第二の座標です。
+     *  @param [in] p_2 第三の座標です。
+     *  @return         外積の値を返します。
+     */
+    [[nodiscard]]
+    static constexpr Vector4 Cross(const Vector4& p_0, const Vector4& p_1, const Vector4& p_2) noexcept
+    {
+        // 座標からベクトルを作成
+        const Vector4 v0 = p_1 - p_0;
+        const Vector4 v1 = p_2 - p_1;
+
+        return v0.cross(v1);
+    }
+
+public:
     ValueType x = static_cast<ValueType>(0);  //!< X 成分
     ValueType y = static_cast<ValueType>(0);  //!< Y 成分
     ValueType z = static_cast<ValueType>(0);  //!< Z 成分
