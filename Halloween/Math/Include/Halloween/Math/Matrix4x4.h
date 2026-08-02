@@ -162,7 +162,7 @@ public:
      *  @param [in] z Z 軸のスケーリング値
      *  @return       スケーリングマトリクスを返します。
      */
-    [[nordiscard]]
+    [[nodiscard]]
     static constexpr Matrix4x4 Scale(ValueType x, ValueType y, ValueType z) noexcept
     {
         Matrix4x4 mtx{};
@@ -181,7 +181,7 @@ public:
      *  @param [in] rad 回転角度 [rad]
      *  @return         X 軸の回転マトリクスを返します。
      */
-    [[nordiscard]]
+    [[nodiscard]]
     static constexpr Matrix4x4 RotationX(ValueType rad) noexcept
     {
         const ValueType cos = std::cos(rad);
@@ -203,7 +203,7 @@ public:
      *  @param [in] rad 回転角度 [rad]
      *  @return         Y 軸の回転マトリクスを返します。
      */
-    [[nordiscard]]
+    [[nodiscard]]
     static constexpr Matrix4x4 RotationY(ValueType rad) noexcept
     {
         const ValueType cos = std::cos(rad);
@@ -225,7 +225,7 @@ public:
      *  @param [in] rad 回転角度 [rad]
      *  @return         Z 軸の回転マトリクスを返します。
      */
-    [[nordiscard]]
+    [[nodiscard]]
     static constexpr Matrix4x4 RotationZ(ValueType rad) noexcept
     {
         const ValueType cos = std::cos(rad);
@@ -250,7 +250,7 @@ public:
      *  @param [in] z Z 軸に対する移動量
      *  @return       平行移動マトリクスを返します。
      */
-    [[nordiscard]]
+    [[nodiscard]]
     static constexpr Matrix4x4 Translation(ValueType x, ValueType y, ValueType z) noexcept
     {
         Matrix4x4 mtx{};
