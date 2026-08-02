@@ -100,6 +100,61 @@ public:
     auto operator<=>(const Vector4& other) const noexcept = default;
 
 public:
+    /*!
+     *  @brief            + 演算子です。
+     *  @param [in] other 加算するベクトルです。
+     *  @return           加算結果のベクトルを返します。
+     */
+    [[nodiscard]]
+    constexpr Vector4 operator+(const Vector4& other) const noexcept
+    {
+        Self v = *this;
+        {
+            v.x += other.x;
+            v.y += other.y;
+            v.z += other.z;
+            v.w += other.w;
+        }
+        return v;
+    }
+
+    /*!
+     *  @brief            - 演算子です。
+     *  @param [in] other 減算するベクトルです。
+     *  @return           減算結果のベクトルを返します。
+     */
+    [[nodiscard]]
+    constexpr Vector4 operator-(const Vector4& other) const noexcept
+    {
+        Self v = *this;
+        {
+            v.x -= other.x;
+            v.y -= other.y;
+            v.z -= other.z;
+            v.w -= other.w;
+        }
+        return v;
+    }
+
+    /*!
+     *  @brief             * 演算子です。
+     *  @param [in] scalar 乗算するスカラー値です。
+     *  @return            乗算結果のベクトルを返します。
+     */
+    [[nodiscard]]
+    constexpr Vector4 operator*(ValueType scalar) const noexcept
+    {
+        Self v = *this;
+        {
+            v.x *= scalar;
+            v.y *= scalar;
+            v.z *= scalar;
+            v.w *= scalar;
+        }
+        return v;
+    }
+
+public:
     ValueType x = static_cast<ValueType>(0);  //!< X 成分
     ValueType y = static_cast<ValueType>(0);  //!< Y 成分
     ValueType z = static_cast<ValueType>(0);  //!< Z 成分
