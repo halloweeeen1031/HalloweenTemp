@@ -228,6 +228,27 @@ public:
     }
 
 public:
+    /*!
+     *  @brief        平行移動マトリクスを取得します。
+     *  @param [in] x X 軸に対する移動量
+     *  @param [in] y Y 軸に対する移動量
+     *  @param [in] z Z 軸に対する移動量
+     *  @return       平行移動マトリクスを返します。
+     */
+    [[nordiscard]]
+    static constexpr Matrix4x4 Translation(ValueType x, ValueType y, ValueType z) noexcept
+    {
+        Matrix4x4 mtx{};
+        {
+            // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
+            mtx.m_0_3 = x;
+            mtx.m_1_3 = y;
+            mtx.m_2_3 = z;
+        }
+        return mtx;
+    }
+
+public:
     ValueType m_0_0 = static_cast<ValueType>(1);  //!< 0 行 0 列の成分
     ValueType m_0_1 = static_cast<ValueType>(0);  //!< 0 行 1 列の成分
     ValueType m_0_2 = static_cast<ValueType>(0);  //!< 0 行 2 列の成分
