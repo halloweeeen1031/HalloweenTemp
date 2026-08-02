@@ -11,20 +11,24 @@
 #include "Halloween/Math/Vector4.h"
 
 // std
+#include <cmath>
 #include <concepts>
 //------------------------------------------------------------------------------
 namespace halloween::math {
 //------------------------------------------------------------------------------
 /*!
  *  @brief    マトリクスを表します。
- *  @details  行優先の 4x4 マトリクスです。
+ *  @details  行優先です。
+              列ベクトルを使用して、4x4 のマトリクスを表します。
  *  @tparam T 浮動小数点数型です。
  */
 template<std::floating_point T>
 struct Matrix4x4 final
 {
 private:
-    //!< 自分自身の型です。
+    /*!
+     *  @brief 自分自身の型です。
+     */
     using Self = Matrix4x4;
 
 public:
@@ -41,12 +45,12 @@ public:
     /*!
      *  @brief ベクトルの型です。
      */
-    using Vector4Type = Vector4<ValueType>;
+    using VectorType = Vector4<ValueType>;
 
 public:
     /*!
      *  @brief   コンストラクタです。
-     *  @details 単位行列を初期値として設定します。
+     *  @details 単位マトリクスを初期値として設定します。
      */
     explicit constexpr Matrix4x4() noexcept = default;
 
@@ -118,13 +122,14 @@ public:
 
 public:
     /*!
-     *  @brief          * 演算子です。
-     *  @param [in] vec 乗算するベクトルです。
-     *  @return         乗算結果のベクトルを返します。
+     *  @brief        * 演算子です。
+     *  @param [in] v 乗算するベクトルです。
+     *  @return       乗算結果のベクトルを返します。
      */
-    constexpr Vector4Type operator*(const Vector4Type& v const noexcept
+    [[nodiscard]]
+    constexpr VectorType operator*(const VectorType& v) const noexcept
     {
-        Vector4Type vec
+        const VectorType vec
         {
             .x = v.x * m_0_0 + v.y * m_0_1 + v.z * m_0_2 + v.w * m_0_3,
             .y = v.x * m_1_0 + v.y * m_1_1 + v.z * m_1_2 + v.w * m_1_3,
@@ -132,6 +137,27 @@ public:
             .w = v.x * m_3_0 + v.y * m_3_1 + v.z * m_3_2 + v.w * m_3_3
         };
         return vec;
+    }
+
+public:
+    /*!
+     *  @brief        スケーリングマトリクスを取得します。
+     *  @param [in] x X 軸のスケーリング値
+     *  @param [in] y Y 軸のスケーリング値
+     *  @param [in] z Z 軸のスケーリング値
+     *  @return       スケーリングマトリクスを返します。
+     */
+    [[nordiscard]]
+    static constexpr Matrix4x4 Scale(ValueType x, ValueType y, ValueType z) noexcept
+    {
+        Matrix4x4 mtx{};
+        {
+            // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
+            mtx.m_0_0 = x;
+            mtx.m_1_1 = y;
+            mtx.m_2_2 = z;
+        }
+        return mtx;
     }
 
 public:
