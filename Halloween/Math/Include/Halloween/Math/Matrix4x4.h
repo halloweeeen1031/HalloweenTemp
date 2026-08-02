@@ -161,6 +161,73 @@ public:
     }
 
 public:
+    /*!
+     *  @brief          X 軸の回転マトリクスを取得します。
+     *  @param [in] rad 回転角度 [rad]
+     *  @return         X 軸の回転マトリクスを返します。
+     */
+    [[nordiscard]]
+    static constexpr Matrix4x4 RotationX(ValueType rad) noexcept
+    {
+        const ValueType cos = std::cos(rad);
+        const ValueType sin = std::sin(rad);
+
+        Matrix4x4 mtx{};
+        {
+            // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
+            mtx.m_1_1 = cos;
+            mtx.m_1_2 = -sin;
+            mtx.m_2_1 = sin;
+            mtx.m_2_2 = cos;
+        }
+        return mtx;
+    }
+
+    /*!
+     *  @brief          Y 軸の回転マトリクスを取得します。
+     *  @param [in] rad 回転角度 [rad]
+     *  @return         Y 軸の回転マトリクスを返します。
+     */
+    [[nordiscard]]
+    static constexpr Matrix4x4 RotationY(ValueType rad) noexcept
+    {
+        const ValueType cos = std::cos(rad);
+        const ValueType sin = std::sin(rad);
+
+        Matrix4x4 mtx{};
+        {
+            // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
+            mtx.m_0_0 = cos;
+            mtx.m_0_2 = sin;
+            mtx.m_2_0 = -sin;
+            mtx.m_2_2 = cos;
+        }
+        return mtx;
+    }
+
+    /*!
+     *  @brief          Z 軸の回転マトリクスを取得します。
+     *  @param [in] rad 回転角度 [rad]
+     *  @return         Z 軸の回転マトリクスを返します。
+     */
+    [[nordiscard]]
+    static constexpr Matrix4x4 RotationZ(ValueType rad) noexcept
+    {
+        const ValueType cos = std::cos(rad);
+        const ValueType sin = std::sin(rad);
+
+        Matrix4x4 mtx{};
+        {
+            // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
+            mtx.m_0_0 = cos;
+            mtx.m_0_1 = -sin;
+            mtx.m_1_0 = sin;
+            mtx.m_1_1 = cos;
+        }
+        return mtx;
+    }
+
+public:
     ValueType m_0_0 = static_cast<ValueType>(1);  //!< 0 行 0 列の成分
     ValueType m_0_1 = static_cast<ValueType>(0);  //!< 0 行 1 列の成分
     ValueType m_0_2 = static_cast<ValueType>(0);  //!< 0 行 2 列の成分
