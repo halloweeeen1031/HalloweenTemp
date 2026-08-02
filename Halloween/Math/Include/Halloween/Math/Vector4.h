@@ -7,6 +7,9 @@
 //------------------------------------------------------------------------------
 #pragma once
 
+// math
+#include "Halloween/Math/Length.h"
+
 // std
 #include <cmath>
 #include <concepts>
@@ -48,6 +51,11 @@ public:
      *  @brief 値の型です。
      */
     using ValueType = T;
+
+    /*!
+     *  @brief 長さの型です。
+     */
+    using LengthType = Length<ValueType>;
 
 public:
     /*!
@@ -152,6 +160,18 @@ public:
             v.w *= scalar;
         }
         return v;
+    }
+
+public:
+    /*!
+     *  @brief  ベクトルの長さを取得します。
+     *  @return ベクトルの長さを返します。
+     */
+    [[nodiscard]]
+    constexpr LengthType length() const noexcept
+    {
+        const LengthType len{std::sqrt((x * x) + (y * y) + (z * z) + (w * w))};
+        return len;
     }
 
 public:
