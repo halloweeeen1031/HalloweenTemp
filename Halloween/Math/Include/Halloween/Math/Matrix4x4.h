@@ -106,7 +106,7 @@ public:
 public:
     /*!
      *  @brief   コンストラクタです。
-     *  @details 単位マトリクスを初期値として設定します。
+     *  @details ゼロマトリクスを初期値として設定します。
      */
     explicit constexpr Matrix4x4() noexcept = default;
 
@@ -194,25 +194,25 @@ public:
     constexpr VectorType operator*(const VectorType& v) const noexcept;
 
 public:
-    ValueType m_0_0 = static_cast<ValueType>(1);  //!< 0 行 0 列の成分
+    ValueType m_0_0 = static_cast<ValueType>(0);  //!< 0 行 0 列の成分
     ValueType m_0_1 = static_cast<ValueType>(0);  //!< 0 行 1 列の成分
     ValueType m_0_2 = static_cast<ValueType>(0);  //!< 0 行 2 列の成分
     ValueType m_0_3 = static_cast<ValueType>(0);  //!< 0 行 3 列の成分
 
     ValueType m_1_0 = static_cast<ValueType>(0);  //!< 1 行 0 列の成分
-    ValueType m_1_1 = static_cast<ValueType>(1);  //!< 1 行 1 列の成分
+    ValueType m_1_1 = static_cast<ValueType>(0);  //!< 1 行 1 列の成分
     ValueType m_1_2 = static_cast<ValueType>(0);  //!< 1 行 2 列の成分
     ValueType m_1_3 = static_cast<ValueType>(0);  //!< 1 行 3 列の成分
 
     ValueType m_2_0 = static_cast<ValueType>(0);  //!< 2 行 0 列の成分
     ValueType m_2_1 = static_cast<ValueType>(0);  //!< 2 行 1 列の成分
-    ValueType m_2_2 = static_cast<ValueType>(1);  //!< 2 行 2 列の成分
+    ValueType m_2_2 = static_cast<ValueType>(0);  //!< 2 行 2 列の成分
     ValueType m_2_3 = static_cast<ValueType>(0);  //!< 2 行 3 列の成分
 
     ValueType m_3_0 = static_cast<ValueType>(0);  //!< 3 行 0 列の成分
     ValueType m_3_1 = static_cast<ValueType>(0);  //!< 3 行 1 列の成分
     ValueType m_3_2 = static_cast<ValueType>(0);  //!< 3 行 2 列の成分
-    ValueType m_3_3 = static_cast<ValueType>(1);  //!< 3 行 3 列の成分
+    ValueType m_3_3 = static_cast<ValueType>(0);  //!< 3 行 3 列の成分
 };
 //------------------------------------------------------------------------------
 /*!

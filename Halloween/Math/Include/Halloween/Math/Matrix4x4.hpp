@@ -19,11 +19,11 @@ namespace halloween::math {
 template<std::floating_point T>
 constexpr Matrix4x4<T> Matrix4x4<T>::Identity() noexcept
 {
-    // Matrix4x4 mtx{};
-    // {
-    //     mtx.m_0_0 = mtx.m_1_1 = mtx.m_2_2 = mtx.m_3_3 = static_cast<ValueType>(1);
-    // }
-    return {};
+    Matrix4x4 mtx{};
+    {
+        mtx.m_0_0 = mtx.m_1_1 = mtx.m_2_2 = mtx.m_3_3 = static_cast<ValueType>(1);
+    }
+    return mtx;
 }
 //------------------------------------------------------------------------------
 /*!
