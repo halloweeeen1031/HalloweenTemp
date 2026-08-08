@@ -13,6 +13,109 @@
 namespace halloween::math {
 //------------------------------------------------------------------------------
 /*!
+*  性質群
+*/
+//------------------------------------------------------------------------------
+template<std::floating_point T>
+constexpr Matrix4x4<T> Matrix4x4<T>::Identity() noexcept
+{
+    // Matrix4x4 mtx{};
+    // {
+    //     mtx.m_0_0 = mtx.m_1_1 = mtx.m_2_2 = mtx.m_3_3 = static_cast<ValueType>(1);
+    // }
+    return {};
+}
+//------------------------------------------------------------------------------
+/*!
+*  拡大縮小群
+*/
+//------------------------------------------------------------------------------
+template<std::floating_point T>
+constexpr Matrix4x4<T> Matrix4x4<T>::Scale(ValueType x, ValueType y, ValueType z) noexcept
+{
+    Matrix4x4 mtx{};
+    {
+        // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
+        mtx.m_0_0 = x;
+        mtx.m_1_1 = y;
+        mtx.m_2_2 = z;
+    }
+    return mtx;
+}
+//------------------------------------------------------------------------------
+/*!
+*  回転群
+*/
+//------------------------------------------------------------------------------
+template<std::floating_point T>
+constexpr Matrix4x4<T> Matrix4x4<T>::RotationX(ValueType rad) noexcept
+{
+    const ValueType cos = std::cos(rad);
+    const ValueType sin = std::sin(rad);
+
+    Matrix4x4 mtx{};
+    {
+        // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
+        mtx.m_1_1 = cos;
+        mtx.m_1_2 = -sin;
+        mtx.m_2_1 = sin;
+        mtx.m_2_2 = cos;
+    }
+    return mtx;
+}
+//------------------------------------------------------------------------------
+template<std::floating_point T>
+constexpr Matrix4x4<T> Matrix4x4<T>::RotationY(ValueType rad) noexcept
+{
+    const ValueType cos = std::cos(rad);
+    const ValueType sin = std::sin(rad);
+
+    Matrix4x4 mtx{};
+    {
+        // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
+        mtx.m_0_0 = cos;
+        mtx.m_0_2 = sin;
+        mtx.m_2_0 = -sin;
+        mtx.m_2_2 = cos;
+    }
+    return mtx;
+}
+//------------------------------------------------------------------------------
+template<std::floating_point T>
+constexpr Matrix4x4<T> Matrix4x4<T>::RotationZ(ValueType rad) noexcept
+{
+    const ValueType cos = std::cos(rad);
+    const ValueType sin = std::sin(rad);
+
+    Matrix4x4 mtx{};
+    {
+        // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
+        mtx.m_0_0 = cos;
+        mtx.m_0_1 = -sin;
+        mtx.m_1_0 = sin;
+        mtx.m_1_1 = cos;
+    }
+    return mtx;
+}
+//------------------------------------------------------------------------------
+/*!
+*  平行移動群
+*/
+//------------------------------------------------------------------------------
+template<std::floating_point T>
+constexpr Matrix4x4<T> Matrix4x4<T>::Translation(ValueType x, ValueType y, ValueType z) noexcept
+{
+    Matrix4x4 mtx{};
+    {
+        // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
+        mtx.m_0_3 = x;
+        mtx.m_1_3 = y;
+        mtx.m_2_3 = z;
+    }
+    return mtx;
+}
+//------------------------------------------------------------------------------
+/*!
  *  コンストラクタ群
  */
 //------------------------------------------------------------------------------
@@ -324,109 +427,6 @@ constexpr Matrix4x4<T>::VectorType Matrix4x4<T>::operator*(const VectorType& v) 
         vec.w = (v.x * m_3_0) + (v.y * m_3_1) + (v.z * m_3_2) + (v.w * m_3_3);
     };
     return vec;
-}
-//------------------------------------------------------------------------------
-/*!
- *  性質群
- */
-//------------------------------------------------------------------------------
-template<std::floating_point T>
-constexpr Matrix4x4<T> Matrix4x4<T>::Identity() noexcept
-{
-    // Matrix4x4 mtx{};
-    // {
-    //     mtx.m_0_0 = mtx.m_1_1 = mtx.m_2_2 = mtx.m_3_3 = static_cast<ValueType>(1);
-    // }
-    return {};
-}
-//------------------------------------------------------------------------------
-/*!
- *  拡大縮小群
- */
-//------------------------------------------------------------------------------
-template<std::floating_point T>
-constexpr Matrix4x4<T> Matrix4x4<T>::Scale(ValueType x, ValueType y, ValueType z) noexcept
-{
-    Matrix4x4 mtx{};
-    {
-        // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
-        mtx.m_0_0 = x;
-        mtx.m_1_1 = y;
-        mtx.m_2_2 = z;
-    }
-    return mtx;
-}
-//------------------------------------------------------------------------------
-/*!
- *  回転群
- */
-//------------------------------------------------------------------------------
-template<std::floating_point T>
-constexpr Matrix4x4<T> Matrix4x4<T>::RotationX(ValueType rad) noexcept
-{
-    const ValueType cos = std::cos(rad);
-    const ValueType sin = std::sin(rad);
-
-    Matrix4x4 mtx{};
-    {
-        // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
-        mtx.m_1_1 = cos;
-        mtx.m_1_2 = -sin;
-        mtx.m_2_1 = sin;
-        mtx.m_2_2 = cos;
-    }
-    return mtx;
-}
-//------------------------------------------------------------------------------
-template<std::floating_point T>
-constexpr Matrix4x4<T> Matrix4x4<T>::RotationY(ValueType rad) noexcept
-{
-    const ValueType cos = std::cos(rad);
-    const ValueType sin = std::sin(rad);
-
-    Matrix4x4 mtx{};
-    {
-        // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
-        mtx.m_0_0 = cos;
-        mtx.m_0_2 = sin;
-        mtx.m_2_0 = -sin;
-        mtx.m_2_2 = cos;
-    }
-    return mtx;
-}
-//------------------------------------------------------------------------------
-template<std::floating_point T>
-constexpr Matrix4x4<T> Matrix4x4<T>::RotationZ(ValueType rad) noexcept
-{
-    const ValueType cos = std::cos(rad);
-    const ValueType sin = std::sin(rad);
-
-    Matrix4x4 mtx{};
-    {
-        // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
-        mtx.m_0_0 = cos;
-        mtx.m_0_1 = -sin;
-        mtx.m_1_0 = sin;
-        mtx.m_1_1 = cos;
-    }
-    return mtx;
-}
-//------------------------------------------------------------------------------
-/*!
- *  平行移動群
- */
-//------------------------------------------------------------------------------
-template<std::floating_point T>
-constexpr Matrix4x4<T> Matrix4x4<T>::Translation(ValueType x, ValueType y, ValueType z) noexcept
-{
-    Matrix4x4 mtx{};
-    {
-        // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
-        mtx.m_0_3 = x;
-        mtx.m_1_3 = y;
-        mtx.m_2_3 = z;
-    }
-    return mtx;
 }
 //------------------------------------------------------------------------------
 } // namespace halloween::math

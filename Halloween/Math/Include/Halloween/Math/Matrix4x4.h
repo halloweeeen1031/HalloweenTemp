@@ -50,6 +50,61 @@ public:
 
 public:
     /*!
+    *  @brief  単位マトリクスを取得します。
+    *  @return 単位マトリクスを返します。
+    */
+    [[nodiscard]]
+    static constexpr Matrix4x4 Identity() noexcept;
+
+public:
+    /*!
+    *  @brief        スケーリングマトリクスを取得します。
+    *  @param [in] x X 軸のスケーリング値
+    *  @param [in] y Y 軸のスケーリング値
+    *  @param [in] z Z 軸のスケーリング値
+    *  @return       スケーリングマトリクスを返します。
+    */
+    [[nodiscard]]
+    static constexpr Matrix4x4 Scale(ValueType x, ValueType y, ValueType z) noexcept;
+
+public:
+    /*!
+    *  @brief          X 軸の回転マトリクスを取得します。
+    *  @param [in] rad 回転角度 [ラジアン]
+    *  @return         X 軸の回転マトリクスを返します。
+    */
+    [[nodiscard]]
+    static constexpr Matrix4x4 RotationX(ValueType rad) noexcept;
+
+    /*!
+    *  @brief          Y 軸の回転マトリクスを取得します。
+    *  @param [in] rad 回転角度 [ラジアン]
+    *  @return         Y 軸の回転マトリクスを返します。
+    */
+    [[nodiscard]]
+    static constexpr Matrix4x4 RotationY(ValueType rad) noexcept;
+
+    /*!
+    *  @brief          Z 軸の回転マトリクスを取得します。
+    *  @param [in] rad 回転角度 [ラジアン]
+    *  @return         Z 軸の回転マトリクスを返します。
+    */
+    [[nodiscard]]
+    static constexpr Matrix4x4 RotationZ(ValueType rad) noexcept;
+
+public:
+    /*!
+    *  @brief        平行移動マトリクスを取得します。
+    *  @param [in] x X 軸に対する移動量
+    *  @param [in] y Y 軸に対する移動量
+    *  @param [in] z Z 軸に対する移動量
+    *  @return       平行移動マトリクスを返します。
+    */
+    [[nodiscard]]
+    static constexpr Matrix4x4 Translation(ValueType x, ValueType y, ValueType z) noexcept;
+
+public:
+    /*!
      *  @brief   コンストラクタです。
      *  @details 単位マトリクスを初期値として設定します。
      */
@@ -136,61 +191,6 @@ public:
      */
     [[nodiscard]]
     constexpr VectorType operator*(const VectorType& v) const noexcept;
-
-public:
-    /*!
-     *  @brief  単位マトリクスを取得します。
-     *  @return 単位マトリクスを返します。
-     */
-    [[nodiscard]]
-    static constexpr Matrix4x4 Identity() noexcept;
-
-public:
-    /*!
-     *  @brief        スケーリングマトリクスを取得します。
-     *  @param [in] x X 軸のスケーリング値
-     *  @param [in] y Y 軸のスケーリング値
-     *  @param [in] z Z 軸のスケーリング値
-     *  @return       スケーリングマトリクスを返します。
-     */
-    [[nodiscard]]
-    static constexpr Matrix4x4 Scale(ValueType x, ValueType y, ValueType z) noexcept;
-
-public:
-    /*!
-     *  @brief          X 軸の回転マトリクスを取得します。
-     *  @param [in] rad 回転角度 [ラジアン]
-     *  @return         X 軸の回転マトリクスを返します。
-     */
-    [[nodiscard]]
-    static constexpr Matrix4x4 RotationX(ValueType rad) noexcept;
-
-    /*!
-     *  @brief          Y 軸の回転マトリクスを取得します。
-     *  @param [in] rad 回転角度 [ラジアン]
-     *  @return         Y 軸の回転マトリクスを返します。
-     */
-    [[nodiscard]]
-    static constexpr Matrix4x4 RotationY(ValueType rad) noexcept;
-
-    /*!
-     *  @brief          Z 軸の回転マトリクスを取得します。
-     *  @param [in] rad 回転角度 [ラジアン]
-     *  @return         Z 軸の回転マトリクスを返します。
-     */
-    [[nodiscard]]
-    static constexpr Matrix4x4 RotationZ(ValueType rad) noexcept;
-
-public:
-    /*!
-     *  @brief        平行移動マトリクスを取得します。
-     *  @param [in] x X 軸に対する移動量
-     *  @param [in] y Y 軸に対する移動量
-     *  @param [in] z Z 軸に対する移動量
-     *  @return       平行移動マトリクスを返します。
-     */
-    [[nodiscard]]
-    static constexpr Matrix4x4 Translation(ValueType x, ValueType y, ValueType z) noexcept;
 
 public:
     ValueType m_0_0 = static_cast<ValueType>(1);  //!< 0 行 0 列の成分
