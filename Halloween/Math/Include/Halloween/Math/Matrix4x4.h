@@ -119,7 +119,7 @@ public:
      *  @param [in] mtx 比較対象です。
      *  @return         等しい場合は true 、それ以外の場合は false を返します。
      */
-    auto operator==(const Matrix4x4& mtx) const noexcept = default;
+    bool operator==(const Matrix4x4& mtx) const noexcept = default;
 
 public:
     /*!
@@ -306,8 +306,9 @@ public:
     }
 
     /*!
-     *  @brief  転置マトリクスを取得します。
-     *  @return 転置マトリクスを返します。
+     *  @brief   転置マトリクスを取得します。
+     *  @return  転置マトリクスを返します。
+     *  @details 回転マトリクスは、転置マトリクスと逆マトリクスが同一になります。
      */
     [[nodiscard]]
     constexpr Matrix4x4 transpose() const noexcept
