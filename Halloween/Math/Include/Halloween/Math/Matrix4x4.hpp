@@ -240,12 +240,14 @@ constexpr std::optional<Matrix4x4<T>> Matrix4x4<T>::inverse() const noexcept
     const ValueType det = m_0_0 * c_0_0 + m_0_1 * c_0_1 + m_0_2 * c_0_2 + m_0_3 * c_0_3;
     if (det == static_cast<ValueType>(0))
     {
+        // NOTE() 元のマトリクスの行列式が 0 の場合、逆行列は存在しません。
         return std::nullopt;
     }
 
     // 計算速度の向上のため、逆数に変換する
     const ValueType inv_det = static_cast<ValueType>(1) / det;
 
+    // 余因子行列を転置する
     Matrix4x4 mtx{};
     {
         mtx.m_0_0 = c_0_0 * inv_det;
