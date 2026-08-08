@@ -305,6 +305,41 @@ public:
         return mtx;
     }
 
+    /*!
+     *  @brief  転置マトリクスを取得します。
+     *  @return 転置マトリクスを返します。
+     */
+    [[nodiscard]]
+    constexpr Matrix4x4 transpose() const noexcept
+    {
+        Matrix4x4 mtx{};
+        {
+            mtx.m_0_0 = m_0_0;
+            mtx.m_0_1 = m_1_0;
+            mtx.m_0_2 = m_2_0;
+            mtx.m_0_3 = m_3_0;
+        }
+        {
+            mtx.m_1_0 = m_0_1;
+            mtx.m_1_1 = m_1_1;
+            mtx.m_1_2 = m_2_1;
+            mtx.m_1_3 = m_3_1;
+        }
+        {
+            mtx.m_2_0 = m_0_2;
+            mtx.m_2_1 = m_1_2;
+            mtx.m_2_2 = m_2_2;
+            mtx.m_2_3 = m_3_2;
+        }
+        {
+            mtx.m_3_0 = m_0_3;
+            mtx.m_3_1 = m_1_3;
+            mtx.m_3_2 = m_2_3;
+            mtx.m_3_3 = m_3_3;
+        }
+        return mtx;
+    }
+
 public:
     /*!
      *  @brief      *= 演算子です。
