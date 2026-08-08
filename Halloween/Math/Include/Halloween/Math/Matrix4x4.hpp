@@ -363,13 +363,19 @@ constexpr Matrix4x4<T> Matrix4x4<T>::operator*(const Matrix4x4& mtx) const noexc
 template<std::floating_point T>
 constexpr Matrix4x4<T>::VectorType Matrix4x4<T>::operator*(const VectorType& v) const noexcept
 {
+    // NOTE() 計算をしやすくするために、行列の各行をベクトルとして扱う
+    const VectorType row_0 = {m_0_0, m_0_1, m_0_2, m_0_3};
+    const VectorType row_1 = {m_1_0, m_1_1, m_1_2, m_1_3};
+    const VectorType row_2 = {m_2_0, m_2_1, m_2_2, m_2_3};
+    const VectorType row_3 = {m_3_0, m_3_1, m_3_2, m_3_3};
+
     VectorType vec{};
     {
-        vec.x = (v.x * m_0_0) + (v.y * m_0_1) + (v.z * m_0_2) + (v.w * m_0_3);
-        vec.y = (v.x * m_1_0) + (v.y * m_1_1) + (v.z * m_1_2) + (v.w * m_1_3);
-        vec.z = (v.x * m_2_0) + (v.y * m_2_1) + (v.z * m_2_2) + (v.w * m_2_3);
-        vec.w = (v.x * m_3_0) + (v.y * m_3_1) + (v.z * m_3_2) + (v.w * m_3_3);
-    };
+        vec.x = v.dot(row_0);
+        vec.y = v.dot(row_1);
+        vec.z = v.dot(row_2);
+        vec.w = v.dot(row_3);
+    }
     return vec;
 }
 //------------------------------------------------------------------------------
