@@ -311,27 +311,37 @@ constexpr Matrix4x4<T> Matrix4x4<T>::transpose() const noexcept
 template<std::floating_point T>
 constexpr Matrix4x4<T>& Matrix4x4<T>::operator*=(const Matrix4x4& mtx) noexcept
 {
-    const Self tmp = (*this);
+    // NOTE() 計算をしやすくするために、行列の各行をベクトルとして扱う
+    const VectorType row_0 = {m_0_0, m_0_1, m_0_2, m_0_3};
+    const VectorType row_1 = {m_1_0, m_1_1, m_1_2, m_1_3};
+    const VectorType row_2 = {m_2_0, m_2_1, m_2_2, m_2_3};
+    const VectorType row_3 = {m_3_0, m_3_1, m_3_2, m_3_3};
 
-    m_0_0 = (tmp.m_0_0 * mtx.m_0_0) + (tmp.m_0_1 * mtx.m_1_0) + (tmp.m_0_2 * mtx.m_2_0) + (tmp.m_0_3 * mtx.m_3_0);
-    m_0_1 = (tmp.m_0_0 * mtx.m_0_1) + (tmp.m_0_1 * mtx.m_1_1) + (tmp.m_0_2 * mtx.m_2_1) + (tmp.m_0_3 * mtx.m_3_1);
-    m_0_2 = (tmp.m_0_0 * mtx.m_0_2) + (tmp.m_0_1 * mtx.m_1_2) + (tmp.m_0_2 * mtx.m_2_2) + (tmp.m_0_3 * mtx.m_3_2);
-    m_0_3 = (tmp.m_0_0 * mtx.m_0_3) + (tmp.m_0_1 * mtx.m_1_3) + (tmp.m_0_2 * mtx.m_2_3) + (tmp.m_0_3 * mtx.m_3_3);
+    // NOTE() 計算をしやすくするために、行列の各列をベクトルとして扱う
+    const VectorType col_0 = {mtx.m_0_0, mtx.m_1_0, mtx.m_2_0, mtx.m_3_0};
+    const VectorType col_1 = {mtx.m_0_1, mtx.m_1_1, mtx.m_2_1, mtx.m_3_1};
+    const VectorType col_2 = {mtx.m_0_2, mtx.m_1_2, mtx.m_2_2, mtx.m_3_2};
+    const VectorType col_3 = {mtx.m_0_3, mtx.m_1_3, mtx.m_2_3, mtx.m_3_3};
 
-    m_1_0 = (tmp.m_1_0 * mtx.m_0_0) + (tmp.m_1_1 * mtx.m_1_0) + (tmp.m_1_2 * mtx.m_2_0) + (tmp.m_1_3 * mtx.m_3_0);
-    m_1_1 = (tmp.m_1_0 * mtx.m_0_1) + (tmp.m_1_1 * mtx.m_1_1) + (tmp.m_1_2 * mtx.m_2_1) + (tmp.m_1_3 * mtx.m_3_1);
-    m_1_2 = (tmp.m_1_0 * mtx.m_0_2) + (tmp.m_1_1 * mtx.m_1_2) + (tmp.m_1_2 * mtx.m_2_2) + (tmp.m_1_3 * mtx.m_3_2);
-    m_1_3 = (tmp.m_1_0 * mtx.m_0_3) + (tmp.m_1_1 * mtx.m_1_3) + (tmp.m_1_2 * mtx.m_2_3) + (tmp.m_1_3 * mtx.m_3_3);
+    m_0_0 = row_0.dot(col_0);
+    m_0_1 = row_0.dot(col_1);
+    m_0_2 = row_0.dot(col_2);
+    m_0_3 = row_0.dot(col_3);
 
-    m_2_0 = (tmp.m_2_0 * mtx.m_0_0) + (tmp.m_2_1 * mtx.m_1_0) + (tmp.m_2_2 * mtx.m_2_0) + (tmp.m_2_3 * mtx.m_3_0);
-    m_2_1 = (tmp.m_2_0 * mtx.m_0_1) + (tmp.m_2_1 * mtx.m_1_1) + (tmp.m_2_2 * mtx.m_2_1) + (tmp.m_2_3 * mtx.m_3_1);
-    m_2_2 = (tmp.m_2_0 * mtx.m_0_2) + (tmp.m_2_1 * mtx.m_1_2) + (tmp.m_2_2 * mtx.m_2_2) + (tmp.m_2_3 * mtx.m_3_2);
-    m_2_3 = (tmp.m_2_0 * mtx.m_0_3) + (tmp.m_2_1 * mtx.m_1_3) + (tmp.m_2_2 * mtx.m_2_3) + (tmp.m_2_3 * mtx.m_3_3);
+    m_1_0 = row_1.dot(col_0);
+    m_1_1 = row_1.dot(col_1);
+    m_1_2 = row_1.dot(col_2);
+    m_1_3 = row_1.dot(col_3);
 
-    m_3_0 = (tmp.m_3_0 * mtx.m_0_0) + (tmp.m_3_1 * mtx.m_1_0) + (tmp.m_3_2 * mtx.m_2_0) + (tmp.m_3_3 * mtx.m_3_0);
-    m_3_1 = (tmp.m_3_0 * mtx.m_0_1) + (tmp.m_3_1 * mtx.m_1_1) + (tmp.m_3_2 * mtx.m_2_1) + (tmp.m_3_3 * mtx.m_3_1);
-    m_3_2 = (tmp.m_3_0 * mtx.m_0_2) + (tmp.m_3_1 * mtx.m_1_2) + (tmp.m_3_2 * mtx.m_2_2) + (tmp.m_3_3 * mtx.m_3_2);
-    m_3_3 = (tmp.m_3_0 * mtx.m_0_3) + (tmp.m_3_1 * mtx.m_1_3) + (tmp.m_3_2 * mtx.m_2_3) + (tmp.m_3_3 * mtx.m_3_3);
+    m_2_0 = row_2.dot(col_0);
+    m_2_1 = row_2.dot(col_1);
+    m_2_2 = row_2.dot(col_2);
+    m_2_3 = row_2.dot(col_3);
+
+    m_3_0 = row_3.dot(col_0);
+    m_3_1 = row_3.dot(col_1);
+    m_3_2 = row_3.dot(col_2);
+    m_3_3 = row_3.dot(col_3);
 
     return (*this);
 }
