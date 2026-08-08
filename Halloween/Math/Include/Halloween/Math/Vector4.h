@@ -118,10 +118,7 @@ public:
     {
         Self v = *this;
         {
-            v.x += other.x;
-            v.y += other.y;
-            v.z += other.z;
-            v.w += other.w;
+            v += other;
         }
         return v;
     }
@@ -136,10 +133,7 @@ public:
     {
         Self v = *this;
         {
-            v.x -= other.x;
-            v.y -= other.y;
-            v.z -= other.z;
-            v.w -= other.w;
+            v -= other;
         }
         return v;
     }
@@ -154,12 +148,51 @@ public:
     {
         Self v = *this;
         {
-            v.x *= scalar;
-            v.y *= scalar;
-            v.z *= scalar;
-            v.w *= scalar;
+            v *= scalar;
         }
         return v;
+    }
+
+    /*!
+     *  @brief            += 演算子です。
+     *  @param [in] other 加算するベクトルです。
+     *  @return           加算結果の自身の参照を返します。
+     */
+    constexpr Vector4& operator+=(const Vector4& other) noexcept
+    {
+        x += other.x;
+        y += other.y;
+        z += other.z;
+        w += other.w;
+        return *this;
+    }
+
+    /*!
+     *  @brief            -= 演算子です。
+     *  @param [in] other 減算するベクトルです。
+     *  @return           減算結果の自身の参照を返します。
+     */
+    constexpr Vector4& operator-=(const Vector4& other) noexcept
+    {
+        x -= other.x;
+        y -= other.y;
+        z -= other.z;
+        w -= other.w;
+        return *this;
+    }
+
+    /*!
+     *  @brief             *= 演算子です。
+     *  @param [in] scalar 乗算するスカラー値です。
+     *  @return            乗算結果の自身の参照を返します。
+     */
+    constexpr Vector4& operator*=(ValueType scalar) noexcept
+    {
+        x *= scalar;
+        y *= scalar;
+        z *= scalar;
+        w *= scalar;
+        return *this;
     }
 
 public:
@@ -182,10 +215,7 @@ public:
     {
         const LengthType len = length();
 
-        x /= len.value;
-        y /= len.value;
-        z /= len.value;
-        w /= len.value;
+        *this /= len.value;
     }
 
 public:
