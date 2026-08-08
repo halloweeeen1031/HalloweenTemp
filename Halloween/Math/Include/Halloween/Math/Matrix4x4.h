@@ -145,16 +145,17 @@ public:
 
 public:
     /*!
-     *  @brief          == 演算子です。
-     *  @param [in] mtx 比較対象です。
-     *  @return         等しい場合は true 、それ以外の場合は false を返します。
+     *  @brief            == 演算子です。
+     *  @param [in] other 比較対象です。
+     *  @return           等しい場合は true 、それ以外の場合は false を返します。
      */
-    bool operator==(const Matrix4x4& mtx) const noexcept = default;
+    bool operator==(const Matrix4x4& other) const noexcept = default;
 
 public:
     /*!
-     *  @brief  逆マトリクスを取得します。
-     *  @return 逆マトリクスが存在する場合はその値、それ以外の場合は nullopt を返します。
+     *  @brief   逆マトリクスを取得します。
+     *  @return  逆マトリクスを返します。
+     *  @details 逆マトリクスが存在しない場合は無効値として nullopt を返します。
      */
     [[nodiscard]]
     constexpr std::optional<Matrix4x4> inverse() const noexcept;
