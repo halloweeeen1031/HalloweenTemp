@@ -42,6 +42,9 @@
     <ClInclude Include="Include\Halloween\Math\Matrix4x4.h">
       <Filter>ヘッダー ファイル\Matrix</Filter>
     </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\Matrix4x4.hpp">
+      <Filter>ヘッダー ファイル\Matrix</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">

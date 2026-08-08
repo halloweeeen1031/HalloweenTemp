@@ -75,29 +75,9 @@ public:
      *  @param [in] m_3_3_ 3 行 3 列の成分
      */
     explicit constexpr Matrix4x4(ValueType m_0_0_, ValueType m_0_1_, ValueType m_0_2_, ValueType m_0_3_,
-                                 ValueType m_1_0_, ValueType m_1_1_, ValueType m_1_2_, ValueType m_1_3_, 
-                                 ValueType m_2_0_, ValueType m_2_1_, ValueType m_2_2_, ValueType m_2_3_, 
-                                 ValueType m_3_0_, ValueType m_3_1_, ValueType m_3_2_, ValueType m_3_3_) noexcept
-        : m_0_0{m_0_0_}
-        , m_0_1{m_0_1_}
-        , m_0_2{m_0_2_}
-        , m_0_3{m_0_3_}
-
-        , m_1_0{m_1_0_}
-        , m_1_1{m_1_1_}
-        , m_1_2{m_1_2_}
-        , m_1_3{m_1_3_}
-
-        , m_2_0{m_2_0_}
-        , m_2_1{m_2_1_}
-        , m_2_2{m_2_2_}
-        , m_2_3{m_2_3_}
-        
-        , m_3_0{m_3_0_}
-        , m_3_1{m_3_1_}
-        , m_3_2{m_3_2_}
-        , m_3_3{m_3_3_}
-    {}
+                                 ValueType m_1_0_, ValueType m_1_1_, ValueType m_1_2_, ValueType m_1_3_,
+                                 ValueType m_2_0_, ValueType m_2_1_, ValueType m_2_2_, ValueType m_2_3_,
+                                 ValueType m_3_0_, ValueType m_3_1_, ValueType m_3_2_, ValueType m_3_3_) noexcept;
 
     /*!
      *  @brief      コンストラクタです。
@@ -106,12 +86,7 @@ public:
      *  @param [in] row_2 2 行目の成分
      *  @param [in] row_3 3 行目の成分
      */
-    explicit constexpr Matrix4x4(const RowType& row_0, const RowType& row_1, const RowType& row_2, const RowType& row_3) noexcept
-        : Self(row_0.x, row_0.y, row_0.z, row_0.w,
-               row_1.x, row_1.y, row_1.z, row_1.w,
-               row_2.x, row_2.y, row_2.z, row_2.w,
-               row_3.x, row_3.y, row_3.z, row_3.w)
-    {}
+    explicit constexpr Matrix4x4(const RowType& row_0, const RowType& row_1, const RowType& row_2, const RowType& row_3) noexcept;
 
 public:
     /*!
@@ -127,183 +102,7 @@ public:
      *  @return 逆マトリクスが存在する場合はその値、それ以外の場合は nullopt を返します。
      */
     [[nodiscard]]
-    constexpr std::optional<Matrix4x4> inverse() const noexcept
-    {
-        ValueType det = (m_0_0 * m_1_1 * m_2_2 * m_3_3)
-            + (m_0_0 * m_1_2 * m_2_3 * m_3_1)
-            + (m_0_0 * m_1_3 * m_2_1 * m_3_2)
-            
-            + (m_0_1 * m_1_0 * m_2_3 * m_3_2)
-            + (m_0_1 * m_1_2 * m_2_0 * m_3_3)
-            + (m_0_1 * m_1_3 * m_2_2 * m_3_0)
-            
-            + (m_0_2 * m_1_0 * m_2_1 * m_3_3)
-            + (m_0_2 * m_1_1 * m_2_3 * m_3_0)
-            + (m_0_2 * m_1_3 * m_2_0 * m_3_1)
-
-            + (m_0_3 * m_1_0 * m_2_2 * m_3_1)
-            + (m_0_3 * m_1_1 * m_2_0 * m_3_2)
-            + (m_0_3 * m_1_2 * m_2_1 * m_3_0)
-
-            - (m_0_0 * m_1_1 * m_2_3 * m_3_2)
-            - (m_0_0 * m_1_2 * m_2_1 * m_3_3)
-            - (m_0_0 * m_1_3 * m_2_2 * m_3_1)
-
-            - (m_0_1 * m_1_0 * m_2_2 * m_3_3)
-            - (m_0_1 * m_1_2 * m_2_3 * m_3_0)
-            - (m_0_1 * m_1_3 * m_2_0 * m_3_2)
-
-            - (m_0_2 * m_1_0 * m_2_3 * m_3_1)
-            - (m_0_2 * m_1_1 * m_2_0 * m_3_3)
-            - (m_0_2 * m_1_3 * m_2_1 * m_3_0)
-
-            - (m_0_3 * m_1_0 * m_2_1 * m_3_2)
-            - (m_0_3 * m_1_1 * m_2_2 * m_3_0)
-            - (m_0_3 * m_1_2 * m_2_0 * m_3_1);
-
-        if (det == static_cast<ValueType>(0))
-        {
-            return std::nullopt;
-        }
-
-        // 計算速度の向上のため、逆数に変換する
-        det = static_cast<ValueType>(1) / det;
-
-        Matrix4x4 mtx{};
-        {
-            mtx.m_0_0 = (m_1_1 * m_2_2 * m_3_3) 
-                + (m_1_2 * m_2_3 * m_3_1) 
-                + (m_1_3 * m_2_1 * m_3_2)
-                - (m_1_1 * m_2_3 * m_3_2)
-                - (m_1_2 * m_2_1 * m_3_3) 
-                - (m_1_3 * m_2_2 * m_3_1);
-            mtx.m_0_0 *= det;
-
-            mtx.m_0_1 = (m_0_1 * m_2_3 * m_3_2) 
-                + (m_0_2 * m_2_1 * m_3_3) 
-                + (m_0_3 * m_2_2 * m_3_1)
-                - (m_0_1 * m_2_2 * m_3_3) 
-                - (m_0_2 * m_2_3 * m_3_1) 
-                - (m_0_3 * m_2_1 * m_3_2);
-            mtx.m_0_1 *= det;
-
-            mtx.m_0_2 = (m_0_1 * m_1_2 * m_3_3) 
-                + (m_0_2 * m_1_3 * m_3_1) 
-                + (m_0_3 * m_1_1 * m_3_2)
-                - (m_0_1 * m_1_3 * m_3_2) 
-                - (m_0_2 * m_1_1 * m_3_3) 
-                - (m_0_3 * m_1_2 * m_3_1);
-            mtx.m_0_2 *= det;
-
-            mtx.m_0_3 = (m_0_1 * m_1_3 * m_2_2) 
-                + (m_0_2 * m_1_1 * m_2_3) 
-                + (m_0_3 * m_1_2 * m_2_1)
-                - (m_0_1 * m_1_2 * m_2_3) 
-                - (m_0_2 * m_1_3 * m_2_1) 
-                - (m_0_3 * m_1_1 * m_2_2);
-            mtx.m_0_3 *= det;
-        }
-        {
-            mtx.m_1_0 = (m_1_0 * m_2_3 * m_3_2) 
-                + (m_1_2 * m_2_0 * m_3_3) 
-                + (m_1_3 * m_2_2 * m_3_0)
-                - (m_1_0 * m_2_2 * m_3_3) 
-                - (m_1_2 * m_2_3 * m_3_0) 
-                - (m_1_3 * m_2_0 * m_3_2);
-            mtx.m_1_0 *= det;
-
-            mtx.m_1_1 = (m_0_0 * m_2_2 * m_3_3) 
-                + (m_0_2 * m_2_3 * m_3_0) 
-                + (m_0_3 * m_2_0 * m_3_2)
-                - (m_0_0 * m_2_3 * m_3_2) 
-                - (m_0_2 * m_2_0 * m_3_3) 
-                - (m_0_3 * m_2_2 * m_3_0);
-            mtx.m_1_1 *= det;
-
-            mtx.m_1_2 = (m_0_0 * m_1_3 * m_3_2) 
-                + (m_0_2 * m_1_0 * m_3_3) 
-                + (m_0_3 * m_1_2 * m_3_0)
-                - (m_0_0 * m_1_2 * m_3_3) 
-                - (m_0_2 * m_1_3 * m_3_0) 
-                - (m_0_3 * m_1_0 * m_3_2);
-            mtx.m_1_2 *= det;
-
-            mtx.m_1_3 = (m_0_0 * m_1_2 * m_2_3) 
-                + (m_0_2 * m_1_3 * m_2_0) 
-                + (m_0_3 * m_1_0 * m_2_2)
-                - (m_0_0 * m_1_3 * m_2_2) 
-                - (m_0_2 * m_1_0 * m_2_3) 
-                - (m_0_3 * m_1_2 * m_2_0);
-            mtx.m_1_3 *= det;
-        }
-        {
-            mtx.m_2_0 = (m_1_0 * m_2_1 * m_3_3) 
-                + (m_1_1 * m_2_3 * m_3_0) 
-                + (m_1_3 * m_2_0 * m_3_1) 
-                - (m_1_0 * m_2_3 * m_3_1) 
-                - (m_1_1 * m_2_0 * m_3_3) 
-                - (m_1_3 * m_2_1 * m_3_0);
-            mtx.m_2_0 *= det;
-
-            mtx.m_2_1 = (m_0_0 * m_2_3 * m_3_1) 
-                + (m_0_1 * m_2_0 * m_3_3) 
-                + (m_0_3 * m_2_1 * m_3_0)
-                - (m_0_0 * m_2_1 * m_3_3) 
-                - (m_0_1 * m_2_3 * m_3_0) 
-                - (m_0_3 * m_2_0 * m_3_1);
-            mtx.m_2_1 *= det;
-
-            mtx.m_2_2 = (m_0_0 * m_1_1 * m_3_3)
-                + (m_0_1 * m_1_3 * m_3_0)
-                + (m_0_3 * m_1_0 * m_3_1)
-                - (m_0_0 * m_1_3 * m_3_1)
-                - (m_0_1 * m_1_0 * m_3_3)
-                - (m_0_3 * m_1_1 * m_3_0);
-            mtx.m_2_2 *= det;
-
-            mtx.m_2_3 = (m_0_0 * m_1_3 * m_2_1)
-                + (m_0_1 * m_1_0 * m_2_3)
-                + (m_0_3 * m_1_1 * m_2_0)
-                - (m_0_0 * m_1_1 * m_2_3)
-                - (m_0_1 * m_1_3 * m_2_0)
-                - (m_0_3 * m_1_0 * m_2_1);
-            mtx.m_2_3 *= det;
-        }
-        {
-            mtx.m_3_0 = (m_1_0 * m_2_2 * m_3_1) 
-                + (m_1_1 * m_2_0 * m_3_2) 
-                + (m_1_2 * m_2_1 * m_3_0) 
-                - (m_1_0 * m_2_1 * m_3_2) 
-                - (m_1_1 * m_2_2 * m_3_0) 
-                - (m_1_2 * m_2_0 * m_3_1);
-            mtx.m_3_0 *= det;
-
-            mtx.m_3_1 = (m_0_0 * m_2_1 * m_3_2)
-                + (m_0_1 * m_2_2 * m_3_0)
-                + (m_0_2 * m_2_0 * m_3_1)
-                - (m_0_0 * m_2_2 * m_3_1)
-                - (m_0_1 * m_2_0 * m_3_2)
-                - (m_0_2 * m_2_1 * m_3_0);
-            mtx.m_3_1 *= det;
-
-            mtx.m_3_2 = (m_0_0 * m_1_2 * m_3_1)
-                + (m_0_1 * m_1_0 * m_3_2)
-                + (m_0_2 * m_1_1 * m_3_0)
-                - (m_0_0 * m_1_1 * m_3_2)
-                - (m_0_1 * m_1_2 * m_3_0)
-                - (m_0_2 * m_1_0 * m_3_1);
-            mtx.m_3_2 *= det;
-
-            mtx.m_3_3 = (m_0_0 * m_1_1 * m_2_2)
-                + (m_0_1 * m_1_2 * m_2_0)
-                + (m_0_2 * m_1_0 * m_2_1)
-                - (m_0_0 * m_1_2 * m_2_1)
-                - (m_0_1 * m_1_0 * m_2_2)
-                - (m_0_2 * m_1_1 * m_2_0);
-            mtx.m_3_3 *= det;
-        }
-        return mtx;
-    }
+    constexpr std::optional<Matrix4x4> inverse() const noexcept;
 
     /*!
      *  @brief   転置マトリクスを取得します。
@@ -311,35 +110,7 @@ public:
      *  @details 回転マトリクスは、転置マトリクスと逆マトリクスが同一になります。
      */
     [[nodiscard]]
-    constexpr Matrix4x4 transpose() const noexcept
-    {
-        Matrix4x4 mtx{};
-        {
-            mtx.m_0_0 = m_0_0;
-            mtx.m_0_1 = m_1_0;
-            mtx.m_0_2 = m_2_0;
-            mtx.m_0_3 = m_3_0;
-        }
-        {
-            mtx.m_1_0 = m_0_1;
-            mtx.m_1_1 = m_1_1;
-            mtx.m_1_2 = m_2_1;
-            mtx.m_1_3 = m_3_1;
-        }
-        {
-            mtx.m_2_0 = m_0_2;
-            mtx.m_2_1 = m_1_2;
-            mtx.m_2_2 = m_2_2;
-            mtx.m_2_3 = m_3_2;
-        }
-        {
-            mtx.m_3_0 = m_0_3;
-            mtx.m_3_1 = m_1_3;
-            mtx.m_3_2 = m_2_3;
-            mtx.m_3_3 = m_3_3;
-        }
-        return mtx;
-    }
+    constexpr Matrix4x4 transpose() const noexcept;
 
 public:
     /*!
@@ -347,32 +118,7 @@ public:
      *  @param [in] 乗算するマトリクスです。
      *  @return     乗算結果の自身の参照を返します。
      */
-    constexpr Matrix4x4& operator*=(const Matrix4x4& mtx) noexcept
-    {
-        const auto tmp = *this;
-
-        m_0_0 = (tmp.m_0_0 * mtx.m_0_0) + (tmp.m_0_1 * mtx.m_1_0) + (tmp.m_0_2 * mtx.m_2_0) + (tmp.m_0_3 * mtx.m_3_0);
-        m_0_1 = (tmp.m_0_0 * mtx.m_0_1) + (tmp.m_0_1 * mtx.m_1_1) + (tmp.m_0_2 * mtx.m_2_1) + (tmp.m_0_3 * mtx.m_3_1);
-        m_0_2 = (tmp.m_0_0 * mtx.m_0_2) + (tmp.m_0_1 * mtx.m_1_2) + (tmp.m_0_2 * mtx.m_2_2) + (tmp.m_0_3 * mtx.m_3_2);
-        m_0_3 = (tmp.m_0_0 * mtx.m_0_3) + (tmp.m_0_1 * mtx.m_1_3) + (tmp.m_0_2 * mtx.m_2_3) + (tmp.m_0_3 * mtx.m_3_3);
-
-        m_1_0 = (tmp.m_1_0 * mtx.m_0_0) + (tmp.m_1_1 * mtx.m_1_0) + (tmp.m_1_2 * mtx.m_2_0) + (tmp.m_1_3 * mtx.m_3_0);
-        m_1_1 = (tmp.m_1_0 * mtx.m_0_1) + (tmp.m_1_1 * mtx.m_1_1) + (tmp.m_1_2 * mtx.m_2_1) + (tmp.m_1_3 * mtx.m_3_1);
-        m_1_2 = (tmp.m_1_0 * mtx.m_0_2) + (tmp.m_1_1 * mtx.m_1_2) + (tmp.m_1_2 * mtx.m_2_2) + (tmp.m_1_3 * mtx.m_3_2);
-        m_1_3 = (tmp.m_1_0 * mtx.m_0_3) + (tmp.m_1_1 * mtx.m_1_3) + (tmp.m_1_2 * mtx.m_2_3) + (tmp.m_1_3 * mtx.m_3_3);
-
-        m_2_0 = (tmp.m_2_0 * mtx.m_0_0) + (tmp.m_2_1 * mtx.m_1_0) + (tmp.m_2_2 * mtx.m_2_0) + (tmp.m_2_3 * mtx.m_3_0);
-        m_2_1 = (tmp.m_2_0 * mtx.m_0_1) + (tmp.m_2_1 * mtx.m_1_1) + (tmp.m_2_2 * mtx.m_2_1) + (tmp.m_2_3 * mtx.m_3_1);
-        m_2_2 = (tmp.m_2_0 * mtx.m_0_2) + (tmp.m_2_1 * mtx.m_1_2) + (tmp.m_2_2 * mtx.m_2_2) + (tmp.m_2_3 * mtx.m_3_2);
-        m_2_3 = (tmp.m_2_0 * mtx.m_0_3) + (tmp.m_2_1 * mtx.m_1_3) + (tmp.m_2_2 * mtx.m_2_3) + (tmp.m_2_3 * mtx.m_3_3);
-
-        m_3_0 = (tmp.m_3_0 * mtx.m_0_0) + (tmp.m_3_1 * mtx.m_1_0) + (tmp.m_3_2 * mtx.m_2_0) + (tmp.m_3_3 * mtx.m_3_0);
-        m_3_1 = (tmp.m_3_0 * mtx.m_0_1) + (tmp.m_3_1 * mtx.m_1_1) + (tmp.m_3_2 * mtx.m_2_1) + (tmp.m_3_3 * mtx.m_3_1);
-        m_3_2 = (tmp.m_3_0 * mtx.m_0_2) + (tmp.m_3_1 * mtx.m_1_2) + (tmp.m_3_2 * mtx.m_2_2) + (tmp.m_3_3 * mtx.m_3_2);
-        m_3_3 = (tmp.m_3_0 * mtx.m_0_3) + (tmp.m_3_1 * mtx.m_1_3) + (tmp.m_3_2 * mtx.m_2_3) + (tmp.m_3_3 * mtx.m_3_3);
-        
-        return *this;
-    }
+    constexpr Matrix4x4& operator*=(const Matrix4x4& mtx) noexcept;
 
     /*!
      *  @brief      * 演算子です。
@@ -380,14 +126,7 @@ public:
      *  @return     乗算結果のマトリクスを返します。
      */
     [[nodiscard]]
-    constexpr Matrix4x4 operator*(const Matrix4x4& mtx) const noexcept
-    {
-        Self tmp = *this;
-        {
-            tmp *= mtx;
-        }
-        return tmp;
-    }
+    constexpr Matrix4x4 operator*(const Matrix4x4& mtx) const noexcept;
 
 public:
     /*!
@@ -396,17 +135,7 @@ public:
      *  @return       乗算結果のベクトルを返します。
      */
     [[nodiscard]]
-    constexpr VectorType operator*(const VectorType& v) const noexcept
-    {
-        VectorType vec{};
-        {
-            vec.x = (v.x * m_0_0) + (v.y * m_0_1) + (v.z * m_0_2) + (v.w * m_0_3);
-            vec.y = (v.x * m_1_0) + (v.y * m_1_1) + (v.z * m_1_2) + (v.w * m_1_3);
-            vec.z = (v.x * m_2_0) + (v.y * m_2_1) + (v.z * m_2_2) + (v.w * m_2_3);
-            vec.w = (v.x * m_3_0) + (v.y * m_3_1) + (v.z * m_3_2) + (v.w * m_3_3);
-        };
-        return vec;
-    }
+    constexpr VectorType operator*(const VectorType& v) const noexcept;
 
 public:
     /*!
@@ -414,14 +143,7 @@ public:
      *  @return 単位マトリクスを返します。
      */
     [[nodiscard]]
-    static constexpr Matrix4x4 Identity() noexcept
-    {
-        // Matrix4x4 mtx{};
-        // {
-        //     mtx.m_0_0 = mtx.m_1_1 = mtx.m_2_2 = mtx.m_3_3 = static_cast<ValueType>(1);
-        // }
-        return {};
-    }
+    static constexpr Matrix4x4 Identity() noexcept;
 
 public:
     /*!
@@ -432,84 +154,32 @@ public:
      *  @return       スケーリングマトリクスを返します。
      */
     [[nodiscard]]
-    static constexpr Matrix4x4 Scale(ValueType x, ValueType y, ValueType z) noexcept
-    {
-        Matrix4x4 mtx{};
-        {
-            // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
-            mtx.m_0_0 = x;
-            mtx.m_1_1 = y;
-            mtx.m_2_2 = z;
-        }
-        return mtx;
-    }
+    static constexpr Matrix4x4 Scale(ValueType x, ValueType y, ValueType z) noexcept;
 
 public:
     /*!
      *  @brief          X 軸の回転マトリクスを取得します。
-     *  @param [in] rad 回転角度 [rad]
+     *  @param [in] rad 回転角度 [ラジアン]
      *  @return         X 軸の回転マトリクスを返します。
      */
     [[nodiscard]]
-    static constexpr Matrix4x4 RotationX(ValueType rad) noexcept
-    {
-        const ValueType cos = std::cos(rad);
-        const ValueType sin = std::sin(rad);
-
-        Matrix4x4 mtx{};
-        {
-            // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
-            mtx.m_1_1 = cos;
-            mtx.m_1_2 = -sin;
-            mtx.m_2_1 = sin;
-            mtx.m_2_2 = cos;
-        }
-        return mtx;
-    }
+    static constexpr Matrix4x4 RotationX(ValueType rad) noexcept;
 
     /*!
      *  @brief          Y 軸の回転マトリクスを取得します。
-     *  @param [in] rad 回転角度 [rad]
+     *  @param [in] rad 回転角度 [ラジアン]
      *  @return         Y 軸の回転マトリクスを返します。
      */
     [[nodiscard]]
-    static constexpr Matrix4x4 RotationY(ValueType rad) noexcept
-    {
-        const ValueType cos = std::cos(rad);
-        const ValueType sin = std::sin(rad);
-
-        Matrix4x4 mtx{};
-        {
-            // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
-            mtx.m_0_0 = cos;
-            mtx.m_0_2 = sin;
-            mtx.m_2_0 = -sin;
-            mtx.m_2_2 = cos;
-        }
-        return mtx;
-    }
+    static constexpr Matrix4x4 RotationY(ValueType rad) noexcept;
 
     /*!
      *  @brief          Z 軸の回転マトリクスを取得します。
-     *  @param [in] rad 回転角度 [rad]
+     *  @param [in] rad 回転角度 [ラジアン]
      *  @return         Z 軸の回転マトリクスを返します。
      */
     [[nodiscard]]
-    static constexpr Matrix4x4 RotationZ(ValueType rad) noexcept
-    {
-        const ValueType cos = std::cos(rad);
-        const ValueType sin = std::sin(rad);
-
-        Matrix4x4 mtx{};
-        {
-            // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
-            mtx.m_0_0 = cos;
-            mtx.m_0_1 = -sin;
-            mtx.m_1_0 = sin;
-            mtx.m_1_1 = cos;
-        }
-        return mtx;
-    }
+    static constexpr Matrix4x4 RotationZ(ValueType rad) noexcept;
 
 public:
     /*!
@@ -520,17 +190,7 @@ public:
      *  @return       平行移動マトリクスを返します。
      */
     [[nodiscard]]
-    static constexpr Matrix4x4 Translation(ValueType x, ValueType y, ValueType z) noexcept
-    {
-        Matrix4x4 mtx{};
-        {
-            // NOTE() デフォルトは単位マトリクスのため、必要な成分のみ設定する
-            mtx.m_0_3 = x;
-            mtx.m_1_3 = y;
-            mtx.m_2_3 = z;
-        }
-        return mtx;
-    }
+    static constexpr Matrix4x4 Translation(ValueType x, ValueType y, ValueType z) noexcept;
 
 public:
     ValueType m_0_0 = static_cast<ValueType>(1);  //!< 0 行 0 列の成分
@@ -564,3 +224,4 @@ using Matrix4x4ld = Matrix4x4<long double>;
 //------------------------------------------------------------------------------
 } // namespace halloween::math
 //------------------------------------------------------------------------------
+#include "Halloween/Math/Matrix4x4.hpp"
