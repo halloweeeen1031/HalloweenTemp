@@ -11,7 +11,6 @@
 #include "Halloween/Math/Vector4.h"
 
 // std
-#include <cmath>
 #include <concepts>
 #include <optional>
 //------------------------------------------------------------------------------
@@ -31,6 +30,11 @@ private:
      *  @brief 自分自身の型です。
      */
     using Self = Matrix4x4;
+
+private:
+    // TODO() 共通定義に移行する
+    static constexpr T cZero = static_cast<T>(0);  //!< ゼロ値です。
+    static constexpr T cOne  = static_cast<T>(1);  //!< 単位値です。
 
 public:
     /*!
@@ -194,25 +198,25 @@ public:
     constexpr VectorType operator*(const VectorType& v) const noexcept;
 
 public:
-    ValueType m_0_0 = static_cast<ValueType>(0);  //!< 0 行 0 列の成分
-    ValueType m_0_1 = static_cast<ValueType>(0);  //!< 0 行 1 列の成分
-    ValueType m_0_2 = static_cast<ValueType>(0);  //!< 0 行 2 列の成分
-    ValueType m_0_3 = static_cast<ValueType>(0);  //!< 0 行 3 列の成分
+    ValueType m_0_0 = cZero;  //!< 0 行 0 列の成分
+    ValueType m_0_1 = cZero;  //!< 0 行 1 列の成分
+    ValueType m_0_2 = cZero;  //!< 0 行 2 列の成分
+    ValueType m_0_3 = cZero;  //!< 0 行 3 列の成分
 
-    ValueType m_1_0 = static_cast<ValueType>(0);  //!< 1 行 0 列の成分
-    ValueType m_1_1 = static_cast<ValueType>(0);  //!< 1 行 1 列の成分
-    ValueType m_1_2 = static_cast<ValueType>(0);  //!< 1 行 2 列の成分
-    ValueType m_1_3 = static_cast<ValueType>(0);  //!< 1 行 3 列の成分
+    ValueType m_1_0 = cZero;  //!< 1 行 0 列の成分
+    ValueType m_1_1 = cZero;  //!< 1 行 1 列の成分
+    ValueType m_1_2 = cZero;  //!< 1 行 2 列の成分
+    ValueType m_1_3 = cZero;  //!< 1 行 3 列の成分
 
-    ValueType m_2_0 = static_cast<ValueType>(0);  //!< 2 行 0 列の成分
-    ValueType m_2_1 = static_cast<ValueType>(0);  //!< 2 行 1 列の成分
-    ValueType m_2_2 = static_cast<ValueType>(0);  //!< 2 行 2 列の成分
-    ValueType m_2_3 = static_cast<ValueType>(0);  //!< 2 行 3 列の成分
+    ValueType m_2_0 = cZero;  //!< 2 行 0 列の成分
+    ValueType m_2_1 = cZero;  //!< 2 行 1 列の成分
+    ValueType m_2_2 = cZero;  //!< 2 行 2 列の成分
+    ValueType m_2_3 = cZero;  //!< 2 行 3 列の成分
 
-    ValueType m_3_0 = static_cast<ValueType>(0);  //!< 3 行 0 列の成分
-    ValueType m_3_1 = static_cast<ValueType>(0);  //!< 3 行 1 列の成分
-    ValueType m_3_2 = static_cast<ValueType>(0);  //!< 3 行 2 列の成分
-    ValueType m_3_3 = static_cast<ValueType>(0);  //!< 3 行 3 列の成分
+    ValueType m_3_0 = cZero;  //!< 3 行 0 列の成分
+    ValueType m_3_1 = cZero;  //!< 3 行 1 列の成分
+    ValueType m_3_2 = cZero;  //!< 3 行 2 列の成分
+    ValueType m_3_3 = cZero;  //!< 3 行 3 列の成分
 };
 //------------------------------------------------------------------------------
 /*!
