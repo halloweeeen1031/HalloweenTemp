@@ -115,10 +115,58 @@ public:
 public:
     /*!
      *  @brief            == 演算子です。
-     *  @param [in] other 比較対象です。
+     *  @param [in] mtx 比較対象です。
      *  @return           等しい場合は true 、それ以外の場合は false を返します。
      */
-    auto operator==(const Matrix4x4& other) const noexcept = default;
+    auto operator==(const Matrix4x4& mtx) const noexcept = default;
+
+public:
+    /*!
+     *  @brief      *= 演算子です。
+     *  @param [in] 乗算するマトリクスです。
+     *  @return     乗算結果の自身の参照を返します。
+     */
+    constexpr Matrix4x4& operator*=(const Matrix4x4& mtx) noexcept
+    {
+        const auto tmp = *this;
+
+        m_0_0 = (tmp.m_0_0 * mtx.m_0_0) + (tmp.m_0_1 * mtx.m_1_0) + (tmp.m_0_2 * mtx.m_2_0) + (tmp.m_0_3 * mtx.m_3_0);
+        m_0_1 = (tmp.m_0_0 * mtx.m_0_1) + (tmp.m_0_1 * mtx.m_1_1) + (tmp.m_0_2 * mtx.m_2_1) + (tmp.m_0_3 * mtx.m_3_1);
+        m_0_2 = (tmp.m_0_0 * mtx.m_0_2) + (tmp.m_0_1 * mtx.m_1_2) + (tmp.m_0_2 * mtx.m_2_2) + (tmp.m_0_3 * mtx.m_3_2);
+        m_0_3 = (tmp.m_0_0 * mtx.m_0_3) + (tmp.m_0_1 * mtx.m_1_3) + (tmp.m_0_2 * mtx.m_2_3) + (tmp.m_0_3 * mtx.m_3_3);
+
+        m_1_0 = (tmp.m_1_0 * mtx.m_0_0) + (tmp.m_1_1 * mtx.m_1_0) + (tmp.m_1_2 * mtx.m_2_0) + (tmp.m_1_3 * mtx.m_3_0);
+        m_1_1 = (tmp.m_1_0 * mtx.m_0_1) + (tmp.m_1_1 * mtx.m_1_1) + (tmp.m_1_2 * mtx.m_2_1) + (tmp.m_1_3 * mtx.m_3_1);
+        m_1_2 = (tmp.m_1_0 * mtx.m_0_2) + (tmp.m_1_1 * mtx.m_1_2) + (tmp.m_1_2 * mtx.m_2_2) + (tmp.m_1_3 * mtx.m_3_2);
+        m_1_3 = (tmp.m_1_0 * mtx.m_0_3) + (tmp.m_1_1 * mtx.m_1_3) + (tmp.m_1_2 * mtx.m_2_3) + (tmp.m_1_3 * mtx.m_3_3);
+
+        m_2_0 = (tmp.m_2_0 * mtx.m_0_0) + (tmp.m_2_1 * mtx.m_1_0) + (tmp.m_2_2 * mtx.m_2_0) + (tmp.m_2_3 * mtx.m_3_0);
+        m_2_1 = (tmp.m_2_0 * mtx.m_0_1) + (tmp.m_2_1 * mtx.m_1_1) + (tmp.m_2_2 * mtx.m_2_1) + (tmp.m_2_3 * mtx.m_3_1);
+        m_2_2 = (tmp.m_2_0 * mtx.m_0_2) + (tmp.m_2_1 * mtx.m_1_2) + (tmp.m_2_2 * mtx.m_2_2) + (tmp.m_2_3 * mtx.m_3_2);
+        m_2_3 = (tmp.m_2_0 * mtx.m_0_3) + (tmp.m_2_1 * mtx.m_1_3) + (tmp.m_2_2 * mtx.m_2_3) + (tmp.m_2_3 * mtx.m_3_3);
+
+        m_3_0 = (tmp.m_3_0 * mtx.m_0_0) + (tmp.m_3_1 * mtx.m_1_0) + (tmp.m_3_2 * mtx.m_2_0) + (tmp.m_3_3 * mtx.m_3_0);
+        m_3_1 = (tmp.m_3_0 * mtx.m_0_1) + (tmp.m_3_1 * mtx.m_1_1) + (tmp.m_3_2 * mtx.m_2_1) + (tmp.m_3_3 * mtx.m_3_1);
+        m_3_2 = (tmp.m_3_0 * mtx.m_0_2) + (tmp.m_3_1 * mtx.m_1_2) + (tmp.m_3_2 * mtx.m_2_2) + (tmp.m_3_3 * mtx.m_3_2);
+        m_3_3 = (tmp.m_3_0 * mtx.m_0_3) + (tmp.m_3_1 * mtx.m_1_3) + (tmp.m_3_2 * mtx.m_2_3) + (tmp.m_3_3 * mtx.m_3_3);
+        
+        return *this;
+    }
+
+    /*!
+     *  @brief      * 演算子です。
+     *  @param [in] 乗算するマトリクスです。
+     *  @return     乗算結果のマトリクスを返します。
+     */
+    [[nodiscard]]
+    constexpr Matrix4x4 operator*(const Matrix4x4& mtx) const noexcept
+    {
+        Self tmp = *this;
+        {
+            tmp *= mtx;
+        }
+        return tmp;
+    }
 
 public:
     /*!
