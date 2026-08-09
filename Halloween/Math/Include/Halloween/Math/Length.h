@@ -29,7 +29,7 @@ public:
     /*!
      *  @brief スカラーの型です。
      */
-    using ScalarType = T;
+    using ScalarType = ValueType;
 
 public:
     /*!
