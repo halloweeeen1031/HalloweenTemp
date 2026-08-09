@@ -25,9 +25,7 @@ template<std::floating_point T>
 struct Matrix4x4 final
 {
 private:
-    /*!
-     *  @brief 自分自身の型です。
-     */
+    //!< 自分自身の型です。
     using Self = Matrix4x4;
 
 private:
@@ -62,9 +60,9 @@ public:
 public:
     /*!
     *  @brief        スケーリング行列を取得します。
-    *  @param [in] x X 軸のスケーリング値
-    *  @param [in] y Y 軸のスケーリング値
-    *  @param [in] z Z 軸のスケーリング値
+    *  @param [in] x X 軸のスケーリング値です。
+    *  @param [in] y Y 軸のスケーリング値です。
+    *  @param [in] z Z 軸のスケーリング値です。
     *  @return       スケーリング行列を返します。
     */
     [[nodiscard]]
@@ -73,7 +71,7 @@ public:
 public:
     /*!
     *  @brief          X 軸の回転行列を取得します。
-    *  @param [in] rad 回転角度 [ラジアン]
+    *  @param [in] rad 回転角度 [ラジアン] です。
     *  @return         X 軸の回転行列を返します。
     */
     [[nodiscard]]
@@ -81,7 +79,7 @@ public:
 
     /*!
     *  @brief          Y 軸の回転行列を取得します。
-    *  @param [in] rad 回転角度 [ラジアン]
+    *  @param [in] rad 回転角度 [ラジアン] です。
     *  @return         Y 軸の回転行列を返します。
     */
     [[nodiscard]]
@@ -89,7 +87,7 @@ public:
 
     /*!
     *  @brief          Z 軸の回転行列を取得します。
-    *  @param [in] rad 回転角度 [ラジアン]
+    *  @param [in] rad 回転角度 [ラジアン] です。
     *  @return         Z 軸の回転行列を返します。
     */
     [[nodiscard]]
@@ -98,9 +96,9 @@ public:
 public:
     /*!
     *  @brief        平行移動行列を取得します。
-    *  @param [in] x X 軸に対する移動量
-    *  @param [in] y Y 軸に対する移動量
-    *  @param [in] z Z 軸に対する移動量
+    *  @param [in] x X 軸に対する移動量です。
+    *  @param [in] y Y 軸に対する移動量です。
+    *  @param [in] z Z 軸に対する移動量です。
     *  @return       平行移動行列を返します。
     */
     [[nodiscard]]
@@ -111,27 +109,29 @@ public:
      *  @brief   コンストラクタです。
      *  @details ゼロ行列を初期値として設定します。
      */
+    [[nodiscard]]
     explicit constexpr Matrix4x4() noexcept = default;
 
     /*!
      *  @brief             コンストラクタです。
-     *  @param [in] m_0_0_ 0 行 0 列の成分
-     *  @param [in] m_0_1_ 0 行 1 列の成分
-     *  @param [in] m_0_2_ 0 行 2 列の成分
-     *  @param [in] m_0_3_ 0 行 3 列の成分
-     *  @param [in] m_1_0_ 1 行 0 列の成分
-     *  @param [in] m_1_1_ 1 行 1 列の成分
-     *  @param [in] m_1_2_ 1 行 2 列の成分
-     *  @param [in] m_1_3_ 1 行 3 列の成分
-     *  @param [in] m_2_0_ 2 行 0 列の成分
-     *  @param [in] m_2_1_ 2 行 1 列の成分
-     *  @param [in] m_2_2_ 2 行 2 列の成分
-     *  @param [in] m_2_3_ 2 行 3 列の成分
-     *  @param [in] m_3_0_ 3 行 0 列の成分
-     *  @param [in] m_3_1_ 3 行 1 列の成分
-     *  @param [in] m_3_2_ 3 行 2 列の成分
-     *  @param [in] m_3_3_ 3 行 3 列の成分
+     *  @param [in] m_0_0_ 0 行 0 列の成分です。
+     *  @param [in] m_0_1_ 0 行 1 列の成分です。
+     *  @param [in] m_0_2_ 0 行 2 列の成分です。
+     *  @param [in] m_0_3_ 0 行 3 列の成分です。
+     *  @param [in] m_1_0_ 1 行 0 列の成分です。
+     *  @param [in] m_1_1_ 1 行 1 列の成分です。
+     *  @param [in] m_1_2_ 1 行 2 列の成分です。
+     *  @param [in] m_1_3_ 1 行 3 列の成分です。
+     *  @param [in] m_2_0_ 2 行 0 列の成分です。
+     *  @param [in] m_2_1_ 2 行 1 列の成分です。
+     *  @param [in] m_2_2_ 2 行 2 列の成分です。
+     *  @param [in] m_2_3_ 2 行 3 列の成分です。
+     *  @param [in] m_3_0_ 3 行 0 列の成分です。
+     *  @param [in] m_3_1_ 3 行 1 列の成分です。
+     *  @param [in] m_3_2_ 3 行 2 列の成分です。
+     *  @param [in] m_3_3_ 3 行 3 列の成分です。
      */
+    [[nodiscard]]
     explicit constexpr Matrix4x4(ValueType m_0_0_, ValueType m_0_1_, ValueType m_0_2_, ValueType m_0_3_,
                                  ValueType m_1_0_, ValueType m_1_1_, ValueType m_1_2_, ValueType m_1_3_,
                                  ValueType m_2_0_, ValueType m_2_1_, ValueType m_2_2_, ValueType m_2_3_,
@@ -139,17 +139,18 @@ public:
 
     /*!
      *  @brief            コンストラクタです。
-     *  @param [in] row_0 0 行目の成分
-     *  @param [in] row_1 1 行目の成分
-     *  @param [in] row_2 2 行目の成分
-     *  @param [in] row_3 3 行目の成分
+     *  @param [in] row_0 0 行目の成分です。
+     *  @param [in] row_1 1 行目の成分です。
+     *  @param [in] row_2 2 行目の成分です。
+     *  @param [in] row_3 3 行目の成分です。
      */
+    [[nodiscard]]
     explicit constexpr Matrix4x4(const RowType& row_0, const RowType& row_1, const RowType& row_2, const RowType& row_3) noexcept;
 
 public:
     /*!
      *  @brief            行の成分を取得します。
-     *  @param [in] index 行のインデックス
+     *  @param [in] index 行のインデックスです。
      *  @return           指定インデックスの行の成分を返します。
      */
     [[nodiscard]]
@@ -157,7 +158,7 @@ public:
 
     /*!
     *  @brief            列の成分を取得します。
-    *  @param [in] index 列のインデックス
+    *  @param [in] index 列のインデックスです。
     *  @return           指定インデックスの列の成分を返します。
     */
     [[nodiscard]]
