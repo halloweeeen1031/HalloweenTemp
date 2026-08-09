@@ -172,6 +172,7 @@
     <ClInclude Include="Include\Halloween\Math\Matrix4x4.h" />
     <ClInclude Include="Include\Halloween\Math\Matrix4x4.hpp" />
     <ClInclude Include="Include\Halloween\Math\Position2.h" />
+    <ClInclude Include="Include\Halloween\Math\Vector2.hpp" />
     <ClInclude Include="Include\Halloween\Math\Vector4.h" />
     <ClInclude Include="Include\Halloween\Math\Vector4.hpp" />
     <ClInclude Include="pch.h" />
