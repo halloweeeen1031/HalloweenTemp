@@ -206,7 +206,34 @@ constexpr Matrix4x4<T>::VectorType Matrix4x4<T>::getRow(std::uint8_t index) cons
     }
 
     assert(false && "行のインデックスが範囲外です。");
-    return ValueType();
+    return VectorType();
+}
+//------------------------------------------------------------------------------
+template<std::floating_point T>
+constexpr Matrix4x4<T>::VectorType Matrix4x4<T>::getColumn(std::uint8_t index) const noexcept
+{
+    switch (index)
+    {
+    case 0:
+    {
+        return VectorType(m_0_0, m_1_0, m_2_0, m_3_0);
+    }
+    case 1:
+    {
+        return VectorType(m_0_1, m_1_1, m_2_1, m_3_1);
+    }
+    case 2:
+    {
+        return VectorType(m_0_2, m_1_2, m_2_2, m_3_2);
+    }
+    case 3:
+    {
+        return VectorType(m_0_3, m_1_3, m_2_3, m_3_3);
+    }
+    }
+
+    assert(false && "列のインデックスが範囲外です。");
+    return VectorType();
 }
 //------------------------------------------------------------------------------
 /*!
@@ -350,10 +377,10 @@ constexpr Matrix4x4<T>& Matrix4x4<T>::operator*=(const Matrix4x4& mtx) noexcept
     const VectorType row_3 = getRow(3);
 
     // NOTE() 計算をしやすくするために、行列の各列をベクトルとして扱う
-    const VectorType col_0 = {mtx.m_0_0, mtx.m_1_0, mtx.m_2_0, mtx.m_3_0};
-    const VectorType col_1 = {mtx.m_0_1, mtx.m_1_1, mtx.m_2_1, mtx.m_3_1};
-    const VectorType col_2 = {mtx.m_0_2, mtx.m_1_2, mtx.m_2_2, mtx.m_3_2};
-    const VectorType col_3 = {mtx.m_0_3, mtx.m_1_3, mtx.m_2_3, mtx.m_3_3};
+    const VectorType col_0 = getColumn(0);
+    const VectorType col_1 = getColumn(1);
+    const VectorType col_2 = getColumn(2);
+    const VectorType col_3 = getColumn(3);
 
     m_0_0 = row_0.dot(col_0);
     m_0_1 = row_0.dot(col_1);

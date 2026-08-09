@@ -153,7 +153,16 @@ public:
      *  @param [in] index 行のインデックス
      *  @return           指定インデックスの行の成分を返します。
      */
-    VectorType getRow(std::uint8_t index) const noexcept;
+    [[nodiscard]]
+    constexpr VectorType getRow(std::uint8_t index) const noexcept;
+
+    /*!
+    *  @brief            列の成分を取得します。
+    *  @param [in] index 列のインデックス
+    *  @return           指定インデックスの列の成分を返します。
+    */
+    [[nodiscard]]
+    constexpr VectorType getColumn(std::uint8_t index) const noexcept;
 
 public:
     /*!
