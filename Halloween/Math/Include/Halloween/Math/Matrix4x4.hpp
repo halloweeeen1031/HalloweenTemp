@@ -40,12 +40,11 @@ constexpr Matrix4x4<T> Matrix4x4<T>::Identity() noexcept
 template<std::floating_point T>
 constexpr Matrix4x4<T> Matrix4x4<T>::Scale(const ValueType x, const ValueType y, const ValueType z) noexcept
 {
-    Matrix4x4 mtx{};
+    Matrix4x4 mtx = Identity();
     {
         mtx.m_0_0 = x;
         mtx.m_1_1 = y;
         mtx.m_2_2 = z;
-        mtx.m_3_3 = cOne;
     }
     return mtx;
 }
@@ -57,20 +56,16 @@ constexpr Matrix4x4<T> Matrix4x4<T>::Scale(const ValueType x, const ValueType y,
 template<std::floating_point T>
 constexpr Matrix4x4<T> Matrix4x4<T>::RotationX(const ValueType rad) noexcept
 {
-    const ValueType cos = std::cos(rad);
-    const ValueType sin = std::sin(rad);
-
-    Matrix4x4 mtx{};
+    Matrix4x4 mtx = Identity();
     {
-        mtx.m_0_0 = cOne;
+        const ValueType cos = std::cos(rad);
+        const ValueType sin = std::sin(rad);
 
         mtx.m_1_1 = cos;
         mtx.m_1_2 = -sin;
 
         mtx.m_2_1 = sin;
         mtx.m_2_2 = cos;
-
-        mtx.m_3_3 = cOne;
     }
     return mtx;
 }
@@ -78,20 +73,16 @@ constexpr Matrix4x4<T> Matrix4x4<T>::RotationX(const ValueType rad) noexcept
 template<std::floating_point T>
 constexpr Matrix4x4<T> Matrix4x4<T>::RotationY(const ValueType rad) noexcept
 {
-    const ValueType cos = std::cos(rad);
-    const ValueType sin = std::sin(rad);
-
-    Matrix4x4 mtx{};
+    Matrix4x4 mtx = Identity();
     {
+        const ValueType cos = std::cos(rad);
+        const ValueType sin = std::sin(rad);
+
         mtx.m_0_0 = cos;
         mtx.m_0_2 = sin;
 
-        mtx.m_1_1 = cOne;
-
         mtx.m_2_0 = -sin;
         mtx.m_2_2 = cos;
-
-        mtx.m_3_3 = cOne;
     }
     return mtx;
 }
@@ -99,20 +90,16 @@ constexpr Matrix4x4<T> Matrix4x4<T>::RotationY(const ValueType rad) noexcept
 template<std::floating_point T>
 constexpr Matrix4x4<T> Matrix4x4<T>::RotationZ(const ValueType rad) noexcept
 {
-    const ValueType cos = std::cos(rad);
-    const ValueType sin = std::sin(rad);
-
-    Matrix4x4 mtx{};
+    Matrix4x4 mtx = Identity();
     {
+        const ValueType cos = std::cos(rad);
+        const ValueType sin = std::sin(rad);
+
         mtx.m_0_0 = cos;
         mtx.m_0_1 = -sin;
 
         mtx.m_1_0 = sin;
         mtx.m_1_1 = cos;
-
-        mtx.m_2_2 = cOne;
-
-        mtx.m_3_3 = cOne;
     }
     return mtx;
 }
@@ -124,18 +111,11 @@ constexpr Matrix4x4<T> Matrix4x4<T>::RotationZ(const ValueType rad) noexcept
 template<std::floating_point T>
 constexpr Matrix4x4<T> Matrix4x4<T>::Translation(const ValueType x, const ValueType y, const ValueType z) noexcept
 {
-    Matrix4x4 mtx{};
+    Matrix4x4 mtx = Identity();
     {
-        mtx.m_0_0 = cOne;
         mtx.m_0_3 = x;
-     
-        mtx.m_1_1 = cOne;
         mtx.m_1_3 = y;
-        
-        mtx.m_2_2 = cOne;
         mtx.m_2_3 = z;
-
-        mtx.m_3_3 = cOne;
     }
     return mtx;
 }

@@ -19,7 +19,6 @@ namespace halloween::math {
 /*!
  *  @brief    行列を表します。
  *  @details  行優先です。
-              列ベクトルを使用して、4x4 の行列を表します。
  *  @tparam T 浮動小数点数型です。
  */
 template<std::floating_point T>
