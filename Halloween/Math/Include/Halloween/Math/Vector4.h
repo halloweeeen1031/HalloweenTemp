@@ -81,30 +81,30 @@ public:
 
     /*!
      *  @brief         コンストラクタです。
-     *  @param [in] x_ X 成分
-     *  @param [in] y_ Y 成分
-     *  @param [in] z_ Z 成分
-     *  @param [in] w_ W 成分
+     *  @param [in] x_ X 成分です。
+     *  @param [in] y_ Y 成分です。
+     *  @param [in] z_ Z 成分です。
+     *  @param [in] w_ W 成分です。
      */
     [[nodiscard]]
     explicit constexpr Vector4(ValueType x_, ValueType y_, ValueType z_, ValueType w_) noexcept;
 
     /*!
      *  @brief         座標として初期化します。
-     *  @param [in]    タグ
-     *  @param [in] x_ X 成分
-     *  @param [in] y_ Y 成分
-     *  @param [in] z_ Z 成分
+     *  @param [in]    タグです。
+     *  @param [in] x_ X 成分です。
+     *  @param [in] y_ Y 成分です。
+     *  @param [in] z_ Z 成分です。
      */
     [[nodiscard]]
     explicit constexpr Vector4(PositionTag, ValueType x_, ValueType y_, ValueType z_) noexcept;
 
     /*!
      *  @brief         ベクトルとして初期化します。
-     *  @param [in]    タグ
-     *  @param [in] x_ X 成分
-     *  @param [in] y_ Y 成分
-     *  @param [in] z_ Z 成分
+     *  @param [in]    タグです。
+     *  @param [in] x_ X 成分です。
+     *  @param [in] y_ Y 成分です。
+     *  @param [in] z_ Z 成分です。
      */
     [[nodiscard]]
     explicit constexpr Vector4(VectorTag, ValueType x_, ValueType y_, ValueType z_) noexcept;
@@ -144,6 +144,7 @@ public:
      *  @param [in] other 比較対象です。
      *  @return           比較結果を返します。
      */
+    [[nordiscard]]
     auto operator<=>(const Vector4& other) const noexcept = default;
 
 public:

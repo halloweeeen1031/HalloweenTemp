@@ -73,7 +73,7 @@ constexpr void Vector4<T>::normalize() noexcept
 template<std::floating_point T>
 constexpr Vector4<T>::ValueType Vector4<T>::dot(const Vector4& v) const noexcept
 {
-    const ValueType d = (x * v.x) + (y * v.y) + (z * v.z) + (w * v.w);
+    const ValueType d = ((x * v.x) + (y * v.y) + (z * v.z) + (w * v.w));
     return d;
 }
 //------------------------------------------------------------------------------
@@ -83,9 +83,9 @@ constexpr Vector4<T> Vector4<T>::cross(const Vector4& v) const noexcept
     const Vector4 c
     {
         cVectorTag,
-        (y * v.z) - (z * v.y),
-        (z * v.x) - (x * v.z),
-        (x * v.y) - (y * v.x)
+        ((y * v.z) - (z * v.y)),
+        ((z * v.x) - (x * v.z)),
+        ((x * v.y) - (y * v.x))
     };
     return c;
 }
