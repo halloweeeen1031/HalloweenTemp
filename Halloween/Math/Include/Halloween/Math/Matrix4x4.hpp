@@ -377,10 +377,10 @@ constexpr Matrix4x4<T>& Matrix4x4<T>::operator*=(const Matrix4x4& mtx) noexcept
     const VectorType row_3 = getRow(3);
 
     // NOTE() 計算をしやすくするために、行列の各列をベクトルとして扱う
-    const VectorType col_0 = getColumn(0);
-    const VectorType col_1 = getColumn(1);
-    const VectorType col_2 = getColumn(2);
-    const VectorType col_3 = getColumn(3);
+    const VectorType col_0 = mtx.getColumn(0);
+    const VectorType col_1 = mtx.getColumn(1);
+    const VectorType col_2 = mtx.getColumn(2);
+    const VectorType col_3 = mtx.getColumn(3);
 
     m_0_0 = row_0.dot(col_0);
     m_0_1 = row_0.dot(col_1);
