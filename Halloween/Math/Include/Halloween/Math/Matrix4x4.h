@@ -139,7 +139,7 @@ public:
                                  ValueType m_3_0_, ValueType m_3_1_, ValueType m_3_2_, ValueType m_3_3_) noexcept;
 
     /*!
-     *  @brief      コンストラクタです。
+     *  @brief            コンストラクタです。
      *  @param [in] row_0 0 行目の成分
      *  @param [in] row_1 1 行目の成分
      *  @param [in] row_2 2 行目の成分
@@ -187,19 +187,20 @@ public:
      *  @param [in] other 比較対象です。
      *  @return           等しい場合は true 、それ以外の場合は false を返します。
      */
+    [[nodiscard]]
     bool operator==(const Matrix4x4& other) const noexcept = default;
 
     /*!
-     *  @brief      *= 演算子です。
-     *  @param [in] 乗算するマトリクスです。
-     *  @return     乗算結果の自身の参照を返します。
+     *  @brief          *= 演算子です。
+     *  @param [in] mtx 乗算するマトリクスです。
+     *  @return         乗算結果の自身の参照を返します。
      */
     constexpr Matrix4x4& operator*=(const Matrix4x4& mtx) noexcept;
 
     /*!
-     *  @brief      * 演算子です。
-     *  @param [in] 乗算するマトリクスです。
-     *  @return     乗算結果のマトリクスを返します。
+     *  @brief          * 演算子です。
+     *  @param [in] mtx 乗算するマトリクスです。
+     *  @return         乗算結果のマトリクスを返します。
      */
     [[nodiscard]]
     constexpr Matrix4x4 operator*(const Matrix4x4& mtx) const noexcept;
