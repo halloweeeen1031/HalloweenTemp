@@ -67,7 +67,7 @@ constexpr void Vector4<T>::normalize() noexcept
 {
     const LengthType len = length();
 
-    (*this) /= len.value;
+    (*this) /= len.value();
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
@@ -137,7 +137,7 @@ constexpr Vector4<T>& Vector4<T>::operator-=(const Vector4& v) noexcept
 }
 //------------------------------------------------------------------------------
 /*!
- *  演算群 (ベクターとスカラー)
+ *  演算群 (ベクトルとスカラー)
  */
 //------------------------------------------------------------------------------
 template<std::floating_point T>
