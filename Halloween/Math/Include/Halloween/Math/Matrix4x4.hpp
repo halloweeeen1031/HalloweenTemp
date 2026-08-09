@@ -296,7 +296,7 @@ constexpr std::optional<Matrix4x4<T>> Matrix4x4<T>::inverse() const noexcept
                              - m_0_1 * (m_1_0 * m_2_2 - m_1_2 * m_2_0)
                              + m_0_2 * (m_1_0 * m_2_1 - m_1_1 * m_2_0));
 
-    const ValueType det = m_0_0 * c_0_0 + m_0_1 * c_0_1 + m_0_2 * c_0_2 + m_0_3 * c_0_3;
+    const ValueType det = ((m_0_0 * c_0_0) + (m_0_1 * c_0_1) + (m_0_2 * c_0_2) + (m_0_3 * c_0_3));
     if (det == static_cast<ValueType>(0))
     {
         // NOTE() 元のマトリクスの行列式が 0 の場合、逆行列は存在しません。
@@ -304,30 +304,30 @@ constexpr std::optional<Matrix4x4<T>> Matrix4x4<T>::inverse() const noexcept
     }
 
     // 計算速度の向上のため、逆数に変換する
-    const ValueType inv_det = static_cast<ValueType>(1) / det;
+    const ValueType inv_det = (static_cast<ValueType>(1) / det);
 
     // 余因子行列を転置する
     Matrix4x4 mtx{};
     {
-        mtx.m_0_0 = c_0_0 * inv_det;
-        mtx.m_0_1 = c_1_0 * inv_det;
-        mtx.m_0_2 = c_2_0 * inv_det;
-        mtx.m_0_3 = c_3_0 * inv_det;
+        mtx.m_0_0 = (c_0_0 * inv_det);
+        mtx.m_0_1 = (c_1_0 * inv_det);
+        mtx.m_0_2 = (c_2_0 * inv_det);
+        mtx.m_0_3 = (c_3_0 * inv_det);
 
-        mtx.m_1_0 = c_0_1 * inv_det;
-        mtx.m_1_1 = c_1_1 * inv_det;
-        mtx.m_1_2 = c_2_1 * inv_det;
-        mtx.m_1_3 = c_3_1 * inv_det;
+        mtx.m_1_0 = (c_0_1 * inv_det);
+        mtx.m_1_1 = (c_1_1 * inv_det);
+        mtx.m_1_2 = (c_2_1 * inv_det);
+        mtx.m_1_3 = (c_3_1 * inv_det);
 
-        mtx.m_2_0 = c_0_2 * inv_det;
-        mtx.m_2_1 = c_1_2 * inv_det;
-        mtx.m_2_2 = c_2_2 * inv_det;
-        mtx.m_2_3 = c_3_2 * inv_det;
+        mtx.m_2_0 = (c_0_2 * inv_det);
+        mtx.m_2_1 = (c_1_2 * inv_det);
+        mtx.m_2_2 = (c_2_2 * inv_det);
+        mtx.m_2_3 = (c_3_2 * inv_det);
 
-        mtx.m_3_0 = c_0_3 * inv_det;
-        mtx.m_3_1 = c_1_3 * inv_det;
-        mtx.m_3_2 = c_2_3 * inv_det;
-        mtx.m_3_3 = c_3_3 * inv_det;
+        mtx.m_3_0 = (c_0_3 * inv_det);
+        mtx.m_3_1 = (c_1_3 * inv_det);
+        mtx.m_3_2 = (c_2_3 * inv_det);
+        mtx.m_3_3 = (c_3_3 * inv_det);
     }
     return mtx;
 }
