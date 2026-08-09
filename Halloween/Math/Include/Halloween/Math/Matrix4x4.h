@@ -1,6 +1,6 @@
 ﻿//------------------------------------------------------------------------------
 /*! @file
- *  @brief     マトリクスを表すクラスです。
+ *  @brief     行列を表すクラスです。
  *  @author    Halloween
  *  @copyright (C) Halloween
  */
@@ -17,9 +17,9 @@
 namespace halloween::math {
 //------------------------------------------------------------------------------
 /*!
- *  @brief    マトリクスを表します。
+ *  @brief    行列を表します。
  *  @details  行優先です。
-              列ベクトルを使用して、4x4 のマトリクスを表します。
+              列ベクトルを使用して、4x4 の行列を表します。
  *  @tparam T 浮動小数点数型です。
  */
 template<std::floating_point T>
@@ -54,55 +54,55 @@ public:
 
 public:
     /*!
-    *  @brief  単位マトリクスを取得します。
-    *  @return 単位マトリクスを返します。
+    *  @brief  単位行列を取得します。
+    *  @return 単位行列を返します。
     */
     [[nodiscard]]
     static constexpr Matrix4x4 Identity() noexcept;
 
 public:
     /*!
-    *  @brief        スケーリングマトリクスを取得します。
+    *  @brief        スケーリング行列を取得します。
     *  @param [in] x X 軸のスケーリング値
     *  @param [in] y Y 軸のスケーリング値
     *  @param [in] z Z 軸のスケーリング値
-    *  @return       スケーリングマトリクスを返します。
+    *  @return       スケーリング行列を返します。
     */
     [[nodiscard]]
     static constexpr Matrix4x4 Scale(ValueType x, ValueType y, ValueType z) noexcept;
 
 public:
     /*!
-    *  @brief          X 軸の回転マトリクスを取得します。
+    *  @brief          X 軸の回転行列を取得します。
     *  @param [in] rad 回転角度 [ラジアン]
-    *  @return         X 軸の回転マトリクスを返します。
+    *  @return         X 軸の回転行列を返します。
     */
     [[nodiscard]]
     static constexpr Matrix4x4 RotationX(ValueType rad) noexcept;
 
     /*!
-    *  @brief          Y 軸の回転マトリクスを取得します。
+    *  @brief          Y 軸の回転行列を取得します。
     *  @param [in] rad 回転角度 [ラジアン]
-    *  @return         Y 軸の回転マトリクスを返します。
+    *  @return         Y 軸の回転行列を返します。
     */
     [[nodiscard]]
     static constexpr Matrix4x4 RotationY(ValueType rad) noexcept;
 
     /*!
-    *  @brief          Z 軸の回転マトリクスを取得します。
+    *  @brief          Z 軸の回転行列を取得します。
     *  @param [in] rad 回転角度 [ラジアン]
-    *  @return         Z 軸の回転マトリクスを返します。
+    *  @return         Z 軸の回転行列を返します。
     */
     [[nodiscard]]
     static constexpr Matrix4x4 RotationZ(ValueType rad) noexcept;
 
 public:
     /*!
-    *  @brief        平行移動マトリクスを取得します。
+    *  @brief        平行移動行列を取得します。
     *  @param [in] x X 軸に対する移動量
     *  @param [in] y Y 軸に対する移動量
     *  @param [in] z Z 軸に対する移動量
-    *  @return       平行移動マトリクスを返します。
+    *  @return       平行移動行列を返します。
     */
     [[nodiscard]]
     static constexpr Matrix4x4 Translation(ValueType x, ValueType y, ValueType z) noexcept;
@@ -110,7 +110,7 @@ public:
 public:
     /*!
      *  @brief   コンストラクタです。
-     *  @details ゼロマトリクスを初期値として設定します。
+     *  @details ゼロ行列を初期値として設定します。
      */
     explicit constexpr Matrix4x4() noexcept = default;
 
@@ -166,17 +166,17 @@ public:
 
 public:
     /*!
-     *  @brief   逆マトリクスを取得します。
-     *  @return  逆マトリクスを返します。
-     *  @details 逆マトリクスが存在しない場合は無効値として nullopt を返します。
+     *  @brief   逆行列を取得します。
+     *  @return  逆行列を返します。
+     *  @details 逆行列が存在しない場合は無効値として nullopt を返します。
      */
     [[nodiscard]]
     constexpr std::optional<Matrix4x4> inverse() const noexcept;
 
     /*!
-     *  @brief   転置マトリクスを取得します。
-     *  @return  転置マトリクスを返します。
-     *  @details 回転マトリクスは、転置マトリクスと逆マトリクスが同一になります。
+     *  @brief   転置行列を取得します。
+     *  @return  転置行列を返します。
+     *  @details 回転行列は、転置行列と逆行列が同一になります。
      */
     [[nodiscard]]
     constexpr Matrix4x4 transpose() const noexcept;
@@ -192,15 +192,15 @@ public:
 
     /*!
      *  @brief          *= 演算子です。
-     *  @param [in] mtx 乗算するマトリクスです。
+     *  @param [in] mtx 乗算する行列です。
      *  @return         乗算結果の自身の参照を返します。
      */
     constexpr Matrix4x4& operator*=(const Matrix4x4& mtx) noexcept;
 
     /*!
      *  @brief          * 演算子です。
-     *  @param [in] mtx 乗算するマトリクスです。
-     *  @return         乗算結果のマトリクスを返します。
+     *  @param [in] mtx 乗算する行列です。
+     *  @return         乗算結果の行列を返します。
      */
     [[nodiscard]]
     constexpr Matrix4x4 operator*(const Matrix4x4& mtx) const noexcept;
