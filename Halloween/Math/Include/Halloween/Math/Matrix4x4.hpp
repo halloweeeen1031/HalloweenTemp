@@ -38,7 +38,7 @@ constexpr Matrix4x4<T> Matrix4x4<T>::Identity() noexcept
  */
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Matrix4x4<T> Matrix4x4<T>::Scale(ValueType x, ValueType y, ValueType z) noexcept
+constexpr Matrix4x4<T> Matrix4x4<T>::Scale(const ValueType x, const ValueType y, const ValueType z) noexcept
 {
     Matrix4x4 mtx{};
     {
@@ -55,7 +55,7 @@ constexpr Matrix4x4<T> Matrix4x4<T>::Scale(ValueType x, ValueType y, ValueType z
  */
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Matrix4x4<T> Matrix4x4<T>::RotationX(ValueType rad) noexcept
+constexpr Matrix4x4<T> Matrix4x4<T>::RotationX(const ValueType rad) noexcept
 {
     const ValueType cos = std::cos(rad);
     const ValueType sin = std::sin(rad);
@@ -76,7 +76,7 @@ constexpr Matrix4x4<T> Matrix4x4<T>::RotationX(ValueType rad) noexcept
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Matrix4x4<T> Matrix4x4<T>::RotationY(ValueType rad) noexcept
+constexpr Matrix4x4<T> Matrix4x4<T>::RotationY(const ValueType rad) noexcept
 {
     const ValueType cos = std::cos(rad);
     const ValueType sin = std::sin(rad);
@@ -97,7 +97,7 @@ constexpr Matrix4x4<T> Matrix4x4<T>::RotationY(ValueType rad) noexcept
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Matrix4x4<T> Matrix4x4<T>::RotationZ(ValueType rad) noexcept
+constexpr Matrix4x4<T> Matrix4x4<T>::RotationZ(const ValueType rad) noexcept
 {
     const ValueType cos = std::cos(rad);
     const ValueType sin = std::sin(rad);
@@ -122,7 +122,7 @@ constexpr Matrix4x4<T> Matrix4x4<T>::RotationZ(ValueType rad) noexcept
  */
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Matrix4x4<T> Matrix4x4<T>::Translation(ValueType x, ValueType y, ValueType z) noexcept
+constexpr Matrix4x4<T> Matrix4x4<T>::Translation(const ValueType x, const ValueType y, const ValueType z) noexcept
 {
     Matrix4x4 mtx{};
     {
@@ -145,10 +145,10 @@ constexpr Matrix4x4<T> Matrix4x4<T>::Translation(ValueType x, ValueType y, Value
  */
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Matrix4x4<T>::Matrix4x4(ValueType m_0_0_, ValueType m_0_1_, ValueType m_0_2_, ValueType m_0_3_,
-                                  ValueType m_1_0_, ValueType m_1_1_, ValueType m_1_2_, ValueType m_1_3_, 
-                                  ValueType m_2_0_, ValueType m_2_1_, ValueType m_2_2_, ValueType m_2_3_, 
-                                  ValueType m_3_0_, ValueType m_3_1_, ValueType m_3_2_, ValueType m_3_3_) noexcept
+constexpr Matrix4x4<T>::Matrix4x4(const ValueType m_0_0_, const ValueType m_0_1_, const ValueType m_0_2_, const ValueType m_0_3_,
+                                  const ValueType m_1_0_, const ValueType m_1_1_, const ValueType m_1_2_, const ValueType m_1_3_, 
+                                  const ValueType m_2_0_, const ValueType m_2_1_, const ValueType m_2_2_, const ValueType m_2_3_, 
+                                  const ValueType m_3_0_, const ValueType m_3_1_, const ValueType m_3_2_, const ValueType m_3_3_) noexcept
     : m_0_0{m_0_0_}
     , m_0_1{m_0_1_}
     , m_0_2{m_0_2_}
@@ -183,7 +183,7 @@ constexpr Matrix4x4<T>::Matrix4x4(const RowType& row_0, const RowType& row_1, co
  */
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Matrix4x4<T>::VectorType Matrix4x4<T>::getRow(std::uint8_t index) const noexcept
+constexpr Matrix4x4<T>::VectorType Matrix4x4<T>::getRow(const std::uint8_t index) const noexcept
 {
     switch (index)
     {
@@ -210,7 +210,7 @@ constexpr Matrix4x4<T>::VectorType Matrix4x4<T>::getRow(std::uint8_t index) cons
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Matrix4x4<T>::VectorType Matrix4x4<T>::getColumn(std::uint8_t index) const noexcept
+constexpr Matrix4x4<T>::VectorType Matrix4x4<T>::getColumn(const std::uint8_t index) const noexcept
 {
     switch (index)
     {

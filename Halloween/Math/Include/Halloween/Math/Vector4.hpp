@@ -34,7 +34,7 @@ constexpr Vector4<T> Vector4<T>::Cross(const Vector4& p_0, const Vector4& p_1, c
  */
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Vector4<T>::Vector4(ValueType x_, ValueType y_, ValueType z_, ValueType w_) noexcept
+constexpr Vector4<T>::Vector4(const ValueType x_, const ValueType y_, const ValueType z_, const ValueType w_) noexcept
     : x{x_}
     , y{y_}
     , z{z_}
@@ -42,12 +42,12 @@ constexpr Vector4<T>::Vector4(ValueType x_, ValueType y_, ValueType z_, ValueTyp
 {}
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Vector4<T>::Vector4(PositionTag, ValueType x_, ValueType y_, ValueType z_) noexcept
+constexpr Vector4<T>::Vector4(const PositionTag, const ValueType x_, const ValueType y_, const ValueType z_) noexcept
     : Self(x_, y_, z_, cOne)
 {}
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Vector4<T>::Vector4(VectorTag, ValueType x_, ValueType y_, ValueType z_) noexcept
+constexpr Vector4<T>::Vector4(const VectorTag, const ValueType x_, const ValueType y_, const ValueType z_) noexcept
     : Self(x_, y_, z_, cZero)
 {}
 //------------------------------------------------------------------------------
@@ -141,7 +141,7 @@ constexpr Vector4<T>& Vector4<T>::operator-=(const Vector4& v) noexcept
  */
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Vector4<T> Vector4<T>::operator*(ValueType scalar) const noexcept
+constexpr Vector4<T> Vector4<T>::operator*(const ValueType scalar) const noexcept
 {
     Self tmp = (*this);
     {
@@ -151,7 +151,7 @@ constexpr Vector4<T> Vector4<T>::operator*(ValueType scalar) const noexcept
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Vector4<T> Vector4<T>::operator/(ValueType scalar) const noexcept
+constexpr Vector4<T> Vector4<T>::operator/(const ValueType scalar) const noexcept
 {
     Self tmp = (*this);
     {
@@ -161,7 +161,7 @@ constexpr Vector4<T> Vector4<T>::operator/(ValueType scalar) const noexcept
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Vector4<T>& Vector4<T>::operator*=(ValueType scalar) noexcept
+constexpr Vector4<T>& Vector4<T>::operator*=(const ValueType scalar) noexcept
 {
     x *= scalar;
     y *= scalar;
@@ -172,7 +172,7 @@ constexpr Vector4<T>& Vector4<T>::operator*=(ValueType scalar) noexcept
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Vector4<T>& Vector4<T>::operator/=(ValueType scalar) noexcept
+constexpr Vector4<T>& Vector4<T>::operator/=(const ValueType scalar) noexcept
 {
     x /= scalar;
     y /= scalar;
