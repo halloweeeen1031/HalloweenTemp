@@ -1,6 +1,6 @@
 ﻿//------------------------------------------------------------------------------
 /*! @file
- *  @brief     2 次元空間上の位置
+ *  @brief     2 次元空間上の位置を表すクラスです。
  *  @author    Halloween
  *  @copyright (C) Halloween
  */
@@ -8,8 +8,8 @@
 #pragma once
 
 // std
-#include <concepts>
 #include <compare>
+#include <concepts>
 //------------------------------------------------------------------------------
 namespace halloween::math {
 //------------------------------------------------------------------------------
@@ -20,6 +20,10 @@ namespace halloween::math {
 template<std::floating_point T>
 struct Position2 final
 {
+private:
+    // TODO() 共通定義に移行する
+    static constexpr T cZero = static_cast<T>(0);  //!< ゼロ値です。
+
 public:
     /*!
      *  @brief 値の型です。
@@ -49,8 +53,8 @@ public:
     auto operator<=>(const Position2& other) const noexcept = default;
 
 public:
-    ValueType x = static_cast<ValueType>(0);  //!< X 座標
-    ValueType y = static_cast<ValueType>(0);  //!< Y 座標
+    ValueType x = cZero;  //!< X 座標
+    ValueType y = cZero;  //!< Y 座標
 };
 //------------------------------------------------------------------------------
 /*!
