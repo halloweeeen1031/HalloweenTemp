@@ -168,6 +168,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="Include\Halloween\Math\Length.h" />
+    <ClInclude Include="Include\Halloween\Math\Length.hpp" />
     <ClInclude Include="Include\Halloween\Math\Matrix4x4.h" />
     <ClInclude Include="Include\Halloween\Math\Matrix4x4.hpp" />
     <ClInclude Include="Include\Halloween\Math\Position2.h" />

@@ -1,6 +1,6 @@
 ﻿//------------------------------------------------------------------------------
 /*! @file
- *  @brief     長さ
+ *  @brief     長さを表すクラスです。
  *  @author    Halloween
  *  @copyright (C) Halloween
  */
@@ -8,8 +8,8 @@
 #pragma once
 
 // std
-#include <concepts>
 #include <compare>
+#include <concepts>
 //------------------------------------------------------------------------------
 namespace halloween::math {
 //------------------------------------------------------------------------------
@@ -26,18 +26,30 @@ public:
      */
     using ValueType = T;
 
+    /*!
+     *  @brief スカラーの型です。
+     */
+    using ScalarType = T;
+
 public:
     /*!
      *  @brief コンストラクタです。
      */
+    [[nodiscard]]
     explicit constexpr Length() noexcept = default;
 
     /*!
      *  @brief コンストラクタです。
      */
-    explicit constexpr Length(ValueType value_) noexcept
-        : value{value_}
-    {}
+    [[nodiscard]]
+    explicit constexpr Length(ValueType value_) noexcept;
+
+public:
+    /*!
+    *  @brief  値を取得します。
+    *  @return 値を返します。
+    */
+    constexpr ValueType value() const noexcept;
 
 public:
     /*!
@@ -50,103 +62,71 @@ public:
 public:
     /*!
      *  @brief      + 演算子です。
-     *  @param [in] other 長さ
+     *  @param [in] len 加算する長さです。
      *  @return     加算結果の長さを返します。
      */
     [[nodiscard]]
-    constexpr Length operator+(const Length& other) const noexcept
-    {
-        Length ret = *this;
-        ret += other;
-        return ret;
-    }
+    constexpr Length operator+(Length len) const noexcept;
 
     /*!
      *  @brief      - 演算子です。
-     *  @param [in] other 長さ
+     *  @param [in] len 減算する長さです。
      *  @return     減算結果の長さを返します。
      */
     [[nodiscard]]
-    constexpr Length operator-(const Length& other) const noexcept
-    {
-        Length ret = *this;
-        ret -= other;
-        return ret;
-    }
+    constexpr Length operator-(Length len) const noexcept;
 
     /*!
      *  @brief      += 演算子です。
-     *  @param [in] other 長さ
+     *  @param [in] len 加算する長さです。
      *  @return     加算結果の自身の参照を返します。
      */
-    constexpr Length& operator+=(const Length& other) noexcept
-    {
-        value += other.value;
-        return *this;
-    }
+    constexpr Length& operator+=(Length len) noexcept;
 
     /*!
      *  @brief      -= 演算子です。
-     *  @param [in] other 長さ
+     *  @param [in] len 減算する長さです。
      *  @return     減算結果の自身の参照を返します。
      */
-    constexpr Length& operator-=(const Length& other) noexcept
-    {
-        value -= other.value;
-        return *this;
-    }
+    constexpr Length& operator-=(Length len) noexcept;
 
 public:
     /*!
-     *  @brief      * 演算子です。
-     *  @param [in] scalar スカラー
-     *  @return     乗算結果の長さを返します。
+     *  @brief             * 演算子です。
+     *  @param [in] scalar 乗算するスカラーです。
+     *  @return            乗算結果の長さを返します。
      */
     [[nodiscard]]
-    constexpr Length operator*(ValueType scalar) const noexcept
-    {
-        Length ret = *this;
-        ret *= scalar;
-        return ret;
-    }
+    constexpr Length operator*(ScalarType scalar) const noexcept;
 
     /*!
-     *  @brief      / 演算子です。
-     *  @param [in] scalar スカラー
-     *  @return     除算結果の長さを返します。
+     *  @brief             / 演算子です。
+     *  @param [in] scalar 除算するスカラーです。
+     *  @return            除算結果の長さを返します。
      */
     [[nodiscard]]
-    constexpr Length operator/(ValueType scalar) const noexcept
-    {
-        Length ret = *this;
-        ret /= scalar;
-        return ret;
-    }
+    constexpr Length operator/(ScalarType scalar) const noexcept;
 
     /*!
-     *  @brief      *= 演算子です。
-     *  @param [in] scalar スカラー
-     *  @return     乗算結果の長さの参照を返します。
+     *  @brief             *= 演算子です。
+     *  @param [in] scalar 乗算するスカラーです。
+     *  @return            乗算結果の長さの参照を返します。
      */
-    constexpr Length& operator*=(ValueType scalar) noexcept
-    {
-        value *= scalar;
-        return *this;
-    }
+    constexpr Length& operator*=(ScalarType scalar) noexcept;
 
     /*!
-     *  @brief      /= 演算子です。
-     *  @param [in] scalar スカラー
-     *  @return     除算結果の長さの参照を返します。
+     *  @brief             /= 演算子です。
+     *  @param [in] scalar 除算するスカラーです。
+     *  @return            除算結果の長さの参照を返します。
      */
-    constexpr Length& operator/=(ValueType scalar) noexcept
-    {
-        value /= scalar;
-        return *this;
-    }
+    constexpr Length& operator/=(ScalarType scalar) noexcept;
 
-public:
-    ValueType value = static_cast<ValueType>(0);  //!< 長さ
+private:
+    // TODO() 共通定義に移行する
+    static constexpr T cZero = static_cast<T>(0);  //!< ゼロ値です。
+
+private:
+    T mValue = cZero; //!< 値
 };
 //------------------------------------------------------------------------------
 /*!
@@ -159,3 +139,4 @@ using Lengthld = Length<long double>;
 //------------------------------------------------------------------------------
 } // namespace halloween::math
 //------------------------------------------------------------------------------
+#include "Halloween/Math/Length.hpp"
