@@ -115,7 +115,7 @@ public:
     explicit constexpr Matrix4x4() noexcept = default;
 
     /*!
-     *  @brief      コンストラクタです。
+     *  @brief             コンストラクタです。
      *  @param [in] m_0_0_ 0 行 0 列の成分
      *  @param [in] m_0_1_ 0 行 1 列の成分
      *  @param [in] m_0_2_ 0 行 2 列の成分
@@ -146,6 +146,14 @@ public:
      *  @param [in] row_3 3 行目の成分
      */
     explicit constexpr Matrix4x4(const RowType& row_0, const RowType& row_1, const RowType& row_2, const RowType& row_3) noexcept;
+
+public:
+    /*!
+     *  @brief            行の成分を取得します。
+     *  @param [in] index 行のインデックス
+     *  @return           指定インデックスの行の成分を返します。
+     */
+    VectorType getRow(std::uint8_t index) const noexcept;
 
 public:
     /*!

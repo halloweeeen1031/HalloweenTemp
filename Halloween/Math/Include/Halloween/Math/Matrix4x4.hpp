@@ -11,6 +11,7 @@
 #include "Halloween/Math/Matrix4x4.h"
 
 // std
+#include <cassert>
 #include <cmath>
 //------------------------------------------------------------------------------
 namespace halloween::math {
@@ -178,6 +179,37 @@ constexpr Matrix4x4<T>::Matrix4x4(const RowType& row_0, const RowType& row_1, co
 {}
 //------------------------------------------------------------------------------
 /*!
+ *  成分取得群
+ */
+//------------------------------------------------------------------------------
+template<std::floating_point T>
+constexpr Matrix4x4<T>::VectorType Matrix4x4<T>::getRow(std::uint8_t index) const noexcept
+{
+    switch (index)
+    {
+    case 0:
+    {
+        return VectorType(m_0_0, m_0_1, m_0_2, m_0_3);
+    }
+    case 1:
+    {
+        return VectorType(m_1_0, m_1_1, m_1_2, m_1_3);
+    }
+    case 2:
+    {
+        return VectorType(m_2_0, m_2_1, m_2_2, m_2_3);
+    }
+    case 3:
+    {
+        return VectorType(m_3_0, m_3_1, m_3_2, m_3_3);
+    }
+    }
+
+    assert(false && "行のインデックスが範囲外です。");
+    return ValueType();
+}
+//------------------------------------------------------------------------------
+/*!
  *  マトリクス操作群
  */
 //------------------------------------------------------------------------------
@@ -312,10 +344,10 @@ template<std::floating_point T>
 constexpr Matrix4x4<T>& Matrix4x4<T>::operator*=(const Matrix4x4& mtx) noexcept
 {
     // NOTE() 計算をしやすくするために、行列の各行をベクトルとして扱う
-    const VectorType row_0 = {m_0_0, m_0_1, m_0_2, m_0_3};
-    const VectorType row_1 = {m_1_0, m_1_1, m_1_2, m_1_3};
-    const VectorType row_2 = {m_2_0, m_2_1, m_2_2, m_2_3};
-    const VectorType row_3 = {m_3_0, m_3_1, m_3_2, m_3_3};
+    const VectorType row_0 = getRow(0);
+    const VectorType row_1 = getRow(1);
+    const VectorType row_2 = getRow(2);
+    const VectorType row_3 = getRow(3);
 
     // NOTE() 計算をしやすくするために、行列の各列をベクトルとして扱う
     const VectorType col_0 = {mtx.m_0_0, mtx.m_1_0, mtx.m_2_0, mtx.m_3_0};
@@ -363,18 +395,12 @@ constexpr Matrix4x4<T> Matrix4x4<T>::operator*(const Matrix4x4& mtx) const noexc
 template<std::floating_point T>
 constexpr Matrix4x4<T>::VectorType Matrix4x4<T>::operator*(const VectorType& v) const noexcept
 {
-    // NOTE() 計算をしやすくするために、行列の各行をベクトルとして扱う
-    const VectorType row_0 = {m_0_0, m_0_1, m_0_2, m_0_3};
-    const VectorType row_1 = {m_1_0, m_1_1, m_1_2, m_1_3};
-    const VectorType row_2 = {m_2_0, m_2_1, m_2_2, m_2_3};
-    const VectorType row_3 = {m_3_0, m_3_1, m_3_2, m_3_3};
-
     VectorType vec{};
     {
-        vec.x = v.dot(row_0);
-        vec.y = v.dot(row_1);
-        vec.z = v.dot(row_2);
-        vec.w = v.dot(row_3);
+        vec.x = v.dot(getRow(0));
+        vec.y = v.dot(getRow(1));
+        vec.z = v.dot(getRow(2));
+        vec.w = v.dot(getRow(3));
     }
     return vec;
 }
