@@ -61,32 +61,32 @@ public:
 
 public:
     /*!
-     *  @brief      + 演算子です。
+     *  @brief          + 演算子です。
      *  @param [in] len 加算する長さです。
-     *  @return     加算結果の長さを返します。
+     *  @return         加算結果の長さを返します。
      */
     [[nodiscard]]
     constexpr Length operator+(Length len) const noexcept;
 
     /*!
-     *  @brief      - 演算子です。
+     *  @brief          - 演算子です。
      *  @param [in] len 減算する長さです。
-     *  @return     減算結果の長さを返します。
+     *  @return         減算結果の長さを返します。
      */
     [[nodiscard]]
     constexpr Length operator-(Length len) const noexcept;
 
     /*!
-     *  @brief      += 演算子です。
+     *  @brief          += 演算子です。
      *  @param [in] len 加算する長さです。
-     *  @return     加算結果の自身の参照を返します。
+     *  @return         加算結果の自身の参照を返します。
      */
     constexpr Length& operator+=(Length len) noexcept;
 
     /*!
-     *  @brief      -= 演算子です。
+     *  @brief          -= 演算子です。
      *  @param [in] len 減算する長さです。
-     *  @return     減算結果の自身の参照を返します。
+     *  @return         減算結果の自身の参照を返します。
      */
     constexpr Length& operator-=(Length len) noexcept;
 
