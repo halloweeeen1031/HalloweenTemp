@@ -40,6 +40,13 @@ public:
      */
     constexpr MatrixType local() const noexcept;
 
+    /*!
+    *  @brief   自身の行列を計算します。
+    *  @details ビュー座標系です。
+    *  @return  計算結果のマトリクスを返します。
+    */
+    constexpr MatrixType view() const noexcept;
+
 public:
     VectorType translation{}; //!< 位置
     VectorType rotation{};    //!< 回転

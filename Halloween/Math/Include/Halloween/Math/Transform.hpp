@@ -12,6 +12,10 @@
 //------------------------------------------------------------------------------
 namespace halloween::math {
 //------------------------------------------------------------------------------
+/*!
+ *  行列計算群
+ */
+//------------------------------------------------------------------------------
 template<std::floating_point T>
 constexpr Transform<T>::MatrixType Transform<T>::local() const noexcept
 {
@@ -27,6 +31,19 @@ constexpr Transform<T>::MatrixType Transform<T>::local() const noexcept
         mtx *= MatrixType::Scale(scale.x, scale.y, scale.z);
     }
     return mtx;
+}
+//------------------------------------------------------------------------------
+template<std::floating_point T>
+constexpr Transform<T>::MatrixType Transform<T>::view() const noexcept
+{
+    MatrixType mtx = local();
+    
+    if (const auto v = mtx.inverse();)
+    {
+        return *v;
+    }
+
+    return MatrixType::Identity();
 }
 //------------------------------------------------------------------------------
 } // namespace halloween::math
