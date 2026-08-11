@@ -208,7 +208,7 @@ public:
 public:
     /*!
      *  @brief        * 演算子です。
-     *  @param [in] v 乗算するベクトルです。
+     *  @param [in] v 乗算する列ベクトルです。
      *  @return       乗算結果のベクトルを返します。
      */
     [[nodiscard]]
