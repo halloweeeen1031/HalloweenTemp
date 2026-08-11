@@ -34,11 +34,13 @@ public:
     /*!
      *  @brief コンストラクタです。
      */
+    [[nodiscard]]
     explicit constexpr Position2() noexcept = default;
 
     /*!
      *  @brief コンストラクタです。
      */
+    [[nodiscard]]
     explicit constexpr Position2(ValueType x_, ValueType y_) noexcept
         : x{x_}
         , y{y_}
@@ -50,6 +52,7 @@ public:
      *  @param [in] other 比較対象です。
      *  @return           比較結果を返します。
      */
+    [[nodiscard]]
     auto operator<=>(const Position2& other) const noexcept = default;
 
 public:
