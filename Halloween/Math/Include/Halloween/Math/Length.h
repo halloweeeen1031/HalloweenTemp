@@ -49,6 +49,7 @@ public:
     *  @brief  値を取得します。
     *  @return 値を返します。
     */
+    [[nodiscard]]
     constexpr ValueType value() const noexcept;
 
 public:
@@ -57,6 +58,7 @@ public:
      *  @param [in] other 比較対象です。
      *  @return           比較結果を返します。
      */
+    [[nodiscard]]
     auto operator<=>(const Length& other) const noexcept = default;
 
 public:

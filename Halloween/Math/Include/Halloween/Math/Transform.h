@@ -38,6 +38,7 @@ public:
      *  @details ローカル座標系です。
      *  @return  計算結果のマトリクスを返します。
      */
+    [[nodiscard]]
     constexpr MatrixType local() const noexcept;
 
     /*!
@@ -45,6 +46,7 @@ public:
     *  @details ビュー座標系です。
     *  @return  計算結果のマトリクスを返します。
     */
+    [[nodiscard]]
     constexpr MatrixType view() const noexcept;
 
 public:
