@@ -63,6 +63,12 @@
     <ClInclude Include="Include\Halloween\Math\Transform.hpp">
       <Filter>ヘッダー ファイル\Component</Filter>
     </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\Quaternion.h">
+      <Filter>ヘッダー ファイル\Matrix</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\Quaternion.hpp">
+      <Filter>ヘッダー ファイル\Matrix</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
