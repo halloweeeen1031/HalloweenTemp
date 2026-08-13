@@ -1,0 +1,23 @@
+<map id="halloween::math::Matrix4x4::Identity" name="halloween::math::Matrix4x4::Identity">
+<area shape="rect" id="Node000001" title="単位行列を取得します。" alt="" coords="697,144,879,187"/>
+<area shape="rect" id="Node000002" href="$classhalloween_1_1math_1_1_transform.html#a283a3c3f62d867f68f1d1a4eebdc307b" title="自身の行列を計算します。" alt="" coords="237,144,420,187"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="752,133,706,97,678,81,648,68,599,54,559,49,518,54,469,68,434,83,403,103,352,146,349,141,399,99,432,78,467,63,517,49,559,44,600,49,650,63,681,76,709,93,758,133"/>
+<area shape="rect" id="Node000003" href="$classhalloween_1_1math_1_1_transform.html#a31e4d03b9da99743b6d582e1e79ab5e1" title="自身の行列を計算します。" alt="" coords="5,56,189,99"/>
+<area shape="poly" id="edge13_Node000001_Node000003" title=" " alt="" coords="760,131,713,82,682,58,648,40,584,21,518,11,450,8,383,12,319,21,260,32,164,58,161,53,259,27,318,15,383,7,450,3,518,5,586,15,650,35,685,53,716,78,765,132"/>
+<area shape="rect" id="Node000004" href="$structhalloween_1_1math_1_1_matrix4x4.html#aeed4112206567dbef7ddfdd86e04aa81" title="X 軸の回転行列を取得します。" alt="" coords="468,77,649,120"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="696,140,635,123,635,118,701,139"/>
+<area shape="rect" id="Node000005" href="$structhalloween_1_1math_1_1_matrix4x4.html#ac96720bbc73be08ae9156b3537f84b0c" title="Y 軸の回転行列を取得します。" alt="" coords="468,144,649,187"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="679,166,650,168,649,163,685,165"/>
+<area shape="rect" id="Node000006" href="$structhalloween_1_1math_1_1_matrix4x4.html#a22ebb5a7538b58f9122f28ece6623899" title="Z 軸の回転行列を取得します。" alt="" coords="468,211,649,253"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="701,191,636,213,634,207,696,192"/>
+<area shape="rect" id="Node000007" href="$structhalloween_1_1math_1_1_matrix4x4.html#aae771e64d4924ae009f0fa9d5e6a52c3" title="スケーリング行列を取得します。" alt="" coords="468,277,649,320"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="752,196,704,234,651,268,626,279,624,274,648,263,701,230,747,198"/>
+<area shape="rect" id="Node000008" href="$structhalloween_1_1math_1_1_matrix4x4.html#a527508ee2e36ec4ba6b09ee8ce5a8e6c" title="平行移動行列を取得します。" alt="" coords="468,344,649,387"/>
+<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="769,198,720,268,687,303,651,334,630,346,629,341,648,330,684,299,716,264,764,201"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="254,139,155,102,155,97,258,137"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="466,126,406,146,404,141,471,124"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="449,166,421,168,420,163,455,165"/>
+<area shape="poly" id="edge8_Node000006_Node000002" title=" " alt="" coords="466,206,405,190,405,185,471,206"/>
+<area shape="poly" id="edge10_Node000007_Node000002" title=" " alt="" coords="476,271,467,268,404,228,355,190,356,184,407,224,469,263,481,271"/>
+<area shape="poly" id="edge12_Node000008_Node000002" title=" " alt="" coords="472,336,466,334,425,299,390,259,341,189,343,184,394,256,429,295,470,330,477,337"/>
+</map>

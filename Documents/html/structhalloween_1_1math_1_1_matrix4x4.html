@@ -1,0 +1,1106 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Halloween: halloween::math::Matrix4x4&lt; T &gt; 構造体テンプレート</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Halloween<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Halloween フレームワーク</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="検索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('structhalloween_1_1math_1_1_matrix4x4.html','','structhalloween_1_1math_1_1_matrix4x4-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">halloween::math::Matrix4x4&lt; T &gt; 構造体テンプレート<span class="mlabels"><span class="mlabel final">final</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>行列を表します。  
+ <a href="#details">[詳解]</a></p>
+
+<p><code>#include &lt;<a class="el" href="_matrix4x4_8h_source.html">Matrix4x4.h</a>&gt;</code></p>
+<div class="dynheader">
+halloween::math::Matrix4x4&lt; T &gt; 連携図</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4__coll__graph.svg" width="223" height="350"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">凡例</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+公開型</h2></td></tr>
+<tr class="memitem:a54e83ed1945355cf6df910d8d480556d" id="r_a54e83ed1945355cf6df910d8d480556d"><td class="memItemLeft"><a id="a54e83ed1945355cf6df910d8d480556d" name="a54e83ed1945355cf6df910d8d480556d"></a>
+using&#160;</td><td class="memItemRight"><b>ValueType</b> = T</td></tr>
+<tr class="memdesc:a54e83ed1945355cf6df910d8d480556d"><td class="mdescLeft">&#160;</td><td class="mdescRight">値の型です。 <br /></td></tr>
+<tr class="memitem:aa81cdfc232d40f56eb3dae1456821ff6" id="r_aa81cdfc232d40f56eb3dae1456821ff6"><td class="memItemLeft"><a id="aa81cdfc232d40f56eb3dae1456821ff6" name="aa81cdfc232d40f56eb3dae1456821ff6"></a>
+using&#160;</td><td class="memItemRight"><b>RowType</b> = <a class="el" href="structhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:aa81cdfc232d40f56eb3dae1456821ff6"><td class="mdescLeft">&#160;</td><td class="mdescRight">行の型です。 <br /></td></tr>
+<tr class="memitem:ae517d747db8677100f4bc251d7e3cf9a" id="r_ae517d747db8677100f4bc251d7e3cf9a"><td class="memItemLeft"><a id="ae517d747db8677100f4bc251d7e3cf9a" name="ae517d747db8677100f4bc251d7e3cf9a"></a>
+using&#160;</td><td class="memItemRight"><b>VectorType</b> = <a class="el" href="structhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:ae517d747db8677100f4bc251d7e3cf9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">ベクトルの型です。 <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:ae4c6818c5e519958c604c6af9214fab8" id="r_ae4c6818c5e519958c604c6af9214fab8"><td class="memItemLeft">constexpr&#160;</td><td class="memItemRight"><a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a> () noexcept=default</td></tr>
+<tr class="memdesc:ae4c6818c5e519958c604c6af9214fab8"><td class="mdescLeft">&#160;</td><td class="mdescRight">コンストラクタです。  <br /></td></tr>
+<tr class="memitem:a073eb5bdeae8705912cfd7673090ef5d" id="r_a073eb5bdeae8705912cfd7673090ef5d"><td class="memItemLeft">constexpr&#160;</td><td class="memItemRight"><a class="el" href="#a073eb5bdeae8705912cfd7673090ef5d">Matrix4x4</a> (<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> m_0_0_, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> m_0_1_, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> m_0_2_, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> m_0_3_, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> m_1_0_, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> m_1_1_, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> m_1_2_, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> m_1_3_, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> m_2_0_, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> m_2_1_, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> m_2_2_, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> m_2_3_, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> m_3_0_, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> m_3_1_, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> m_3_2_, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> m_3_3_) noexcept</td></tr>
+<tr class="memdesc:a073eb5bdeae8705912cfd7673090ef5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">コンストラクタです。  <br /></td></tr>
+<tr class="memitem:af605ec4c98e110c1f19e47b04b84e71d" id="r_af605ec4c98e110c1f19e47b04b84e71d"><td class="memItemLeft">constexpr&#160;</td><td class="memItemRight"><a class="el" href="#af605ec4c98e110c1f19e47b04b84e71d">Matrix4x4</a> (const <a class="el" href="#aa81cdfc232d40f56eb3dae1456821ff6">RowType</a> &amp;row_0, const <a class="el" href="#aa81cdfc232d40f56eb3dae1456821ff6">RowType</a> &amp;row_1, const <a class="el" href="#aa81cdfc232d40f56eb3dae1456821ff6">RowType</a> &amp;row_2, const <a class="el" href="#aa81cdfc232d40f56eb3dae1456821ff6">RowType</a> &amp;row_3) noexcept</td></tr>
+<tr class="memdesc:af605ec4c98e110c1f19e47b04b84e71d"><td class="mdescLeft">&#160;</td><td class="mdescRight">コンストラクタです。  <br /></td></tr>
+<tr class="memitem:a484adc83a2f19db0076a7c757f2d15c4" id="r_a484adc83a2f19db0076a7c757f2d15c4"><td class="memItemLeft">constexpr <a class="el" href="#ae517d747db8677100f4bc251d7e3cf9a">VectorType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a484adc83a2f19db0076a7c757f2d15c4">getRow</a> (std::uint8_t index) const noexcept</td></tr>
+<tr class="memdesc:a484adc83a2f19db0076a7c757f2d15c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">行の成分を取得します。  <br /></td></tr>
+<tr class="memitem:ae94768f625040348946c3c2acf297f3b" id="r_ae94768f625040348946c3c2acf297f3b"><td class="memItemLeft">constexpr <a class="el" href="#ae517d747db8677100f4bc251d7e3cf9a">VectorType</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae94768f625040348946c3c2acf297f3b">getColumn</a> (std::uint8_t index) const noexcept</td></tr>
+<tr class="memdesc:ae94768f625040348946c3c2acf297f3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">列の成分を取得します。  <br /></td></tr>
+<tr class="memitem:a4ff6cb477e957e6ae35ecee3dd1522da" id="r_a4ff6cb477e957e6ae35ecee3dd1522da"><td class="memItemLeft">constexpr std::optional&lt; <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a4ff6cb477e957e6ae35ecee3dd1522da">inverse</a> () const noexcept</td></tr>
+<tr class="memdesc:a4ff6cb477e957e6ae35ecee3dd1522da"><td class="mdescLeft">&#160;</td><td class="mdescRight">逆行列を取得します。  <br /></td></tr>
+<tr class="memitem:aac8bec7d254dc8501a6141b7eb199449" id="r_aac8bec7d254dc8501a6141b7eb199449"><td class="memItemLeft">constexpr <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&#160;</td><td class="memItemRight"><a class="el" href="#aac8bec7d254dc8501a6141b7eb199449">transpose</a> () const noexcept</td></tr>
+<tr class="memdesc:aac8bec7d254dc8501a6141b7eb199449"><td class="mdescLeft">&#160;</td><td class="mdescRight">転置行列を取得します。  <br /></td></tr>
+<tr class="memitem:aaa92f50978b16a984ffaecf90fed9278" id="r_aaa92f50978b16a984ffaecf90fed9278"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aaa92f50978b16a984ffaecf90fed9278">operator==</a> (const <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a> &amp;other) const noexcept=default</td></tr>
+<tr class="memdesc:aaa92f50978b16a984ffaecf90fed9278"><td class="mdescLeft">&#160;</td><td class="mdescRight">== 演算子です。  <br /></td></tr>
+<tr class="memitem:aa69ddf38396c200ec3ff98b4575d56b2" id="r_aa69ddf38396c200ec3ff98b4575d56b2"><td class="memItemLeft">constexpr <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#aa69ddf38396c200ec3ff98b4575d56b2">operator*=</a> (const <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a> &amp;mtx) noexcept</td></tr>
+<tr class="memdesc:aa69ddf38396c200ec3ff98b4575d56b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">*= 演算子です。  <br /></td></tr>
+<tr class="memitem:a112ccd0ff140cc23532a7360808c7197" id="r_a112ccd0ff140cc23532a7360808c7197"><td class="memItemLeft">constexpr <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a112ccd0ff140cc23532a7360808c7197">operator*</a> (const <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a> &amp;mtx) const noexcept</td></tr>
+<tr class="memdesc:a112ccd0ff140cc23532a7360808c7197"><td class="mdescLeft">&#160;</td><td class="mdescRight"><ul>
+<li>演算子です。 </li>
+</ul>
+ <br /></td></tr>
+<tr class="memitem:a936ac85793960f655c12df204fe4d5d2" id="r_a936ac85793960f655c12df204fe4d5d2"><td class="memItemLeft">constexpr <a class="el" href="#ae517d747db8677100f4bc251d7e3cf9a">VectorType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a936ac85793960f655c12df204fe4d5d2">operator*</a> (const <a class="el" href="#ae517d747db8677100f4bc251d7e3cf9a">VectorType</a> &amp;v) const noexcept</td></tr>
+<tr class="memdesc:a936ac85793960f655c12df204fe4d5d2"><td class="mdescLeft">&#160;</td><td class="mdescRight"><ul>
+<li>演算子です。 </li>
+</ul>
+ <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+静的公開メンバ関数</h2></td></tr>
+<tr class="memitem:aee2d9c92a72c8ed78d484fe84c48ddf5" id="r_aee2d9c92a72c8ed78d484fe84c48ddf5"><td class="memItemLeft">static constexpr <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&#160;</td><td class="memItemRight"><a class="el" href="#aee2d9c92a72c8ed78d484fe84c48ddf5">Identity</a> () noexcept</td></tr>
+<tr class="memdesc:aee2d9c92a72c8ed78d484fe84c48ddf5"><td class="mdescLeft">&#160;</td><td class="mdescRight">単位行列を取得します。  <br /></td></tr>
+<tr class="memitem:aae771e64d4924ae009f0fa9d5e6a52c3" id="r_aae771e64d4924ae009f0fa9d5e6a52c3"><td class="memItemLeft">static constexpr <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&#160;</td><td class="memItemRight"><a class="el" href="#aae771e64d4924ae009f0fa9d5e6a52c3">Scale</a> (<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> x, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> y, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> z) noexcept</td></tr>
+<tr class="memdesc:aae771e64d4924ae009f0fa9d5e6a52c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">スケーリング行列を取得します。  <br /></td></tr>
+<tr class="memitem:aeed4112206567dbef7ddfdd86e04aa81" id="r_aeed4112206567dbef7ddfdd86e04aa81"><td class="memItemLeft">static constexpr <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&#160;</td><td class="memItemRight"><a class="el" href="#aeed4112206567dbef7ddfdd86e04aa81">RotationX</a> (<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> rad) noexcept</td></tr>
+<tr class="memdesc:aeed4112206567dbef7ddfdd86e04aa81"><td class="mdescLeft">&#160;</td><td class="mdescRight">X 軸の回転行列を取得します。  <br /></td></tr>
+<tr class="memitem:ac96720bbc73be08ae9156b3537f84b0c" id="r_ac96720bbc73be08ae9156b3537f84b0c"><td class="memItemLeft">static constexpr <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac96720bbc73be08ae9156b3537f84b0c">RotationY</a> (<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> rad) noexcept</td></tr>
+<tr class="memdesc:ac96720bbc73be08ae9156b3537f84b0c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Y 軸の回転行列を取得します。  <br /></td></tr>
+<tr class="memitem:a22ebb5a7538b58f9122f28ece6623899" id="r_a22ebb5a7538b58f9122f28ece6623899"><td class="memItemLeft">static constexpr <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a22ebb5a7538b58f9122f28ece6623899">RotationZ</a> (<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> rad) noexcept</td></tr>
+<tr class="memdesc:a22ebb5a7538b58f9122f28ece6623899"><td class="mdescLeft">&#160;</td><td class="mdescRight">Z 軸の回転行列を取得します。  <br /></td></tr>
+<tr class="memitem:a527508ee2e36ec4ba6b09ee8ce5a8e6c" id="r_a527508ee2e36ec4ba6b09ee8ce5a8e6c"><td class="memItemLeft">static constexpr <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a527508ee2e36ec4ba6b09ee8ce5a8e6c">Translation</a> (<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> x, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> y, <a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> z) noexcept</td></tr>
+<tr class="memdesc:a527508ee2e36ec4ba6b09ee8ce5a8e6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">平行移動行列を取得します。  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+公開変数類</h2></td></tr>
+<tr class="memitem:a77b8ae5178ffeb9de8baf59907b15b1a" id="r_a77b8ae5178ffeb9de8baf59907b15b1a"><td class="memItemLeft"><a id="a77b8ae5178ffeb9de8baf59907b15b1a" name="a77b8ae5178ffeb9de8baf59907b15b1a"></a>
+<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><b>m_0_0</b> = cZero</td></tr>
+<tr class="memdesc:a77b8ae5178ffeb9de8baf59907b15b1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">0 行 0 列の成分 <br /></td></tr>
+<tr class="memitem:a0ec6aa0ed3d32d738cb6619b9bb46d98" id="r_a0ec6aa0ed3d32d738cb6619b9bb46d98"><td class="memItemLeft"><a id="a0ec6aa0ed3d32d738cb6619b9bb46d98" name="a0ec6aa0ed3d32d738cb6619b9bb46d98"></a>
+<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><b>m_0_1</b> = cZero</td></tr>
+<tr class="memdesc:a0ec6aa0ed3d32d738cb6619b9bb46d98"><td class="mdescLeft">&#160;</td><td class="mdescRight">0 行 1 列の成分 <br /></td></tr>
+<tr class="memitem:a491bef830ab5b36e01431603f902403c" id="r_a491bef830ab5b36e01431603f902403c"><td class="memItemLeft"><a id="a491bef830ab5b36e01431603f902403c" name="a491bef830ab5b36e01431603f902403c"></a>
+<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><b>m_0_2</b> = cZero</td></tr>
+<tr class="memdesc:a491bef830ab5b36e01431603f902403c"><td class="mdescLeft">&#160;</td><td class="mdescRight">0 行 2 列の成分 <br /></td></tr>
+<tr class="memitem:a3e0af8c1e818b98b64e30fb87def3bea" id="r_a3e0af8c1e818b98b64e30fb87def3bea"><td class="memItemLeft"><a id="a3e0af8c1e818b98b64e30fb87def3bea" name="a3e0af8c1e818b98b64e30fb87def3bea"></a>
+<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><b>m_0_3</b> = cZero</td></tr>
+<tr class="memdesc:a3e0af8c1e818b98b64e30fb87def3bea"><td class="mdescLeft">&#160;</td><td class="mdescRight">0 行 3 列の成分 <br /></td></tr>
+<tr class="memitem:aa5fd8c24bb8aee879c60f01596760ad2" id="r_aa5fd8c24bb8aee879c60f01596760ad2"><td class="memItemLeft"><a id="aa5fd8c24bb8aee879c60f01596760ad2" name="aa5fd8c24bb8aee879c60f01596760ad2"></a>
+<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><b>m_1_0</b> = cZero</td></tr>
+<tr class="memdesc:aa5fd8c24bb8aee879c60f01596760ad2"><td class="mdescLeft">&#160;</td><td class="mdescRight">1 行 0 列の成分 <br /></td></tr>
+<tr class="memitem:ad5cd80f60a0a9292739217719e6f7262" id="r_ad5cd80f60a0a9292739217719e6f7262"><td class="memItemLeft"><a id="ad5cd80f60a0a9292739217719e6f7262" name="ad5cd80f60a0a9292739217719e6f7262"></a>
+<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><b>m_1_1</b> = cZero</td></tr>
+<tr class="memdesc:ad5cd80f60a0a9292739217719e6f7262"><td class="mdescLeft">&#160;</td><td class="mdescRight">1 行 1 列の成分 <br /></td></tr>
+<tr class="memitem:aa3f6c94d2e0b00e10f1f6fde0c3a17fe" id="r_aa3f6c94d2e0b00e10f1f6fde0c3a17fe"><td class="memItemLeft"><a id="aa3f6c94d2e0b00e10f1f6fde0c3a17fe" name="aa3f6c94d2e0b00e10f1f6fde0c3a17fe"></a>
+<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><b>m_1_2</b> = cZero</td></tr>
+<tr class="memdesc:aa3f6c94d2e0b00e10f1f6fde0c3a17fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">1 行 2 列の成分 <br /></td></tr>
+<tr class="memitem:a60667fe725c8de26b2d98ae28177e97d" id="r_a60667fe725c8de26b2d98ae28177e97d"><td class="memItemLeft"><a id="a60667fe725c8de26b2d98ae28177e97d" name="a60667fe725c8de26b2d98ae28177e97d"></a>
+<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><b>m_1_3</b> = cZero</td></tr>
+<tr class="memdesc:a60667fe725c8de26b2d98ae28177e97d"><td class="mdescLeft">&#160;</td><td class="mdescRight">1 行 3 列の成分 <br /></td></tr>
+<tr class="memitem:a689c1093ea4e92391e070ca7894c9a56" id="r_a689c1093ea4e92391e070ca7894c9a56"><td class="memItemLeft"><a id="a689c1093ea4e92391e070ca7894c9a56" name="a689c1093ea4e92391e070ca7894c9a56"></a>
+<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><b>m_2_0</b> = cZero</td></tr>
+<tr class="memdesc:a689c1093ea4e92391e070ca7894c9a56"><td class="mdescLeft">&#160;</td><td class="mdescRight">2 行 0 列の成分 <br /></td></tr>
+<tr class="memitem:a8573d2dba7ad7d1069c47ea9159b4b19" id="r_a8573d2dba7ad7d1069c47ea9159b4b19"><td class="memItemLeft"><a id="a8573d2dba7ad7d1069c47ea9159b4b19" name="a8573d2dba7ad7d1069c47ea9159b4b19"></a>
+<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><b>m_2_1</b> = cZero</td></tr>
+<tr class="memdesc:a8573d2dba7ad7d1069c47ea9159b4b19"><td class="mdescLeft">&#160;</td><td class="mdescRight">2 行 1 列の成分 <br /></td></tr>
+<tr class="memitem:a5d71c0bb258483091c31c1a213f937cb" id="r_a5d71c0bb258483091c31c1a213f937cb"><td class="memItemLeft"><a id="a5d71c0bb258483091c31c1a213f937cb" name="a5d71c0bb258483091c31c1a213f937cb"></a>
+<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><b>m_2_2</b> = cZero</td></tr>
+<tr class="memdesc:a5d71c0bb258483091c31c1a213f937cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">2 行 2 列の成分 <br /></td></tr>
+<tr class="memitem:ada9d6c8a01aa3c2ce40d7a596736affb" id="r_ada9d6c8a01aa3c2ce40d7a596736affb"><td class="memItemLeft"><a id="ada9d6c8a01aa3c2ce40d7a596736affb" name="ada9d6c8a01aa3c2ce40d7a596736affb"></a>
+<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><b>m_2_3</b> = cZero</td></tr>
+<tr class="memdesc:ada9d6c8a01aa3c2ce40d7a596736affb"><td class="mdescLeft">&#160;</td><td class="mdescRight">2 行 3 列の成分 <br /></td></tr>
+<tr class="memitem:a7eb15cfec74ac030f902dcf816ebbfc0" id="r_a7eb15cfec74ac030f902dcf816ebbfc0"><td class="memItemLeft"><a id="a7eb15cfec74ac030f902dcf816ebbfc0" name="a7eb15cfec74ac030f902dcf816ebbfc0"></a>
+<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><b>m_3_0</b> = cZero</td></tr>
+<tr class="memdesc:a7eb15cfec74ac030f902dcf816ebbfc0"><td class="mdescLeft">&#160;</td><td class="mdescRight">3 行 0 列の成分 <br /></td></tr>
+<tr class="memitem:acd9d74fa2c1c3da616e108802dce3d3f" id="r_acd9d74fa2c1c3da616e108802dce3d3f"><td class="memItemLeft"><a id="acd9d74fa2c1c3da616e108802dce3d3f" name="acd9d74fa2c1c3da616e108802dce3d3f"></a>
+<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><b>m_3_1</b> = cZero</td></tr>
+<tr class="memdesc:acd9d74fa2c1c3da616e108802dce3d3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">3 行 1 列の成分 <br /></td></tr>
+<tr class="memitem:aa2de1fef4b3858785e12c12ea9a96895" id="r_aa2de1fef4b3858785e12c12ea9a96895"><td class="memItemLeft"><a id="aa2de1fef4b3858785e12c12ea9a96895" name="aa2de1fef4b3858785e12c12ea9a96895"></a>
+<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><b>m_3_2</b> = cZero</td></tr>
+<tr class="memdesc:aa2de1fef4b3858785e12c12ea9a96895"><td class="mdescLeft">&#160;</td><td class="mdescRight">3 行 2 列の成分 <br /></td></tr>
+<tr class="memitem:a35bfd0eda08df64a5bc1cad0a3321b31" id="r_a35bfd0eda08df64a5bc1cad0a3321b31"><td class="memItemLeft"><a id="a35bfd0eda08df64a5bc1cad0a3321b31" name="a35bfd0eda08df64a5bc1cad0a3321b31"></a>
+<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><b>m_3_3</b> = cZero</td></tr>
+<tr class="memdesc:a35bfd0eda08df64a5bc1cad0a3321b31"><td class="mdescLeft">&#160;</td><td class="mdescRight">3 行 3 列の成分 <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;std::floating_point T&gt;<br />
+struct halloween::math::Matrix4x4&lt; T &gt;</div><p>行列を表します。 </p>
+<p>行優先です。 </p><dl class="tparams"><dt>テンプレート引数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>浮動小数点数型です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">構築子と解体子</h2>
+<a id="ae4c6818c5e519958c604c6af9214fab8" name="ae4c6818c5e519958c604c6af9214fab8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4c6818c5e519958c604c6af9214fab8">&#9670;&#160;</a></span>Matrix4x4() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::Matrix4x4 </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel default">default</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>コンストラクタです。 </p>
+<p>ゼロ行列を初期値として設定します。 </p>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8_icgraph.svg" width="1114" height="666"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a073eb5bdeae8705912cfd7673090ef5d" name="a073eb5bdeae8705912cfd7673090ef5d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a073eb5bdeae8705912cfd7673090ef5d">&#9670;&#160;</a></span>Matrix4x4() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::Matrix4x4 </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>m_0_0_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>m_0_1_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>m_0_2_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>m_0_3_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>m_1_0_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>m_1_1_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>m_1_2_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>m_1_3_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>m_2_0_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>m_2_1_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>m_2_2_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>m_2_3_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>m_3_0_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>m_3_1_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>m_3_2_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>m_3_3_</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>コンストラクタです。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_0_0_</td><td>0 行 0 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_0_1_</td><td>0 行 1 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_0_2_</td><td>0 行 2 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_0_3_</td><td>0 行 3 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_1_0_</td><td>1 行 0 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_1_1_</td><td>1 行 1 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_1_2_</td><td>1 行 2 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_1_3_</td><td>1 行 3 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_2_0_</td><td>2 行 0 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_2_1_</td><td>2 行 1 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_2_2_</td><td>2 行 2 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_2_3_</td><td>2 行 3 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_3_0_</td><td>3 行 0 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_3_1_</td><td>3 行 1 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_3_2_</td><td>3 行 2 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_3_3_</td><td>3 行 3 列の成分です。</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>コンストラクタ群 </p>
+
+</div>
+</div>
+<a id="af605ec4c98e110c1f19e47b04b84e71d" name="af605ec4c98e110c1f19e47b04b84e71d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af605ec4c98e110c1f19e47b04b84e71d">&#9670;&#160;</a></span>Matrix4x4() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::Matrix4x4 </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#aa81cdfc232d40f56eb3dae1456821ff6">RowType</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>row_0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#aa81cdfc232d40f56eb3dae1456821ff6">RowType</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>row_1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#aa81cdfc232d40f56eb3dae1456821ff6">RowType</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>row_2</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#aa81cdfc232d40f56eb3dae1456821ff6">RowType</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>row_3</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>コンストラクタです。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">row_0</td><td>0 行目の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">row_1</td><td>1 行目の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">row_2</td><td>2 行目の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">row_3</td><td>3 行目の成分です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">関数詳解</h2>
+<a id="ae94768f625040348946c3c2acf297f3b" name="ae94768f625040348946c3c2acf297f3b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae94768f625040348946c3c2acf297f3b">&#9670;&#160;</a></span>getColumn()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&lt; T &gt;<a class="el" href="#ae517d747db8677100f4bc251d7e3cf9a">::VectorType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::getColumn </td>
+          <td>(</td>
+          <td class="paramtype">std::uint8_t</td>          <td class="paramname"><span class="paramname"><em>index</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>列の成分を取得します。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">index</td><td>列のインデックスです。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>指定インデックスの列の成分を返します。 </dd></dl>
+
+</div>
+</div>
+<a id="a484adc83a2f19db0076a7c757f2d15c4" name="a484adc83a2f19db0076a7c757f2d15c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a484adc83a2f19db0076a7c757f2d15c4">&#9670;&#160;</a></span>getRow()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&lt; T &gt;<a class="el" href="#ae517d747db8677100f4bc251d7e3cf9a">::VectorType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::getRow </td>
+          <td>(</td>
+          <td class="paramtype">std::uint8_t</td>          <td class="paramname"><span class="paramname"><em>index</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>行の成分を取得します。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">index</td><td>行のインデックスです。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>指定インデックスの行の成分を返します。</dd></dl>
+<p>成分取得群 </p>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_a484adc83a2f19db0076a7c757f2d15c4_icgraph.svg" width="422" height="120"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aee2d9c92a72c8ed78d484fe84c48ddf5" name="aee2d9c92a72c8ed78d484fe84c48ddf5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee2d9c92a72c8ed78d484fe84c48ddf5">&#9670;&#160;</a></span>Identity()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&lt; T &gt; <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::Identity </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>単位行列を取得します。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>単位行列を返します。</dd></dl>
+<p>性質群 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_aee2d9c92a72c8ed78d484fe84c48ddf5_cgraph.svg" width="422" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_aee2d9c92a72c8ed78d484fe84c48ddf5_icgraph.svg" width="884" height="392"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a4ff6cb477e957e6ae35ecee3dd1522da" name="a4ff6cb477e957e6ae35ecee3dd1522da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ff6cb477e957e6ae35ecee3dd1522da">&#9670;&#160;</a></span>inverse()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&lt; T &gt; &gt; <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::inverse </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>逆行列を取得します。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>逆行列を返します。</dd></dl>
+<p>逆行列が存在しない場合は無効値として nullopt を返します。</p>
+<p>行列操作群 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_a4ff6cb477e957e6ae35ecee3dd1522da_cgraph.svg" width="422" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_a4ff6cb477e957e6ae35ecee3dd1522da_icgraph.svg" width="424" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a112ccd0ff140cc23532a7360808c7197" name="a112ccd0ff140cc23532a7360808c7197"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a112ccd0ff140cc23532a7360808c7197">&#9670;&#160;</a></span>operator*() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&lt; T &gt; <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::operator* </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>mtx</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><ul>
+<li>演算子です。 </li>
+</ul>
+</p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">mtx</td><td>乗算する行列です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>乗算結果の行列を返します。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_a112ccd0ff140cc23532a7360808c7197_cgraph.svg" width="422" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a936ac85793960f655c12df204fe4d5d2" name="a936ac85793960f655c12df204fe4d5d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a936ac85793960f655c12df204fe4d5d2">&#9670;&#160;</a></span>operator*() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&lt; T &gt;<a class="el" href="#ae517d747db8677100f4bc251d7e3cf9a">::VectorType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::operator* </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ae517d747db8677100f4bc251d7e3cf9a">VectorType</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>v</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><ul>
+<li>演算子です。 </li>
+</ul>
+</p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>乗算する列ベクトルです。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>乗算結果のベクトルを返します。</dd></dl>
+<p>演算子群 (行列とベクトル) </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_a936ac85793960f655c12df204fe4d5d2_cgraph.svg" width="422" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aa69ddf38396c200ec3ff98b4575d56b2" name="aa69ddf38396c200ec3ff98b4575d56b2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa69ddf38396c200ec3ff98b4575d56b2">&#9670;&#160;</a></span>operator*=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&lt; T &gt; &amp; <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::operator*= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>mtx</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>*= 演算子です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">mtx</td><td>乗算する行列です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>乗算結果の自身の参照を返します。</dd></dl>
+<p>演算子群 (行列同士) </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_aa69ddf38396c200ec3ff98b4575d56b2_cgraph.svg" width="651" height="179"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aaa92f50978b16a984ffaecf90fed9278" name="aaa92f50978b16a984ffaecf90fed9278"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa92f50978b16a984ffaecf90fed9278">&#9670;&#160;</a></span>operator==()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::operator== </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel default">default</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>== 演算子です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>比較対象です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>等しい場合は true 、それ以外の場合は false を返します。 </dd></dl>
+
+</div>
+</div>
+<a id="aeed4112206567dbef7ddfdd86e04aa81" name="aeed4112206567dbef7ddfdd86e04aa81"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeed4112206567dbef7ddfdd86e04aa81">&#9670;&#160;</a></span>RotationX()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&lt; T &gt; <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::RotationX </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>rad</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>X 軸の回転行列を取得します。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">rad</td><td>回転角度 [ラジアン] です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>X 軸の回転行列を返します。</dd></dl>
+<p>回転群 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_aeed4112206567dbef7ddfdd86e04aa81_cgraph.svg" width="651" height="83"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_aeed4112206567dbef7ddfdd86e04aa81_icgraph.svg" width="655" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ac96720bbc73be08ae9156b3537f84b0c" name="ac96720bbc73be08ae9156b3537f84b0c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac96720bbc73be08ae9156b3537f84b0c">&#9670;&#160;</a></span>RotationY()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&lt; T &gt; <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::RotationY </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>rad</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Y 軸の回転行列を取得します。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">rad</td><td>回転角度 [ラジアン] です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>Y 軸の回転行列を返します。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_ac96720bbc73be08ae9156b3537f84b0c_cgraph.svg" width="651" height="83"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_ac96720bbc73be08ae9156b3537f84b0c_icgraph.svg" width="655" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a22ebb5a7538b58f9122f28ece6623899" name="a22ebb5a7538b58f9122f28ece6623899"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22ebb5a7538b58f9122f28ece6623899">&#9670;&#160;</a></span>RotationZ()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&lt; T &gt; <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::RotationZ </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>rad</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Z 軸の回転行列を取得します。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">rad</td><td>回転角度 [ラジアン] です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>Z 軸の回転行列を返します。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_a22ebb5a7538b58f9122f28ece6623899_cgraph.svg" width="651" height="83"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_a22ebb5a7538b58f9122f28ece6623899_icgraph.svg" width="655" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aae771e64d4924ae009f0fa9d5e6a52c3" name="aae771e64d4924ae009f0fa9d5e6a52c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae771e64d4924ae009f0fa9d5e6a52c3">&#9670;&#160;</a></span>Scale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&lt; T &gt; <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::Scale </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>z</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>スケーリング行列を取得します。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>X 軸のスケーリング値です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">y</td><td>Y 軸のスケーリング値です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">z</td><td>Z 軸のスケーリング値です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>スケーリング行列を返します。</dd></dl>
+<p>拡大縮小群 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_aae771e64d4924ae009f0fa9d5e6a52c3_cgraph.svg" width="651" height="83"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_aae771e64d4924ae009f0fa9d5e6a52c3_icgraph.svg" width="655" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a527508ee2e36ec4ba6b09ee8ce5a8e6c" name="a527508ee2e36ec4ba6b09ee8ce5a8e6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a527508ee2e36ec4ba6b09ee8ce5a8e6c">&#9670;&#160;</a></span>Translation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&lt; T &gt; <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::Translation </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>z</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>平行移動行列を取得します。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>X 軸に対する移動量です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">y</td><td>Y 軸に対する移動量です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">z</td><td>Z 軸に対する移動量です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>平行移動行列を返します。</dd></dl>
+<p>平行移動群 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_a527508ee2e36ec4ba6b09ee8ce5a8e6c_cgraph.svg" width="651" height="83"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_a527508ee2e36ec4ba6b09ee8ce5a8e6c_icgraph.svg" width="655" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aac8bec7d254dc8501a6141b7eb199449" name="aac8bec7d254dc8501a6141b7eb199449"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac8bec7d254dc8501a6141b7eb199449">&#9670;&#160;</a></span>transpose()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&lt; T &gt; <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::transpose </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>転置行列を取得します。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>転置行列を返します。</dd></dl>
+<p>回転行列は、転置行列と逆行列が同一になります。 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_matrix4x4_aac8bec7d254dc8501a6141b7eb199449_cgraph.svg" width="422" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<hr/>この構造体詳解は次のファイルから抽出されました:<ul>
+<li>D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/<a class="el" href="_matrix4x4_8h_source.html">Matrix4x4.h</a></li>
+<li>D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/<a class="el" href="_matrix4x4_8hpp_source.html">Matrix4x4.hpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><b>halloween</b></li><li class="navelem"><b>math</b></li><li class="navelem"><a href="structhalloween_1_1math_1_1_matrix4x4.html">Matrix4x4</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+</body>
+</html>

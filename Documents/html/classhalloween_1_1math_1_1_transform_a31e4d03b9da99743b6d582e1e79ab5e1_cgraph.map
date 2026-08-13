@@ -1,0 +1,33 @@
+<map id="halloween::math::Transform::view" name="halloween::math::Transform::view">
+<area shape="rect" id="Node000001" title="自身の行列を計算します。" alt="" coords="5,193,189,235"/>
+<area shape="rect" id="Node000002" href="$structhalloween_1_1math_1_1_matrix4x4.html#aee2d9c92a72c8ed78d484fe84c48ddf5" title="単位行列を取得します。" alt="" coords="697,163,879,206"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,190,187,151,269,103,365,57,416,38,467,23,519,11,560,4,602,6,650,23,690,48,723,81,751,116,771,151,766,149,746,119,719,85,687,53,648,28,601,12,561,9,520,16,469,28,418,43,367,62,271,108,189,155,130,194"/>
+<area shape="rect" id="Node000004" href="$structhalloween_1_1math_1_1_matrix4x4.html#a4ff6cb477e957e6ae35ecee3dd1522da" title="逆行列を取得します。" alt="" coords="697,398,879,441"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="128,233,189,274,271,323,367,371,417,391,469,407,522,418,577,424,684,428,679,428,577,429,521,423,467,412,416,396,364,376,268,328,186,278,128,238"/>
+<area shape="rect" id="Node000005" href="$classhalloween_1_1math_1_1_transform.html#a283a3c3f62d867f68f1d1a4eebdc307b" title="自身の行列を計算します。" alt="" coords="237,193,420,235"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="188,211,223,213,219,215,190,216"/>
+<area shape="rect" id="Node000003" href="$structhalloween_1_1math_1_1_matrix4x4.html#ae4c6818c5e519958c604c6af9214fab8" title="コンストラクタです。" alt="" coords="927,222,1108,265"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="874,204,919,217,914,217,874,209"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="840,395,877,373,937,324,985,277,990,275,940,327,880,377,841,400"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="420,205,684,190,680,193,421,211"/>
+<area shape="rect" id="Node000006" href="$structhalloween_1_1math_1_1_matrix4x4.html#aeed4112206567dbef7ddfdd86e04aa81" title="X 軸の回転行列を取得します。" alt="" coords="468,105,649,147"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="385,189,489,152,485,154,388,194"/>
+<area shape="rect" id="Node000007" href="$structhalloween_1_1math_1_1_matrix4x4.html#ac96720bbc73be08ae9156b3537f84b0c" title="Y 軸の回転行列を取得します。" alt="" coords="468,222,649,265"/>
+<area shape="poly" id="edge10_Node000005_Node000007" title=" " alt="" coords="420,223,455,229,450,230,421,228"/>
+<area shape="rect" id="Node000008" href="$structhalloween_1_1math_1_1_matrix4x4.html#a22ebb5a7538b58f9122f28ece6623899" title="Z 軸の回転行列を取得します。" alt="" coords="468,289,649,331"/>
+<area shape="poly" id="edge13_Node000005_Node000008" title=" " alt="" coords="376,233,469,274,485,283,480,282,467,279,376,238"/>
+<area shape="rect" id="Node000009" href="$structhalloween_1_1math_1_1_matrix4x4.html#aae771e64d4924ae009f0fa9d5e6a52c3" title="スケーリング行列を取得します。" alt="" coords="468,355,649,398"/>
+<area shape="poly" id="edge16_Node000005_Node000009" title=" " alt="" coords="349,233,401,287,434,315,469,341,479,348,474,348,467,345,430,320,397,290,347,238"/>
+<area shape="rect" id="Node000010" href="$structhalloween_1_1math_1_1_matrix4x4.html#a527508ee2e36ec4ba6b09ee8ce5a8e6c" title="平行移動行列を取得します。" alt="" coords="468,38,649,81"/>
+<area shape="poly" id="edge19_Node000005_Node000010" title=" " alt="" coords="348,190,399,141,432,114,467,90,479,86,474,89,469,95,435,118,403,145,352,194"/>
+<area shape="poly" id="edge8_Node000006_Node000002" title=" " alt="" coords="644,145,690,158,684,159,645,150"/>
+<area shape="poly" id="edge9_Node000006_Node000003" title=" " alt="" coords="649,118,761,124,821,133,880,149,935,176,983,212,978,211,932,181,878,154,820,138,761,129,650,124"/>
+<area shape="poly" id="edge11_Node000007_Node000002" title=" " alt="" coords="644,219,690,210,685,211,645,224"/>
+<area shape="poly" id="edge12_Node000007_Node000003" title=" " alt="" coords="649,241,914,243,909,244,650,246"/>
+<area shape="poly" id="edge14_Node000008_Node000002" title=" " alt="" coords="623,285,648,274,699,244,744,216,749,214,702,249,651,279,625,290"/>
+<area shape="poly" id="edge15_Node000008_Node000003" title=" " alt="" coords="649,294,914,258,909,259,650,299"/>
+<area shape="poly" id="edge17_Node000009_Node000002" title=" " alt="" coords="629,352,648,341,683,312,714,280,763,220,767,217,718,283,686,316,651,345,630,357"/>
+<area shape="poly" id="edge18_Node000009_Node000003" title=" " alt="" coords="649,353,759,325,878,291,944,271,949,270,879,296,760,331,651,358"/>
+<area shape="poly" id="edge20_Node000010_Node000002" title=" " alt="" coords="624,78,651,90,702,120,749,154,744,154,699,125,648,95,624,84"/>
+<area shape="poly" id="edge21_Node000010_Node000003" title=" " alt="" coords="649,60,704,66,763,76,823,92,880,115,913,135,943,159,992,210,987,209,939,163,910,140,877,120,821,97,761,81,703,71,650,65"/>
+</map>

@@ -1,0 +1,4 @@
+var searchData=
+[
+  ['matrix4x4_0',['Matrix4x4',['../structhalloween_1_1math_1_1_matrix4x4.html#ae4c6818c5e519958c604c6af9214fab8',1,'halloween::math::Matrix4x4::Matrix4x4() noexcept=default'],['../structhalloween_1_1math_1_1_matrix4x4.html#a073eb5bdeae8705912cfd7673090ef5d',1,'halloween::math::Matrix4x4::Matrix4x4(ValueType m_0_0_, ValueType m_0_1_, ValueType m_0_2_, ValueType m_0_3_, ValueType m_1_0_, ValueType m_1_1_, ValueType m_1_2_, ValueType m_1_3_, ValueType m_2_0_, ValueType m_2_1_, ValueType m_2_2_, ValueType m_2_3_, ValueType m_3_0_, ValueType m_3_1_, ValueType m_3_2_, ValueType m_3_3_) noexcept'],['../structhalloween_1_1math_1_1_matrix4x4.html#af605ec4c98e110c1f19e47b04b84e71d',1,'halloween::math::Matrix4x4::Matrix4x4(const RowType &amp;row_0, const RowType &amp;row_1, const RowType &amp;row_2, const RowType &amp;row_3) noexcept']]]
+];

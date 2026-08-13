@@ -1,0 +1,710 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Halloween: halloween::math::Vector2&lt; T &gt; 構造体テンプレート</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Halloween<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Halloween フレームワーク</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="検索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('structhalloween_1_1math_1_1_vector2.html','','structhalloween_1_1math_1_1_vector2-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">halloween::math::Vector2&lt; T &gt; 構造体テンプレート<span class="mlabels"><span class="mlabel final">final</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>2 次元空間上の移動量を表します。  
+ <a href="#details">[詳解]</a></p>
+
+<p><code>#include &lt;<a class="el" href="_vector2_8h_source.html">Vector2.h</a>&gt;</code></p>
+<div class="dynheader">
+halloween::math::Vector2&lt; T &gt; 連携図</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_vector2__coll__graph.svg" width="211" height="158"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">凡例</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+公開型</h2></td></tr>
+<tr class="memitem:a6a77fe5b9f59c0752d417f0b8fd87831" id="r_a6a77fe5b9f59c0752d417f0b8fd87831"><td class="memItemLeft"><a id="a6a77fe5b9f59c0752d417f0b8fd87831" name="a6a77fe5b9f59c0752d417f0b8fd87831"></a>
+using&#160;</td><td class="memItemRight"><b>ValueType</b> = T</td></tr>
+<tr class="memdesc:a6a77fe5b9f59c0752d417f0b8fd87831"><td class="mdescLeft">&#160;</td><td class="mdescRight">値の型です。 <br /></td></tr>
+<tr class="memitem:a7514530176d447c0438b7d8550efff0d" id="r_a7514530176d447c0438b7d8550efff0d"><td class="memItemLeft"><a id="a7514530176d447c0438b7d8550efff0d" name="a7514530176d447c0438b7d8550efff0d"></a>
+using&#160;</td><td class="memItemRight"><b>LengthType</b> = <a class="el" href="structhalloween_1_1math_1_1_length.html">Length</a>&lt;<a class="el" href="#a6a77fe5b9f59c0752d417f0b8fd87831">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:a7514530176d447c0438b7d8550efff0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">ベクトルの長さの型です。 <br /></td></tr>
+<tr class="memitem:a07467d72b3b782a9a1530224f2cf1ef0" id="r_a07467d72b3b782a9a1530224f2cf1ef0"><td class="memItemLeft"><a id="a07467d72b3b782a9a1530224f2cf1ef0" name="a07467d72b3b782a9a1530224f2cf1ef0"></a>
+using&#160;</td><td class="memItemRight"><b>ScalarType</b> = <a class="el" href="#a6a77fe5b9f59c0752d417f0b8fd87831">ValueType</a></td></tr>
+<tr class="memdesc:a07467d72b3b782a9a1530224f2cf1ef0"><td class="mdescLeft">&#160;</td><td class="mdescRight">スカラーの型です。 <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:a5d1a05070266ed421c61b1c3edacdd0d" id="r_a5d1a05070266ed421c61b1c3edacdd0d"><td class="memItemLeft"><a id="a5d1a05070266ed421c61b1c3edacdd0d" name="a5d1a05070266ed421c61b1c3edacdd0d"></a>
+constexpr&#160;</td><td class="memItemRight"><b>Vector2</b> () noexcept=default</td></tr>
+<tr class="memdesc:a5d1a05070266ed421c61b1c3edacdd0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">コンストラクタです。 <br /></td></tr>
+<tr class="memitem:a6b80520043d074614561ae7ab3717ca2" id="r_a6b80520043d074614561ae7ab3717ca2"><td class="memItemLeft">constexpr&#160;</td><td class="memItemRight"><a class="el" href="#a6b80520043d074614561ae7ab3717ca2">Vector2</a> (<a class="el" href="#a6a77fe5b9f59c0752d417f0b8fd87831">ValueType</a> x_, <a class="el" href="#a6a77fe5b9f59c0752d417f0b8fd87831">ValueType</a> y_) noexcept</td></tr>
+<tr class="memdesc:a6b80520043d074614561ae7ab3717ca2"><td class="mdescLeft">&#160;</td><td class="mdescRight">コンストラクタです。  <br /></td></tr>
+<tr class="memitem:aee13b235594f07301b695dc84374daa4" id="r_aee13b235594f07301b695dc84374daa4"><td class="memItemLeft">constexpr <a class="el" href="#a7514530176d447c0438b7d8550efff0d">LengthType</a>&#160;</td><td class="memItemRight"><a class="el" href="#aee13b235594f07301b695dc84374daa4">length</a> () const noexcept</td></tr>
+<tr class="memdesc:aee13b235594f07301b695dc84374daa4"><td class="mdescLeft">&#160;</td><td class="mdescRight">ベクトルの長さを取得します。  <br /></td></tr>
+<tr class="memitem:ac70731be163634c08b013291bc4e0f13" id="r_ac70731be163634c08b013291bc4e0f13"><td class="memItemLeft"><a id="ac70731be163634c08b013291bc4e0f13" name="ac70731be163634c08b013291bc4e0f13"></a>
+constexpr void&#160;</td><td class="memItemRight"><b>normalize</b> () noexcept</td></tr>
+<tr class="memdesc:ac70731be163634c08b013291bc4e0f13"><td class="mdescLeft">&#160;</td><td class="mdescRight">正規化します。 <br /></td></tr>
+<tr class="memitem:a312a4256494494c123e4d8593542be6c" id="r_a312a4256494494c123e4d8593542be6c"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a312a4256494494c123e4d8593542be6c">operator&lt;=&gt;</a> (const <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a> &amp;other) const noexcept=default</td></tr>
+<tr class="memdesc:a312a4256494494c123e4d8593542be6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">三方比較演算子です。  <br /></td></tr>
+<tr class="memitem:ac69cbc8f33a5026db882b18e4b1731ef" id="r_ac69cbc8f33a5026db882b18e4b1731ef"><td class="memItemLeft">constexpr <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac69cbc8f33a5026db882b18e4b1731ef">operator+</a> (const <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a> &amp;v) const noexcept</td></tr>
+<tr class="memdesc:ac69cbc8f33a5026db882b18e4b1731ef"><td class="mdescLeft">&#160;</td><td class="mdescRight"><ul>
+<li>演算子です。 </li>
+</ul>
+ <br /></td></tr>
+<tr class="memitem:a3bb49e7c92f2d9d9987504f225163635" id="r_a3bb49e7c92f2d9d9987504f225163635"><td class="memItemLeft">constexpr <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3bb49e7c92f2d9d9987504f225163635">operator-</a> (const <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a> &amp;v) const noexcept</td></tr>
+<tr class="memdesc:a3bb49e7c92f2d9d9987504f225163635"><td class="mdescLeft">&#160;</td><td class="mdescRight"><ul>
+<li>演算子です。 </li>
+</ul>
+ <br /></td></tr>
+<tr class="memitem:ae806de6e7b810563c6fd6245bba35f11" id="r_ae806de6e7b810563c6fd6245bba35f11"><td class="memItemLeft">constexpr <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ae806de6e7b810563c6fd6245bba35f11">operator+=</a> (const <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a> &amp;v) noexcept</td></tr>
+<tr class="memdesc:ae806de6e7b810563c6fd6245bba35f11"><td class="mdescLeft">&#160;</td><td class="mdescRight">+= 演算子です。  <br /></td></tr>
+<tr class="memitem:afd2f93c2448c7e40aa9347fce88fe2d0" id="r_afd2f93c2448c7e40aa9347fce88fe2d0"><td class="memItemLeft">constexpr <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#afd2f93c2448c7e40aa9347fce88fe2d0">operator-=</a> (const <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a> &amp;v) noexcept</td></tr>
+<tr class="memdesc:afd2f93c2448c7e40aa9347fce88fe2d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">-= 演算子です。  <br /></td></tr>
+<tr class="memitem:a9fd289f442e09c3b4047f6f8db6c38d5" id="r_a9fd289f442e09c3b4047f6f8db6c38d5"><td class="memItemLeft">constexpr <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9fd289f442e09c3b4047f6f8db6c38d5">operator*</a> (<a class="el" href="#a07467d72b3b782a9a1530224f2cf1ef0">ScalarType</a> scalar) const noexcept</td></tr>
+<tr class="memdesc:a9fd289f442e09c3b4047f6f8db6c38d5"><td class="mdescLeft">&#160;</td><td class="mdescRight"><ul>
+<li>演算子です。 </li>
+</ul>
+ <br /></td></tr>
+<tr class="memitem:aa6ca5ff3e52a71772cabe65b579200fe" id="r_aa6ca5ff3e52a71772cabe65b579200fe"><td class="memItemLeft">constexpr <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa6ca5ff3e52a71772cabe65b579200fe">operator/</a> (<a class="el" href="#a07467d72b3b782a9a1530224f2cf1ef0">ScalarType</a> scalar) const noexcept</td></tr>
+<tr class="memdesc:aa6ca5ff3e52a71772cabe65b579200fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">/ 演算子です。  <br /></td></tr>
+<tr class="memitem:abba6b4a0cff7ca199f3c6a7634690dbd" id="r_abba6b4a0cff7ca199f3c6a7634690dbd"><td class="memItemLeft">constexpr <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#abba6b4a0cff7ca199f3c6a7634690dbd">operator*=</a> (<a class="el" href="#a07467d72b3b782a9a1530224f2cf1ef0">ScalarType</a> scalar) noexcept</td></tr>
+<tr class="memdesc:abba6b4a0cff7ca199f3c6a7634690dbd"><td class="mdescLeft">&#160;</td><td class="mdescRight">*= 演算子です。  <br /></td></tr>
+<tr class="memitem:a0c1d8718a4102da34af618a1fd95d537" id="r_a0c1d8718a4102da34af618a1fd95d537"><td class="memItemLeft">constexpr <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a0c1d8718a4102da34af618a1fd95d537">operator/=</a> (<a class="el" href="#a07467d72b3b782a9a1530224f2cf1ef0">ScalarType</a> scalar) noexcept</td></tr>
+<tr class="memdesc:a0c1d8718a4102da34af618a1fd95d537"><td class="mdescLeft">&#160;</td><td class="mdescRight">/= 演算子です。  <br /></td></tr>
+<tr class="memitem:ab281b32090bf094f7be3a45b22332bbe" id="r_ab281b32090bf094f7be3a45b22332bbe"><td class="memItemLeft">constexpr <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab281b32090bf094f7be3a45b22332bbe">operator-</a> () const noexcept</td></tr>
+<tr class="memdesc:ab281b32090bf094f7be3a45b22332bbe"><td class="mdescLeft">&#160;</td><td class="mdescRight">逆の移動量を取得します。  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+公開変数類</h2></td></tr>
+<tr class="memitem:ad9720710767fc5a18e6d7d1106634faa" id="r_ad9720710767fc5a18e6d7d1106634faa"><td class="memItemLeft"><a id="ad9720710767fc5a18e6d7d1106634faa" name="ad9720710767fc5a18e6d7d1106634faa"></a>
+<a class="el" href="#a6a77fe5b9f59c0752d417f0b8fd87831">ValueType</a>&#160;</td><td class="memItemRight"><b>x</b> = cZero</td></tr>
+<tr class="memdesc:ad9720710767fc5a18e6d7d1106634faa"><td class="mdescLeft">&#160;</td><td class="mdescRight">X 成分 <br /></td></tr>
+<tr class="memitem:a3eb574f3f59617c3875e6f39caf55540" id="r_a3eb574f3f59617c3875e6f39caf55540"><td class="memItemLeft"><a id="a3eb574f3f59617c3875e6f39caf55540" name="a3eb574f3f59617c3875e6f39caf55540"></a>
+<a class="el" href="#a6a77fe5b9f59c0752d417f0b8fd87831">ValueType</a>&#160;</td><td class="memItemRight"><b>y</b> = cZero</td></tr>
+<tr class="memdesc:a3eb574f3f59617c3875e6f39caf55540"><td class="mdescLeft">&#160;</td><td class="mdescRight">Y 成分 <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;std::floating_point T&gt;<br />
+struct halloween::math::Vector2&lt; T &gt;</div><p>2 次元空間上の移動量を表します。 </p>
+<dl class="tparams"><dt>テンプレート引数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>浮動小数点数型です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">構築子と解体子</h2>
+<a id="a6b80520043d074614561ae7ab3717ca2" name="a6b80520043d074614561ae7ab3717ca2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b80520043d074614561ae7ab3717ca2">&#9670;&#160;</a></span>Vector2()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structhalloween_1_1math_1_1_vector2.html">halloween::math::Vector2</a>&lt; T &gt;::Vector2 </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a6a77fe5b9f59c0752d417f0b8fd87831">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>x_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a6a77fe5b9f59c0752d417f0b8fd87831">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>y_</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>コンストラクタです。 </p>
+<p>コンストラクタ群 </p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">関数詳解</h2>
+<a id="aee13b235594f07301b695dc84374daa4" name="aee13b235594f07301b695dc84374daa4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee13b235594f07301b695dc84374daa4">&#9670;&#160;</a></span>length()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&lt; T &gt;<a class="el" href="#a7514530176d447c0438b7d8550efff0d">::LengthType</a> <a class="el" href="structhalloween_1_1math_1_1_vector2.html">halloween::math::Vector2</a>&lt; T &gt;::length </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>ベクトルの長さを取得します。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>ベクトルの長さを返します。</dd></dl>
+<p>ベクトル演算群 </p>
+<div class="dynheader">
+被呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_vector2_aee13b235594f07301b695dc84374daa4_icgraph.svg" width="396" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a9fd289f442e09c3b4047f6f8db6c38d5" name="a9fd289f442e09c3b4047f6f8db6c38d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9fd289f442e09c3b4047f6f8db6c38d5">&#9670;&#160;</a></span>operator*()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&lt; T &gt; <a class="el" href="structhalloween_1_1math_1_1_vector2.html">halloween::math::Vector2</a>&lt; T &gt;::operator* </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a07467d72b3b782a9a1530224f2cf1ef0">ScalarType</a></td>          <td class="paramname"><span class="paramname"><em>scalar</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><ul>
+<li>演算子です。 </li>
+</ul>
+</p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">scalar</td><td>乗算するスカラーです。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>乗算結果の移動量を返します。</dd></dl>
+<p>演算子群 (ベクトルとスカラー) </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_vector2_a9fd289f442e09c3b4047f6f8db6c38d5_cgraph.svg" width="396" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="abba6b4a0cff7ca199f3c6a7634690dbd" name="abba6b4a0cff7ca199f3c6a7634690dbd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abba6b4a0cff7ca199f3c6a7634690dbd">&#9670;&#160;</a></span>operator*=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&lt; T &gt; &amp; <a class="el" href="structhalloween_1_1math_1_1_vector2.html">halloween::math::Vector2</a>&lt; T &gt;::operator*= </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a07467d72b3b782a9a1530224f2cf1ef0">ScalarType</a></td>          <td class="paramname"><span class="paramname"><em>scalar</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>*= 演算子です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">scalar</td><td>乗算するスカラーです。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>乗算結果の自身の参照を返します。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_vector2_abba6b4a0cff7ca199f3c6a7634690dbd_cgraph.svg" width="396" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ac69cbc8f33a5026db882b18e4b1731ef" name="ac69cbc8f33a5026db882b18e4b1731ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac69cbc8f33a5026db882b18e4b1731ef">&#9670;&#160;</a></span>operator+()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&lt; T &gt; <a class="el" href="structhalloween_1_1math_1_1_vector2.html">halloween::math::Vector2</a>&lt; T &gt;::operator+ </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>v</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><ul>
+<li>演算子です。 </li>
+</ul>
+</p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>加算する移動量です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>加算結果の移動量を返します。</dd></dl>
+<p>演算子群 (ベクトル同士) </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_vector2_ac69cbc8f33a5026db882b18e4b1731ef_cgraph.svg" width="396" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ae806de6e7b810563c6fd6245bba35f11" name="ae806de6e7b810563c6fd6245bba35f11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae806de6e7b810563c6fd6245bba35f11">&#9670;&#160;</a></span>operator+=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&lt; T &gt; &amp; <a class="el" href="structhalloween_1_1math_1_1_vector2.html">halloween::math::Vector2</a>&lt; T &gt;::operator+= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>v</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>+= 演算子です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>加算する移動量です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>加算結果の自身の参照を返します。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_vector2_ae806de6e7b810563c6fd6245bba35f11_cgraph.svg" width="396" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ab281b32090bf094f7be3a45b22332bbe" name="ab281b32090bf094f7be3a45b22332bbe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab281b32090bf094f7be3a45b22332bbe">&#9670;&#160;</a></span>operator-() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&lt; T &gt; <a class="el" href="structhalloween_1_1math_1_1_vector2.html">halloween::math::Vector2</a>&lt; T &gt;::operator- </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>逆の移動量を取得します。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>逆の移動量を返します。</dd></dl>
+<p>ベクトル演算子群 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_vector2_ab281b32090bf094f7be3a45b22332bbe_cgraph.svg" width="396" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a3bb49e7c92f2d9d9987504f225163635" name="a3bb49e7c92f2d9d9987504f225163635"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3bb49e7c92f2d9d9987504f225163635">&#9670;&#160;</a></span>operator-() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&lt; T &gt; <a class="el" href="structhalloween_1_1math_1_1_vector2.html">halloween::math::Vector2</a>&lt; T &gt;::operator- </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>v</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><ul>
+<li>演算子です。 </li>
+</ul>
+</p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>減算する移動量です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>減算結果の移動量を返します。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_vector2_a3bb49e7c92f2d9d9987504f225163635_cgraph.svg" width="396" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="afd2f93c2448c7e40aa9347fce88fe2d0" name="afd2f93c2448c7e40aa9347fce88fe2d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd2f93c2448c7e40aa9347fce88fe2d0">&#9670;&#160;</a></span>operator-=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&lt; T &gt; &amp; <a class="el" href="structhalloween_1_1math_1_1_vector2.html">halloween::math::Vector2</a>&lt; T &gt;::operator-= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>v</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>-= 演算子です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>減算する移動量です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>減算結果の自身の参照を返します。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_vector2_afd2f93c2448c7e40aa9347fce88fe2d0_cgraph.svg" width="396" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aa6ca5ff3e52a71772cabe65b579200fe" name="aa6ca5ff3e52a71772cabe65b579200fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6ca5ff3e52a71772cabe65b579200fe">&#9670;&#160;</a></span>operator/()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&lt; T &gt; <a class="el" href="structhalloween_1_1math_1_1_vector2.html">halloween::math::Vector2</a>&lt; T &gt;::operator/ </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a07467d72b3b782a9a1530224f2cf1ef0">ScalarType</a></td>          <td class="paramname"><span class="paramname"><em>scalar</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>/ 演算子です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">scalar</td><td>除算するスカラーです。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>除算結果の移動量を返します。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_vector2_aa6ca5ff3e52a71772cabe65b579200fe_cgraph.svg" width="396" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a0c1d8718a4102da34af618a1fd95d537" name="a0c1d8718a4102da34af618a1fd95d537"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c1d8718a4102da34af618a1fd95d537">&#9670;&#160;</a></span>operator/=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&lt; T &gt; &amp; <a class="el" href="structhalloween_1_1math_1_1_vector2.html">halloween::math::Vector2</a>&lt; T &gt;::operator/= </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a07467d72b3b782a9a1530224f2cf1ef0">ScalarType</a></td>          <td class="paramname"><span class="paramname"><em>scalar</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>/= 演算子です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">scalar</td><td>除算するスカラーです。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>除算結果の自身の参照を返します。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="structhalloween_1_1math_1_1_vector2_a0c1d8718a4102da34af618a1fd95d537_cgraph.svg" width="396" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a312a4256494494c123e4d8593542be6c" name="a312a4256494494c123e4d8593542be6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a312a4256494494c123e4d8593542be6c">&#9670;&#160;</a></span>operator&lt;=&gt;()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto <a class="el" href="structhalloween_1_1math_1_1_vector2.html">halloween::math::Vector2</a>&lt; T &gt;::operator&lt;=&gt; </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5d1a05070266ed421c61b1c3edacdd0d">Vector2</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel default">default</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>三方比較演算子です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>比較対象です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>比較結果を返します。 </dd></dl>
+
+</div>
+</div>
+<hr/>この構造体詳解は次のファイルから抽出されました:<ul>
+<li>D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/<a class="el" href="_vector2_8h_source.html">Vector2.h</a></li>
+<li>D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/<a class="el" href="_vector2_8hpp_source.html">Vector2.hpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><b>halloween</b></li><li class="navelem"><b>math</b></li><li class="navelem"><a href="structhalloween_1_1math_1_1_vector2.html">Vector2</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+</body>
+</html>

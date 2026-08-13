@@ -1,0 +1,30 @@
+\doxysection{halloween::\+math::\+Arithmetic Concept Reference}
+\hypertarget{concepthalloween_1_1math_1_1_arithmetic}{}\label{concepthalloween_1_1math_1_1_arithmetic}\index{halloween::math::Arithmetic@{halloween::math::Arithmetic}}
+
+
+算術型であることを表すコンセプトです。  
+
+
+
+
+{\ttfamily \+\#include $<$Concept.\+h$>$}
+
+\doxysubsection{Concept definition}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\textcolor{keyword}{template}<\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{\textcolor{keyword}{concept\ }\doxymbox{\hyperlink{concepthalloween_1_1math_1_1_arithmetic}{Arithmetic}}\ =\ std::is\_arithmetic\_v<T>}
+
+\end{DoxyCode}
+
+
+\doxysubsection{詳解}
+算術型であることを表すコンセプトです。 
+
+エイリアス定義群
+
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em T} & 整数型、浮動小数点数型 \\
+\hline
+\end{DoxyTemplParams}

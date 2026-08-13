@@ -1,0 +1,7 @@
+<map id="halloween::math::Quaternion::lengthSquared" name="halloween::math::Quaternion::lengthSquared">
+<area shape="rect" id="Node000001" title="長さの 2 乗を取得します。" alt="" coords="241,39,428,81"/>
+<area shape="rect" id="Node000002" href="$structhalloween_1_1math_1_1_quaternion.html#a6e52032d93ef2af069facd5e92d15afd" title="逆クォータニオンを取得します。" alt="" coords="5,5,193,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="222,45,193,43,193,37,228,44"/>
+<area shape="rect" id="Node000003" href="$structhalloween_1_1math_1_1_quaternion.html#a6c494743688502dc4a0c737dbdab1d8e" title="長さを取得します。" alt="" coords="5,72,193,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="222,76,194,83,193,77,228,75"/>
+</map>

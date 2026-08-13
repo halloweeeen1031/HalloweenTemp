@@ -1,0 +1,9 @@
+<map id="halloween::math::Quaternion::Quaternion" name="halloween::math::Quaternion::Quaternion">
+<area shape="rect" id="Node000001" title="コンストラクタです。" alt="" coords="241,72,428,115"/>
+<area shape="rect" id="Node000002" href="$structhalloween_1_1math_1_1_quaternion.html#af2608856432ba409f83d7f94f841f2e8" title="演算子です。" alt="" coords="5,5,193,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="240,68,177,51,177,46,245,66"/>
+<area shape="rect" id="Node000003" href="$structhalloween_1_1math_1_1_quaternion.html#a0229ce86299b87a81cd09255e767e821" title="*= 演算子です。" alt="" coords="5,72,193,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="222,94,194,96,193,91,227,93"/>
+<area shape="rect" id="Node000004" href="$structhalloween_1_1math_1_1_quaternion.html#ab9abae3b10ff15978a8ffa8ae41b04f1" title="三方比較演算子です。" alt="" coords="5,139,193,181"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="245,119,178,141,176,135,240,120"/>
+</map>

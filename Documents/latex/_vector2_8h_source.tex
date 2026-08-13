@@ -1,0 +1,90 @@
+\doxysection{Vector2.\+h}
+\hypertarget{_vector2_8h_source}{}\label{_vector2_8h_source}\index{D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/Vector2.h@{D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/Vector2.h}}
+\doxymbox{\hyperlink{_vector2_8h}{\+[詳解]\+}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00007\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{comment}{//\ math}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_length_8h}{Length.h}}"{}}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{comment}{//\ std}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ <compare>}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ <concepts>}}
+\DoxyCodeLine{00016\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00017\ \textcolor{keyword}{namespace\ }halloween::math\ \{}
+\DoxyCodeLine{00018\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00023\ \textcolor{keyword}{template}<std::\textcolor{keywordtype}{float}ing\_po\textcolor{keywordtype}{int}\ T>}
+\DoxyCodeLine{00024\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}\ final}
+\DoxyCodeLine{00025\ \{}
+\DoxyCodeLine{00026\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{comment}{//\ TODO()\ 共通定義に移行する}}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ T\ cZero\ =\ \textcolor{keyword}{static\_cast<}T\textcolor{keyword}{>}(0);\ \ }
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{ValueType}}\ =\ T;}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a7514530176d447c0438b7d8550efff0d}{LengthType}}\ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_length}{Length<ValueType>}};}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00044\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a07467d72b3b782a9a1530224f2cf1ef0}{ScalarType}}\ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{ValueType}};}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00046\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00050\ \ \ \ \ [[nodiscard]]}
+\DoxyCodeLine{00051\ \ \ \ \ \textcolor{keyword}{explicit}\ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}()\ noexcept\ =\ default;}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00056\ \ \ \ \ [[nodiscard]]}
+\DoxyCodeLine{00057\ \ \ \ \ explicit\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{ValueType}}\ x\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{ValueType}}\ y\_)\ noexcept;}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00059\ public:}
+\DoxyCodeLine{00064\ \ \ \ \ [[nodiscard]]}
+\DoxyCodeLine{00065\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a7514530176d447c0438b7d8550efff0d}{LengthType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_aee13b235594f07301b695dc84374daa4}{length}}()\ const\ noexcept;}
+\DoxyCodeLine{00066\ }
+\DoxyCodeLine{00067\ public:}
+\DoxyCodeLine{00071\ \ \ \ \ constexpr\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_ac70731be163634c08b013291bc4e0f13}{normalize}}()\ noexcept;}
+\DoxyCodeLine{00072\ }
+\DoxyCodeLine{00073\ public:}
+\DoxyCodeLine{00079\ \ \ \ \ [[nodiscard]]}
+\DoxyCodeLine{00080\ \ \ \ \ auto\ operator<=>(const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}\&\ other)\ const\ noexcept\ =\ default;}
+\DoxyCodeLine{00081\ }
+\DoxyCodeLine{00082\ public:}
+\DoxyCodeLine{00088\ \ \ \ \ [[nodiscard]]}
+\DoxyCodeLine{00089\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}\ operator+(const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}\&\ v)\ const\ noexcept;}
+\DoxyCodeLine{00090\ }
+\DoxyCodeLine{00096\ \ \ \ \ [[nodiscard]]}
+\DoxyCodeLine{00097\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}\ operator-\/(const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}\&\ v)\ const\ noexcept;}
+\DoxyCodeLine{00098\ }
+\DoxyCodeLine{00104\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}\&\ operator+=(const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}\&\ v)\ noexcept;}
+\DoxyCodeLine{00105\ }
+\DoxyCodeLine{00111\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}\&\ operator-\/=(const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}\&\ v)\ noexcept;}
+\DoxyCodeLine{00112\ }
+\DoxyCodeLine{00113\ public:}
+\DoxyCodeLine{00119\ \ \ \ \ [[nodiscard]]}
+\DoxyCodeLine{00120\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}\ operator*(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a07467d72b3b782a9a1530224f2cf1ef0}{ScalarType}}\ scalar)\ const\ noexcept;}
+\DoxyCodeLine{00121\ }
+\DoxyCodeLine{00127\ \ \ \ \ [[nodiscard]]}
+\DoxyCodeLine{00128\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}\ operator/(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a07467d72b3b782a9a1530224f2cf1ef0}{ScalarType}}\ scalar)\ const\ noexcept;}
+\DoxyCodeLine{00129\ }
+\DoxyCodeLine{00135\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}\&\ operator*=(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a07467d72b3b782a9a1530224f2cf1ef0}{ScalarType}}\ scalar)\ noexcept;}
+\DoxyCodeLine{00136\ }
+\DoxyCodeLine{00142\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}\&\ operator/=(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a07467d72b3b782a9a1530224f2cf1ef0}{ScalarType}}\ scalar)\ noexcept;}
+\DoxyCodeLine{00143\ }
+\DoxyCodeLine{00144\ public:}
+\DoxyCodeLine{00149\ \ \ \ \ [[nodiscard]]}
+\DoxyCodeLine{00150\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}\ operator-\/()\ const\ noexcept;}
+\DoxyCodeLine{00151\ }
+\DoxyCodeLine{00152\ public:}
+\DoxyCodeLine{00153\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_ad9720710767fc5a18e6d7d1106634faa}{x}}\ =\ cZero;\ \ }
+\DoxyCodeLine{00154\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2_a3eb574f3f59617c3875e6f39caf55540}{y}}\ =\ cZero;\ \ }
+\DoxyCodeLine{00155\ \};}
+\DoxyCodeLine{00156\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00160\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00161\ using\ \doxymbox{\hyperlink{_vector2_8h_ac5171a3014b6e2a68389a4c296cdf853}{Vector2f}}\ \ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2}{Vector2}}<\textcolor{keywordtype}{float}>;}
+\DoxyCodeLine{00162\ using\ Vector2d\ \ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2}{Vector2}}<\textcolor{keywordtype}{double}>;}
+\DoxyCodeLine{00163\ using\ Vector2ld\ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector2}{Vector2}}<\textcolor{keywordtype}{long}\ \textcolor{keywordtype}{double}>;}
+\DoxyCodeLine{00164\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00165\ \}\ \textcolor{comment}{//\ namespace\ halloween::math}}
+\DoxyCodeLine{00166\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00167\ \textcolor{preprocessor}{\#include\ "{}Halloween/Math/Vector2.hpp"{}}}
+
+\end{DoxyCode}

@@ -1,0 +1,7 @@
+<map id="halloween::math::Vector4::cross" name="halloween::math::Vector4::cross">
+<area shape="rect" id="Node000001" title="外積を計算します。" alt="" coords="241,39,409,81"/>
+<area shape="rect" id="Node000002" href="$structhalloween_1_1math_1_1_vector4.html#ad879df88d092d54c7eed2902ffda8f74" title="三点から外積を計算します。" alt="" coords="15,5,183,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="223,46,184,42,183,36,228,45"/>
+<area shape="rect" id="Node000003" href="$structhalloween_1_1math_1_1_quaternion.html#a0229ce86299b87a81cd09255e767e821" title="*= 演算子です。" alt="" coords="5,72,193,115"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="223,75,194,82,193,77,228,74"/>
+</map>

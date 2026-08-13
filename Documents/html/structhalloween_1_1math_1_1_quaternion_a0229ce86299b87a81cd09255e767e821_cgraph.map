@@ -1,0 +1,12 @@
+<map id="halloween::math::Quaternion::operator*=" name="halloween::math::Quaternion::operator*=">
+<area shape="rect" id="Node000001" title="*= 演算子です。" alt="" coords="5,64,193,107"/>
+<area shape="rect" id="Node000002" href="$structhalloween_1_1math_1_1_vector4.html#a7ae47a3847fa60694066b871511f4c9e" title="外積を計算します。" alt="" coords="254,5,422,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,61,241,50,236,52,189,66"/>
+<area shape="rect" id="Node000004" href="$structhalloween_1_1math_1_1_vector4.html#abc9c4c2f90750fea6db2c7a6930b46a4" title="内積を計算します。" alt="" coords="241,72,435,99"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="193,83,228,85,223,86,193,88"/>
+<area shape="rect" id="Node000005" href="$structhalloween_1_1math_1_1_quaternion.html#a5d8cbd6cdaf35ddb9f25001c1fd604f9" title="コンストラクタです。" alt="" coords="244,123,432,165"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="189,105,236,118,231,119,188,110"/>
+<area shape="rect" id="Node000003" href="$structhalloween_1_1math_1_1_vector4.html#a8cfbf45fcd4168f93e86963be6e33c34" title="コンストラクタです。" alt="" coords="483,35,651,77"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="422,35,470,43,465,44,422,40"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="435,70,470,68,465,69,436,76"/>
+</map>

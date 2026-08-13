@@ -1,0 +1,26 @@
+var structhalloween_1_1math_1_1_vector4 =
+[
+    [ "LengthType", "structhalloween_1_1math_1_1_vector4.html#a8f0f0486dea9e6fb1fd69ca8a0197fcb", null ],
+    [ "ValueType", "structhalloween_1_1math_1_1_vector4.html#a42b995066703b0088d48b0afdb0ad44c", null ],
+    [ "Vector4", "structhalloween_1_1math_1_1_vector4.html#a8cfbf45fcd4168f93e86963be6e33c34", null ],
+    [ "Vector4", "structhalloween_1_1math_1_1_vector4.html#ae421871e02ef1d96ba385363ed385222", null ],
+    [ "Vector4", "structhalloween_1_1math_1_1_vector4.html#ad1bbb1a16a832f747f7353844fac99b1", null ],
+    [ "Vector4", "structhalloween_1_1math_1_1_vector4.html#aa7a5ab95803b2888aa596cf05a91f604", null ],
+    [ "cross", "structhalloween_1_1math_1_1_vector4.html#a7ae47a3847fa60694066b871511f4c9e", null ],
+    [ "dot", "structhalloween_1_1math_1_1_vector4.html#abc9c4c2f90750fea6db2c7a6930b46a4", null ],
+    [ "length", "structhalloween_1_1math_1_1_vector4.html#a3efd2f6399c546ad42b0332c36465bc5", null ],
+    [ "normalize", "structhalloween_1_1math_1_1_vector4.html#afc6d5ece3738a4589ba147a79ce716c6", null ],
+    [ "operator*", "structhalloween_1_1math_1_1_vector4.html#a1133ee7ea742de7aa191a238ee8c12b8", null ],
+    [ "operator*=", "structhalloween_1_1math_1_1_vector4.html#a96bd91c2cc294defa5694af4542f979c", null ],
+    [ "operator+", "structhalloween_1_1math_1_1_vector4.html#a4a43f8229dd1bd3dd86743cf95d1277a", null ],
+    [ "operator+=", "structhalloween_1_1math_1_1_vector4.html#a812f64a50fea4ca3c1b2f97700efa201", null ],
+    [ "operator-", "structhalloween_1_1math_1_1_vector4.html#ad45ced3b2a9265c348384107d15a5ef4", null ],
+    [ "operator-=", "structhalloween_1_1math_1_1_vector4.html#aa69d88aa6dcf4996e00e8bbef30e3a1e", null ],
+    [ "operator/", "structhalloween_1_1math_1_1_vector4.html#a6842a051856aaa7771539695c1341927", null ],
+    [ "operator/=", "structhalloween_1_1math_1_1_vector4.html#a8c7c2592242f1215fff1a82b1860fdc7", null ],
+    [ "operator<=>", "structhalloween_1_1math_1_1_vector4.html#a0f742af6e2c3582aac5b5faee73b1584", null ],
+    [ "w", "structhalloween_1_1math_1_1_vector4.html#a007f1595b9de4733168172d8eeea1aca", null ],
+    [ "x", "structhalloween_1_1math_1_1_vector4.html#aeb59846d8155b0165675f57f764ecc4b", null ],
+    [ "y", "structhalloween_1_1math_1_1_vector4.html#ab36fc8d27b346b753db4bc77a1c56368", null ],
+    [ "z", "structhalloween_1_1math_1_1_vector4.html#ac5dd45f2b8520af80e4683b49cb49857", null ]
+];

@@ -1,0 +1,7 @@
+<map id="halloween::math::Matrix4x4::Translation" name="halloween::math::Matrix4x4::Translation">
+<area shape="rect" id="Node000001" title="平行移動行列を取得します。" alt="" coords="468,5,649,48"/>
+<area shape="rect" id="Node000002" href="$classhalloween_1_1math_1_1_transform.html#a283a3c3f62d867f68f1d1a4eebdc307b" title="自身の行列を計算します。" alt="" coords="237,5,420,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="449,27,421,29,420,24,455,27"/>
+<area shape="rect" id="Node000003" href="$classhalloween_1_1math_1_1_transform.html#a31e4d03b9da99743b6d582e1e79ab5e1" title="自身の行列を計算します。" alt="" coords="5,5,189,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="219,27,189,29,189,24,224,26"/>
+</map>

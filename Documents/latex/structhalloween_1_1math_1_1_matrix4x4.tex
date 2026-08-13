@@ -1,0 +1,643 @@
+\doxysection{halloween::\+math::\+Matrix4x4\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} 構造体テンプレート}
+\hypertarget{structhalloween_1_1math_1_1_matrix4x4}{}\label{structhalloween_1_1math_1_1_matrix4x4}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+
+
+行列を表します。  
+
+
+
+
+{\ttfamily \+\#include $<$Matrix4x4.\+h$>$}
+
+
+
+halloween::\+math::\+Matrix4x4\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} 連携図\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=239pt]{structhalloween_1_1math_1_1_matrix4x4__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{公開型}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}\label{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d} 
+using {\bfseries Value\+Type} = T
+\begin{DoxyCompactList}\small\item\em 値の型です。 \end{DoxyCompactList}\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}\label{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6} 
+using {\bfseries Row\+Type} = \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector4}{Vector4}}$<$\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}$>$
+\begin{DoxyCompactList}\small\item\em 行の型です。 \end{DoxyCompactList}\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}\label{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a} 
+using {\bfseries Vector\+Type} = \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector4}{Vector4}}$<$\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}$>$
+\begin{DoxyCompactList}\small\item\em ベクトルの型です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}} () noexcept=default
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a073eb5bdeae8705912cfd7673090ef5d}{Matrix4x4}} (\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} m\+\_\+0\+\_\+0\+\_\+, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} m\+\_\+0\+\_\+1\+\_\+, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} m\+\_\+0\+\_\+2\+\_\+, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} m\+\_\+0\+\_\+3\+\_\+, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} m\+\_\+1\+\_\+0\+\_\+, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} m\+\_\+1\+\_\+1\+\_\+, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} m\+\_\+1\+\_\+2\+\_\+, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} m\+\_\+1\+\_\+3\+\_\+, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} m\+\_\+2\+\_\+0\+\_\+, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} m\+\_\+2\+\_\+1\+\_\+, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} m\+\_\+2\+\_\+2\+\_\+, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} m\+\_\+2\+\_\+3\+\_\+, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} m\+\_\+3\+\_\+0\+\_\+, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} m\+\_\+3\+\_\+1\+\_\+, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} m\+\_\+3\+\_\+2\+\_\+, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} m\+\_\+3\+\_\+3\+\_\+) noexcept
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_af605ec4c98e110c1f19e47b04b84e71d}{Matrix4x4}} (const \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{Row\+Type}} \&row\+\_\+0, const \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{Row\+Type}} \&row\+\_\+1, const \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{Row\+Type}} \&row\+\_\+2, const \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{Row\+Type}} \&row\+\_\+3) noexcept
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{Vector\+Type}} \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a484adc83a2f19db0076a7c757f2d15c4}{get\+Row}} (std::\+uint8\+\_\+t index) const noexcept
+\begin{DoxyCompactList}\small\item\em 行の成分を取得します。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{Vector\+Type}} \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae94768f625040348946c3c2acf297f3b}{get\+Column}} (std::\+uint8\+\_\+t index) const noexcept
+\begin{DoxyCompactList}\small\item\em 列の成分を取得します。 \end{DoxyCompactList}\item 
+constexpr std::\+optional$<$ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}} $>$ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a4ff6cb477e957e6ae35ecee3dd1522da}{inverse}} () const noexcept
+\begin{DoxyCompactList}\small\item\em 逆行列を取得します。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}} \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aac8bec7d254dc8501a6141b7eb199449}{transpose}} () const noexcept
+\begin{DoxyCompactList}\small\item\em 転置行列を取得します。 \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aaa92f50978b16a984ffaecf90fed9278}{operator==}} (const \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}} \&other) const noexcept=default
+\begin{DoxyCompactList}\small\item\em == 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}} \& \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa69ddf38396c200ec3ff98b4575d56b2}{operator\texorpdfstring{$\ast$}{*}=}} (const \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}} \&mtx) noexcept
+\begin{DoxyCompactList}\small\item\em \texorpdfstring{$\ast$}{*}= 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}} \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a112ccd0ff140cc23532a7360808c7197}{operator\texorpdfstring{$\ast$}{*}}} (const \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}} \&mtx) const noexcept
+\begin{DoxyCompactList}\small\item\em 
+\begin{DoxyItemize}
+\item 演算子です。 
+\end{DoxyItemize}\end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{Vector\+Type}} \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a936ac85793960f655c12df204fe4d5d2}{operator\texorpdfstring{$\ast$}{*}}} (const \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{Vector\+Type}} \&v) const noexcept
+\begin{DoxyCompactList}\small\item\em 
+\begin{DoxyItemize}
+\item 演算子です。 
+\end{DoxyItemize}\end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{静的公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+static constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}} \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aee2d9c92a72c8ed78d484fe84c48ddf5}{Identity}} () noexcept
+\begin{DoxyCompactList}\small\item\em 単位行列を取得します。 \end{DoxyCompactList}\item 
+static constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}} \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aae771e64d4924ae009f0fa9d5e6a52c3}{Scale}} (\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} x, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} y, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} z) noexcept
+\begin{DoxyCompactList}\small\item\em スケーリング行列を取得します。 \end{DoxyCompactList}\item 
+static constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}} \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aeed4112206567dbef7ddfdd86e04aa81}{RotationX}} (\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} rad) noexcept
+\begin{DoxyCompactList}\small\item\em X 軸の回転行列を取得します。 \end{DoxyCompactList}\item 
+static constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}} \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ac96720bbc73be08ae9156b3537f84b0c}{RotationY}} (\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} rad) noexcept
+\begin{DoxyCompactList}\small\item\em Y 軸の回転行列を取得します。 \end{DoxyCompactList}\item 
+static constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}} \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a22ebb5a7538b58f9122f28ece6623899}{RotationZ}} (\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} rad) noexcept
+\begin{DoxyCompactList}\small\item\em Z 軸の回転行列を取得します。 \end{DoxyCompactList}\item 
+static constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}} \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a527508ee2e36ec4ba6b09ee8ce5a8e6c}{Translation}} (\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} x, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} y, \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} z) noexcept
+\begin{DoxyCompactList}\small\item\em 平行移動行列を取得します。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{公開変数類}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a77b8ae5178ffeb9de8baf59907b15b1a}\label{structhalloween_1_1math_1_1_matrix4x4_a77b8ae5178ffeb9de8baf59907b15b1a} 
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} {\bfseries m\+\_\+0\+\_\+0} = c\+Zero
+\begin{DoxyCompactList}\small\item\em 0 行 0 列の成分 \end{DoxyCompactList}\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a0ec6aa0ed3d32d738cb6619b9bb46d98}\label{structhalloween_1_1math_1_1_matrix4x4_a0ec6aa0ed3d32d738cb6619b9bb46d98} 
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} {\bfseries m\+\_\+0\+\_\+1} = c\+Zero
+\begin{DoxyCompactList}\small\item\em 0 行 1 列の成分 \end{DoxyCompactList}\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a491bef830ab5b36e01431603f902403c}\label{structhalloween_1_1math_1_1_matrix4x4_a491bef830ab5b36e01431603f902403c} 
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} {\bfseries m\+\_\+0\+\_\+2} = c\+Zero
+\begin{DoxyCompactList}\small\item\em 0 行 2 列の成分 \end{DoxyCompactList}\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a3e0af8c1e818b98b64e30fb87def3bea}\label{structhalloween_1_1math_1_1_matrix4x4_a3e0af8c1e818b98b64e30fb87def3bea} 
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} {\bfseries m\+\_\+0\+\_\+3} = c\+Zero
+\begin{DoxyCompactList}\small\item\em 0 行 3 列の成分 \end{DoxyCompactList}\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_aa5fd8c24bb8aee879c60f01596760ad2}\label{structhalloween_1_1math_1_1_matrix4x4_aa5fd8c24bb8aee879c60f01596760ad2} 
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} {\bfseries m\+\_\+1\+\_\+0} = c\+Zero
+\begin{DoxyCompactList}\small\item\em 1 行 0 列の成分 \end{DoxyCompactList}\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_ad5cd80f60a0a9292739217719e6f7262}\label{structhalloween_1_1math_1_1_matrix4x4_ad5cd80f60a0a9292739217719e6f7262} 
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} {\bfseries m\+\_\+1\+\_\+1} = c\+Zero
+\begin{DoxyCompactList}\small\item\em 1 行 1 列の成分 \end{DoxyCompactList}\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_aa3f6c94d2e0b00e10f1f6fde0c3a17fe}\label{structhalloween_1_1math_1_1_matrix4x4_aa3f6c94d2e0b00e10f1f6fde0c3a17fe} 
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} {\bfseries m\+\_\+1\+\_\+2} = c\+Zero
+\begin{DoxyCompactList}\small\item\em 1 行 2 列の成分 \end{DoxyCompactList}\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a60667fe725c8de26b2d98ae28177e97d}\label{structhalloween_1_1math_1_1_matrix4x4_a60667fe725c8de26b2d98ae28177e97d} 
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} {\bfseries m\+\_\+1\+\_\+3} = c\+Zero
+\begin{DoxyCompactList}\small\item\em 1 行 3 列の成分 \end{DoxyCompactList}\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a689c1093ea4e92391e070ca7894c9a56}\label{structhalloween_1_1math_1_1_matrix4x4_a689c1093ea4e92391e070ca7894c9a56} 
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} {\bfseries m\+\_\+2\+\_\+0} = c\+Zero
+\begin{DoxyCompactList}\small\item\em 2 行 0 列の成分 \end{DoxyCompactList}\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a8573d2dba7ad7d1069c47ea9159b4b19}\label{structhalloween_1_1math_1_1_matrix4x4_a8573d2dba7ad7d1069c47ea9159b4b19} 
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} {\bfseries m\+\_\+2\+\_\+1} = c\+Zero
+\begin{DoxyCompactList}\small\item\em 2 行 1 列の成分 \end{DoxyCompactList}\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a5d71c0bb258483091c31c1a213f937cb}\label{structhalloween_1_1math_1_1_matrix4x4_a5d71c0bb258483091c31c1a213f937cb} 
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} {\bfseries m\+\_\+2\+\_\+2} = c\+Zero
+\begin{DoxyCompactList}\small\item\em 2 行 2 列の成分 \end{DoxyCompactList}\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_ada9d6c8a01aa3c2ce40d7a596736affb}\label{structhalloween_1_1math_1_1_matrix4x4_ada9d6c8a01aa3c2ce40d7a596736affb} 
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} {\bfseries m\+\_\+2\+\_\+3} = c\+Zero
+\begin{DoxyCompactList}\small\item\em 2 行 3 列の成分 \end{DoxyCompactList}\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a7eb15cfec74ac030f902dcf816ebbfc0}\label{structhalloween_1_1math_1_1_matrix4x4_a7eb15cfec74ac030f902dcf816ebbfc0} 
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} {\bfseries m\+\_\+3\+\_\+0} = c\+Zero
+\begin{DoxyCompactList}\small\item\em 3 行 0 列の成分 \end{DoxyCompactList}\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_acd9d74fa2c1c3da616e108802dce3d3f}\label{structhalloween_1_1math_1_1_matrix4x4_acd9d74fa2c1c3da616e108802dce3d3f} 
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} {\bfseries m\+\_\+3\+\_\+1} = c\+Zero
+\begin{DoxyCompactList}\small\item\em 3 行 1 列の成分 \end{DoxyCompactList}\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_aa2de1fef4b3858785e12c12ea9a96895}\label{structhalloween_1_1math_1_1_matrix4x4_aa2de1fef4b3858785e12c12ea9a96895} 
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} {\bfseries m\+\_\+3\+\_\+2} = c\+Zero
+\begin{DoxyCompactList}\small\item\em 3 行 2 列の成分 \end{DoxyCompactList}\item 
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a35bfd0eda08df64a5bc1cad0a3321b31}\label{structhalloween_1_1math_1_1_matrix4x4_a35bfd0eda08df64a5bc1cad0a3321b31} 
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}} {\bfseries m\+\_\+3\+\_\+3} = c\+Zero
+\begin{DoxyCompactList}\small\item\em 3 行 3 列の成分 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+\subsubsection*{template$<$std::\+floating\+\_\+point T$>$\newline
+struct halloween::\+math::\+\+Matrix4x4$<$ T $>$}
+行列を表します。 
+
+行優先です。 
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em T} & 浮動小数点数型です。 \\
+\hline
+\end{DoxyTemplParams}
+
+
+\label{structhalloween_1_1math_1_1_matrix4x4_doc-constructors}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_doc-constructors}
+\doxysubsection{構築子と解体子}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}!Matrix4x4@{Matrix4x4}}
+\index{Matrix4x4@{Matrix4x4}!halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Matrix4x4()}{Matrix4x4()}\hspace{0.1cm}{\footnotesize\ttfamily [1/3]}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{halloween::\+math::\+\+Matrix4x4}}$<$ T $>$::\+\+Matrix4x4 (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [default]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+ゼロ行列を初期値として設定します。 被呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a073eb5bdeae8705912cfd7673090ef5d}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}!Matrix4x4@{Matrix4x4}}
+\index{Matrix4x4@{Matrix4x4}!halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Matrix4x4()}{Matrix4x4()}\hspace{0.1cm}{\footnotesize\ttfamily [2/3]}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_matrix4x4_a073eb5bdeae8705912cfd7673090ef5d} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{halloween::\+math::\+\+Matrix4x4}}$<$ T $>$::\+\+Matrix4x4 (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{m\+\_\+0\+\_\+0\+\_\+}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{m\+\_\+0\+\_\+1\+\_\+}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{m\+\_\+0\+\_\+2\+\_\+}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{m\+\_\+0\+\_\+3\+\_\+}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{m\+\_\+1\+\_\+0\+\_\+}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{m\+\_\+1\+\_\+1\+\_\+}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{m\+\_\+1\+\_\+2\+\_\+}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{m\+\_\+1\+\_\+3\+\_\+}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{m\+\_\+2\+\_\+0\+\_\+}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{m\+\_\+2\+\_\+1\+\_\+}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{m\+\_\+2\+\_\+2\+\_\+}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{m\+\_\+2\+\_\+3\+\_\+}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{m\+\_\+3\+\_\+0\+\_\+}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{m\+\_\+3\+\_\+1\+\_\+}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{m\+\_\+3\+\_\+2\+\_\+}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{m\+\_\+3\+\_\+3\+\_\+}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em m\+\_\+0\+\_\+0\+\_\+} & 0 行 0 列の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em m\+\_\+0\+\_\+1\+\_\+} & 0 行 1 列の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em m\+\_\+0\+\_\+2\+\_\+} & 0 行 2 列の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em m\+\_\+0\+\_\+3\+\_\+} & 0 行 3 列の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em m\+\_\+1\+\_\+0\+\_\+} & 1 行 0 列の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em m\+\_\+1\+\_\+1\+\_\+} & 1 行 1 列の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em m\+\_\+1\+\_\+2\+\_\+} & 1 行 2 列の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em m\+\_\+1\+\_\+3\+\_\+} & 1 行 3 列の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em m\+\_\+2\+\_\+0\+\_\+} & 2 行 0 列の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em m\+\_\+2\+\_\+1\+\_\+} & 2 行 1 列の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em m\+\_\+2\+\_\+2\+\_\+} & 2 行 2 列の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em m\+\_\+2\+\_\+3\+\_\+} & 2 行 3 列の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em m\+\_\+3\+\_\+0\+\_\+} & 3 行 0 列の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em m\+\_\+3\+\_\+1\+\_\+} & 3 行 1 列の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em m\+\_\+3\+\_\+2\+\_\+} & 3 行 2 列の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em m\+\_\+3\+\_\+3\+\_\+} & 3 行 3 列の成分です。\\
+\hline
+\end{DoxyParams}
+コンストラクタ群 \Hypertarget{structhalloween_1_1math_1_1_matrix4x4_af605ec4c98e110c1f19e47b04b84e71d}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}!Matrix4x4@{Matrix4x4}}
+\index{Matrix4x4@{Matrix4x4}!halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Matrix4x4()}{Matrix4x4()}\hspace{0.1cm}{\footnotesize\ttfamily [3/3]}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_matrix4x4_af605ec4c98e110c1f19e47b04b84e71d} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{halloween::\+math::\+\+Matrix4x4}}$<$ T $>$::\+\+Matrix4x4 (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{Row\+Type}} \&}]{row\+\_\+0}{, }\item[{const \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{Row\+Type}} \&}]{row\+\_\+1}{, }\item[{const \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{Row\+Type}} \&}]{row\+\_\+2}{, }\item[{const \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{Row\+Type}} \&}]{row\+\_\+3}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em row\+\_\+0} & 0 行目の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em row\+\_\+1} & 1 行目の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em row\+\_\+2} & 2 行目の成分です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em row\+\_\+3} & 3 行目の成分です。 \\
+\hline
+\end{DoxyParams}
+
+
+\label{structhalloween_1_1math_1_1_matrix4x4_doc-func-members}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_doc-func-members}
+\doxysubsection{関数詳解}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_ae94768f625040348946c3c2acf297f3b}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}!getColumn@{getColumn}}
+\index{getColumn@{getColumn}!halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{getColumn()}{getColumn()}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_matrix4x4_ae94768f625040348946c3c2acf297f3b} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}$<$ T $>$\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{::\+\+Vector\+Type}} \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{halloween::\+math::\+\+Matrix4x4}}$<$ T $>$::\+get\+Column (\begin{DoxyParamCaption}\item[{std::\+uint8\+\_\+t}]{index}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+列の成分を取得します。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em index} & 列のインデックスです。 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+指定インデックスの列の成分を返します。 
+\end{DoxyReturn}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a484adc83a2f19db0076a7c757f2d15c4}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}!getRow@{getRow}}
+\index{getRow@{getRow}!halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{getRow()}{getRow()}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_matrix4x4_a484adc83a2f19db0076a7c757f2d15c4} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}$<$ T $>$\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{::\+\+Vector\+Type}} \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{halloween::\+math::\+\+Matrix4x4}}$<$ T $>$::\+get\+Row (\begin{DoxyParamCaption}\item[{std::\+uint8\+\_\+t}]{index}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+行の成分を取得します。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em index} & 行のインデックスです。 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+指定インデックスの行の成分を返します。
+\end{DoxyReturn}
+成分取得群 被呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_a484adc83a2f19db0076a7c757f2d15c4_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_aee2d9c92a72c8ed78d484fe84c48ddf5}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}!Identity@{Identity}}
+\index{Identity@{Identity}!halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Identity()}{Identity()}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_matrix4x4_aee2d9c92a72c8ed78d484fe84c48ddf5} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}$<$ T $>$ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{halloween::\+math::\+\+Matrix4x4}}$<$ T $>$::\+\+Identity (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+単位行列を取得します。 
+
+\begin{DoxyReturn}{戻り値}
+単位行列を返します。
+\end{DoxyReturn}
+性質群 呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_aee2d9c92a72c8ed78d484fe84c48ddf5_cgraph}
+\end{center}
+\end{figure}
+被呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_aee2d9c92a72c8ed78d484fe84c48ddf5_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a4ff6cb477e957e6ae35ecee3dd1522da}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}!inverse@{inverse}}
+\index{inverse@{inverse}!halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{inverse()}{inverse()}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_matrix4x4_a4ff6cb477e957e6ae35ecee3dd1522da} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+std::\+optional$<$ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}$<$ T $>$ $>$ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{halloween::\+math::\+\+Matrix4x4}}$<$ T $>$::\+inverse (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+逆行列を取得します。 
+
+\begin{DoxyReturn}{戻り値}
+逆行列を返します。
+\end{DoxyReturn}
+逆行列が存在しない場合は無効値として nullopt を返します。
+
+行列操作群 呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_a4ff6cb477e957e6ae35ecee3dd1522da_cgraph}
+\end{center}
+\end{figure}
+被呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_a4ff6cb477e957e6ae35ecee3dd1522da_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a112ccd0ff140cc23532a7360808c7197}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}!operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}}
+\index{operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}!halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator\texorpdfstring{$\ast$}{*}()}{operator*()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_matrix4x4_a112ccd0ff140cc23532a7360808c7197} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}$<$ T $>$ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{halloween::\+math::\+\+Matrix4x4}}$<$ T $>$::\+operator\texorpdfstring{$\ast$}{*} (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}$<$ T $>$ \&}]{mtx}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+
+\begin{DoxyItemize}
+\item 演算子です。 
+\end{DoxyItemize}
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em mtx} & 乗算する行列です。 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+乗算結果の行列を返します。 
+\end{DoxyReturn}
+呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_a112ccd0ff140cc23532a7360808c7197_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a936ac85793960f655c12df204fe4d5d2}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}!operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}}
+\index{operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}!halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator\texorpdfstring{$\ast$}{*}()}{operator*()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_matrix4x4_a936ac85793960f655c12df204fe4d5d2} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}$<$ T $>$\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{::\+\+Vector\+Type}} \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{halloween::\+math::\+\+Matrix4x4}}$<$ T $>$::\+operator\texorpdfstring{$\ast$}{*} (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{Vector\+Type}} \&}]{v}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+
+\begin{DoxyItemize}
+\item 演算子です。 
+\end{DoxyItemize}
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em v} & 乗算する列ベクトルです。 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+乗算結果のベクトルを返します。
+\end{DoxyReturn}
+演算子群 (行列とベクトル) 呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_a936ac85793960f655c12df204fe4d5d2_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_aa69ddf38396c200ec3ff98b4575d56b2}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}!operator\texorpdfstring{$\ast$}{*}=@{operator\texorpdfstring{$\ast$}{*}=}}
+\index{operator\texorpdfstring{$\ast$}{*}=@{operator\texorpdfstring{$\ast$}{*}=}!halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator\texorpdfstring{$\ast$}{*}=()}{operator*=()}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_matrix4x4_aa69ddf38396c200ec3ff98b4575d56b2} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}$<$ T $>$ \& \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{halloween::\+math::\+\+Matrix4x4}}$<$ T $>$::\+operator\texorpdfstring{$\ast$}{*}= (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}$<$ T $>$ \&}]{mtx}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\texorpdfstring{$\ast$}{*}= 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em mtx} & 乗算する行列です。 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+乗算結果の自身の参照を返します。
+\end{DoxyReturn}
+演算子群 (行列同士) 呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_aa69ddf38396c200ec3ff98b4575d56b2_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_aaa92f50978b16a984ffaecf90fed9278}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}!operator==@{operator==}}
+\index{operator==@{operator==}!halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator==()}{operator==()}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_matrix4x4_aaa92f50978b16a984ffaecf90fed9278} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+bool \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{halloween::\+math::\+\+Matrix4x4}}$<$ T $>$::\+operator== (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}$<$ T $>$ \&}]{other}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [default]}, {\ttfamily [noexcept]}}
+
+
+
+== 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em other} & 比較対象です。 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+等しい場合は true 、それ以外の場合は false を返します。 
+\end{DoxyReturn}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_aeed4112206567dbef7ddfdd86e04aa81}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}!RotationX@{RotationX}}
+\index{RotationX@{RotationX}!halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{RotationX()}{RotationX()}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_matrix4x4_aeed4112206567dbef7ddfdd86e04aa81} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}$<$ T $>$ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{halloween::\+math::\+\+Matrix4x4}}$<$ T $>$::\+\+RotationX (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{rad}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+X 軸の回転行列を取得します。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em rad} & 回転角度 \+[ラジアン]\+ です。 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+X 軸の回転行列を返します。
+\end{DoxyReturn}
+回転群 呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_aeed4112206567dbef7ddfdd86e04aa81_cgraph}
+\end{center}
+\end{figure}
+被呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_aeed4112206567dbef7ddfdd86e04aa81_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_ac96720bbc73be08ae9156b3537f84b0c}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}!RotationY@{RotationY}}
+\index{RotationY@{RotationY}!halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{RotationY()}{RotationY()}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_matrix4x4_ac96720bbc73be08ae9156b3537f84b0c} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}$<$ T $>$ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{halloween::\+math::\+\+Matrix4x4}}$<$ T $>$::\+\+RotationY (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{rad}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+Y 軸の回転行列を取得します。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em rad} & 回転角度 \+[ラジアン]\+ です。 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+Y 軸の回転行列を返します。 
+\end{DoxyReturn}
+呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_ac96720bbc73be08ae9156b3537f84b0c_cgraph}
+\end{center}
+\end{figure}
+被呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_ac96720bbc73be08ae9156b3537f84b0c_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a22ebb5a7538b58f9122f28ece6623899}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}!RotationZ@{RotationZ}}
+\index{RotationZ@{RotationZ}!halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{RotationZ()}{RotationZ()}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_matrix4x4_a22ebb5a7538b58f9122f28ece6623899} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}$<$ T $>$ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{halloween::\+math::\+\+Matrix4x4}}$<$ T $>$::\+\+RotationZ (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{rad}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+Z 軸の回転行列を取得します。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em rad} & 回転角度 \+[ラジアン]\+ です。 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+Z 軸の回転行列を返します。 
+\end{DoxyReturn}
+呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_a22ebb5a7538b58f9122f28ece6623899_cgraph}
+\end{center}
+\end{figure}
+被呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_a22ebb5a7538b58f9122f28ece6623899_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_aae771e64d4924ae009f0fa9d5e6a52c3}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}!Scale@{Scale}}
+\index{Scale@{Scale}!halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Scale()}{Scale()}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_matrix4x4_aae771e64d4924ae009f0fa9d5e6a52c3} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}$<$ T $>$ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{halloween::\+math::\+\+Matrix4x4}}$<$ T $>$::\+\+Scale (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{x}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{y}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{z}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+スケーリング行列を取得します。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em x} & X 軸のスケーリング値です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em y} & Y 軸のスケーリング値です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em z} & Z 軸のスケーリング値です。 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+スケーリング行列を返します。
+\end{DoxyReturn}
+拡大縮小群 呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_aae771e64d4924ae009f0fa9d5e6a52c3_cgraph}
+\end{center}
+\end{figure}
+被呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_aae771e64d4924ae009f0fa9d5e6a52c3_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_a527508ee2e36ec4ba6b09ee8ce5a8e6c}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}!Translation@{Translation}}
+\index{Translation@{Translation}!halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Translation()}{Translation()}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_matrix4x4_a527508ee2e36ec4ba6b09ee8ce5a8e6c} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}$<$ T $>$ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{halloween::\+math::\+\+Matrix4x4}}$<$ T $>$::\+\+Translation (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{x}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{y}{, }\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{Value\+Type}}}]{z}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+平行移動行列を取得します。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em x} & X 軸に対する移動量です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em y} & Y 軸に対する移動量です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em z} & Z 軸に対する移動量です。 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+平行移動行列を返します。
+\end{DoxyReturn}
+平行移動群 呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_a527508ee2e36ec4ba6b09ee8ce5a8e6c_cgraph}
+\end{center}
+\end{figure}
+被呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_a527508ee2e36ec4ba6b09ee8ce5a8e6c_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{structhalloween_1_1math_1_1_matrix4x4_aac8bec7d254dc8501a6141b7eb199449}\index{halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}!transpose@{transpose}}
+\index{transpose@{transpose}!halloween::math::Matrix4x4$<$ T $>$@{halloween::math::Matrix4x4$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{transpose()}{transpose()}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_matrix4x4_aac8bec7d254dc8501a6141b7eb199449} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}$<$ T $>$ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{halloween::\+math::\+\+Matrix4x4}}$<$ T $>$::\+transpose (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+転置行列を取得します。 
+
+\begin{DoxyReturn}{戻り値}
+転置行列を返します。
+\end{DoxyReturn}
+回転行列は、転置行列と逆行列が同一になります。 呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structhalloween_1_1math_1_1_matrix4x4_aac8bec7d254dc8501a6141b7eb199449_cgraph}
+\end{center}
+\end{figure}
+
+
+この構造体詳解は次のファイルから抽出されました:\+\begin{DoxyCompactItemize}
+\item 
+D:\+/\+project/\+\+Framework/\+\+Halloween/\+\+Halloween/\+\+Math/\+\+Include/\+\+Halloween/\+\+Math/\+\doxymbox{\hyperlink{_matrix4x4_8h}{Matrix4x4.\+h}}\item 
+D:\+/\+project/\+\+Framework/\+\+Halloween/\+\+Halloween/\+\+Math/\+\+Include/\+\+Halloween/\+\+Math/\+\doxymbox{\hyperlink{_matrix4x4_8hpp}{Matrix4x4.\+hpp}}\end{DoxyCompactItemize}

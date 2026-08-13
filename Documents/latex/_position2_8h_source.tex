@@ -1,0 +1,52 @@
+\doxysection{Position2.\+h}
+\hypertarget{_position2_8h_source}{}\label{_position2_8h_source}\index{D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/Position2.h@{D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/Position2.h}}
+\doxymbox{\hyperlink{_position2_8h}{\+[詳解]\+}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00007\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{comment}{//\ std}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <compare>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <concepts>}}
+\DoxyCodeLine{00013\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00014\ \textcolor{keyword}{namespace\ }halloween::math\ \{}
+\DoxyCodeLine{00015\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00020\ \textcolor{keyword}{template}<std::\textcolor{keywordtype}{float}ing\_po\textcolor{keywordtype}{int}\ T>}
+\DoxyCodeLine{00021\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structhalloween_1_1math_1_1_position2_a1cc2bdde8550313c0d2be52a82224b1c}{Position2}}\ final}
+\DoxyCodeLine{00022\ \{}
+\DoxyCodeLine{00023\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{comment}{//\ TODO()\ 共通定義に移行する}}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ T\ cZero\ =\ \textcolor{keyword}{static\_cast<}T\textcolor{keyword}{>}(0);\ \ }
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{structhalloween_1_1math_1_1_position2_a3c4429c2d89bec2f25250ef9c62641bd}{ValueType}}\ =\ T;}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00037\ \ \ \ \ [[nodiscard]]}
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keyword}{explicit}\ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_position2_a1cc2bdde8550313c0d2be52a82224b1c}{Position2}}()\ noexcept\ =\ default;}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00043\ \ \ \ \ [[nodiscard]]}
+\DoxyCodeLine{00044\ \ \ \ \ explicit\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_position2_a1cc2bdde8550313c0d2be52a82224b1c}{Position2}}(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_position2_a3c4429c2d89bec2f25250ef9c62641bd}{ValueType}}\ x\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_position2_a3c4429c2d89bec2f25250ef9c62641bd}{ValueType}}\ y\_)\ noexcept}
+\DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ :\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_position2_a5bdc1a3d9271000fedbe092bf8d238c0}{x}}\{x\_\}}
+\DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ ,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_position2_afbb8c6e18e3c1445827cdd1c91ca6cb1}{y}}\{y\_\}}
+\DoxyCodeLine{00047\ \ \ \ \ \{\}}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00049\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00055\ \ \ \ \ [[nodiscard]]}
+\DoxyCodeLine{00056\ \ \ \ \ \textcolor{keyword}{auto}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_position2_a8ad1223daee9d5982907d679e153e294}{operator<=>}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_position2_a1cc2bdde8550313c0d2be52a82224b1c}{Position2}}\&\ other)\ \textcolor{keyword}{const}\ \textcolor{keyword}{noexcept}\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00058\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00059\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_position2_a3c4429c2d89bec2f25250ef9c62641bd}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_position2_a5bdc1a3d9271000fedbe092bf8d238c0}{x}}\ =\ cZero;\ \ }
+\DoxyCodeLine{00060\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_position2_a3c4429c2d89bec2f25250ef9c62641bd}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_position2_afbb8c6e18e3c1445827cdd1c91ca6cb1}{y}}\ =\ cZero;\ \ }
+\DoxyCodeLine{00061\ \};}
+\DoxyCodeLine{00062\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00066\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00067\ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{_position2_8h_ade8c87061ddc6ba42a9a81821b8a35e6}{Position2f}}\ \ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_position2}{Position2<float>}};}
+\DoxyCodeLine{00068\ \textcolor{keyword}{using\ }Position2d\ \ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_position2}{Position2<double>}};}
+\DoxyCodeLine{00069\ \textcolor{keyword}{using\ }Position2ld\ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_position2}{Position2<long\ double>}};}
+\DoxyCodeLine{00070\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00071\ \}\ \textcolor{comment}{//\ namespace\ halloween::math}}
+\DoxyCodeLine{00072\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+
+\end{DoxyCode}

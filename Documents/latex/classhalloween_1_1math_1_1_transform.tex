@@ -1,0 +1,128 @@
+\doxysection{halloween::\+math::\+Transform\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} クラステンプレート}
+\hypertarget{classhalloween_1_1math_1_1_transform}{}\label{classhalloween_1_1math_1_1_transform}\index{halloween::math::Transform$<$ T $>$@{halloween::math::Transform$<$ T $>$}}
+
+
+位置、回転、スケールを扱います。  
+
+
+
+
+{\ttfamily \+\#include $<$Transform.\+h$>$}
+
+\doxysubsubsection*{公開型}
+\begin{DoxyCompactItemize}
+\item 
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a891b7745dd2135dee01984f67dc1b3d8}{Vector\+Type}} = \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector4}{Vector4}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em ベクトルの型です。 \end{DoxyCompactList}\item 
+\Hypertarget{classhalloween_1_1math_1_1_transform_abbd4d9f5781b77408dbf9a1c906e3068}\label{classhalloween_1_1math_1_1_transform_abbd4d9f5781b77408dbf9a1c906e3068} 
+using {\bfseries Matrix\+Type} = \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{Matrix4x4}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em 行列の型です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_abbd4d9f5781b77408dbf9a1c906e3068}{Matrix\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a283a3c3f62d867f68f1d1a4eebdc307b}{local}} () const noexcept
+\begin{DoxyCompactList}\small\item\em 自身の行列を計算します。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_abbd4d9f5781b77408dbf9a1c906e3068}{Matrix\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a31e4d03b9da99743b6d582e1e79ab5e1}{view}} () const noexcept
+\begin{DoxyCompactList}\small\item\em 自身の行列を計算します。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{公開変数類}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classhalloween_1_1math_1_1_transform_aee6118d0a8247deb1074f3a7429297bf}\label{classhalloween_1_1math_1_1_transform_aee6118d0a8247deb1074f3a7429297bf} 
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a891b7745dd2135dee01984f67dc1b3d8}{Vector\+Type}} {\bfseries translation} \{\}
+\begin{DoxyCompactList}\small\item\em 位置 \end{DoxyCompactList}\item 
+\Hypertarget{classhalloween_1_1math_1_1_transform_a2d553dce53981b8994fa70948e6036a2}\label{classhalloween_1_1math_1_1_transform_a2d553dce53981b8994fa70948e6036a2} 
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a891b7745dd2135dee01984f67dc1b3d8}{Vector\+Type}} {\bfseries rotation} \{\}
+\begin{DoxyCompactList}\small\item\em 回転 \end{DoxyCompactList}\item 
+\Hypertarget{classhalloween_1_1math_1_1_transform_a7ad16a92223c9afc1f8404fea6264f48}\label{classhalloween_1_1math_1_1_transform_a7ad16a92223c9afc1f8404fea6264f48} 
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a891b7745dd2135dee01984f67dc1b3d8}{Vector\+Type}} {\bfseries scale} \{\}
+\begin{DoxyCompactList}\small\item\em スケール \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+\subsubsection*{template$<$std::\+floating\+\_\+point T$>$\newline
+class halloween::\+math::\+\+Transform$<$ T $>$}
+位置、回転、スケールを扱います。 
+
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em T} & 浮動小数点数型です。 \\
+\hline
+\end{DoxyTemplParams}
+
+
+\label{classhalloween_1_1math_1_1_transform_doc-typedef-members}
+\Hypertarget{classhalloween_1_1math_1_1_transform_doc-typedef-members}
+\doxysubsection{型定義メンバ詳解}
+\Hypertarget{classhalloween_1_1math_1_1_transform_a891b7745dd2135dee01984f67dc1b3d8}\index{halloween::math::Transform$<$ T $>$@{halloween::math::Transform$<$ T $>$}!VectorType@{VectorType}}
+\index{VectorType@{VectorType}!halloween::math::Transform$<$ T $>$@{halloween::math::Transform$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{VectorType}{VectorType}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_transform_a891b7745dd2135dee01984f67dc1b3d8} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform}{halloween::\+math::\+\+Transform}}$<$ T $>$::\+\+Vector\+Type = \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector4}{Vector4}}$<$T$>$}
+
+
+
+ベクトルの型です。 
+
+\begin{DoxyRefDesc}{todo}
+\item[\doxymbox{\hyperlink{todo__todo000001}{todo}}]Vector3 に変更する。 \end{DoxyRefDesc}
+
+
+\label{classhalloween_1_1math_1_1_transform_doc-func-members}
+\Hypertarget{classhalloween_1_1math_1_1_transform_doc-func-members}
+\doxysubsection{関数詳解}
+\Hypertarget{classhalloween_1_1math_1_1_transform_a283a3c3f62d867f68f1d1a4eebdc307b}\index{halloween::math::Transform$<$ T $>$@{halloween::math::Transform$<$ T $>$}!local@{local}}
+\index{local@{local}!halloween::math::Transform$<$ T $>$@{halloween::math::Transform$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{local()}{local()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_transform_a283a3c3f62d867f68f1d1a4eebdc307b} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform}{Transform}}$<$ T $>$\doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_abbd4d9f5781b77408dbf9a1c906e3068}{::\+\+Matrix\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform}{halloween::\+math::\+\+Transform}}$<$ T $>$::\+local (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+自身の行列を計算します。 
+
+ローカル座標系です。 \begin{DoxyReturn}{戻り値}
+計算結果のマトリクスを返します。
+\end{DoxyReturn}
+行列計算群 呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classhalloween_1_1math_1_1_transform_a283a3c3f62d867f68f1d1a4eebdc307b_cgraph}
+\end{center}
+\end{figure}
+被呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classhalloween_1_1math_1_1_transform_a283a3c3f62d867f68f1d1a4eebdc307b_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classhalloween_1_1math_1_1_transform_a31e4d03b9da99743b6d582e1e79ab5e1}\index{halloween::math::Transform$<$ T $>$@{halloween::math::Transform$<$ T $>$}!view@{view}}
+\index{view@{view}!halloween::math::Transform$<$ T $>$@{halloween::math::Transform$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{view()}{view()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_transform_a31e4d03b9da99743b6d582e1e79ab5e1} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform}{Transform}}$<$ T $>$\doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_abbd4d9f5781b77408dbf9a1c906e3068}{::\+\+Matrix\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform}{halloween::\+math::\+\+Transform}}$<$ T $>$::\+view (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+自身の行列を計算します。 
+
+ビュー座標系です。 \begin{DoxyReturn}{戻り値}
+計算結果のマトリクスを返します。 
+\end{DoxyReturn}
+呼び出し関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classhalloween_1_1math_1_1_transform_a31e4d03b9da99743b6d582e1e79ab5e1_cgraph}
+\end{center}
+\end{figure}
+
+
+このクラス詳解は次のファイルから抽出されました:\+\begin{DoxyCompactItemize}
+\item 
+D:\+/\+project/\+\+Framework/\+\+Halloween/\+\+Halloween/\+\+Math/\+\+Include/\+\+Halloween/\+\+Math/\+\doxymbox{\hyperlink{_transform_8h}{Transform.\+h}}\item 
+D:\+/\+project/\+\+Framework/\+\+Halloween/\+\+Halloween/\+\+Math/\+\+Include/\+\+Halloween/\+\+Math/\+\doxymbox{\hyperlink{_transform_8hpp}{Transform.\+hpp}}\end{DoxyCompactItemize}

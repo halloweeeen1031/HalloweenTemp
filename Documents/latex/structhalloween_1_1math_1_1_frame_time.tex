@@ -1,0 +1,67 @@
+\doxysection{halloween::\+math::\+Frame\+Time\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} 構造体テンプレート}
+\hypertarget{structhalloween_1_1math_1_1_frame_time}{}\label{structhalloween_1_1math_1_1_frame_time}\index{halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}}
+
+
+フレーム時間を表します。  
+
+
+
+
+{\ttfamily \+\#include $<$Frame\+Time.\+h$>$}
+
+\doxysubsubsection*{公開型}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{structhalloween_1_1math_1_1_frame_time_abc9769ce78d12a63794996a45ed56001}\label{structhalloween_1_1math_1_1_frame_time_abc9769ce78d12a63794996a45ed56001} 
+using {\bfseries Value\+Type} = T
+\begin{DoxyCompactList}\small\item\em 値の型です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{structhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}\label{structhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3} 
+constexpr {\bfseries Frame\+Time} () noexcept=default
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_frame_time_abc9769ce78d12a63794996a45ed56001}{Value\+Type}} \doxymbox{\hyperlink{structhalloween_1_1math_1_1_frame_time_a5c7ec6610d5399c025a2855d100bdfc6}{seconds}} () const noexcept
+\begin{DoxyCompactList}\small\item\em 1 フレームあたりの時間 \+[sec]\+ です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{静的公開変数類}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{structhalloween_1_1math_1_1_frame_time_a4231b0e110c8f02709501d15f8cc461d}\label{structhalloween_1_1math_1_1_frame_time_a4231b0e110c8f02709501d15f8cc461d} 
+static constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_frame_time_abc9769ce78d12a63794996a45ed56001}{Value\+Type}} {\bfseries c\+Base\+FPS} = static\+\_\+cast$<$\doxymbox{\hyperlink{structhalloween_1_1math_1_1_frame_time_abc9769ce78d12a63794996a45ed56001}{Value\+Type}}$>$(60)
+\begin{DoxyCompactList}\small\item\em \texorpdfstring{$<$}{<} ベースの FPS です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+\subsubsection*{template$<$std::\+floating\+\_\+point T$>$\newline
+struct halloween::\+math::\+\+Frame\+Time$<$ T $>$}
+フレーム時間を表します。 
+
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em T} & 浮動小数点数型です。 \\
+\hline
+\end{DoxyTemplParams}
+
+
+\label{structhalloween_1_1math_1_1_frame_time_doc-func-members}
+\Hypertarget{structhalloween_1_1math_1_1_frame_time_doc-func-members}
+\doxysubsection{関数詳解}
+\Hypertarget{structhalloween_1_1math_1_1_frame_time_a5c7ec6610d5399c025a2855d100bdfc6}\index{halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}!seconds@{seconds}}
+\index{seconds@{seconds}!halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{seconds()}{seconds()}}
+{\footnotesize\ttfamily \label{structhalloween_1_1math_1_1_frame_time_a5c7ec6610d5399c025a2855d100bdfc6} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{structhalloween_1_1math_1_1_frame_time_abc9769ce78d12a63794996a45ed56001}{Value\+Type}} \doxymbox{\hyperlink{structhalloween_1_1math_1_1_frame_time}{halloween::\+math::\+\+Frame\+Time}}$<$ T $>$::\+seconds (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+1 フレームあたりの時間 \+[sec]\+ です。 
+
+\begin{DoxyReturn}{戻り値}
+1 フレームあたりの時間 \+[sec]\+ を返します。 
+\end{DoxyReturn}
+
+
+この構造体詳解は次のファイルから抽出されました:\+\begin{DoxyCompactItemize}
+\item 
+D:\+/\+project/\+\+Framework/\+\+Halloween/\+\+Halloween/\+\+Math/\+\+Include/\+\+Halloween/\+\+Math/\+\doxymbox{\hyperlink{_frame_time_8h}{Frame\+Time.\+h}}\end{DoxyCompactItemize}

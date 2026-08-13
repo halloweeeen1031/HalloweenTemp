@@ -1,0 +1,40 @@
+\doxysection{Transform.\+h}
+\hypertarget{_transform_8h_source}{}\label{_transform_8h_source}\index{D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/Transform.h@{D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/Transform.h}}
+\doxymbox{\hyperlink{_transform_8h}{\+[詳解]\+}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00007\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{comment}{//\ math}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_matrix4x4_8h}{Halloween/Math/Matrix4x4.h}}"{}}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_vector4_8h}{Halloween/Math/Vector4.h}}"{}}}
+\DoxyCodeLine{00013\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00014\ \textcolor{keyword}{namespace\ }halloween::math\ \{}
+\DoxyCodeLine{00015\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00020\ \textcolor{keyword}{template}<std::\textcolor{keywordtype}{float}ing\_po\textcolor{keywordtype}{int}\ T>}
+\DoxyCodeLine{00021\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform}{Transform}}\ final}
+\DoxyCodeLine{00022\ \{}
+\DoxyCodeLine{00023\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a891b7745dd2135dee01984f67dc1b3d8}{VectorType}}\ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector4}{Vector4<T>}};}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_abbd4d9f5781b77408dbf9a1c906e3068}{MatrixType}}\ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{Matrix4x4<T>}};}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00041\ \ \ \ \ [[nodiscard]]}
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_abbd4d9f5781b77408dbf9a1c906e3068}{MatrixType}}\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a283a3c3f62d867f68f1d1a4eebdc307b}{local}}()\ const\ noexcept;}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00049\ \ \ \ \ [[nodiscard]]}
+\DoxyCodeLine{00050\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_abbd4d9f5781b77408dbf9a1c906e3068}{MatrixType}}\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a31e4d03b9da99743b6d582e1e79ab5e1}{view}}()\ const\ noexcept;}
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00052\ public:}
+\DoxyCodeLine{00053\ \ \ \ \ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a891b7745dd2135dee01984f67dc1b3d8}{VectorType}}\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_aee6118d0a8247deb1074f3a7429297bf}{translation}}\{\};\ }
+\DoxyCodeLine{00054\ \ \ \ \ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a891b7745dd2135dee01984f67dc1b3d8}{VectorType}}\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a2d553dce53981b8994fa70948e6036a2}{rotation}}\{\};\ \ \ \ }
+\DoxyCodeLine{00055\ \ \ \ \ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a891b7745dd2135dee01984f67dc1b3d8}{VectorType}}\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a7ad16a92223c9afc1f8404fea6264f48}{scale}}\{\};\ \ \ \ \ \ \ }
+\DoxyCodeLine{00056\ \};}
+\DoxyCodeLine{00057\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00058\ \}\ \textcolor{comment}{//\ namespace\ halloween::math}}
+\DoxyCodeLine{00059\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00060\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_transform_8hpp}{Halloween/Math/Transform.hpp}}"{}}}
+
+\end{DoxyCode}
