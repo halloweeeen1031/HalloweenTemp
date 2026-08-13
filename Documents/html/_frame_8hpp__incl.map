@@ -1,16 +1,14 @@
 <map id="D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/Frame.hpp" name="D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/Frame.hpp">
-<area shape="rect" id="Node000001" title="フレームを表すクラスです。" alt="" coords="56,5,222,80"/>
-<area shape="rect" id="Node000002" href="$_frame_8h.html" title="フレームを表すクラスです。" alt="" coords="55,128,223,155"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="131,78,133,113,128,112,130,83"/>
-<area shape="poly" id="edge7_Node000002_Node000001" title=" " alt="" coords="143,127,147,98,149,93,148,128"/>
-<area shape="rect" id="Node000003" href="$_core_8h.html" title="定数定義です。" alt="" coords="65,203,125,229"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="130,158,113,191,108,188,133,153"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="149,203,220,229"/>
-<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="147,153,171,189,166,189,146,158"/>
-<area shape="rect" id="Node000004" href="$_concept_8h.html" title="コンセプト定義です。" alt="" coords="5,277,185,304"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="96,227,98,262,92,261,94,232"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="7,352,82,379"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="88,303,64,341,60,338,84,306"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="106,352,188,379"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="105,302,132,339,127,339,103,307"/>
+<area shape="rect" id="Node000001" title="フレームを表すクラスです。" alt="" coords="87,5,252,80"/>
+<area shape="rect" id="Node000002" href="$_frame_8h.html" title="フレームを表すクラスです。" alt="" coords="86,128,253,155"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="162,78,164,113,159,112,160,83"/>
+<area shape="poly" id="edge6_Node000002_Node000001" title=" " alt="" coords="173,126,177,98,180,93,178,128"/>
+<area shape="rect" id="Node000003" href="$_concept_8h.html" title="コンセプト定義です。" alt="" coords="5,203,185,229"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="155,157,120,194,117,190,159,153"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="209,203,280,229"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="183,153,223,192,218,192,182,158"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="7,277,82,304"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="88,228,64,266,60,263,84,231"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="106,277,188,304"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="105,227,132,265,127,265,103,232"/>
 </map>
