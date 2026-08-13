@@ -33,6 +33,12 @@ constexpr Frame<T>::ValueType Frame<T>::value() const noexcept
     return mValue;
 }
 //------------------------------------------------------------------------------
+template<std::integral T>
+constexpr bool Frame<T>::isZero() const noexcept
+{
+    return (mValue == cZero<ValueType>);
+}
+//------------------------------------------------------------------------------
 /*!
  *  演算子群
  */

@@ -1,5 +1,7 @@
 <map id="D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/Constant.h" name="D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/Constant.h">
-<area shape="rect" id="Node000001" title="定数定義です。" alt="" coords="5,5,171,80"/>
-<area shape="rect" id="Node000002" href="$pch_8h.html" title="プリコンパイル済みヘッダーファイルです。" alt="" coords="12,128,164,187"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="90,93,91,128,85,127,86,97"/>
+<area shape="rect" id="Node000001" title="定数定義です。" alt="" coords="96,5,261,80"/>
+<area shape="rect" id="Node000002" href="$_frame_8h.html" title="フレームを表すクラスです。" alt="" coords="5,128,171,203"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,91,117,129,114,126,140,94"/>
+<area shape="rect" id="Node000003" href="$pch_8h.html" title="プリコンパイル済みヘッダーファイルです。" alt="" coords="195,136,346,195"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="217,90,252,136,246,135,215,95"/>
 </map>

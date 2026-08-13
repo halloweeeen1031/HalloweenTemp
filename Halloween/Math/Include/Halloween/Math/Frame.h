@@ -62,15 +62,21 @@ public:
      */
     HW_NODISCARD constexpr ValueType value() const noexcept;
 
+    /*!
+     *  @brief  ゼロか取得します。
+     *  @return フレーム数がゼロの場合は true 、それ以外の場合は false を返します。
+     */
+    HW_NODISCARD constexpr bool isZero() const noexcept;
+
 public:
     /*!
-     *  @brief  + 単項演算子です。
+     *  @brief  '+' 単項演算子です。
      *  @return 元のフレーム数のプラスを返します。
      */
     HW_NODISCARD constexpr Frame operator+() const noexcept;
 
     /*!
-     *  @brief  + 単項演算子です。
+     *  @brief  '-' 単項演算子です。
      *  @return 元のフレーム数のマイナスを返します。
      */
     HW_NODISCARD constexpr Frame operator-() const noexcept;
@@ -85,28 +91,28 @@ public:
 
 public:
     /*!
-     *  @brief        + 演算子です。
+     *  @brief        '+' 演算子です。
      *  @param [in] f 加算するフレーム数です。
      *  @return       加算結果のフレーム数を返します。
      */
     HW_NODISCARD constexpr Frame operator+(Frame f) const noexcept;
 
     /*!
-    *  @brief        - 演算子です。
+    *  @brief        '-' 演算子です。
     *  @param [in] f 減算するフレーム数です。
     *  @return       減算結果のフレーム数を返します。
     */
     HW_NODISCARD constexpr Frame operator-(Frame f) const noexcept;
 
     /*!
-    *  @brief        += 演算子です。
+    *  @brief        '+=' 演算子です。
     *  @param [in] f 加算するフレーム数です。
     *  @return       加算結果の自身の参照を返します。
     */
     constexpr Frame& operator+=(Frame f) noexcept;
 
     /*!
-    *  @brief        -= 演算子です。
+    *  @brief        '-=' 演算子です。
     *  @param [in] f 減算するフレーム数です。
     *  @return       減算結果の自身の参照を返します。
     */
@@ -114,28 +120,28 @@ public:
 
 public:
     /*!
-    *  @brief             * 演算子です。
+    *  @brief             '*' 演算子です。
     *  @param [in] scaler 乗算するフレーム数です。
     *  @return            乗算結果のフレーム数を返します。
     */
     HW_NODISCARD constexpr Frame operator*(Scaler scaler) const noexcept;
 
     /*!
-    *  @brief             / 演算子です。
+    *  @brief             '/' 演算子です。
     *  @param [in] scaler 除算するフレーム数です。
     *  @return            除算結果のフレーム数を返します。
     */
     HW_NODISCARD constexpr Frame operator/(Scaler scaler) const noexcept;
 
     /*!
-    *  @brief             *= 演算子です。
+    *  @brief             '*=' 演算子です。
     *  @param [in] scaler 乗算するフレーム数です。
     *  @return            乗算結果の自身の参照を返します。
     */
     constexpr Frame& operator*=(Scaler scaler) noexcept;
 
     /*!
-    *  @brief             /= 演算子です。
+    *  @brief             '/=' 演算子です。
     *  @param [in] scaler 除算するフレーム数です。
     *  @return            除算結果の自身の参照を返します。
     */

@@ -123,12 +123,15 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_frame_8h.html
 <p>フレームを表すクラスです。  
 <a href="#details">[詳解]</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="_concept_8h_source.html">Halloween/Math/Concept.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="_constant_8h_source.html">Halloween/Math/Constant.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="_macro_define_8h_source.html">Halloween/Math/MacroDefine.h</a>&quot;</code><br />
 <code>#include &lt;compare&gt;</code><br />
+<code>#include &lt;cstdint&gt;</code><br />
 <code>#include &quot;Halloween/Math/Frame.hpp&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Frame.h の依存先関係図:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="_frame_8h__incl.svg" width="491" height="235"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="_frame_8h__incl.svg" width="870" height="310"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="_frame_8h_source.html">[ソースコード]</a></p>
@@ -137,12 +140,186 @@ Frame.h の依存先関係図:</div>
 クラス</h2></td></tr>
 <tr class="memitem:halloween_3A_3Amath_3A_3AFrame_3C_20T_20_3E" id="r_halloween_3A_3Amath_3A_3AFrame_3C_20T_20_3E"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classhalloween_1_1math_1_1_frame.html">halloween::math::Frame&lt; T &gt;</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">フレーム数を表します。  <a href="classhalloween_1_1math_1_1_frame.html#details">[詳解]</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+型定義</h2></td></tr>
+<tr class="memitem:aea9eea6dee7ba739177461c418bdee92" id="r_aea9eea6dee7ba739177461c418bdee92"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#aea9eea6dee7ba739177461c418bdee92">halloween::math::Framei</a> = <a class="el" href="classhalloween_1_1math_1_1_frame.html">Frame</a>&lt;std::int32_t&gt;</td></tr>
+<tr class="memitem:a6a8b19f69fdea22d2408748fd230e0dc" id="r_a6a8b19f69fdea22d2408748fd230e0dc"><td class="memItemLeft"><a id="a6a8b19f69fdea22d2408748fd230e0dc" name="a6a8b19f69fdea22d2408748fd230e0dc"></a>
+using&#160;</td><td class="memItemRight"><b>halloween::math::Framell</b> = <a class="el" href="classhalloween_1_1math_1_1_frame.html">Frame</a>&lt;std::int64_t&gt;</td></tr>
+<tr class="memitem:a03f41e01bb1e85834422b2782865010a" id="r_a03f41e01bb1e85834422b2782865010a"><td class="memItemLeft"><a id="a03f41e01bb1e85834422b2782865010a" name="a03f41e01bb1e85834422b2782865010a"></a>
+using&#160;</td><td class="memItemRight"><b>halloween::math::Frameu</b> = <a class="el" href="classhalloween_1_1math_1_1_frame.html">Frame</a>&lt;std::uint32_t&gt;</td></tr>
+<tr class="memitem:a2483a04077b7101a58becf12604ae0f8" id="r_a2483a04077b7101a58becf12604ae0f8"><td class="memItemLeft"><a id="a2483a04077b7101a58becf12604ae0f8" name="a2483a04077b7101a58becf12604ae0f8"></a>
+using&#160;</td><td class="memItemRight"><b>halloween::math::Frameull</b> = <a class="el" href="classhalloween_1_1math_1_1_frame.html">Frame</a>&lt;std::uint64_t&gt;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+関数</h2></td></tr>
+<tr class="memitem:afc1bc5f0e67e96b5651c3f30cd97ac29" id="r_afc1bc5f0e67e96b5651c3f30cd97ac29"><td class="memItemLeft">constexpr <a class="el" href="#aea9eea6dee7ba739177461c418bdee92">Framei</a>&#160;</td><td class="memItemRight"><a class="el" href="#afc1bc5f0e67e96b5651c3f30cd97ac29">halloween::math::operator&quot;&quot;_Fi</a> (unsigned long long val) noexcept</td></tr>
+<tr class="memdesc:afc1bc5f0e67e96b5651c3f30cd97ac29"><td class="mdescLeft">&#160;</td><td class="mdescRight">フレームのリテラル定義です。  <br /></td></tr>
+<tr class="memitem:ab7a3507462f33892dba473e26f1097ae" id="r_ab7a3507462f33892dba473e26f1097ae"><td class="memItemLeft">constexpr Framell&#160;</td><td class="memItemRight"><a class="el" href="#ab7a3507462f33892dba473e26f1097ae">halloween::math::operator&quot;&quot;_Fll</a> (unsigned long long val) noexcept</td></tr>
+<tr class="memdesc:ab7a3507462f33892dba473e26f1097ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">フレームのリテラル定義です。  <br /></td></tr>
+<tr class="memitem:a9dee68142316f1bcae776e5e3375f3c5" id="r_a9dee68142316f1bcae776e5e3375f3c5"><td class="memItemLeft">constexpr Frameu&#160;</td><td class="memItemRight"><a class="el" href="#a9dee68142316f1bcae776e5e3375f3c5">halloween::math::operator&quot;&quot;_Fu</a> (unsigned long long val) noexcept</td></tr>
+<tr class="memdesc:a9dee68142316f1bcae776e5e3375f3c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">フレームのリテラル定義です。  <br /></td></tr>
+<tr class="memitem:a0e55574e0710417c9a1ff5db6c4c55fc" id="r_a0e55574e0710417c9a1ff5db6c4c55fc"><td class="memItemLeft">constexpr Frameull&#160;</td><td class="memItemRight"><a class="el" href="#a0e55574e0710417c9a1ff5db6c4c55fc">halloween::math::operator&quot;&quot;_Full</a> (unsigned long long val) noexcept</td></tr>
+<tr class="memdesc:a0e55574e0710417c9a1ff5db6c4c55fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">フレームのリテラル定義です。  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
 <div class="textblock"><p>フレームを表すクラスです。 </p>
 <dl class="section author"><dt>著者</dt><dd>Halloween </dd></dl>
 <dl class="section copyright"><dt>著作権所有</dt><dd>(C) Halloween </dd></dl>
-</div></div><!-- contents -->
+</div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">型定義詳解</h2>
+<a id="aea9eea6dee7ba739177461c418bdee92" name="aea9eea6dee7ba739177461c418bdee92"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea9eea6dee7ba739177461c418bdee92">&#9670;&#160;</a></span>Framei</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#aea9eea6dee7ba739177461c418bdee92">halloween::math::Framei</a> = Frame&lt;std::int32_t&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>エイリアス定義 </p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">関数詳解</h2>
+<a id="afc1bc5f0e67e96b5651c3f30cd97ac29" name="afc1bc5f0e67e96b5651c3f30cd97ac29"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc1bc5f0e67e96b5651c3f30cd97ac29">&#9670;&#160;</a></span>operator&quot;&quot;_Fi()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Framei halloween::math::literals::operator&quot;&quot;_Fi </td>
+          <td>(</td>
+          <td class="paramtype">unsigned long long</td>          <td class="paramname"><span class="paramname"><em>val</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>フレームのリテラル定義です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">val</td><td>変換する値です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>std::int32_t 型のフレーム数を返します。 </dd></dl>
+
+</div>
+</div>
+<a id="ab7a3507462f33892dba473e26f1097ae" name="ab7a3507462f33892dba473e26f1097ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab7a3507462f33892dba473e26f1097ae">&#9670;&#160;</a></span>operator&quot;&quot;_Fll()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Framell halloween::math::literals::operator&quot;&quot;_Fll </td>
+          <td>(</td>
+          <td class="paramtype">unsigned long long</td>          <td class="paramname"><span class="paramname"><em>val</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>フレームのリテラル定義です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">val</td><td>変換する値です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>std::int64_t 型のフレーム数を返します。 </dd></dl>
+
+</div>
+</div>
+<a id="a9dee68142316f1bcae776e5e3375f3c5" name="a9dee68142316f1bcae776e5e3375f3c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9dee68142316f1bcae776e5e3375f3c5">&#9670;&#160;</a></span>operator&quot;&quot;_Fu()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Frameu halloween::math::literals::operator&quot;&quot;_Fu </td>
+          <td>(</td>
+          <td class="paramtype">unsigned long long</td>          <td class="paramname"><span class="paramname"><em>val</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>フレームのリテラル定義です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">val</td><td>変換する値です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>std::uint32_t 型のフレーム数を返します。 </dd></dl>
+
+</div>
+</div>
+<a id="a0e55574e0710417c9a1ff5db6c4c55fc" name="a0e55574e0710417c9a1ff5db6c4c55fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e55574e0710417c9a1ff5db6c4c55fc">&#9670;&#160;</a></span>operator&quot;&quot;_Full()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Frameull halloween::math::literals::operator&quot;&quot;_Full </td>
+          <td>(</td>
+          <td class="paramtype">unsigned long long</td>          <td class="paramname"><span class="paramname"><em>val</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>フレームのリテラル定義です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">val</td><td>変換する値です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>std::uint64_t 型のフレーム数を返します。 </dd></dl>
+
+</div>
+</div>
+</div><!-- contents -->
 </div><!-- doc-content -->
 <div id="page-nav" class="page-nav-panel">
 <div id="page-nav-resize-handle"></div>
