@@ -25,6 +25,21 @@
     <Filter Include="ヘッダー ファイル\Component">
       <UniqueIdentifier>{f37bb4f4-bdbd-4094-810e-afb6ed3e6773}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\Matrix">
+      <UniqueIdentifier>{a0c3c63f-9d2a-4f0f-b7ff-11120cd702fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Component">
+      <UniqueIdentifier>{4598f978-c939-4953-92a5-5d32362f06f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Time">
+      <UniqueIdentifier>{02b56ec6-22d5-4f7f-8c3e-611294c82fa5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Time">
+      <UniqueIdentifier>{b1e095e0-b68f-4e7d-8deb-e17d4a23362c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Core">
+      <UniqueIdentifier>{cfe66ac0-e4c5-46a6-9e1f-b889da2615b7}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -68,6 +83,24 @@
     </ClInclude>
     <ClInclude Include="Include\Halloween\Math\Quaternion.hpp">
       <Filter>ヘッダー ファイル\Matrix</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\FrameTime.h">
+      <Filter>ヘッダー ファイル\Time</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\Concept.h">
+      <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\Frame.h">
+      <Filter>ヘッダー ファイル\Time</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\Constant.h">
+      <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\MacroDefine.h">
+      <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\Frame.hpp">
+      <Filter>ヘッダー ファイル\Time</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

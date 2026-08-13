@@ -167,8 +167,14 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="Include\Halloween\Math\Concept.h" />
+    <ClInclude Include="Include\Halloween\Math\Constant.h" />
+    <ClInclude Include="Include\Halloween\Math\Frame.h" />
+    <ClInclude Include="Include\Halloween\Math\Frame.hpp" />
+    <ClInclude Include="Include\Halloween\Math\FrameTime.h" />
     <ClInclude Include="Include\Halloween\Math\Length.h" />
     <ClInclude Include="Include\Halloween\Math\Length.hpp" />
+    <ClInclude Include="Include\Halloween\Math\MacroDefine.h" />
     <ClInclude Include="Include\Halloween\Math\Matrix4x4.h" />
     <ClInclude Include="Include\Halloween\Math\Matrix4x4.hpp" />
     <ClInclude Include="Include\Halloween\Math\Quaternion.h" />
