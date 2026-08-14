@@ -23,5 +23,9 @@ var searchData=
   ['matrix4x4_3c_20float_20_3e_20',['Matrix4x4&lt; float &gt;',['../structhalloween_1_1math_1_1_matrix4x4.html',1,'halloween::math']]],
   ['matrix4x4_3c_20long_20double_20_3e_21',['Matrix4x4&lt; long double &gt;',['../structhalloween_1_1math_1_1_matrix4x4.html',1,'halloween::math']]],
   ['matrix4x4f_22',['Matrix4x4f',['../_matrix4x4_8h.html#a7f2c4b28062fced67002b653f11cbd74',1,'halloween::math']]],
-  ['matrixtype_23',['MatrixType',['../classhalloween_1_1math_1_1_transform.html#abbd4d9f5781b77408dbf9a1c906e3068',1,'halloween::math::Transform']]]
+  ['matrixtype_23',['MatrixType',['../classhalloween_1_1math_1_1_transform.html#abbd4d9f5781b77408dbf9a1c906e3068',1,'halloween::math::Transform']]],
+  ['microseconds_24',['microSeconds',['../classhalloween_1_1math_1_1_delta_time.html#af6581fb8d61b0ec9b448488144cdb7aa',1,'halloween::math::DeltaTime']]],
+  ['microsecondunittag_25',['MicroSecondUnitTag',['../structhalloween_1_1math_1_1_micro_second_unit_tag.html',1,'halloween::math::MicroSecondUnitTag'],['../structhalloween_1_1math_1_1_micro_second_unit_tag.html#a89ba5c9a88e59c4c49f497b5cc9630b8',1,'halloween::math::MicroSecondUnitTag::MicroSecondUnitTag()']]],
+  ['milliseconds_26',['milliSeconds',['../classhalloween_1_1math_1_1_delta_time.html#acc60f1badde044aa65a85b65091c71eb',1,'halloween::math::DeltaTime']]],
+  ['millisecondunittag_27',['MilliSecondUnitTag',['../structhalloween_1_1math_1_1_milli_second_unit_tag.html',1,'halloween::math::MilliSecondUnitTag'],['../structhalloween_1_1math_1_1_milli_second_unit_tag.html#a879787fcf49bcae8fe8b822ceaae4925',1,'halloween::math::MilliSecondUnitTag::MilliSecondUnitTag()']]]
 ];

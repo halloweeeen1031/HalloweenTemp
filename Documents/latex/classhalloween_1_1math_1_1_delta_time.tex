@@ -1,0 +1,221 @@
+\doxysection{halloween::\+math::\+Delta\+Time\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} クラステンプレート}
+\hypertarget{classhalloween_1_1math_1_1_delta_time}{}\label{classhalloween_1_1math_1_1_delta_time}\index{halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}}
+
+
+デルタタイムを表します。  
+
+
+
+
+{\ttfamily \+\#include $<$Delta\+Time.\+h$>$}
+
+\doxysubsubsection*{公開型}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}\label{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6} 
+using {\bfseries Value\+Type} = T
+\begin{DoxyCompactList}\small\item\em 値の型です。 \end{DoxyCompactList}\item 
+\Hypertarget{classhalloween_1_1math_1_1_delta_time_a69a4093cec196c1d0a54750cf604b36c}\label{classhalloween_1_1math_1_1_delta_time_a69a4093cec196c1d0a54750cf604b36c} 
+using {\bfseries Frame\+Time\+Type} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{Frame\+Time}}$<$\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}{Value\+Type}}$>$
+\begin{DoxyCompactList}\small\item\em フレーム時間の型です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_ab3cbf1a4e1f36cc03ab57288e3aaf563}{Delta\+Time}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}{Value\+Type}} sec) noexcept
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic U$>$ }\\constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_a0dd6ed422501bf05cbd8dec6704e8555}{Delta\+Time}} (\doxymbox{\hyperlink{structhalloween_1_1math_1_1_milli_second_unit_tag}{Milli\+Second\+Unit\+Tag}}, U prev\+\_\+ts, U current\+\_\+ts) noexcept
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic U$>$ }\\constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_a2499154f6d10fbd0e5d1b751ec24109f}{Delta\+Time}} (\doxymbox{\hyperlink{structhalloween_1_1math_1_1_micro_second_unit_tag}{Micro\+Second\+Unit\+Tag}}, U prev\+\_\+ts, U current\+\_\+ts) noexcept
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic U$>$ }\\constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_a0ff1299cd35a3b2418d8c22d25054421}{Delta\+Time}} (\doxymbox{\hyperlink{structhalloween_1_1math_1_1_nano_second_unit_tag}{Nano\+Second\+Unit\+Tag}}, U prev\+\_\+ts, U current\+\_\+ts) noexcept
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_a2efc96cd541a5b9a6e63327f22cfaf5d}{Delta\+Time}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_a69a4093cec196c1d0a54750cf604b36c}{Frame\+Time\+Type}} prev\+\_\+ts, \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_a69a4093cec196c1d0a54750cf604b36c}{Frame\+Time\+Type}} current\+\_\+ts) noexcept
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_ade0c488657ab82ab0abd93cdd0e55247}{seconds}} () const noexcept
+\begin{DoxyCompactList}\small\item\em デルタタイムを取得します。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_acc60f1badde044aa65a85b65091c71eb}{milli\+Seconds}} () const noexcept
+\begin{DoxyCompactList}\small\item\em デルタタイムを取得します。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_af6581fb8d61b0ec9b448488144cdb7aa}{micro\+Seconds}} () const noexcept
+\begin{DoxyCompactList}\small\item\em デルタタイムを取得します。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_af7912ee0bd5522eface35e46ae304542}{nano\+Seconds}} () const noexcept
+\begin{DoxyCompactList}\small\item\em デルタタイムを取得します。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+\subsubsection*{template$<$std::\+floating\+\_\+point T$>$\newline
+class halloween::\+math::\+\+Delta\+Time$<$ T $>$}
+デルタタイムを表します。 
+
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em T} & 浮動小数点数型です。 \\
+\hline
+\end{DoxyTemplParams}
+
+
+\label{classhalloween_1_1math_1_1_delta_time_doc-constructors}
+\Hypertarget{classhalloween_1_1math_1_1_delta_time_doc-constructors}
+\doxysubsection{構築子と解体子}
+\Hypertarget{classhalloween_1_1math_1_1_delta_time_ab3cbf1a4e1f36cc03ab57288e3aaf563}\index{halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}!DeltaTime@{DeltaTime}}
+\index{DeltaTime@{DeltaTime}!halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{DeltaTime()}{DeltaTime()}\hspace{0.1cm}{\footnotesize\ttfamily [1/5]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_delta_time_ab3cbf1a4e1f36cc03ab57288e3aaf563} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{halloween::\+math::\+\+Delta\+Time}}$<$ T $>$::\+\+Delta\+Time (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}{Value\+Type}}}]{sec}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em sec} & 経過時間 \+[sec]\+ です。 \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classhalloween_1_1math_1_1_delta_time_a0dd6ed422501bf05cbd8dec6704e8555}\index{halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}!DeltaTime@{DeltaTime}}
+\index{DeltaTime@{DeltaTime}!halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{DeltaTime()}{DeltaTime()}\hspace{0.1cm}{\footnotesize\ttfamily [2/5]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_delta_time_a0dd6ed422501bf05cbd8dec6704e8555} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+template$<$Arithmetic U$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{halloween::\+math::\+\+Delta\+Time}}$<$ T $>$::\+\+Delta\+Time (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_milli_second_unit_tag}{Milli\+Second\+Unit\+Tag}}}]{}{, }\item[{U}]{prev\+\_\+ts}{, }\item[{U}]{current\+\_\+ts}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+ミリ秒を元に初期化します。 
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em タグです。} & \\
+\hline
+\doxymbox{\texttt{in}}  & {\em prev\+\_\+ts} & 直前までのフレーム時間です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em current\+\_\+ts} & 現在までのフレーム時間です。 \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classhalloween_1_1math_1_1_delta_time_a2499154f6d10fbd0e5d1b751ec24109f}\index{halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}!DeltaTime@{DeltaTime}}
+\index{DeltaTime@{DeltaTime}!halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{DeltaTime()}{DeltaTime()}\hspace{0.1cm}{\footnotesize\ttfamily [3/5]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_delta_time_a2499154f6d10fbd0e5d1b751ec24109f} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+template$<$Arithmetic U$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{halloween::\+math::\+\+Delta\+Time}}$<$ T $>$::\+\+Delta\+Time (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_micro_second_unit_tag}{Micro\+Second\+Unit\+Tag}}}]{}{, }\item[{U}]{prev\+\_\+ts}{, }\item[{U}]{current\+\_\+ts}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+マイクロ秒を元に初期化します。 
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em タグです。} & \\
+\hline
+\doxymbox{\texttt{in}}  & {\em prev\+\_\+ts} & 直前までのフレーム時間です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em current\+\_\+ts} & 現在までのフレーム時間です。 \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classhalloween_1_1math_1_1_delta_time_a0ff1299cd35a3b2418d8c22d25054421}\index{halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}!DeltaTime@{DeltaTime}}
+\index{DeltaTime@{DeltaTime}!halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{DeltaTime()}{DeltaTime()}\hspace{0.1cm}{\footnotesize\ttfamily [4/5]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_delta_time_a0ff1299cd35a3b2418d8c22d25054421} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+template$<$Arithmetic U$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{halloween::\+math::\+\+Delta\+Time}}$<$ T $>$::\+\+Delta\+Time (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_nano_second_unit_tag}{Nano\+Second\+Unit\+Tag}}}]{}{, }\item[{U}]{prev\+\_\+ts}{, }\item[{U}]{current\+\_\+ts}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+ナノ秒を元に初期化します。 
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em タグです。} & \\
+\hline
+\doxymbox{\texttt{in}}  & {\em prev\+\_\+ts} & 直前までのフレーム時間です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em current\+\_\+ts} & 現在までのフレーム時間です。 \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classhalloween_1_1math_1_1_delta_time_a2efc96cd541a5b9a6e63327f22cfaf5d}\index{halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}!DeltaTime@{DeltaTime}}
+\index{DeltaTime@{DeltaTime}!halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{DeltaTime()}{DeltaTime()}\hspace{0.1cm}{\footnotesize\ttfamily [5/5]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_delta_time_a2efc96cd541a5b9a6e63327f22cfaf5d} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{halloween::\+math::\+\+Delta\+Time}}$<$ T $>$::\+\+Delta\+Time (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_a69a4093cec196c1d0a54750cf604b36c}{Frame\+Time\+Type}}}]{prev\+\_\+ts}{, }\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_a69a4093cec196c1d0a54750cf604b36c}{Frame\+Time\+Type}}}]{current\+\_\+ts}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em prev\+\_\+ts} & 直前までのフレーム時間です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em current\+\_\+ts} & 現在までのフレーム時間です。 \\
+\hline
+\end{DoxyParams}
+
+
+\label{classhalloween_1_1math_1_1_delta_time_doc-func-members}
+\Hypertarget{classhalloween_1_1math_1_1_delta_time_doc-func-members}
+\doxysubsection{関数詳解}
+\Hypertarget{classhalloween_1_1math_1_1_delta_time_af6581fb8d61b0ec9b448488144cdb7aa}\index{halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}!microSeconds@{microSeconds}}
+\index{microSeconds@{microSeconds}!halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{microSeconds()}{microSeconds()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_delta_time_af6581fb8d61b0ec9b448488144cdb7aa} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{halloween::\+math::\+\+Delta\+Time}}$<$ T $>$::\+micro\+Seconds (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+デルタタイムを取得します。 
+
+\begin{DoxyReturn}{戻り値}
+マイクロ秒単位のデルタタイムを返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_delta_time_acc60f1badde044aa65a85b65091c71eb}\index{halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}!milliSeconds@{milliSeconds}}
+\index{milliSeconds@{milliSeconds}!halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{milliSeconds()}{milliSeconds()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_delta_time_acc60f1badde044aa65a85b65091c71eb} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{halloween::\+math::\+\+Delta\+Time}}$<$ T $>$::\+milli\+Seconds (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+デルタタイムを取得します。 
+
+\begin{DoxyReturn}{戻り値}
+ミリ秒単位のデルタタイムを返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_delta_time_af7912ee0bd5522eface35e46ae304542}\index{halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}!nanoSeconds@{nanoSeconds}}
+\index{nanoSeconds@{nanoSeconds}!halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{nanoSeconds()}{nanoSeconds()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_delta_time_af7912ee0bd5522eface35e46ae304542} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{halloween::\+math::\+\+Delta\+Time}}$<$ T $>$::\+nano\+Seconds (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+デルタタイムを取得します。 
+
+\begin{DoxyReturn}{戻り値}
+ナノ秒単位のデルタタイムを返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_delta_time_ade0c488657ab82ab0abd93cdd0e55247}\index{halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}!seconds@{seconds}}
+\index{seconds@{seconds}!halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{seconds()}{seconds()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_delta_time_ade0c488657ab82ab0abd93cdd0e55247} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{halloween::\+math::\+\+Delta\+Time}}$<$ T $>$::\+seconds (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+デルタタイムを取得します。 
+
+\begin{DoxyReturn}{戻り値}
+秒単位のデルタタイムを返します。 
+\end{DoxyReturn}
+
+
+このクラス詳解は次のファイルから抽出されました:\+\begin{DoxyCompactItemize}
+\item 
+Halloween/\+\+Math/\+\doxymbox{\hyperlink{_delta_time_8h}{Delta\+Time.\+h}}\end{DoxyCompactItemize}

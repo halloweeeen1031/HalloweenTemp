@@ -12,5 +12,7 @@ var searchData=
   ['frametime_3c_20double_20_3e_9',['FrameTime&lt; double &gt;',['../classhalloween_1_1math_1_1_frame_time.html',1,'halloween::math']]],
   ['frametime_3c_20float_20_3e_10',['FrameTime&lt; float &gt;',['../classhalloween_1_1math_1_1_frame_time.html',1,'halloween::math']]],
   ['frametime_3c_20long_20double_20_3e_11',['FrameTime&lt; long double &gt;',['../classhalloween_1_1math_1_1_frame_time.html',1,'halloween::math']]],
-  ['frametimef_12',['FrameTimef',['../_frame_time_8h.html#a5ff3940468afa910d0bac541110ca12a',1,'halloween::math']]]
+  ['frametime_3c_20valuetype_20_3e_12',['FrameTime&lt; ValueType &gt;',['../classhalloween_1_1math_1_1_frame_time.html',1,'halloween::math']]],
+  ['frametimef_13',['FrameTimef',['../_frame_time_8h.html#a5ff3940468afa910d0bac541110ca12a',1,'halloween::math']]],
+  ['frametimetype_14',['FrameTimeType',['../classhalloween_1_1math_1_1_delta_time.html#a69a4093cec196c1d0a54750cf604b36c',1,'halloween::math::DeltaTime']]]
 ];

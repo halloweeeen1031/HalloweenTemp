@@ -1,10 +1,13 @@
 <map id="Halloween/Math/Constant.h" name="Halloween/Math/Constant.h">
-<area shape="rect" id="Node000001" title="定数定義です。" alt="" coords="119,5,302,32"/>
-<area shape="rect" id="Node000002" href="$_frame_8h.html" title="フレームを表すクラスです。" alt="" coords="5,80,173,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,42,112,82,109,77,178,38"/>
-<area shape="rect" id="Node000003" href="$_frame_time_8h.html" title="フレーム時間を表すクラスです。" alt="" coords="51,155,247,181"/>
-<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="206,45,187,108,160,156,156,152,183,106,202,48"/>
-<area shape="rect" id="Node000004" href="$pch_8h.html" title="プリコンパイル済みヘッダーファイルです。" alt="" coords="248,80,301,107"/>
-<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="232,41,266,80,261,79,231,47"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="110,116,141,154,136,154,108,121"/>
+<area shape="rect" id="Node000001" title="定数定義です。" alt="" coords="122,5,306,32"/>
+<area shape="rect" id="Node000002" href="$_delta_time_8h.html" title="デルタタイムを表すクラスです。" alt="" coords="5,229,196,256"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,40,85,57,60,82,48,106,46,128,51,152,60,180,74,206,91,229,85,229,69,209,55,182,46,153,40,129,43,105,56,78,82,52,118,36"/>
+<area shape="rect" id="Node000003" href="$_frame_8h.html" title="フレームを表すクラスです。" alt="" coords="70,80,238,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="196,42,166,81,162,78,192,46"/>
+<area shape="rect" id="Node000004" href="$_frame_time_8h.html" title="フレーム時間を表すクラスです。" alt="" coords="70,155,267,181"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="236,42,254,73,256,91,252,108,242,124,228,137,198,156,196,152,225,133,238,120,247,106,251,91,249,75,234,47"/>
+<area shape="rect" id="Node000005" href="$pch_8h.html" title="プリコンパイル済みヘッダーファイルです。" alt="" coords="312,80,366,107"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="249,37,320,79,315,80,248,43"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="161,120,169,155,163,154,158,124"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="149,192,114,231,111,227,144,194"/>
 </map>
