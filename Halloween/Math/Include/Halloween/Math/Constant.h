@@ -9,14 +9,20 @@
 
 // math
 #include "Halloween/Math/Concept.h"
+
+// std
+#include <limits>
 //------------------------------------------------------------------------------
 namespace halloween::math {
 //------------------------------------------------------------------------------
 template<Arithmetic T>
-static constexpr T cZero = static_cast<T>(0); //!< ゼロです。
+inline constexpr T cZero = static_cast<T>(0); //!< ゼロです。
 //------------------------------------------------------------------------------
 template<Arithmetic T>
-static constexpr T cOne = static_cast<T>(1); //!< 単位値です。
+inline constexpr T cOne = static_cast<T>(1); //!< 単位値です。
+//------------------------------------------------------------------------------
+template<std::floating_point T>
+inline constexpr T cEpsilon = std::numeric_limits<T>::epsilon(); //!< イプシロンです。
 //------------------------------------------------------------------------------
 } // namespace halloween::math
 //------------------------------------------------------------------------------
