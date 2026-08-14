@@ -76,6 +76,7 @@ public:
     /*!
      *  @brief                 コンストラクタです。
      *  @details               ミリ秒を元に初期化します。
+     *  @tparam U              算術型です。
      *  @param [in]            タグです。
      *  @param [in] prev_ts    直前までのフレーム時間です。
      *  @param [in] current_ts 現在までのフレーム時間です。
@@ -86,6 +87,7 @@ public:
     /*!
      *  @brief                 コンストラクタです。
      *  @details               マイクロ秒を元に初期化します。
+     *  @tparam U              算術型です。
      *  @param [in]            タグです。
      *  @param [in] prev_ts    直前までのフレーム時間です。
      *  @param [in] current_ts 現在までのフレーム時間です。
@@ -96,6 +98,7 @@ public:
     /*!
      *  @brief                 コンストラクタです。
      *  @details               ナノ秒を元に初期化します。
+     *  @tparam U              算術型です。
      *  @param [in]            タグです。
      *  @param [in] prev_ts    直前までのフレーム時間です。
      *  @param [in] current_ts 現在までのフレーム時間です。
