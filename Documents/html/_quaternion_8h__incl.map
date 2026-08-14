@@ -1,22 +1,22 @@
-<map id="D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/Quaternion.h" name="D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/Quaternion.h">
-<area shape="rect" id="Node000001" title="クォータニオンを扱うクラスです。" alt="" coords="286,5,452,80"/>
-<area shape="rect" id="Node000002" href="$_length_8h.html" title="長さを表すクラスです。" alt="" coords="88,203,258,229"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="284,70,240,95,219,111,200,130,185,158,178,189,173,186,180,156,196,126,215,107,238,91,288,67"/>
-<area shape="rect" id="Node000006" href="$_vector4_8h.html" title="4 成分の 3 次元ベクトルを表すクラスです。" alt="" coords="210,128,384,155"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="344,79,317,117,314,113,340,82"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="408,128,474,155"/>
-<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="397,78,425,116,420,115,395,83"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="499,128,706,155"/>
-<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="452,75,560,121,555,122,452,81"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="213,277,285,304"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="187,227,228,267,222,267,185,232"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="309,277,384,304"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="204,227,305,270,299,272,203,232"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="5,277,189,304"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="162,229,123,269,119,264,157,231"/>
-<area shape="poly" id="edge6_Node000006_Node000002" title=" " alt="" coords="278,154,209,197,206,192,273,156"/>
-<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="296,153,273,230,261,265,257,261,268,229,291,157"/>
-<area shape="poly" id="edge8_Node000006_Node000004" title=" " alt="" coords="303,153,340,263,335,262,299,157"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="384,203,572,229"/>
-<area shape="poly" id="edge9_Node000006_Node000007" title=" " alt="" coords="329,153,435,196,430,197,328,158"/>
+<map id="Halloween/Math/Quaternion.h" name="Halloween/Math/Quaternion.h">
+<area shape="rect" id="Node000001" title="クォータニオンを扱うクラスです。" alt="" coords="272,5,466,32"/>
+<area shape="rect" id="Node000002" href="$_length_8h.html" title="長さを表すクラスです。" alt="" coords="88,155,258,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="284,34,240,53,219,66,200,82,184,110,177,141,172,138,179,108,196,78,216,61,238,48,288,31"/>
+<area shape="rect" id="Node000006" href="$_vector4_8h.html" title="4 成分の 3 次元ベクトルを表すクラスです。" alt="" coords="210,80,384,107"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="359,31,322,71,318,67,354,34"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="408,80,474,107"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="382,30,421,69,415,69,381,35"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="499,80,706,107"/>
+<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="410,30,550,74,545,76,410,35"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="213,229,285,256"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="187,179,228,219,222,219,185,184"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="309,229,384,256"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="204,179,305,222,299,224,203,184"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,229,189,256"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="162,181,123,221,119,216,157,183"/>
+<area shape="poly" id="edge6_Node000006_Node000002" title=" " alt="" coords="278,106,209,149,206,144,273,108"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="296,105,273,182,261,217,257,213,268,181,291,109"/>
+<area shape="poly" id="edge8_Node000006_Node000004" title=" " alt="" coords="303,105,340,215,335,214,299,109"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="384,155,572,181"/>
+<area shape="poly" id="edge9_Node000006_Node000007" title=" " alt="" coords="329,105,435,148,430,149,328,110"/>
 </map>

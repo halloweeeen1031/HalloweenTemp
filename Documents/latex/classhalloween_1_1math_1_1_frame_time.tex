@@ -1,0 +1,278 @@
+\doxysection{halloween::\+math::\+Frame\+Time\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} クラステンプレート}
+\hypertarget{classhalloween_1_1math_1_1_frame_time}{}\label{classhalloween_1_1math_1_1_frame_time}\index{halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}}
+
+
+フレーム時間を表します。  
+
+
+
+
+{\ttfamily \+\#include $<$Frame\+Time.\+h$>$}
+
+\doxysubsubsection*{公開型}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classhalloween_1_1math_1_1_frame_time_abc9769ce78d12a63794996a45ed56001}\label{classhalloween_1_1math_1_1_frame_time_abc9769ce78d12a63794996a45ed56001} 
+using {\bfseries Value\+Type} = T
+\begin{DoxyCompactList}\small\item\em 値の型です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}\label{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3} 
+constexpr {\bfseries Frame\+Time} () noexcept=default
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a72b21bdd3c6fac9febfb0c85237f2827}{Frame\+Time}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_abc9769ce78d12a63794996a45ed56001}{Value\+Type}} sec) noexcept
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+integral U$>$ }\\constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a2989e606f00c2362627b5d7f14ff338f}{Frame\+Time}} (U fps) noexcept
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_abc9769ce78d12a63794996a45ed56001}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a5c7ec6610d5399c025a2855d100bdfc6}{seconds}} () const noexcept
+\begin{DoxyCompactList}\small\item\em 1 フレームあたりの時間 \+[sec]\+ です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_afdf7cb6c462a049808df95f6a06f934e}{operator+}} () const noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}+\textquotesingle{} 単項演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a40798ae0917012eb68d8e041f856c9df}{operator-\/}} () const noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}-\/\textquotesingle{} 単項演算子です。 \end{DoxyCompactList}\item 
+auto \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_ad3d4d5516288cab0f57be8ef8ce3c211}{operator$<$=$>$}} (const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}} \&other) const noexcept=default
+\begin{DoxyCompactList}\small\item\em 三方比較演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a1061b65ae4157cbd4796bd4197ec2be9}{operator+}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}} t) const noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}+\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_adeac8c073fad571ccd01670a07b59172}{operator-\/}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}} t) const noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}-\/\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3796364afe91b2dd9d5cd06050e047f2}{operator+=}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}} t) noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}+=\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_ab65623129fcc59cfda00c419a3caff99}{operator-\/=}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}} t) noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}-\/=\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+integral U$>$ }\\constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_abc9769ce78d12a63794996a45ed56001}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a30e34f732d9279a30ab385c2e3c87b2f}{operator\texorpdfstring{$\ast$}{*}}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame}{Frame}}$<$ U $>$ f) const noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}\texorpdfstring{$\ast$}{*}\textquotesingle{} 演算子です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{静的公開変数類}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classhalloween_1_1math_1_1_frame_time_a4231b0e110c8f02709501d15f8cc461d}\label{classhalloween_1_1math_1_1_frame_time_a4231b0e110c8f02709501d15f8cc461d} 
+static constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_abc9769ce78d12a63794996a45ed56001}{Value\+Type}} {\bfseries c\+Base\+FPS} = static\+\_\+cast$<$\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_abc9769ce78d12a63794996a45ed56001}{Value\+Type}}$>$(60)
+\begin{DoxyCompactList}\small\item\em ベースの FPS です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+\subsubsection*{template$<$std::\+floating\+\_\+point T$>$\newline
+class halloween::\+math::\+\+Frame\+Time$<$ T $>$}
+フレーム時間を表します。 
+
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em T} & 浮動小数点数型です。 \\
+\hline
+\end{DoxyTemplParams}
+
+
+\label{classhalloween_1_1math_1_1_frame_time_doc-constructors}
+\Hypertarget{classhalloween_1_1math_1_1_frame_time_doc-constructors}
+\doxysubsection{構築子と解体子}
+\Hypertarget{classhalloween_1_1math_1_1_frame_time_a72b21bdd3c6fac9febfb0c85237f2827}\index{halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}!FrameTime@{FrameTime}}
+\index{FrameTime@{FrameTime}!halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{FrameTime()}{FrameTime()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_frame_time_a72b21bdd3c6fac9febfb0c85237f2827} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{halloween::\+math::\+\+Frame\+Time}}$<$ T $>$::\+\+Frame\+Time (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_abc9769ce78d12a63794996a45ed56001}{Value\+Type}}}]{sec}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em sec} & フレーム時間 \+[sec]\+ です。 \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classhalloween_1_1math_1_1_frame_time_a2989e606f00c2362627b5d7f14ff338f}\index{halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}!FrameTime@{FrameTime}}
+\index{FrameTime@{FrameTime}!halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{FrameTime()}{FrameTime()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_frame_time_a2989e606f00c2362627b5d7f14ff338f} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+template$<$std::\+integral U$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{halloween::\+math::\+\+Frame\+Time}}$<$ T $>$::\+\+Frame\+Time (\begin{DoxyParamCaption}\item[{U}]{fps}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em T} & フレーム数の値型です。 \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em fps} & FPS です。 \\
+\hline
+\end{DoxyParams}
+
+
+\label{classhalloween_1_1math_1_1_frame_time_doc-func-members}
+\Hypertarget{classhalloween_1_1math_1_1_frame_time_doc-func-members}
+\doxysubsection{関数詳解}
+\Hypertarget{classhalloween_1_1math_1_1_frame_time_a30e34f732d9279a30ab385c2e3c87b2f}\index{halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}!operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}}
+\index{operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}!halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator\texorpdfstring{$\ast$}{*}()}{operator*()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_frame_time_a30e34f732d9279a30ab385c2e3c87b2f} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+template$<$std::\+integral U$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_abc9769ce78d12a63794996a45ed56001}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{halloween::\+math::\+\+Frame\+Time}}$<$ T $>$::\+operator\texorpdfstring{$\ast$}{*} (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame}{Frame}}$<$ U $>$}]{f}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}\texorpdfstring{$\ast$}{*}\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em U} & フレーム数の値型です。 \\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em f} & フレーム数です。 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+引数 f の秒数を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_frame_time_afdf7cb6c462a049808df95f6a06f934e}\index{halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}!operator+@{operator+}}
+\index{operator+@{operator+}!halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator+()}{operator+()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_frame_time_afdf7cb6c462a049808df95f6a06f934e} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{halloween::\+math::\+\+Frame\+Time}}$<$ T $>$::\+operator+ (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}+\textquotesingle{} 単項演算子です。 
+
+\begin{DoxyReturn}{戻り値}
+元のフレーム時間のプラスを返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_frame_time_a1061b65ae4157cbd4796bd4197ec2be9}\index{halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}!operator+@{operator+}}
+\index{operator+@{operator+}!halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator+()}{operator+()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_frame_time_a1061b65ae4157cbd4796bd4197ec2be9} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{halloween::\+math::\+\+Frame\+Time}}$<$ T $>$::\+operator+ (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}}$<$ T $>$}]{t}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}+\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em f} & 加算するフレーム時間です。 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+加算結果のフレーム時間を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_frame_time_a3796364afe91b2dd9d5cd06050e047f2}\index{halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}!operator+=@{operator+=}}
+\index{operator+=@{operator+=}!halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator+=()}{operator+=()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_frame_time_a3796364afe91b2dd9d5cd06050e047f2} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{halloween::\+math::\+\+Frame\+Time}}$<$ T $>$::\+operator+= (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}}$<$ T $>$}]{t}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}+=\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em f} & 加算するフレーム時間です。 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+加算結果の自身の参照を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_frame_time_a40798ae0917012eb68d8e041f856c9df}\index{halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}!operator-\/@{operator-\/}}
+\index{operator-\/@{operator-\/}!halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator-\/()}{operator-()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_frame_time_a40798ae0917012eb68d8e041f856c9df} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{halloween::\+math::\+\+Frame\+Time}}$<$ T $>$::\+operator-\/ (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}-\/\textquotesingle{} 単項演算子です。 
+
+\begin{DoxyReturn}{戻り値}
+元のフレーム時間のマイナスを返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_frame_time_adeac8c073fad571ccd01670a07b59172}\index{halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}!operator-\/@{operator-\/}}
+\index{operator-\/@{operator-\/}!halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator-\/()}{operator-()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_frame_time_adeac8c073fad571ccd01670a07b59172} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{halloween::\+math::\+\+Frame\+Time}}$<$ T $>$::\+operator-\/ (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}}$<$ T $>$}]{t}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}-\/\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em f} & 減算するフレーム時間です。 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+減算結果のフレーム時間を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_frame_time_ab65623129fcc59cfda00c419a3caff99}\index{halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}!operator-\/=@{operator-\/=}}
+\index{operator-\/=@{operator-\/=}!halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator-\/=()}{operator-=()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_frame_time_ab65623129fcc59cfda00c419a3caff99} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{halloween::\+math::\+\+Frame\+Time}}$<$ T $>$::\+operator-\/= (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}}$<$ T $>$}]{t}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}-\/=\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em f} & 減算するフレーム時間です。 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+減算結果の自身の参照を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_frame_time_ad3d4d5516288cab0f57be8ef8ce3c211}\index{halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}!operator$<$=$>$@{operator$<$=$>$}}
+\index{operator$<$=$>$@{operator$<$=$>$}!halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator$<$=$>$()}{operator<=>()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_frame_time_ad3d4d5516288cab0f57be8ef8ce3c211} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+auto \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{halloween::\+math::\+\+Frame\+Time}}$<$ T $>$::\+operator$<$=$>$ (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_a3238a3a46c5997296770cef0cabec8c3}{Frame\+Time}}$<$ T $>$ \&}]{other}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [default]}, {\ttfamily [noexcept]}}
+
+
+
+三方比較演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em other} & 比較対象です。 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+比較結果を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_frame_time_a5c7ec6610d5399c025a2855d100bdfc6}\index{halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}!seconds@{seconds}}
+\index{seconds@{seconds}!halloween::math::FrameTime$<$ T $>$@{halloween::math::FrameTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{seconds()}{seconds()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_frame_time_a5c7ec6610d5399c025a2855d100bdfc6} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time_abc9769ce78d12a63794996a45ed56001}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{halloween::\+math::\+\+Frame\+Time}}$<$ T $>$::\+seconds (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+1 フレームあたりの時間 \+[sec]\+ です。 
+
+\begin{DoxyReturn}{戻り値}
+1 フレームあたりの秒数を返します。 
+\end{DoxyReturn}
+
+
+このクラス詳解は次のファイルから抽出されました:\+\begin{DoxyCompactItemize}
+\item 
+Halloween/\+\+Math/\+\doxymbox{\hyperlink{_frame_time_8h}{Frame\+Time.\+h}}\end{DoxyCompactItemize}

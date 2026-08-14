@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Halloween: D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/FrameTime.h ファイル</title>
+<title>Halloween: Halloween/Math/FrameTime.h ファイル</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -122,29 +122,34 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_frame_time_8h
 
 <p>フレーム時間を表すクラスです。  
 <a href="#details">[詳解]</a></p>
-<div class="textblock"><code>#include &lt;concepts&gt;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="_concept_8h_source.html">Halloween/Math/Concept.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="_constant_8h_source.html">Halloween/Math/Constant.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="_frame_8h_source.html">Halloween/Math/Frame.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="_macro_define_8h_source.html">Halloween/Math/MacroDefine.h</a>&quot;</code><br />
+<code>#include &lt;compare&gt;</code><br />
+<code>#include &quot;Halloween/Math/FrameTime.hpp&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 FrameTime.h の依存先関係図:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="_frame_time_8h__incl.svg" width="176" height="160"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="_frame_time_8h__incl.svg" width="1146" height="336"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="_frame_time_8h_source.html">[ソースコード]</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 クラス</h2></td></tr>
-<tr class="memitem:halloween_3A_3Amath_3A_3AFrameTime_3C_20T_20_3E" id="r_halloween_3A_3Amath_3A_3AFrameTime_3C_20T_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structhalloween_1_1math_1_1_frame_time.html">halloween::math::FrameTime&lt; T &gt;</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">フレーム時間を表します。  <a href="structhalloween_1_1math_1_1_frame_time.html#details">[詳解]</a><br /></td></tr>
+<tr class="memitem:halloween_3A_3Amath_3A_3AFrameTime_3C_20T_20_3E" id="r_halloween_3A_3Amath_3A_3AFrameTime_3C_20T_20_3E"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classhalloween_1_1math_1_1_frame_time.html">halloween::math::FrameTime&lt; T &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">フレーム時間を表します。  <a href="classhalloween_1_1math_1_1_frame_time.html#details">[詳解]</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 型定義</h2></td></tr>
 <tr class="memitem:a5ff3940468afa910d0bac541110ca12a" id="r_a5ff3940468afa910d0bac541110ca12a"><td class="memItemLeft"><a id="a5ff3940468afa910d0bac541110ca12a" name="a5ff3940468afa910d0bac541110ca12a"></a>
-using&#160;</td><td class="memItemRight"><b>halloween::math::FrameTimef</b> = <a class="el" href="structhalloween_1_1math_1_1_frame_time.html">FrameTime</a>&lt;float&gt;</td></tr>
+using&#160;</td><td class="memItemRight"><b>halloween::math::FrameTimef</b> = <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">FrameTime</a>&lt;float&gt;</td></tr>
 <tr class="memdesc:a5ff3940468afa910d0bac541110ca12a"><td class="mdescLeft">&#160;</td><td class="mdescRight">エイリアス <br /></td></tr>
 <tr class="memitem:a43854eb4fe529b8b7c7e6973b5705cb9" id="r_a43854eb4fe529b8b7c7e6973b5705cb9"><td class="memItemLeft"><a id="a43854eb4fe529b8b7c7e6973b5705cb9" name="a43854eb4fe529b8b7c7e6973b5705cb9"></a>
-using&#160;</td><td class="memItemRight"><b>halloween::math::FrameTimed</b> = <a class="el" href="structhalloween_1_1math_1_1_frame_time.html">FrameTime</a>&lt;double&gt;</td></tr>
+using&#160;</td><td class="memItemRight"><b>halloween::math::FrameTimed</b> = <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">FrameTime</a>&lt;double&gt;</td></tr>
 <tr class="memitem:acab42b95ca38c46fda75fb4c65c2c539" id="r_acab42b95ca38c46fda75fb4c65c2c539"><td class="memItemLeft"><a id="acab42b95ca38c46fda75fb4c65c2c539" name="acab42b95ca38c46fda75fb4c65c2c539"></a>
-using&#160;</td><td class="memItemRight"><b>halloween::math::FrameTimeld</b> = <a class="el" href="structhalloween_1_1math_1_1_frame_time.html">FrameTime</a>&lt;long double&gt;</td></tr>
+using&#160;</td><td class="memItemRight"><b>halloween::math::FrameTimeld</b> = <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">FrameTime</a>&lt;long double&gt;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
 <div class="textblock"><p>フレーム時間を表すクラスです。 </p>
@@ -163,7 +168,7 @@ using&#160;</td><td class="memItemRight"><b>halloween::math::FrameTimeld</b> = <
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><b>Halloween</b></li><li class="navelem"><b>Math</b></li><li class="navelem"><b>Include</b></li><li class="navelem"><b>Halloween</b></li><li class="navelem"><b>Math</b></li><li class="navelem"><a href="_frame_time_8h.html">FrameTime.h</a></li>
+    <li class="navelem"><b>Halloween</b></li><li class="navelem"><b>Math</b></li><li class="navelem"><a href="_frame_time_8h.html">FrameTime.h</a></li>
     <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
   </ul>
 </div>

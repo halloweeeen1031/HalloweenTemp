@@ -1,0 +1,594 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Halloween: halloween::math::FrameTime&lt; T &gt; クラステンプレート</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Halloween<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Halloween フレームワーク</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="検索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('classhalloween_1_1math_1_1_frame_time.html','','classhalloween_1_1math_1_1_frame_time-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">halloween::math::FrameTime&lt; T &gt; クラステンプレート<span class="mlabels"><span class="mlabel final">final</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>フレーム時間を表します。  
+ <a href="#details">[詳解]</a></p>
+
+<p><code>#include &lt;<a class="el" href="_frame_time_8h_source.html">FrameTime.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+公開型</h2></td></tr>
+<tr class="memitem:abc9769ce78d12a63794996a45ed56001" id="r_abc9769ce78d12a63794996a45ed56001"><td class="memItemLeft"><a id="abc9769ce78d12a63794996a45ed56001" name="abc9769ce78d12a63794996a45ed56001"></a>
+using&#160;</td><td class="memItemRight"><b>ValueType</b> = T</td></tr>
+<tr class="memdesc:abc9769ce78d12a63794996a45ed56001"><td class="mdescLeft">&#160;</td><td class="mdescRight">値の型です。 <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:a3238a3a46c5997296770cef0cabec8c3" id="r_a3238a3a46c5997296770cef0cabec8c3"><td class="memItemLeft"><a id="a3238a3a46c5997296770cef0cabec8c3" name="a3238a3a46c5997296770cef0cabec8c3"></a>
+constexpr&#160;</td><td class="memItemRight"><b>FrameTime</b> () noexcept=default</td></tr>
+<tr class="memdesc:a3238a3a46c5997296770cef0cabec8c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">コンストラクタです。 <br /></td></tr>
+<tr class="memitem:a72b21bdd3c6fac9febfb0c85237f2827" id="r_a72b21bdd3c6fac9febfb0c85237f2827"><td class="memItemLeft">constexpr&#160;</td><td class="memItemRight"><a class="el" href="#a72b21bdd3c6fac9febfb0c85237f2827">FrameTime</a> (<a class="el" href="#abc9769ce78d12a63794996a45ed56001">ValueType</a> sec) noexcept</td></tr>
+<tr class="memdesc:a72b21bdd3c6fac9febfb0c85237f2827"><td class="mdescLeft">&#160;</td><td class="mdescRight">コンストラクタです。  <br /></td></tr>
+<tr class="memitem:a2989e606f00c2362627b5d7f14ff338f" id="r_a2989e606f00c2362627b5d7f14ff338f"><td class="memTemplParams" colspan="2">template&lt;std::integral U&gt; </td></tr>
+<tr class="memitem:a2989e606f00c2362627b5d7f14ff338f template"><td class="memItemLeft">constexpr&#160;</td><td class="memItemRight"><a class="el" href="#a2989e606f00c2362627b5d7f14ff338f">FrameTime</a> (U fps) noexcept</td></tr>
+<tr class="memdesc:a2989e606f00c2362627b5d7f14ff338f"><td class="mdescLeft">&#160;</td><td class="mdescRight">コンストラクタです。  <br /></td></tr>
+<tr class="memitem:a5c7ec6610d5399c025a2855d100bdfc6" id="r_a5c7ec6610d5399c025a2855d100bdfc6"><td class="memItemLeft">constexpr <a class="el" href="#abc9769ce78d12a63794996a45ed56001">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5c7ec6610d5399c025a2855d100bdfc6">seconds</a> () const noexcept</td></tr>
+<tr class="memdesc:a5c7ec6610d5399c025a2855d100bdfc6"><td class="mdescLeft">&#160;</td><td class="mdescRight">1 フレームあたりの時間 [sec] です。  <br /></td></tr>
+<tr class="memitem:afdf7cb6c462a049808df95f6a06f934e" id="r_afdf7cb6c462a049808df95f6a06f934e"><td class="memItemLeft">constexpr <a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a>&#160;</td><td class="memItemRight"><a class="el" href="#afdf7cb6c462a049808df95f6a06f934e">operator+</a> () const noexcept</td></tr>
+<tr class="memdesc:afdf7cb6c462a049808df95f6a06f934e"><td class="mdescLeft">&#160;</td><td class="mdescRight">'+' 単項演算子です。  <br /></td></tr>
+<tr class="memitem:a40798ae0917012eb68d8e041f856c9df" id="r_a40798ae0917012eb68d8e041f856c9df"><td class="memItemLeft">constexpr <a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a>&#160;</td><td class="memItemRight"><a class="el" href="#a40798ae0917012eb68d8e041f856c9df">operator-</a> () const noexcept</td></tr>
+<tr class="memdesc:a40798ae0917012eb68d8e041f856c9df"><td class="mdescLeft">&#160;</td><td class="mdescRight">'-' 単項演算子です。  <br /></td></tr>
+<tr class="memitem:ad3d4d5516288cab0f57be8ef8ce3c211" id="r_ad3d4d5516288cab0f57be8ef8ce3c211"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ad3d4d5516288cab0f57be8ef8ce3c211">operator&lt;=&gt;</a> (const <a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a> &amp;other) const noexcept=default</td></tr>
+<tr class="memdesc:ad3d4d5516288cab0f57be8ef8ce3c211"><td class="mdescLeft">&#160;</td><td class="mdescRight">三方比較演算子です。  <br /></td></tr>
+<tr class="memitem:a1061b65ae4157cbd4796bd4197ec2be9" id="r_a1061b65ae4157cbd4796bd4197ec2be9"><td class="memItemLeft">constexpr <a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1061b65ae4157cbd4796bd4197ec2be9">operator+</a> (<a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a> t) const noexcept</td></tr>
+<tr class="memdesc:a1061b65ae4157cbd4796bd4197ec2be9"><td class="mdescLeft">&#160;</td><td class="mdescRight">'+' 演算子です。  <br /></td></tr>
+<tr class="memitem:adeac8c073fad571ccd01670a07b59172" id="r_adeac8c073fad571ccd01670a07b59172"><td class="memItemLeft">constexpr <a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a>&#160;</td><td class="memItemRight"><a class="el" href="#adeac8c073fad571ccd01670a07b59172">operator-</a> (<a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a> t) const noexcept</td></tr>
+<tr class="memdesc:adeac8c073fad571ccd01670a07b59172"><td class="mdescLeft">&#160;</td><td class="mdescRight">'-' 演算子です。  <br /></td></tr>
+<tr class="memitem:a3796364afe91b2dd9d5cd06050e047f2" id="r_a3796364afe91b2dd9d5cd06050e047f2"><td class="memItemLeft">constexpr <a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a3796364afe91b2dd9d5cd06050e047f2">operator+=</a> (<a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a> t) noexcept</td></tr>
+<tr class="memdesc:a3796364afe91b2dd9d5cd06050e047f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">'+=' 演算子です。  <br /></td></tr>
+<tr class="memitem:ab65623129fcc59cfda00c419a3caff99" id="r_ab65623129fcc59cfda00c419a3caff99"><td class="memItemLeft">constexpr <a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ab65623129fcc59cfda00c419a3caff99">operator-=</a> (<a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a> t) noexcept</td></tr>
+<tr class="memdesc:ab65623129fcc59cfda00c419a3caff99"><td class="mdescLeft">&#160;</td><td class="mdescRight">'-=' 演算子です。  <br /></td></tr>
+<tr class="memitem:a30e34f732d9279a30ab385c2e3c87b2f" id="r_a30e34f732d9279a30ab385c2e3c87b2f"><td class="memTemplParams" colspan="2">template&lt;std::integral U&gt; </td></tr>
+<tr class="memitem:a30e34f732d9279a30ab385c2e3c87b2f template"><td class="memItemLeft">constexpr <a class="el" href="#abc9769ce78d12a63794996a45ed56001">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a30e34f732d9279a30ab385c2e3c87b2f">operator*</a> (<a class="el" href="classhalloween_1_1math_1_1_frame.html">Frame</a>&lt; U &gt; f) const noexcept</td></tr>
+<tr class="memdesc:a30e34f732d9279a30ab385c2e3c87b2f"><td class="mdescLeft">&#160;</td><td class="mdescRight">'*' 演算子です。  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+静的公開変数類</h2></td></tr>
+<tr class="memitem:a4231b0e110c8f02709501d15f8cc461d" id="r_a4231b0e110c8f02709501d15f8cc461d"><td class="memItemLeft"><a id="a4231b0e110c8f02709501d15f8cc461d" name="a4231b0e110c8f02709501d15f8cc461d"></a>
+static constexpr <a class="el" href="#abc9769ce78d12a63794996a45ed56001">ValueType</a>&#160;</td><td class="memItemRight"><b>cBaseFPS</b> = static_cast&lt;<a class="el" href="#abc9769ce78d12a63794996a45ed56001">ValueType</a>&gt;(60)</td></tr>
+<tr class="memdesc:a4231b0e110c8f02709501d15f8cc461d"><td class="mdescLeft">&#160;</td><td class="mdescRight">ベースの FPS です。 <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;std::floating_point T&gt;<br />
+class halloween::math::FrameTime&lt; T &gt;</div><p>フレーム時間を表します。 </p>
+<dl class="tparams"><dt>テンプレート引数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>浮動小数点数型です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">構築子と解体子</h2>
+<a id="a72b21bdd3c6fac9febfb0c85237f2827" name="a72b21bdd3c6fac9febfb0c85237f2827"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72b21bdd3c6fac9febfb0c85237f2827">&#9670;&#160;</a></span>FrameTime() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classhalloween_1_1math_1_1_frame_time.html">halloween::math::FrameTime</a>&lt; T &gt;::FrameTime </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#abc9769ce78d12a63794996a45ed56001">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>sec</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>コンストラクタです。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">sec</td><td>フレーム時間 [sec] です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a2989e606f00c2362627b5d7f14ff338f" name="a2989e606f00c2362627b5d7f14ff338f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2989e606f00c2362627b5d7f14ff338f">&#9670;&#160;</a></span>FrameTime() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<div class="memtemplate">
+template&lt;std::integral U&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classhalloween_1_1math_1_1_frame_time.html">halloween::math::FrameTime</a>&lt; T &gt;::FrameTime </td>
+          <td>(</td>
+          <td class="paramtype">U</td>          <td class="paramname"><span class="paramname"><em>fps</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>コンストラクタです。 </p>
+<dl class="tparams"><dt>テンプレート引数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>フレーム数の値型です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">fps</td><td>FPS です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">関数詳解</h2>
+<a id="a30e34f732d9279a30ab385c2e3c87b2f" name="a30e34f732d9279a30ab385c2e3c87b2f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a30e34f732d9279a30ab385c2e3c87b2f">&#9670;&#160;</a></span>operator*()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<div class="memtemplate">
+template&lt;std::integral U&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#abc9769ce78d12a63794996a45ed56001">ValueType</a> <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">halloween::math::FrameTime</a>&lt; T &gt;::operator* </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classhalloween_1_1math_1_1_frame.html">Frame</a>&lt; U &gt;</td>          <td class="paramname"><span class="paramname"><em>f</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>'*' 演算子です。 </p>
+<dl class="tparams"><dt>テンプレート引数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">U</td><td>フレーム数の値型です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">f</td><td>フレーム数です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>引数 f の秒数を返します。 </dd></dl>
+
+</div>
+</div>
+<a id="afdf7cb6c462a049808df95f6a06f934e" name="afdf7cb6c462a049808df95f6a06f934e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afdf7cb6c462a049808df95f6a06f934e">&#9670;&#160;</a></span>operator+() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a> <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">halloween::math::FrameTime</a>&lt; T &gt;::operator+ </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>'+' 単項演算子です。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>元のフレーム時間のプラスを返します。 </dd></dl>
+
+</div>
+</div>
+<a id="a1061b65ae4157cbd4796bd4197ec2be9" name="a1061b65ae4157cbd4796bd4197ec2be9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1061b65ae4157cbd4796bd4197ec2be9">&#9670;&#160;</a></span>operator+() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a> <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">halloween::math::FrameTime</a>&lt; T &gt;::operator+ </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a>&lt; T &gt;</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>'+' 演算子です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">f</td><td>加算するフレーム時間です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>加算結果のフレーム時間を返します。 </dd></dl>
+
+</div>
+</div>
+<a id="a3796364afe91b2dd9d5cd06050e047f2" name="a3796364afe91b2dd9d5cd06050e047f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3796364afe91b2dd9d5cd06050e047f2">&#9670;&#160;</a></span>operator+=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a> &amp; <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">halloween::math::FrameTime</a>&lt; T &gt;::operator+= </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a>&lt; T &gt;</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>'+=' 演算子です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">f</td><td>加算するフレーム時間です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>加算結果の自身の参照を返します。 </dd></dl>
+
+</div>
+</div>
+<a id="a40798ae0917012eb68d8e041f856c9df" name="a40798ae0917012eb68d8e041f856c9df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40798ae0917012eb68d8e041f856c9df">&#9670;&#160;</a></span>operator-() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a> <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">halloween::math::FrameTime</a>&lt; T &gt;::operator- </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>'-' 単項演算子です。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>元のフレーム時間のマイナスを返します。 </dd></dl>
+
+</div>
+</div>
+<a id="adeac8c073fad571ccd01670a07b59172" name="adeac8c073fad571ccd01670a07b59172"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adeac8c073fad571ccd01670a07b59172">&#9670;&#160;</a></span>operator-() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a> <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">halloween::math::FrameTime</a>&lt; T &gt;::operator- </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a>&lt; T &gt;</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>'-' 演算子です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">f</td><td>減算するフレーム時間です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>減算結果のフレーム時間を返します。 </dd></dl>
+
+</div>
+</div>
+<a id="ab65623129fcc59cfda00c419a3caff99" name="ab65623129fcc59cfda00c419a3caff99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab65623129fcc59cfda00c419a3caff99">&#9670;&#160;</a></span>operator-=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a> &amp; <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">halloween::math::FrameTime</a>&lt; T &gt;::operator-= </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a>&lt; T &gt;</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>'-=' 演算子です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">f</td><td>減算するフレーム時間です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>減算結果の自身の参照を返します。 </dd></dl>
+
+</div>
+</div>
+<a id="ad3d4d5516288cab0f57be8ef8ce3c211" name="ad3d4d5516288cab0f57be8ef8ce3c211"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad3d4d5516288cab0f57be8ef8ce3c211">&#9670;&#160;</a></span>operator&lt;=&gt;()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">halloween::math::FrameTime</a>&lt; T &gt;::operator&lt;=&gt; </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel default">default</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>三方比較演算子です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>比較対象です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>比較結果を返します。 </dd></dl>
+
+</div>
+</div>
+<a id="a5c7ec6610d5399c025a2855d100bdfc6" name="a5c7ec6610d5399c025a2855d100bdfc6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c7ec6610d5399c025a2855d100bdfc6">&#9670;&#160;</a></span>seconds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#abc9769ce78d12a63794996a45ed56001">ValueType</a> <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">halloween::math::FrameTime</a>&lt; T &gt;::seconds </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>1 フレームあたりの時間 [sec] です。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>1 フレームあたりの秒数を返します。 </dd></dl>
+
+</div>
+</div>
+<hr/>このクラス詳解は次のファイルから抽出されました:<ul>
+<li>Halloween/Math/<a class="el" href="_frame_time_8h_source.html">FrameTime.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><b>halloween</b></li><li class="navelem"><b>math</b></li><li class="navelem"><a href="classhalloween_1_1math_1_1_frame_time.html">FrameTime</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+</body>
+</html>

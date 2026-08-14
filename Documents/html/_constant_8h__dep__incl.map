@@ -1,7 +1,10 @@
-<map id="D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/Constant.h" name="D:/project/Framework/Halloween/Halloween/Math/Include/Halloween/Math/Constant.h">
-<area shape="rect" id="Node000001" title="定数定義です。" alt="" coords="96,5,261,80"/>
-<area shape="rect" id="Node000002" href="$_frame_8h.html" title="フレームを表すクラスです。" alt="" coords="5,128,171,203"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,91,117,129,114,126,140,94"/>
-<area shape="rect" id="Node000003" href="$pch_8h.html" title="プリコンパイル済みヘッダーファイルです。" alt="" coords="195,136,346,195"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="217,90,252,136,246,135,215,95"/>
+<map id="Halloween/Math/Constant.h" name="Halloween/Math/Constant.h">
+<area shape="rect" id="Node000001" title="定数定義です。" alt="" coords="119,5,302,32"/>
+<area shape="rect" id="Node000002" href="$_frame_8h.html" title="フレームを表すクラスです。" alt="" coords="5,80,173,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,42,112,82,109,77,178,38"/>
+<area shape="rect" id="Node000003" href="$_frame_time_8h.html" title="フレーム時間を表すクラスです。" alt="" coords="51,155,247,181"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="206,45,187,108,160,156,156,152,183,106,202,48"/>
+<area shape="rect" id="Node000004" href="$pch_8h.html" title="プリコンパイル済みヘッダーファイルです。" alt="" coords="248,80,301,107"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="232,41,266,80,261,79,231,47"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="110,116,141,154,136,154,108,121"/>
 </map>
