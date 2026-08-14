@@ -12,18 +12,8 @@
 // test
 #include "CppUnitTest.h"
 //------------------------------------------------------------------------------
-using namespace Microsoft::VisualStudio::CppUnitTestFramework;
 using namespace halloween::math;
-//------------------------------------------------------------------------------
-namespace Microsoft::VisualStudio::CppUnitTestFramework {
-//------------------------------------------------------------------------------
-template<>
-inline std::wstring ToString<halloween::math::Framei>(const halloween::math::Framei& f)
-{
-    return L"Frame(" + std::to_wstring(f.value()) + L")";
-}
-//------------------------------------------------------------------------------
-} // namespace Microsoft::VisualStudio::CppUnitTestFramework
+using namespace Microsoft::VisualStudio::CppUnitTestFramework;
 //------------------------------------------------------------------------------
 namespace UnitTestMath {
 //------------------------------------------------------------------------------

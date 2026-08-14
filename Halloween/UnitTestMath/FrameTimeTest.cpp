@@ -12,8 +12,8 @@
 // test
 #include "CppUnitTest.h"
 //------------------------------------------------------------------------------
-using namespace Microsoft::VisualStudio::CppUnitTestFramework;
 using namespace halloween::math;
+using namespace Microsoft::VisualStudio::CppUnitTestFramework;
 //------------------------------------------------------------------------------
 namespace UnitTestMath {
 //------------------------------------------------------------------------------
