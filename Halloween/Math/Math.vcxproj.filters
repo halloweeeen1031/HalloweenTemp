@@ -102,6 +102,9 @@
     <ClInclude Include="Include\Halloween\Math\Frame.hpp">
       <Filter>ヘッダー ファイル\Time</Filter>
     </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\FrameTime.hpp">
+      <Filter>ヘッダー ファイル\Time</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
