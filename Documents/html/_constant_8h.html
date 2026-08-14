@@ -123,18 +123,35 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_constant_8h.h
 <p>定数定義です。  
 <a href="#details">[詳解]</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="_concept_8h_source.html">Halloween/Math/Concept.h</a>&quot;</code><br />
+<code>#include &lt;limits&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Constant.h の依存先関係図:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="_constant_8h__incl.svg" width="196" height="187"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="_constant_8h__incl.svg" width="267" height="187"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div><div class="textblock"><div class="dynheader">
 被依存関係図:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="_constant_8h__dep__incl.svg" width="371" height="262"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="_constant_8h__dep__incl.svg" width="463" height="262"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="_constant_8h_source.html">[ソースコード]</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+変数</h2></td></tr>
+<tr class="memitem:a9f814c8becc0fb339d39d122aefa6515" id="r_a9f814c8becc0fb339d39d122aefa6515"><td class="memTemplParams" colspan="2"><a id="a9f814c8becc0fb339d39d122aefa6515" name="a9f814c8becc0fb339d39d122aefa6515"></a>
+template&lt;Arithmetic T&gt; </td></tr>
+<tr class="memitem:a9f814c8becc0fb339d39d122aefa6515 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><b>halloween::math::cZero</b> = static_cast&lt;T&gt;(0)</td></tr>
+<tr class="memdesc:a9f814c8becc0fb339d39d122aefa6515"><td class="mdescLeft">&#160;</td><td class="mdescRight">ゼロです。 <br /></td></tr>
+<tr class="memitem:a63f7097eb3e955e45dbca8037a4e1a1a" id="r_a63f7097eb3e955e45dbca8037a4e1a1a"><td class="memTemplParams" colspan="2"><a id="a63f7097eb3e955e45dbca8037a4e1a1a" name="a63f7097eb3e955e45dbca8037a4e1a1a"></a>
+template&lt;Arithmetic T&gt; </td></tr>
+<tr class="memitem:a63f7097eb3e955e45dbca8037a4e1a1a template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><b>halloween::math::cOne</b> = static_cast&lt;T&gt;(1)</td></tr>
+<tr class="memdesc:a63f7097eb3e955e45dbca8037a4e1a1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">単位値です。 <br /></td></tr>
+<tr class="memitem:a472b6db7d447f6c3e4c32c32790bf539" id="r_a472b6db7d447f6c3e4c32c32790bf539"><td class="memTemplParams" colspan="2"><a id="a472b6db7d447f6c3e4c32c32790bf539" name="a472b6db7d447f6c3e4c32c32790bf539"></a>
+template&lt;std::floating_point T&gt; </td></tr>
+<tr class="memitem:a472b6db7d447f6c3e4c32c32790bf539 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><b>halloween::math::cEpsilon</b> = std::numeric_limits&lt;T&gt;::epsilon()</td></tr>
+<tr class="memdesc:a472b6db7d447f6c3e4c32c32790bf539"><td class="mdescLeft">&#160;</td><td class="mdescRight">イプシロンです。 <br /></td></tr>
+</table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
 <div class="textblock"><p>定数定義です。 </p>
 <dl class="section author"><dt>著者</dt><dd>Halloween </dd></dl>

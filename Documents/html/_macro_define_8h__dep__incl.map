@@ -1,13 +1,16 @@
 <map id="Halloween/Math/MacroDefine.h" name="Halloween/Math/MacroDefine.h">
-<area shape="rect" id="Node000001" title="マクロ定義です。" alt="" coords="112,5,316,32"/>
-<area shape="rect" id="Node000002" href="$_delta_time_8h.html" title="デルタタイムを表すクラスです。" alt="" coords="5,229,196,256"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,40,85,57,60,82,48,106,46,128,51,152,60,180,74,206,91,229,85,229,69,209,55,182,46,153,40,129,43,105,56,78,82,52,118,36"/>
-<area shape="rect" id="Node000003" href="$_frame_8h.html" title="フレームを表すクラスです。" alt="" coords="70,80,238,107"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="196,42,166,81,162,78,192,46"/>
-<area shape="rect" id="Node000004" href="$_frame_time_8h.html" title="フレーム時間を表すクラスです。" alt="" coords="70,155,267,181"/>
-<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="236,42,254,73,256,91,252,108,242,124,228,137,198,156,196,152,225,133,238,120,247,106,251,91,249,75,234,47"/>
-<area shape="rect" id="Node000005" href="$pch_8h.html" title="プリコンパイル済みヘッダーファイルです。" alt="" coords="312,80,366,107"/>
-<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="249,37,320,79,315,80,248,43"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="161,120,169,155,163,154,158,124"/>
-<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="149,192,114,231,111,227,144,194"/>
+<area shape="rect" id="Node000001" title="マクロ定義です。" alt="" coords="135,5,339,32"/>
+<area shape="rect" id="Node000002" href="$_delta_time_8h.html" title="デルタタイムを表すクラスです。" alt="" coords="77,229,267,256"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,39,132,57,86,82,45,115,27,134,13,156,9,169,10,180,16,191,26,200,56,215,94,227,89,230,54,220,23,204,11,194,5,182,3,168,8,153,23,131,41,111,83,77,130,52,177,35"/>
+<area shape="rect" id="Node000003" href="$_frame_8h.html" title="フレームを表すクラスです。" alt="" coords="154,80,321,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="239,45,240,81,235,79,236,50"/>
+<area shape="rect" id="Node000004" href="$_frame_counter_8h.html" title="フレームカウンタを表すクラスです。" alt="" coords="23,155,236,181"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="188,41,165,59,144,81,135,100,131,119,130,155,125,154,126,119,130,98,139,79,161,55,191,37"/>
+<area shape="rect" id="Node000005" href="$_frame_time_8h.html" title="フレーム時間を表すクラスです。" alt="" coords="260,155,457,181"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="282,37,311,55,335,78,346,97,354,118,360,155,355,153,349,119,342,100,331,82,308,59,282,42"/>
+<area shape="rect" id="Node000006" href="$pch_8h.html" title="プリコンパイル済みヘッダーファイルです。" alt="" coords="396,80,449,107"/>
+<area shape="poly" id="edge8_Node000001_Node000006" title=" " alt="" coords="284,35,398,81,393,82,284,41"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="204,117,150,156,147,152,208,114"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="272,112,340,154,335,154,271,118"/>
+<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="315,187,206,231,204,226,309,188"/>
 </map>

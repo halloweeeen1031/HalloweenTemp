@@ -1,5 +1,7 @@
 var searchData=
 [
-  ['scale_0',['Scale',['../structhalloween_1_1math_1_1_matrix4x4.html#ad3b9dcfc298097c8943f8e57521e22c7',1,'halloween::math::Matrix4x4']]],
-  ['seconds_1',['seconds',['../classhalloween_1_1math_1_1_delta_time.html#ade0c488657ab82ab0abd93cdd0e55247',1,'halloween::math::DeltaTime::seconds()'],['../classhalloween_1_1math_1_1_frame_time.html#a5c7ec6610d5399c025a2855d100bdfc6',1,'halloween::math::FrameTime::seconds()']]]
+  ['reset_0',['reset',['../classhalloween_1_1math_1_1_frame_counter.html#a4a3df7e11a6bb832db293318d034f326',1,'halloween::math::FrameCounter']]],
+  ['rotationx_1',['RotationX',['../structhalloween_1_1math_1_1_matrix4x4.html#ab3f14752cd87faaf2209e2a07cecf05d',1,'halloween::math::Matrix4x4']]],
+  ['rotationy_2',['RotationY',['../structhalloween_1_1math_1_1_matrix4x4.html#ad77aedfb8478edcffa992d5fe879ae8a',1,'halloween::math::Matrix4x4']]],
+  ['rotationz_3',['RotationZ',['../structhalloween_1_1math_1_1_matrix4x4.html#a9002b6ee84267d33181b3a73a753a9da',1,'halloween::math::Matrix4x4']]]
 ];

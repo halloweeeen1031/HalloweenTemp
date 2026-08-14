@@ -6,21 +6,33 @@
 
 
 {\ttfamily \+\#include "{}Halloween/\+\+Math/\+\+Concept.\+h"{}}\newline
+{\ttfamily \+\#include $<$limits$>$}\newline
 Constant.\+h の依存先関係図:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
-\includegraphics[width=219pt]{_constant_8h__incl}
+\includegraphics[width=272pt]{_constant_8h__incl}
 \end{center}
 \end{figure}
-被依存関係図:\+
-\nopagebreak
+被依存関係図:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
 \includegraphics[width=350pt]{_constant_8h__dep__incl}
 \end{center}
 \end{figure}
+\doxysubsubsection*{変数}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{_constant_8h_a9f814c8becc0fb339d39d122aefa6515}\label{_constant_8h_a9f814c8becc0fb339d39d122aefa6515} 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T {\bfseries halloween::\+math::\+c\+Zero} = static\+\_\+cast$<$T$>$(0)
+\begin{DoxyCompactList}\small\item\em ゼロです。 \end{DoxyCompactList}\item 
+\Hypertarget{_constant_8h_a63f7097eb3e955e45dbca8037a4e1a1a}\label{_constant_8h_a63f7097eb3e955e45dbca8037a4e1a1a} 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T {\bfseries halloween::\+math::\+c\+One} = static\+\_\+cast$<$T$>$(1)
+\begin{DoxyCompactList}\small\item\em 単位値です。 \end{DoxyCompactList}\item 
+\Hypertarget{_constant_8h_a472b6db7d447f6c3e4c32c32790bf539}\label{_constant_8h_a472b6db7d447f6c3e4c32c32790bf539} 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T {\bfseries halloween::\+math::\+c\+Epsilon} = std::\+numeric\+\_\+limits$<$T$>$::\+epsilon()
+\begin{DoxyCompactList}\small\item\em イプシロンです。 \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{詳解}

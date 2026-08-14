@@ -125,18 +125,27 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_constant_8h_s
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment">// math</span></div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="_concept_8h.html">Halloween/Math/Concept.h</a>&quot;</span></div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment">//------------------------------------------------------------------------------</span></div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">namespace </span>halloween::math {</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment">//------------------------------------------------------------------------------</span></div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">template</span>&lt;Arithmetic T&gt;</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">static</span> <span class="keyword">constexpr</span> T cZero = <span class="keyword">static_cast&lt;</span>T<span class="keyword">&gt;</span>(0); </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment">// std</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;limits&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">namespace </span>halloween::math {</div>
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment">//------------------------------------------------------------------------------</span></div>
 <div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keyword">template</span>&lt;Arithmetic T&gt;</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keyword">static</span> <span class="keyword">constexpr</span> T cOne = <span class="keyword">static_cast&lt;</span>T<span class="keyword">&gt;</span>(1); </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="_constant_8h.html#a9f814c8becc0fb339d39d122aefa6515">   19</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> T <a class="code hl_variable" href="_constant_8h.html#a9f814c8becc0fb339d39d122aefa6515">cZero</a> = <span class="keyword">static_cast&lt;</span>T<span class="keyword">&gt;</span>(0); </div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment">//------------------------------------------------------------------------------</span></div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>} <span class="comment">// namespace halloween::math</span></div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">template</span>&lt;Arithmetic T&gt;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="_constant_8h.html#a63f7097eb3e955e45dbca8037a4e1a1a">   22</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> T <a class="code hl_variable" href="_constant_8h.html#a63f7097eb3e955e45dbca8037a4e1a1a">cOne</a> = <span class="keyword">static_cast&lt;</span>T<span class="keyword">&gt;</span>(1); </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="_constant_8h.html#a472b6db7d447f6c3e4c32c32790bf539">   25</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> T <a class="code hl_variable" href="_constant_8h.html#a472b6db7d447f6c3e4c32c32790bf539">cEpsilon</a> = std::numeric_limits&lt;T&gt;::epsilon(); </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>} <span class="comment">// namespace halloween::math</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="comment">//------------------------------------------------------------------------------</span></div>
 <div class="ttc" id="a_concept_8h_html"><div class="ttname"><a href="_concept_8h.html">Concept.h</a></div><div class="ttdoc">コンセプト定義です。</div></div>
+<div class="ttc" id="a_constant_8h_html_a472b6db7d447f6c3e4c32c32790bf539"><div class="ttname"><a href="_constant_8h.html#a472b6db7d447f6c3e4c32c32790bf539">halloween::math::cEpsilon</a></div><div class="ttdeci">constexpr T cEpsilon</div><div class="ttdoc">イプシロンです。</div><div class="ttdef"><b>Definition</b> Constant.h:25</div></div>
+<div class="ttc" id="a_constant_8h_html_a63f7097eb3e955e45dbca8037a4e1a1a"><div class="ttname"><a href="_constant_8h.html#a63f7097eb3e955e45dbca8037a4e1a1a">halloween::math::cOne</a></div><div class="ttdeci">constexpr T cOne</div><div class="ttdoc">単位値です。</div><div class="ttdef"><b>Definition</b> Constant.h:22</div></div>
+<div class="ttc" id="a_constant_8h_html_a9f814c8becc0fb339d39d122aefa6515"><div class="ttname"><a href="_constant_8h.html#a9f814c8becc0fb339d39d122aefa6515">halloween::math::cZero</a></div><div class="ttdeci">constexpr T cZero</div><div class="ttdoc">ゼロです。</div><div class="ttdef"><b>Definition</b> Constant.h:19</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

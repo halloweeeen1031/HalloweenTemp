@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['cross_0',['Cross',['../structhalloween_1_1math_1_1_vector4.html#ad6b80c0e18883ad3eed73518bd25732d',1,'halloween::math::Vector4']]],
-  ['cross_1',['cross',['../structhalloween_1_1math_1_1_vector4.html#a542cba9218cffce794a5da0ff7a878bd',1,'halloween::math::Vector4']]]
+  ['add_0',['add',['../classhalloween_1_1math_1_1_frame_counter.html#ac5e3a70f7085006c51387942ce309b03',1,'halloween::math::FrameCounter']]]
 ];

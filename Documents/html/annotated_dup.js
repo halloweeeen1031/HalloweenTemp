@@ -4,6 +4,7 @@ var annotated_dup =
       [ "math", null, [
         [ "DeltaTime", "classhalloween_1_1math_1_1_delta_time.html", "classhalloween_1_1math_1_1_delta_time" ],
         [ "Frame", "classhalloween_1_1math_1_1_frame.html", "classhalloween_1_1math_1_1_frame" ],
+        [ "FrameCounter", "classhalloween_1_1math_1_1_frame_counter.html", "classhalloween_1_1math_1_1_frame_counter" ],
         [ "FrameTime", "classhalloween_1_1math_1_1_frame_time.html", "classhalloween_1_1math_1_1_frame_time" ],
         [ "Length", "structhalloween_1_1math_1_1_length.html", "structhalloween_1_1math_1_1_length" ],
         [ "Matrix4x4", "structhalloween_1_1math_1_1_matrix4x4.html", "structhalloween_1_1math_1_1_matrix4x4" ],
