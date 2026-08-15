@@ -24,5 +24,23 @@ inline constexpr T cOne = static_cast<T>(1); //!< 単位値です。
 template<std::floating_point T>
 inline constexpr T cEpsilon = std::numeric_limits<T>::epsilon(); //!< イプシロンです。
 //------------------------------------------------------------------------------
+template<Arithmetic T>
+inline constexpr T cSecToMilliSec = static_cast<T>(1'000);
+//------------------------------------------------------------------------------
+template<Arithmetic T>
+inline constexpr T cSecToMicroSec = static_cast<T>(1'000'000);
+//------------------------------------------------------------------------------
+template<Arithmetic T>
+inline constexpr T cSecToNanoSec = static_cast<T>(1'000'000'000);
+//------------------------------------------------------------------------------
+template<Arithmetic T>
+inline constexpr T cMilliSecToSec = cOne<T> / cSecToMilliSec<T>;
+//------------------------------------------------------------------------------
+template<Arithmetic T>
+inline constexpr T cMicroSecToSec = cOne<T> / cSecToMicroSec<T>;
+//------------------------------------------------------------------------------
+template<Arithmetic T>
+inline constexpr T cNanoSecToSec = cOne<T> / cSecToNanoSec<T>;
+//------------------------------------------------------------------------------
 } // namespace halloween::math
 //------------------------------------------------------------------------------

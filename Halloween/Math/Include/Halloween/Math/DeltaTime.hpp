@@ -29,7 +29,7 @@ constexpr DeltaTime<T>::DeltaTime(const ValueType sec) noexcept
 template<std::floating_point T>
 template<Arithmetic U>
 constexpr DeltaTime<T>::DeltaTime(const MilliSecondUnitTag, const U prev_ts, const U current_ts) noexcept
-    : mValue{static_cast<ValueType>(current_ts - prev_ts) * cMilliSecToSec}
+    : mValue{static_cast<ValueType>(current_ts - prev_ts) * cMilliSecToSec<ValueType>}
 {
     assert(current_ts >= prev_ts);
 }
@@ -37,7 +37,7 @@ constexpr DeltaTime<T>::DeltaTime(const MilliSecondUnitTag, const U prev_ts, con
 template<std::floating_point T>
 template<Arithmetic U>
 constexpr DeltaTime<T>::DeltaTime(const MicroSecondUnitTag, const U prev_ts, const U current_ts) noexcept
-    : mValue{static_cast<ValueType>(current_ts - prev_ts) * cMicroSecToSec}
+    : mValue{static_cast<ValueType>(current_ts - prev_ts) * cMicroSecToSec<ValueType>}
 {
     assert(current_ts >= prev_ts);
 }
@@ -45,7 +45,7 @@ constexpr DeltaTime<T>::DeltaTime(const MicroSecondUnitTag, const U prev_ts, con
 template<std::floating_point T>
 template<Arithmetic U>
 constexpr DeltaTime<T>::DeltaTime(const NanoSecondUnitTag, const U prev_ts, const U current_ts) noexcept
-    : mValue{static_cast<ValueType>(current_ts - prev_ts) * cNanoSecToSec}
+    : mValue{static_cast<ValueType>(current_ts - prev_ts) * cNanoSecToSec<ValueType>}
 {
     assert(current_ts >= prev_ts);
 }
@@ -70,19 +70,19 @@ constexpr DeltaTime<T>::ValueType DeltaTime<T>::seconds() const noexcept
 template<std::floating_point T>
 constexpr DeltaTime<T>::ValueType DeltaTime<T>::milliSeconds() const noexcept
 {
-    return mValue * cSecToMilliSec;
+    return mValue * cSecToMilliSec<ValueType>;
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
 constexpr DeltaTime<T>::ValueType DeltaTime<T>::microSeconds() const noexcept
 {
-    return mValue * cSecToMicroSec;
+    return mValue * cSecToMicroSec<ValueType>;
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
 constexpr DeltaTime<T>::ValueType DeltaTime<T>::nanoSeconds() const noexcept
 {
-    return mValue * cSecToNanoSec;
+    return mValue * cSecToNanoSec<ValueType>;
 }
 //------------------------------------------------------------------------------
 } // namespace halloween::math

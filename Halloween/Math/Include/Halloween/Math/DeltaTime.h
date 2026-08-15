@@ -139,37 +139,6 @@ public:
     HW_NODISCARD constexpr ValueType nanoSeconds() const noexcept;
 
 private:
-    /*!
-     *  @brief 秒 -> ミリ秒に変換するための定数です。
-     */
-    static constexpr ValueType cSecToMilliSec = static_cast<ValueType>(1'000);
-
-    /*!
-     *  @brief 秒 -> マイクロ秒に変換するための定数です。
-     */
-    static constexpr ValueType cSecToMicroSec = static_cast<ValueType>(1'000'000);
-
-    /*!
-     *  @brief 秒 -> ナノ秒に変換するための定数です。
-     */
-    static constexpr ValueType cSecToNanoSec = static_cast<ValueType>(1'000'000'000);
-
-    /*!
-     *  @brief ミリ秒 -> 秒に変換するための定数です。
-     */
-    static constexpr ValueType cMilliSecToSec = cOne<ValueType> / static_cast<ValueType>(1'000);
-
-    /*!
-     *  @brief マイクロ秒 -> 秒に変換するための定数です。
-     */
-    static constexpr ValueType cMicroSecToSec = cOne<ValueType> / static_cast<ValueType>(1'000'000);
-
-    /*!
-     *  @brief ナノ秒 -> 秒に変換するための定数です。
-     */
-    static constexpr ValueType cNanoSecToSec = cOne<ValueType> / static_cast<ValueType>(1'000'000'000);
-
-private:
     ValueType mValue = cZero<ValueType>; //!< 直前のフレームから現在のフレームまでの経過時間です。
 };
 //------------------------------------------------------------------------------
