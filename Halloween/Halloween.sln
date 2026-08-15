@@ -11,6 +11,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Math", "Math\Math.vcxproj",
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "UnitTestMath", "UnitTestMath\UnitTestMath.vcxproj", "{B7BA5EC0-37C3-9E91-C8B2-847E52886008}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Test", "Test", "{82F69809-E279-45F6-96C6-359DA2C4AF19}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -49,6 +51,7 @@ Global
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{243ECBE3-D89D-4FB7-A109-A4C7844CC2F3} = {DDB4EF12-CC4E-5E88-E6FC-71A802F4DE97}
+		{B7BA5EC0-37C3-9E91-C8B2-847E52886008} = {82F69809-E279-45F6-96C6-359DA2C4AF19}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {CCE9FA52-F909-4936-B297-DD73A722B610}
