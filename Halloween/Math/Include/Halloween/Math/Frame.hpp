@@ -1,14 +1,17 @@
 ﻿//------------------------------------------------------------------------------
 /*! @file
-*  @brief      フレームを表すクラスです。
-*  @author     Halloween
-*  @copyright  (C) Halloween
-*/
+ *  @brief     フレームを表すクラスです。
+ *  @author    Halloween
+ *  @copyright (C) Halloween
+ */
 //------------------------------------------------------------------------------
 #pragma once
 
 // math
 #include "Halloween/Math/Frame.h"
+
+// std
+#include <cassert>
 //------------------------------------------------------------------------------
 namespace halloween::math {
 //------------------------------------------------------------------------------
@@ -20,7 +23,6 @@ template<std::integral T>
 constexpr Frame<T>::Frame(const ValueType frame) noexcept
     : mValue{frame}
 {
-
 }
 //------------------------------------------------------------------------------
 /*!
@@ -112,6 +114,8 @@ constexpr Frame<T> Frame<T>::operator*(const Scaler scaler) const noexcept
 template<std::integral T>
 constexpr Frame<T> Frame<T>::operator/(const Scaler scaler) const noexcept
 {
+    assert(scaler != cZero<ValueType>);
+
     Self tmp = (*this);
     {
         tmp /= scaler;
@@ -130,10 +134,12 @@ constexpr Frame<T>& Frame<T>::operator*=(const Scaler scaler) noexcept
 template<std::integral T>
 constexpr Frame<T>& Frame<T>::operator/=(const Scaler scaler) noexcept
 {
+    assert(scaler != cZero<ValueType>);
+
     mValue /= scaler;
 
     return (*this);
 }
 //------------------------------------------------------------------------------
 } // namespace halloween::math
-  //------------------------------------------------------------------------------
+//------------------------------------------------------------------------------
