@@ -186,10 +186,6 @@ private:
     ValueType mValue = cZero<ValueType>; //!< フレーム数です。
 };
 //------------------------------------------------------------------------------
-/*!
- *  エイリアス定義
- */
-//------------------------------------------------------------------------------
 using Framei   = Frame<std::int32_t>;
 using Framell  = Frame<std::int64_t>;
 using Frameu   = Frame<std::uint32_t>;
@@ -213,7 +209,7 @@ inline namespace literals {
  * 
  *  @return std::int32_t 型のフレーム数を返します。
  */
-constexpr Framei operator""_Fi(unsigned long long val) noexcept
+inline constexpr Framei operator""_Fi(unsigned long long val) noexcept
 {
     return Framei(static_cast<Framei::ValueType>(val));
 }
@@ -225,7 +221,7 @@ constexpr Framei operator""_Fi(unsigned long long val) noexcept
  * 
  *  @return std::int64_t 型のフレーム数を返します。
  */
-constexpr Framell operator""_Fll(unsigned long long val) noexcept
+inline constexpr Framell operator""_Fll(unsigned long long val) noexcept
 {
     return Framell(static_cast<Framell::ValueType>(val));
 }
@@ -237,7 +233,7 @@ constexpr Framell operator""_Fll(unsigned long long val) noexcept
  * 
  *  @return std::uint32_t 型のフレーム数を返します。
  */
-constexpr Frameu operator""_Fu(unsigned long long val) noexcept
+inline constexpr Frameu operator""_Fu(unsigned long long val) noexcept
 {
     return Frameu(static_cast<Frameu::ValueType>(val));
 }
@@ -249,7 +245,7 @@ constexpr Frameu operator""_Fu(unsigned long long val) noexcept
  * 
  *  @return std::uint64_t 型のフレーム数を返します。
  */
-constexpr Frameull operator""_Full(unsigned long long val) noexcept
+inline constexpr Frameull operator""_Full(unsigned long long val) noexcept
 {
     return Frameull(static_cast<Frameull::ValueType>(val));
 }
