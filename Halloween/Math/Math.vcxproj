@@ -187,6 +187,7 @@
     <ClInclude Include="Include\Halloween\Math\Transform.h" />
     <ClInclude Include="Include\Halloween\Math\Position2.h" />
     <ClInclude Include="Include\Halloween\Math\Transform.hpp" />
+    <ClInclude Include="Include\Halloween\Math\TimeUnitTag.h" />
     <ClInclude Include="Include\Halloween\Math\Vector2.hpp" />
     <ClInclude Include="Include\Halloween\Math\Vector4.h" />
     <ClInclude Include="Include\Halloween\Math\Vector4.hpp" />

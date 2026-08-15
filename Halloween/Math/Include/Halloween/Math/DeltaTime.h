@@ -1,8 +1,8 @@
 ﻿//------------------------------------------------------------------------------
 /*! @file
- *  @brief      デルタタイムを表すクラスです。
- *  @author     Halloween
- *  @copyright  (C) Halloween
+ *  @brief     デルタタイムを表すクラスです。
+ *  @author    Halloween
+ *  @copyright (C) Halloween
  */
 //------------------------------------------------------------------------------
 #pragma once
@@ -12,38 +12,18 @@
 #include "Halloween/Math/Constant.h"
 #include "Halloween/Math/FrameTime.h"
 #include "Halloween/Math/MacroDefine.h"
+#include "Halloween/Math/TimeUnitTag.h"
 //------------------------------------------------------------------------------
 namespace halloween::math {
 //------------------------------------------------------------------------------
 /*!
- *  @brief ミリ秒の単位を表すタグです。
+ *  @addtogroup MathTime 時間
+ *  @{
  */
-struct MilliSecondUnitTag final
-{
-    //!< コンストラクタです。
-    explicit constexpr MilliSecondUnitTag() noexcept = default;
-};
 //------------------------------------------------------------------------------
 /*!
-*  @brief マイクロ秒の単位を表すタグです。
-*/
-struct MicroSecondUnitTag final
-{
-    //!< コンストラクタです。
-    explicit constexpr MicroSecondUnitTag() noexcept = default;
-};
-//------------------------------------------------------------------------------
-/*!
-*  @brief ナノ秒の単位を表すタグです。
-*/
-struct NanoSecondUnitTag final
-{
-    //!< コンストラクタです。
-    explicit constexpr NanoSecondUnitTag() noexcept = default;
-};
-//------------------------------------------------------------------------------
-/*!
- *  @brief    デルタタイムを表します。
+ *  @brief デルタタイムを表します。
+ * 
  *  @tparam T 浮動小数点数型です。
  */
 template<std::floating_point T>
@@ -68,72 +48,97 @@ public:
 
 public:
     /*!
-     *  @brief          コンストラクタです。
-     *  @param [in] sec 経過時間 [sec] です。
+     *  @brief コンストラクタです。
+     * 
+     *  @param[in] sec 秒単位の経過時間です。
+     * 
+     *  @pre 引数 sec は 0 以上の値を指定してください。
      */
     HW_NODISCARD explicit constexpr DeltaTime(ValueType sec) noexcept;
 
     /*!
-     *  @brief                 コンストラクタです。
-     *  @details               ミリ秒を元に初期化します。
-     *  @tparam U              算術型です。
-     *  @param [in]            タグです。
-     *  @param [in] prev_ts    直前までのフレーム時間です。
-     *  @param [in] current_ts 現在までのフレーム時間です。
+     *  @brief コンストラクタです。
+     *  
+     *  ミリ秒単位で初期化します。
+     * 
+     *  @tparam U 算術型です。
+     * 
+     *  @param[in]            タグです。
+     *  @param[in] prev_ts    直前までの経過時間です。
+     *  @param[in] current_ts 現在までの経過時間です。
+     * 
+     *  @pre 引数 current_ts は 引数 prev_ts 以上の値を指定してください。
      */
     template<Arithmetic U>
     HW_NODISCARD explicit constexpr DeltaTime(MilliSecondUnitTag, U prev_ts, U current_ts) noexcept;
 
     /*!
-     *  @brief                 コンストラクタです。
-     *  @details               マイクロ秒を元に初期化します。
-     *  @tparam U              算術型です。
-     *  @param [in]            タグです。
-     *  @param [in] prev_ts    直前までのフレーム時間です。
-     *  @param [in] current_ts 現在までのフレーム時間です。
+     *  @brief コンストラクタです。
+     * 
+     *  マイクロ秒単位で初期化します。
+     * 
+     *  @tparam U 算術型です。
+     * 
+     *  @param[in]            タグです。
+     *  @param[in] prev_ts    直前までの経過時間です。
+     *  @param[in] current_ts 現在までの経過時間です。
+     * 
+     *  @pre 引数 current_ts は 引数 prev_ts 以上の値を指定してください。
      */
     template<Arithmetic U>
     HW_NODISCARD explicit constexpr DeltaTime(MicroSecondUnitTag, U prev_ts, U current_ts) noexcept;
 
     /*!
-     *  @brief                 コンストラクタです。
-     *  @details               ナノ秒を元に初期化します。
-     *  @tparam U              算術型です。
-     *  @param [in]            タグです。
-     *  @param [in] prev_ts    直前までのフレーム時間です。
-     *  @param [in] current_ts 現在までのフレーム時間です。
+     *  @brief コンストラクタです。
+     * 
+     *  ナノ秒単位で初期化します。
+     * 
+     *  @tparam U 算術型です。
+     * 
+     *  @param[in]            タグです。
+     *  @param[in] prev_ts    直前までの経過時間です。
+     *  @param[in] current_ts 現在までの経過時間です。
+     * 
+     *  @pre 引数 current_ts は 引数 prev_ts 以上の値を指定してください。
      */
     template<Arithmetic U>
     HW_NODISCARD explicit constexpr DeltaTime(NanoSecondUnitTag, U prev_ts, U current_ts) noexcept;
 
     /*!
-     *  @brief                 コンストラクタです。
-     *  @param [in] prev_ts    直前までのフレーム時間です。
-     *  @param [in] current_ts 現在までのフレーム時間です。
+     *  @brief コンストラクタです。
+     * 
+     *  @param[in] prev_ts    直前までの経過時間です。
+     *  @param[in] current_ts 現在までの経過時間です。
+     * 
+     *  @pre 引数 current_ts は 引数 prev_ts 以上の値を指定してください。
      */
     HW_NODISCARD explicit constexpr DeltaTime(FrameTimeType prev_ts, FrameTimeType current_ts) noexcept;
 
 public:
     /*!
      *  @brief  デルタタイムを取得します。
+     * 
      *  @return 秒単位のデルタタイムを返します。
      */
     HW_NODISCARD constexpr ValueType seconds() const noexcept;
 
     /*!
      *  @brief  デルタタイムを取得します。
+     * 
      *  @return ミリ秒単位のデルタタイムを返します。
      */
     HW_NODISCARD constexpr ValueType milliSeconds() const noexcept;
 
     /*!
      *  @brief  デルタタイムを取得します。
+     * 
      *  @return マイクロ秒単位のデルタタイムを返します。
      */
     HW_NODISCARD constexpr ValueType microSeconds() const noexcept;
 
     /*!
      *  @brief  デルタタイムを取得します。
+     * 
      *  @return ナノ秒単位のデルタタイムを返します。
      */
     HW_NODISCARD constexpr ValueType nanoSeconds() const noexcept;
@@ -150,13 +155,9 @@ using DeltaTimef  = DeltaTime<float>;
 using DeltaTimed  = DeltaTime<double>;
 using DeltaTimeld = DeltaTime<long double>;
 //------------------------------------------------------------------------------
-/*!
- *  定数定義
+/*! 
+ *  @} 
  */
-//------------------------------------------------------------------------------
-inline constexpr MilliSecondUnitTag cMilliSecondUnitTag{};
-inline constexpr MicroSecondUnitTag cMicroSecondUnitTag{};
-inline constexpr NanoSecondUnitTag  cNanoSecondUnitTag{};
 //------------------------------------------------------------------------------
 } // namespace halloween::math
 //------------------------------------------------------------------------------
