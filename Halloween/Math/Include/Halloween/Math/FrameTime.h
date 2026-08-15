@@ -163,10 +163,6 @@ private:
     ValueType mValue = cOne<ValueType> / cBaseFPS; //!< 1 フレームあたりの秒数です。
 };
 //------------------------------------------------------------------------------
-/*!
- *  @brief エイリアス
- */
-//------------------------------------------------------------------------------
 using FrameTimef  = FrameTime<float>;
 using FrameTimed  = FrameTime<double>;
 using FrameTimeld = FrameTime<long double>;

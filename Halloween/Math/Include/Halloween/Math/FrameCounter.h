@@ -153,10 +153,6 @@ private:
     ValueType mCount = cZero<ValueType>; //!< 経過フレーム数です。
 };
 //------------------------------------------------------------------------------
-/*!
- *  エイリアス定義
- */
-//------------------------------------------------------------------------------
 using FrameCounterf  = FrameCounter<float>;
 using FrameCounterd  = FrameCounter<double>;
 using FrameCounterld = FrameCounter<long double>;

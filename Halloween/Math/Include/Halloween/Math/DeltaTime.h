@@ -147,10 +147,6 @@ private:
     ValueType mValue = cZero<ValueType>; //!< 直前のフレームから現在のフレームまでの経過時間です。
 };
 //------------------------------------------------------------------------------
-/*!
- *  エイリアス定義
- */
-//------------------------------------------------------------------------------
 using DeltaTimef  = DeltaTime<float>;
 using DeltaTimed  = DeltaTime<double>;
 using DeltaTimeld = DeltaTime<long double>;
