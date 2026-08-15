@@ -1,8 +1,8 @@
 ﻿//------------------------------------------------------------------------------
 /*! @file
- *  @brief      フレームカウンタを表すクラスです。
- *  @author     Halloween
- *  @copyright  (C) Halloween
+ *  @brief     フレームカウンタを表すクラスです。
+ *  @author    Halloween
+ *  @copyright (C) Halloween
  */
 //------------------------------------------------------------------------------
 #pragma once
@@ -22,9 +22,8 @@ namespace halloween::math {
 template<std::floating_point T>
 template<std::integral U>
 constexpr FrameCounter<T>::FrameCounter(const Frame<U> f) noexcept
-    : mCount{static_cast<T>(f.value())}
+    : mCount{static_cast<ValueType>(f.value())}
 {
-
 }
 //------------------------------------------------------------------------------
 /*!
@@ -42,6 +41,13 @@ template<std::integral U>
 constexpr void FrameCounter<T>::set(const Frame<U> f) noexcept
 {
     mCount = static_cast<ValueType>(f.value());
+}
+//------------------------------------------------------------------------------
+template<std::floating_point T>
+template<std::integral U>
+constexpr void FrameCounter<T>::add(const Frame<U> f) noexcept
+{
+    mCount += static_cast<ValueType>(f.value());
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
