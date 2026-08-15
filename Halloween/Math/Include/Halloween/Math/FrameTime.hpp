@@ -1,9 +1,9 @@
 ﻿//------------------------------------------------------------------------------
 /*! @file
-*  @brief     フレーム時間を表すクラスです。
-*  @author    Halloween
-*  @copyright (C) Halloween
-*/
+ *  @brief     フレーム時間を表すクラスです。
+ *  @author    Halloween
+ *  @copyright (C) Halloween
+ */
 //------------------------------------------------------------------------------
 #pragma once
 
@@ -20,10 +20,9 @@ namespace halloween::math {
  */
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr FrameTime<T>::FrameTime(const ValueType sec) noexcept
+constexpr FrameTime<T>::FrameTime(const SecondUnitTag, const ValueType sec) noexcept
     : mValue{sec}
 {
-
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
@@ -31,13 +30,13 @@ template<std::integral U>
 constexpr FrameTime<T>::FrameTime(const U fps) noexcept
     : mValue{cOne<ValueType> / static_cast<ValueType>(fps)}
 {
-    assert(fps > 0 && "FPS は 0 より大きい値にしてください。");
+    assert(fps > 0);
 }
 //------------------------------------------------------------------------------
 /*!
  *  ゲッター群
  */
- //------------------------------------------------------------------------------
+//------------------------------------------------------------------------------
 template<std::floating_point T>
 constexpr FrameTime<T>::ValueType FrameTime<T>::seconds() const noexcept
 {
@@ -45,8 +44,8 @@ constexpr FrameTime<T>::ValueType FrameTime<T>::seconds() const noexcept
 }
 //------------------------------------------------------------------------------
 /*!
-*  演算子群
-*/
+ *  演算子群
+ */
 //------------------------------------------------------------------------------
 template<std::floating_point T>
 constexpr FrameTime<T> FrameTime<T>::operator+() const noexcept
@@ -106,7 +105,7 @@ constexpr FrameTime<T>& FrameTime<T>::operator-=(const FrameTime t) noexcept
 //------------------------------------------------------------------------------
 template<std::floating_point T>
 template<std::integral U>
-constexpr FrameTime<T>::ValueType FrameTime<T>::operator*(Frame<U> f) const noexcept
+constexpr FrameTime<T>::ValueType FrameTime<T>::operator*(const Frame<U> f) const noexcept
 {
     // NOTE() 1 F あたりの秒数 * フレーム数
     return seconds() * static_cast<ValueType>(f.value());
