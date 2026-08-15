@@ -56,7 +56,7 @@ constexpr FrameTime<T> FrameTime<T>::operator+() const noexcept
 template<std::floating_point T>
 constexpr FrameTime<T> FrameTime<T>::operator-() const noexcept
 {
-    return Self(-mValue);
+    return Self(cSecondUnitTag, -mValue);
 }
 //------------------------------------------------------------------------------
 /*!
