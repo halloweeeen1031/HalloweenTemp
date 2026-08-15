@@ -12,8 +12,7 @@
 \doxysubsubsection*{公開型}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{classhalloween_1_1math_1_1_frame_counter_a66f7299dfecfe9995ef5124abf0010a0}\label{classhalloween_1_1math_1_1_frame_counter_a66f7299dfecfe9995ef5124abf0010a0} 
-using {\bfseries Value\+Type} = T
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter_a66f7299dfecfe9995ef5124abf0010a0}{Value\+Type}} = T
 \begin{DoxyCompactList}\small\item\em 値の型です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{公開メンバ関数}
 \begin{DoxyCompactItemize}
@@ -54,6 +53,22 @@ class halloween::\+math::\+\+Frame\+Counter$<$ T $>$}
 \end{DoxyTemplParams}
 
 
+\label{classhalloween_1_1math_1_1_frame_counter_doc-typedef-members}
+\Hypertarget{classhalloween_1_1math_1_1_frame_counter_doc-typedef-members}
+\doxysubsection{型定義メンバ詳解}
+\Hypertarget{classhalloween_1_1math_1_1_frame_counter_a66f7299dfecfe9995ef5124abf0010a0}\index{halloween::math::FrameCounter$<$ T $>$@{halloween::math::FrameCounter$<$ T $>$}!ValueType@{ValueType}}
+\index{ValueType@{ValueType}!halloween::math::FrameCounter$<$ T $>$@{halloween::math::FrameCounter$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{ValueType}{ValueType}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_frame_counter_a66f7299dfecfe9995ef5124abf0010a0} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter}{halloween::\+math::\+\+Frame\+Counter}}$<$ T $>$::\+\+Value\+Type = T}
+
+
+
+値の型です。 
+
+
+
 \label{classhalloween_1_1math_1_1_frame_counter_doc-constructors}
 \Hypertarget{classhalloween_1_1math_1_1_frame_counter_doc-constructors}
 \doxysubsection{構築子と解体子}
@@ -82,7 +97,7 @@ template$<$std::\+integral U$>$ \\
 
 
 \begin{DoxyTemplParams}{テンプレート引数}
-{\em U} & 整数型です。 \\
+{\em U} & 整数型です。\\
 \hline
 \end{DoxyTemplParams}
 
@@ -108,6 +123,11 @@ void \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter}{halloween::\
 フレーム数を加算します。 
 
 
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em U} & 整数型です。\\
+\hline
+\end{DoxyTemplParams}
+
 \begin{DoxyParams}[1]{引数}
 \doxymbox{\texttt{in}}  & {\em f} & 加算するフレーム数です。 \\
 \hline
@@ -124,9 +144,18 @@ bool \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter}{halloween::\
 
 指定フレーム数を過ぎているか取得します。 
 
-\begin{DoxyReturn}{戻り値}
-経過フレーム数が引数 f より大きい場合は true 、それ以外の場合は false を返します。 
-\end{DoxyReturn}
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em U} & 整数型です。\\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyRetVals}{戻り値}
+{\em true} & 経過フレーム数が引数 f より大きいです。 \\
+\hline
+{\em false} & 経過フレーム数が引数 f 以下です。 \\
+\hline
+\end{DoxyRetVals}
 \Hypertarget{classhalloween_1_1math_1_1_frame_counter_a1bd31fb46cf904dc185177707e5c1f40}\index{halloween::math::FrameCounter$<$ T $>$@{halloween::math::FrameCounter$<$ T $>$}!isGreaterThanOrEqualTo@{isGreaterThanOrEqualTo}}
 \index{isGreaterThanOrEqualTo@{isGreaterThanOrEqualTo}!halloween::math::FrameCounter$<$ T $>$@{halloween::math::FrameCounter$<$ T $>$}}
 \doxysubsubsection{\texorpdfstring{isGreaterThanOrEqualTo()}{isGreaterThanOrEqualTo()}}
@@ -139,9 +168,18 @@ bool \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter}{halloween::\
 
 指定フレーム数を経過しているか取得します。 
 
-\begin{DoxyReturn}{戻り値}
-経過フレーム数が引数 f 以上の場合は true 、それ以外の場合は false を返します。 
-\end{DoxyReturn}
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em U} & 整数型です。\\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyRetVals}{戻り値}
+{\em true} & 経過フレーム数が引数 f 以上です。 \\
+\hline
+{\em false} & 経過フレーム数が引数 f より小さいです。 \\
+\hline
+\end{DoxyRetVals}
 \Hypertarget{classhalloween_1_1math_1_1_frame_counter_af97a591d6c035bcb000e3b7dc7edeb90}\index{halloween::math::FrameCounter$<$ T $>$@{halloween::math::FrameCounter$<$ T $>$}!isLessThan@{isLessThan}}
 \index{isLessThan@{isLessThan}!halloween::math::FrameCounter$<$ T $>$@{halloween::math::FrameCounter$<$ T $>$}}
 \doxysubsubsection{\texorpdfstring{isLessThan()}{isLessThan()}}
@@ -154,9 +192,18 @@ bool \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter}{halloween::\
 
 指定フレーム数を経過していないか取得します。 
 
-\begin{DoxyReturn}{戻り値}
-経過フレーム数が引数 f より小さい場合は true 、それ以外の場合は false を返します。 
-\end{DoxyReturn}
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em U} & 整数型です。\\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyRetVals}{戻り値}
+{\em true} & 経過フレーム数が引数 f より小さいです。 \\
+\hline
+{\em false} & 経過フレーム数が引数 f 以上です。 \\
+\hline
+\end{DoxyRetVals}
 \Hypertarget{classhalloween_1_1math_1_1_frame_counter_a4a2eef35f65d0b87cbe43ac2a2aa2a0a}\index{halloween::math::FrameCounter$<$ T $>$@{halloween::math::FrameCounter$<$ T $>$}!isLessThanOrEqualTo@{isLessThanOrEqualTo}}
 \index{isLessThanOrEqualTo@{isLessThanOrEqualTo}!halloween::math::FrameCounter$<$ T $>$@{halloween::math::FrameCounter$<$ T $>$}}
 \doxysubsubsection{\texorpdfstring{isLessThanOrEqualTo()}{isLessThanOrEqualTo()}}
@@ -169,9 +216,18 @@ bool \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter}{halloween::\
 
 指定フレーム数が経過していない、または丁度経過したか取得します。 
 
-\begin{DoxyReturn}{戻り値}
-経過フレーム数が引数 f 以下の場合は true 、それ以外の場合は false を返します。 
-\end{DoxyReturn}
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em U} & 整数型です。\\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyRetVals}{戻り値}
+{\em true} & 経過フレーム数が引数 f 以下です。 \\
+\hline
+{\em false} & 経過フレーム数が引数 f より大きいです。 \\
+\hline
+\end{DoxyRetVals}
 \Hypertarget{classhalloween_1_1math_1_1_frame_counter_ad7102fd975d8912f28ffd4e40110fd57}\index{halloween::math::FrameCounter$<$ T $>$@{halloween::math::FrameCounter$<$ T $>$}!isZero@{isZero}}
 \index{isZero@{isZero}!halloween::math::FrameCounter$<$ T $>$@{halloween::math::FrameCounter$<$ T $>$}}
 \doxysubsubsection{\texorpdfstring{isZero()}{isZero()}}
@@ -183,9 +239,13 @@ bool \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter}{halloween::\
 
 経過フレーム数がゼロか取得します。 
 
-\begin{DoxyReturn}{戻り値}
-経過フレーム数がゼロの場合は true 、それ以外の場合は false を返します。 
-\end{DoxyReturn}
+
+\begin{DoxyRetVals}{戻り値}
+{\em true} & 経過フレーム数が 0 です。 \\
+\hline
+{\em false} & 経過フレーム数が 0 以外の値です。 \\
+\hline
+\end{DoxyRetVals}
 \Hypertarget{classhalloween_1_1math_1_1_frame_counter_a4a3df7e11a6bb832db293318d034f326}\index{halloween::math::FrameCounter$<$ T $>$@{halloween::math::FrameCounter$<$ T $>$}!reset@{reset}}
 \index{reset@{reset}!halloween::math::FrameCounter$<$ T $>$@{halloween::math::FrameCounter$<$ T $>$}}
 \doxysubsubsection{\texorpdfstring{reset()}{reset()}}
@@ -210,6 +270,11 @@ void \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter}{halloween::\
 フレーム数を設定します。 
 
 
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em U} & 整数型です。\\
+\hline
+\end{DoxyTemplParams}
+
 \begin{DoxyParams}[1]{引数}
 \doxymbox{\texttt{in}}  & {\em f} & 設定するフレーム数です。 \\
 \hline
@@ -226,6 +291,11 @@ void \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter}{halloween::\
 
 フレーム数を減算します。 
 
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em U} & 整数型です。\\
+\hline
+\end{DoxyTemplParams}
 
 \begin{DoxyParams}[1]{引数}
 \doxymbox{\texttt{in}}  & {\em f} & 減算するフレーム数です。 \\

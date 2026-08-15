@@ -2,7 +2,7 @@ var classhalloween_1_1math_1_1_frame_time =
 [
     [ "ValueType", "classhalloween_1_1math_1_1_frame_time.html#abc9769ce78d12a63794996a45ed56001", null ],
     [ "FrameTime", "classhalloween_1_1math_1_1_frame_time.html#a3238a3a46c5997296770cef0cabec8c3", null ],
-    [ "FrameTime", "classhalloween_1_1math_1_1_frame_time.html#a72b21bdd3c6fac9febfb0c85237f2827", null ],
+    [ "FrameTime", "classhalloween_1_1math_1_1_frame_time.html#abfd76dc727de9c7d62e07d28e441a856", null ],
     [ "FrameTime", "classhalloween_1_1math_1_1_frame_time.html#a2989e606f00c2362627b5d7f14ff338f", null ],
     [ "operator*", "classhalloween_1_1math_1_1_frame_time.html#a30e34f732d9279a30ab385c2e3c87b2f", null ],
     [ "operator+", "classhalloween_1_1math_1_1_frame_time.html#afdf7cb6c462a049808df95f6a06f934e", null ],

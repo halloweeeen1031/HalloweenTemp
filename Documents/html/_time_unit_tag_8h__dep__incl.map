@@ -1,0 +1,8 @@
+<map id="Halloween/Math/TimeUnitTag.h" name="Halloween/Math/TimeUnitTag.h">
+<area shape="rect" id="Node000001" title="時間の単位を表すタグです。" alt="" coords="5,5,210,32"/>
+<area shape="rect" id="Node000002" href="$_delta_time_8h.html" title="デルタタイムを表すクラスです。" alt="" coords="12,155,203,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,46,76,62,67,81,66,101,73,120,97,154,92,155,68,123,61,101,62,79,71,60,87,42"/>
+<area shape="rect" id="Node000003" href="$_frame_time_8h.html" title="フレーム時間を表すクラスです。" alt="" coords="77,80,274,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="130,41,166,79,161,80,129,46"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="156,117,121,156,118,152,151,119"/>
+</map>

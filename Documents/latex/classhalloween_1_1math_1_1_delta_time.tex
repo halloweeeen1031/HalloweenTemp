@@ -12,11 +12,9 @@
 \doxysubsubsection*{公開型}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}\label{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6} 
-using {\bfseries Value\+Type} = T
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}{Value\+Type}} = T
 \begin{DoxyCompactList}\small\item\em 値の型です。 \end{DoxyCompactList}\item 
-\Hypertarget{classhalloween_1_1math_1_1_delta_time_a69a4093cec196c1d0a54750cf604b36c}\label{classhalloween_1_1math_1_1_delta_time_a69a4093cec196c1d0a54750cf604b36c} 
-using {\bfseries Frame\+Time\+Type} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{Frame\+Time}}$<$\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}{Value\+Type}}$>$
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_a69a4093cec196c1d0a54750cf604b36c}{Frame\+Time\+Type}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{Frame\+Time}}$<$\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}{Value\+Type}}$>$
 \begin{DoxyCompactList}\small\item\em フレーム時間の型です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{公開メンバ関数}
 \begin{DoxyCompactItemize}
@@ -53,6 +51,33 @@ class halloween::\+math::\+\+Delta\+Time$<$ T $>$}
 \end{DoxyTemplParams}
 
 
+\label{classhalloween_1_1math_1_1_delta_time_doc-typedef-members}
+\Hypertarget{classhalloween_1_1math_1_1_delta_time_doc-typedef-members}
+\doxysubsection{型定義メンバ詳解}
+\Hypertarget{classhalloween_1_1math_1_1_delta_time_a69a4093cec196c1d0a54750cf604b36c}\index{halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}!FrameTimeType@{FrameTimeType}}
+\index{FrameTimeType@{FrameTimeType}!halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{FrameTimeType}{FrameTimeType}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_delta_time_a69a4093cec196c1d0a54750cf604b36c} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{halloween::\+math::\+\+Delta\+Time}}$<$ T $>$::\+\+Frame\+Time\+Type = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{Frame\+Time}}$<$\doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}{Value\+Type}}$>$}
+
+
+
+フレーム時間の型です。 
+
+\Hypertarget{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6}\index{halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}!ValueType@{ValueType}}
+\index{ValueType@{ValueType}!halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{ValueType}{ValueType}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_delta_time_ad46998b39c4112a6a5c0d8130e3e34a6} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{halloween::\+math::\+\+Delta\+Time}}$<$ T $>$::\+\+Value\+Type = T}
+
+
+
+値の型です。 
+
+
+
 \label{classhalloween_1_1math_1_1_delta_time_doc-constructors}
 \Hypertarget{classhalloween_1_1math_1_1_delta_time_doc-constructors}
 \doxysubsection{構築子と解体子}
@@ -69,9 +94,12 @@ template$<$std::\+floating\+\_\+point T$>$ \\
 
 
 \begin{DoxyParams}[1]{引数}
-\doxymbox{\texttt{in}}  & {\em sec} & 経過時間 \+[sec]\+ です。 \\
+\doxymbox{\texttt{in}}  & {\em sec} & 秒単位の経過時間です。\\
 \hline
 \end{DoxyParams}
+\begin{DoxyPrecond}{事前条件}
+引数 sec は 0 以上の値を指定してください。 
+\end{DoxyPrecond}
 \Hypertarget{classhalloween_1_1math_1_1_delta_time_a0dd6ed422501bf05cbd8dec6704e8555}\index{halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}!DeltaTime@{DeltaTime}}
 \index{DeltaTime@{DeltaTime}!halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}}
 \doxysubsubsection{\texorpdfstring{DeltaTime()}{DeltaTime()}\hspace{0.1cm}{\footnotesize\ttfamily [2/5]}}
@@ -84,20 +112,25 @@ template$<$Arithmetic U$>$ \\
 
 コンストラクタです。 
 
-ミリ秒を元に初期化します。 
+ミリ秒単位で初期化します。
+
+
 \begin{DoxyTemplParams}{テンプレート引数}
-{\em U} & 算術型です。 \\
+{\em U} & 算術型です。\\
 \hline
 \end{DoxyTemplParams}
 
 \begin{DoxyParams}[1]{引数}
 \doxymbox{\texttt{in}}  & {\em タグです。} & \\
 \hline
-\doxymbox{\texttt{in}}  & {\em prev\+\_\+ts} & 直前までのフレーム時間です。 \\
+\doxymbox{\texttt{in}}  & {\em prev\+\_\+ts} & 直前までの経過時間です。 \\
 \hline
-\doxymbox{\texttt{in}}  & {\em current\+\_\+ts} & 現在までのフレーム時間です。 \\
+\doxymbox{\texttt{in}}  & {\em current\+\_\+ts} & 現在までの経過時間です。\\
 \hline
 \end{DoxyParams}
+\begin{DoxyPrecond}{事前条件}
+引数 current\+\_\+ts は 引数 prev\+\_\+ts 以上の値を指定してください。 
+\end{DoxyPrecond}
 \Hypertarget{classhalloween_1_1math_1_1_delta_time_a2499154f6d10fbd0e5d1b751ec24109f}\index{halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}!DeltaTime@{DeltaTime}}
 \index{DeltaTime@{DeltaTime}!halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}}
 \doxysubsubsection{\texorpdfstring{DeltaTime()}{DeltaTime()}\hspace{0.1cm}{\footnotesize\ttfamily [3/5]}}
@@ -110,20 +143,25 @@ template$<$Arithmetic U$>$ \\
 
 コンストラクタです。 
 
-マイクロ秒を元に初期化します。 
+マイクロ秒単位で初期化します。
+
+
 \begin{DoxyTemplParams}{テンプレート引数}
-{\em U} & 算術型です。 \\
+{\em U} & 算術型です。\\
 \hline
 \end{DoxyTemplParams}
 
 \begin{DoxyParams}[1]{引数}
 \doxymbox{\texttt{in}}  & {\em タグです。} & \\
 \hline
-\doxymbox{\texttt{in}}  & {\em prev\+\_\+ts} & 直前までのフレーム時間です。 \\
+\doxymbox{\texttt{in}}  & {\em prev\+\_\+ts} & 直前までの経過時間です。 \\
 \hline
-\doxymbox{\texttt{in}}  & {\em current\+\_\+ts} & 現在までのフレーム時間です。 \\
+\doxymbox{\texttt{in}}  & {\em current\+\_\+ts} & 現在までの経過時間です。\\
 \hline
 \end{DoxyParams}
+\begin{DoxyPrecond}{事前条件}
+引数 current\+\_\+ts は 引数 prev\+\_\+ts 以上の値を指定してください。 
+\end{DoxyPrecond}
 \Hypertarget{classhalloween_1_1math_1_1_delta_time_a0ff1299cd35a3b2418d8c22d25054421}\index{halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}!DeltaTime@{DeltaTime}}
 \index{DeltaTime@{DeltaTime}!halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}}
 \doxysubsubsection{\texorpdfstring{DeltaTime()}{DeltaTime()}\hspace{0.1cm}{\footnotesize\ttfamily [4/5]}}
@@ -136,20 +174,25 @@ template$<$Arithmetic U$>$ \\
 
 コンストラクタです。 
 
-ナノ秒を元に初期化します。 
+ナノ秒単位で初期化します。
+
+
 \begin{DoxyTemplParams}{テンプレート引数}
-{\em U} & 算術型です。 \\
+{\em U} & 算術型です。\\
 \hline
 \end{DoxyTemplParams}
 
 \begin{DoxyParams}[1]{引数}
 \doxymbox{\texttt{in}}  & {\em タグです。} & \\
 \hline
-\doxymbox{\texttt{in}}  & {\em prev\+\_\+ts} & 直前までのフレーム時間です。 \\
+\doxymbox{\texttt{in}}  & {\em prev\+\_\+ts} & 直前までの経過時間です。 \\
 \hline
-\doxymbox{\texttt{in}}  & {\em current\+\_\+ts} & 現在までのフレーム時間です。 \\
+\doxymbox{\texttt{in}}  & {\em current\+\_\+ts} & 現在までの経過時間です。\\
 \hline
 \end{DoxyParams}
+\begin{DoxyPrecond}{事前条件}
+引数 current\+\_\+ts は 引数 prev\+\_\+ts 以上の値を指定してください。 
+\end{DoxyPrecond}
 \Hypertarget{classhalloween_1_1math_1_1_delta_time_a2efc96cd541a5b9a6e63327f22cfaf5d}\index{halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}!DeltaTime@{DeltaTime}}
 \index{DeltaTime@{DeltaTime}!halloween::math::DeltaTime$<$ T $>$@{halloween::math::DeltaTime$<$ T $>$}}
 \doxysubsubsection{\texorpdfstring{DeltaTime()}{DeltaTime()}\hspace{0.1cm}{\footnotesize\ttfamily [5/5]}}
@@ -163,11 +206,14 @@ template$<$std::\+floating\+\_\+point T$>$ \\
 
 
 \begin{DoxyParams}[1]{引数}
-\doxymbox{\texttt{in}}  & {\em prev\+\_\+ts} & 直前までのフレーム時間です。 \\
+\doxymbox{\texttt{in}}  & {\em prev\+\_\+ts} & 直前までの経過時間です。 \\
 \hline
-\doxymbox{\texttt{in}}  & {\em current\+\_\+ts} & 現在までのフレーム時間です。 \\
+\doxymbox{\texttt{in}}  & {\em current\+\_\+ts} & 現在までの経過時間です。\\
 \hline
 \end{DoxyParams}
+\begin{DoxyPrecond}{事前条件}
+引数 current\+\_\+ts は 引数 prev\+\_\+ts 以上の値を指定してください。 
+\end{DoxyPrecond}
 
 
 \label{classhalloween_1_1math_1_1_delta_time_doc-func-members}

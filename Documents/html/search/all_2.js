@@ -5,6 +5,8 @@ var searchData=
   ['deltatime_3c_20double_20_3e_2',['DeltaTime&lt; double &gt;',['../classhalloween_1_1math_1_1_delta_time.html',1,'halloween::math']]],
   ['deltatime_3c_20float_20_3e_3',['DeltaTime&lt; float &gt;',['../classhalloween_1_1math_1_1_delta_time.html',1,'halloween::math']]],
   ['deltatime_3c_20long_20double_20_3e_4',['DeltaTime&lt; long double &gt;',['../classhalloween_1_1math_1_1_delta_time.html',1,'halloween::math']]],
-  ['deltatimef_5',['DeltaTimef',['../_delta_time_8h.html#a779a304b59994367557343a37c337013',1,'halloween::math']]],
-  ['dot_6',['dot',['../structhalloween_1_1math_1_1_vector4.html#a4c58e28556e586377444cf0bcd1673e1',1,'halloween::math::Vector4']]]
+  ['deltatimed_5',['DeltaTimed',['../group___math_time.html#ga11a0405b8175b3aacbf17248ddf455d1',1,'halloween::math']]],
+  ['deltatimef_6',['DeltaTimef',['../group___math_time.html#ga779a304b59994367557343a37c337013',1,'halloween::math']]],
+  ['deltatimeld_7',['DeltaTimeld',['../group___math_time.html#ga12d9bf873469b70edee597461b783aef',1,'halloween::math']]],
+  ['dot_8',['dot',['../structhalloween_1_1math_1_1_vector4.html#a4c58e28556e586377444cf0bcd1673e1',1,'halloween::math::Vector4']]]
 ];

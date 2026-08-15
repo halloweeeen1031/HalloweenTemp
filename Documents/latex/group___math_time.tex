@@ -1,0 +1,266 @@
+\doxysection{時間 }
+\hypertarget{group___math_time}{}\label{group___math_time}\index{時間@{時間}}
+\doxysubsubsection*{クラス}
+\begin{DoxyCompactItemize}
+\item 
+class \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{halloween::\+math::\+\+Delta\+Time$<$ T $>$}}
+\begin{DoxyCompactList}\small\item\em デルタタイムを表します。 \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame}{halloween::\+math::\+\+Frame$<$ T $>$}}
+\begin{DoxyCompactList}\small\item\em フレーム数を表します。 \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter}{halloween::\+math::\+\+Frame\+Counter$<$ T $>$}}
+\begin{DoxyCompactList}\small\item\em 経過フレーム数をカウントします。 \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{halloween::\+math::\+\+Frame\+Time$<$ T $>$}}
+\begin{DoxyCompactList}\small\item\em フレーム時間を表します。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{型定義}
+\begin{DoxyCompactItemize}
+\item 
+using \doxymbox{\hyperlink{group___math_time_ga779a304b59994367557343a37c337013}{halloween::\+math::\+\+Delta\+Timef}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{Delta\+Time}}$<$float$>$
+\item 
+using \doxymbox{\hyperlink{group___math_time_ga11a0405b8175b3aacbf17248ddf455d1}{halloween::\+math::\+\+Delta\+Timed}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{Delta\+Time}}$<$double$>$
+\item 
+using \doxymbox{\hyperlink{group___math_time_ga12d9bf873469b70edee597461b783aef}{halloween::\+math::\+\+Delta\+Timeld}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{Delta\+Time}}$<$long double$>$
+\item 
+using \doxymbox{\hyperlink{group___math_time_gaea9eea6dee7ba739177461c418bdee92}{halloween::\+math::\+\+Framei}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame}{Frame}}$<$std::\+int32\+\_\+t$>$
+\item 
+using \doxymbox{\hyperlink{group___math_time_ga6a8b19f69fdea22d2408748fd230e0dc}{halloween::\+math::\+\+Framell}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame}{Frame}}$<$std::\+int64\+\_\+t$>$
+\item 
+using \doxymbox{\hyperlink{group___math_time_ga03f41e01bb1e85834422b2782865010a}{halloween::\+math::\+\+Frameu}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame}{Frame}}$<$std::\+uint32\+\_\+t$>$
+\item 
+using \doxymbox{\hyperlink{group___math_time_ga2483a04077b7101a58becf12604ae0f8}{halloween::\+math::\+\+Frameull}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame}{Frame}}$<$std::\+uint64\+\_\+t$>$
+\item 
+using \doxymbox{\hyperlink{group___math_time_ga1e0518e468b6764154729843752eab84}{halloween::\+math::\+\+Frame\+Counterf}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter}{Frame\+Counter}}$<$float$>$
+\item 
+using \doxymbox{\hyperlink{group___math_time_ga518ea56cba0689cdeab25c6029f3095a}{halloween::\+math::\+\+Frame\+Counterd}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter}{Frame\+Counter}}$<$double$>$
+\item 
+using \doxymbox{\hyperlink{group___math_time_gaeb2ed6975054ac6ce25b705864895d40}{halloween::\+math::\+\+Frame\+Counterld}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter}{Frame\+Counter}}$<$long double$>$
+\item 
+using \doxymbox{\hyperlink{group___math_time_ga5ff3940468afa910d0bac541110ca12a}{halloween::\+math::\+\+Frame\+Timef}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{Frame\+Time}}$<$float$>$
+\item 
+using \doxymbox{\hyperlink{group___math_time_ga43854eb4fe529b8b7c7e6973b5705cb9}{halloween::\+math::\+\+Frame\+Timed}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{Frame\+Time}}$<$double$>$
+\item 
+using \doxymbox{\hyperlink{group___math_time_gacab42b95ca38c46fda75fb4c65c2c539}{halloween::\+math::\+\+Frame\+Timeld}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{Frame\+Time}}$<$long double$>$
+\end{DoxyCompactItemize}
+\doxysubsubsection*{変数}
+\begin{DoxyCompactItemize}
+\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_ga107e2ca17abd838cbc0232e24db96bdf}{halloween::\+math::\+c\+HTo\+Sec}} = static\+\_\+cast$<$T$>$(60 \texorpdfstring{$\ast$}{*} 60)
+\begin{DoxyCompactList}\small\item\em 時間 -\/\texorpdfstring{$>$}{>} 秒に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_ga9f3aca6a2805ec6c7bf469668d9e5fb9}{halloween::\+math::\+c\+Min\+To\+Sec}} = static\+\_\+cast$<$T$>$(60)
+\begin{DoxyCompactList}\small\item\em 分 -\/\texorpdfstring{$>$}{>} 秒に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_gab8774cd55ec1ec932038dc6d42bb761d}{halloween::\+math::\+c\+Sec\+To\+Milli\+Sec}} = static\+\_\+cast$<$T$>$(1\textquotesingle{}000)
+\begin{DoxyCompactList}\small\item\em 秒 -\/\texorpdfstring{$>$}{>} ミリ秒に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_gad300ffe21f9889016be67b338337fd5e}{halloween::\+math::\+c\+Sec\+To\+Micro\+Sec}} = static\+\_\+cast$<$T$>$(1\textquotesingle{}000\textquotesingle{}000)
+\begin{DoxyCompactList}\small\item\em 秒 -\/\texorpdfstring{$>$}{>} マイクロ秒に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_ga88ea35f08936d0550dec93fc16190fe6}{halloween::\+math::\+c\+Sec\+To\+Nano\+Sec}} = static\+\_\+cast$<$T$>$(1\textquotesingle{}000\textquotesingle{}000\textquotesingle{}000)
+\begin{DoxyCompactList}\small\item\em 秒 -\/\texorpdfstring{$>$}{>} ナノ秒に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_ga0bee7df4e64e2e0b361d3ed7a5da32e6}{halloween::\+math::\+c\+Milli\+Sec\+To\+Sec}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_gab8774cd55ec1ec932038dc6d42bb761d}{c\+Sec\+To\+Milli\+Sec}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em ミリ秒 -\/\texorpdfstring{$>$}{>} 秒に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_gaf7990d694ca6a82b76948e1879c3c8f4}{halloween::\+math::\+c\+Micro\+Sec\+To\+Sec}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_gad300ffe21f9889016be67b338337fd5e}{c\+Sec\+To\+Micro\+Sec}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em マイクロ秒 -\/\texorpdfstring{$>$}{>} 秒に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_gab6707621e28a56ca027603851a73c796}{halloween::\+math::\+c\+Nano\+Sec\+To\+Sec}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_ga88ea35f08936d0550dec93fc16190fe6}{c\+Sec\+To\+Nano\+Sec}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em ナノ秒 -\/\texorpdfstring{$>$}{>} 秒に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_gaa30c0edb67715c12070b0763ff70c7c6}{halloween::\+math::\+c\+Sec\+ToH}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_ga107e2ca17abd838cbc0232e24db96bdf}{c\+HTo\+Sec}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em 秒 -\/\texorpdfstring{$>$}{>} 時間に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_ga0a04d8f67a6b01bec72075a2787721e1}{halloween::\+math::\+c\+Sec\+To\+Min}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_ga9f3aca6a2805ec6c7bf469668d9e5fb9}{c\+Min\+To\+Sec}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em 秒 -\/\texorpdfstring{$>$}{>} 分に変換するための係数です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+
+
+\label{group___math_time_doc-typedef-members}
+\Hypertarget{group___math_time_doc-typedef-members}
+\doxysubsection{型定義詳解}
+\Hypertarget{group___math_time_ga11a0405b8175b3aacbf17248ddf455d1}\index{時間@{時間}!DeltaTimed@{DeltaTimed}}
+\index{DeltaTimed@{DeltaTimed}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{DeltaTimed}{DeltaTimed}}
+{\footnotesize\ttfamily \label{group___math_time_ga11a0405b8175b3aacbf17248ddf455d1} 
+using \doxymbox{\hyperlink{group___math_time_ga11a0405b8175b3aacbf17248ddf455d1}{halloween::\+math::\+\+Delta\+Timed}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{Delta\+Time}}$<$double$>$}
+
+\Hypertarget{group___math_time_ga779a304b59994367557343a37c337013}\index{時間@{時間}!DeltaTimef@{DeltaTimef}}
+\index{DeltaTimef@{DeltaTimef}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{DeltaTimef}{DeltaTimef}}
+{\footnotesize\ttfamily \label{group___math_time_ga779a304b59994367557343a37c337013} 
+using \doxymbox{\hyperlink{group___math_time_ga779a304b59994367557343a37c337013}{halloween::\+math::\+\+Delta\+Timef}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{Delta\+Time}}$<$float$>$}
+
+\Hypertarget{group___math_time_ga12d9bf873469b70edee597461b783aef}\index{時間@{時間}!DeltaTimeld@{DeltaTimeld}}
+\index{DeltaTimeld@{DeltaTimeld}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{DeltaTimeld}{DeltaTimeld}}
+{\footnotesize\ttfamily \label{group___math_time_ga12d9bf873469b70edee597461b783aef} 
+using \doxymbox{\hyperlink{group___math_time_ga12d9bf873469b70edee597461b783aef}{halloween::\+math::\+\+Delta\+Timeld}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{Delta\+Time}}$<$long double$>$}
+
+\Hypertarget{group___math_time_ga518ea56cba0689cdeab25c6029f3095a}\index{時間@{時間}!FrameCounterd@{FrameCounterd}}
+\index{FrameCounterd@{FrameCounterd}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{FrameCounterd}{FrameCounterd}}
+{\footnotesize\ttfamily \label{group___math_time_ga518ea56cba0689cdeab25c6029f3095a} 
+using \doxymbox{\hyperlink{group___math_time_ga518ea56cba0689cdeab25c6029f3095a}{halloween::\+math::\+\+Frame\+Counterd}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter}{Frame\+Counter}}$<$double$>$}
+
+\Hypertarget{group___math_time_ga1e0518e468b6764154729843752eab84}\index{時間@{時間}!FrameCounterf@{FrameCounterf}}
+\index{FrameCounterf@{FrameCounterf}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{FrameCounterf}{FrameCounterf}}
+{\footnotesize\ttfamily \label{group___math_time_ga1e0518e468b6764154729843752eab84} 
+using \doxymbox{\hyperlink{group___math_time_ga1e0518e468b6764154729843752eab84}{halloween::\+math::\+\+Frame\+Counterf}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter}{Frame\+Counter}}$<$float$>$}
+
+\Hypertarget{group___math_time_gaeb2ed6975054ac6ce25b705864895d40}\index{時間@{時間}!FrameCounterld@{FrameCounterld}}
+\index{FrameCounterld@{FrameCounterld}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{FrameCounterld}{FrameCounterld}}
+{\footnotesize\ttfamily \label{group___math_time_gaeb2ed6975054ac6ce25b705864895d40} 
+using \doxymbox{\hyperlink{group___math_time_gaeb2ed6975054ac6ce25b705864895d40}{halloween::\+math::\+\+Frame\+Counterld}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter}{Frame\+Counter}}$<$long double$>$}
+
+\Hypertarget{group___math_time_gaea9eea6dee7ba739177461c418bdee92}\index{時間@{時間}!Framei@{Framei}}
+\index{Framei@{Framei}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{Framei}{Framei}}
+{\footnotesize\ttfamily \label{group___math_time_gaea9eea6dee7ba739177461c418bdee92} 
+using \doxymbox{\hyperlink{group___math_time_gaea9eea6dee7ba739177461c418bdee92}{halloween::\+math::\+\+Framei}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame}{Frame}}$<$std::\+int32\+\_\+t$>$}
+
+\Hypertarget{group___math_time_ga6a8b19f69fdea22d2408748fd230e0dc}\index{時間@{時間}!Framell@{Framell}}
+\index{Framell@{Framell}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{Framell}{Framell}}
+{\footnotesize\ttfamily \label{group___math_time_ga6a8b19f69fdea22d2408748fd230e0dc} 
+using \doxymbox{\hyperlink{group___math_time_ga6a8b19f69fdea22d2408748fd230e0dc}{halloween::\+math::\+\+Framell}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame}{Frame}}$<$std::\+int64\+\_\+t$>$}
+
+\Hypertarget{group___math_time_ga43854eb4fe529b8b7c7e6973b5705cb9}\index{時間@{時間}!FrameTimed@{FrameTimed}}
+\index{FrameTimed@{FrameTimed}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{FrameTimed}{FrameTimed}}
+{\footnotesize\ttfamily \label{group___math_time_ga43854eb4fe529b8b7c7e6973b5705cb9} 
+using \doxymbox{\hyperlink{group___math_time_ga43854eb4fe529b8b7c7e6973b5705cb9}{halloween::\+math::\+\+Frame\+Timed}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{Frame\+Time}}$<$double$>$}
+
+\Hypertarget{group___math_time_ga5ff3940468afa910d0bac541110ca12a}\index{時間@{時間}!FrameTimef@{FrameTimef}}
+\index{FrameTimef@{FrameTimef}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{FrameTimef}{FrameTimef}}
+{\footnotesize\ttfamily \label{group___math_time_ga5ff3940468afa910d0bac541110ca12a} 
+using \doxymbox{\hyperlink{group___math_time_ga5ff3940468afa910d0bac541110ca12a}{halloween::\+math::\+\+Frame\+Timef}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{Frame\+Time}}$<$float$>$}
+
+\Hypertarget{group___math_time_gacab42b95ca38c46fda75fb4c65c2c539}\index{時間@{時間}!FrameTimeld@{FrameTimeld}}
+\index{FrameTimeld@{FrameTimeld}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{FrameTimeld}{FrameTimeld}}
+{\footnotesize\ttfamily \label{group___math_time_gacab42b95ca38c46fda75fb4c65c2c539} 
+using \doxymbox{\hyperlink{group___math_time_gacab42b95ca38c46fda75fb4c65c2c539}{halloween::\+math::\+\+Frame\+Timeld}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{Frame\+Time}}$<$long double$>$}
+
+\Hypertarget{group___math_time_ga03f41e01bb1e85834422b2782865010a}\index{時間@{時間}!Frameu@{Frameu}}
+\index{Frameu@{Frameu}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{Frameu}{Frameu}}
+{\footnotesize\ttfamily \label{group___math_time_ga03f41e01bb1e85834422b2782865010a} 
+using \doxymbox{\hyperlink{group___math_time_ga03f41e01bb1e85834422b2782865010a}{halloween::\+math::\+\+Frameu}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame}{Frame}}$<$std::\+uint32\+\_\+t$>$}
+
+\Hypertarget{group___math_time_ga2483a04077b7101a58becf12604ae0f8}\index{時間@{時間}!Frameull@{Frameull}}
+\index{Frameull@{Frameull}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{Frameull}{Frameull}}
+{\footnotesize\ttfamily \label{group___math_time_ga2483a04077b7101a58becf12604ae0f8} 
+using \doxymbox{\hyperlink{group___math_time_ga2483a04077b7101a58becf12604ae0f8}{halloween::\+math::\+\+Frameull}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame}{Frame}}$<$std::\+uint64\+\_\+t$>$}
+
+
+
+\label{group___math_time_doc-var-members}
+\Hypertarget{group___math_time_doc-var-members}
+\doxysubsection{変数詳解}
+\Hypertarget{group___math_time_ga107e2ca17abd838cbc0232e24db96bdf}\index{時間@{時間}!cHToSec@{cHToSec}}
+\index{cHToSec@{cHToSec}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{cHToSec}{cHToSec}}
+{\footnotesize\ttfamily \label{group___math_time_ga107e2ca17abd838cbc0232e24db96bdf} 
+template$<$Arithmetic T$>$ \\
+T halloween::\+math::\+c\+HTo\+Sec = static\+\_\+cast$<$T$>$(60 \texorpdfstring{$\ast$}{*} 60)\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+
+
+
+時間 -\/\texorpdfstring{$>$}{>} 秒に変換するための係数です。 
+
+\Hypertarget{group___math_time_gaf7990d694ca6a82b76948e1879c3c8f4}\index{時間@{時間}!cMicroSecToSec@{cMicroSecToSec}}
+\index{cMicroSecToSec@{cMicroSecToSec}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{cMicroSecToSec}{cMicroSecToSec}}
+{\footnotesize\ttfamily \label{group___math_time_gaf7990d694ca6a82b76948e1879c3c8f4} 
+template$<$Arithmetic T$>$ \\
+T halloween::\+math::\+c\+Micro\+Sec\+To\+Sec = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_gad300ffe21f9889016be67b338337fd5e}{c\+Sec\+To\+Micro\+Sec}}$<$T$>$\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+
+
+
+マイクロ秒 -\/\texorpdfstring{$>$}{>} 秒に変換するための係数です。 
+
+\Hypertarget{group___math_time_ga0bee7df4e64e2e0b361d3ed7a5da32e6}\index{時間@{時間}!cMilliSecToSec@{cMilliSecToSec}}
+\index{cMilliSecToSec@{cMilliSecToSec}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{cMilliSecToSec}{cMilliSecToSec}}
+{\footnotesize\ttfamily \label{group___math_time_ga0bee7df4e64e2e0b361d3ed7a5da32e6} 
+template$<$Arithmetic T$>$ \\
+T halloween::\+math::\+c\+Milli\+Sec\+To\+Sec = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_gab8774cd55ec1ec932038dc6d42bb761d}{c\+Sec\+To\+Milli\+Sec}}$<$T$>$\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+
+
+
+ミリ秒 -\/\texorpdfstring{$>$}{>} 秒に変換するための係数です。 
+
+\Hypertarget{group___math_time_ga9f3aca6a2805ec6c7bf469668d9e5fb9}\index{時間@{時間}!cMinToSec@{cMinToSec}}
+\index{cMinToSec@{cMinToSec}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{cMinToSec}{cMinToSec}}
+{\footnotesize\ttfamily \label{group___math_time_ga9f3aca6a2805ec6c7bf469668d9e5fb9} 
+template$<$Arithmetic T$>$ \\
+T halloween::\+math::\+c\+Min\+To\+Sec = static\+\_\+cast$<$T$>$(60)\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+
+
+
+分 -\/\texorpdfstring{$>$}{>} 秒に変換するための係数です。 
+
+\Hypertarget{group___math_time_gab6707621e28a56ca027603851a73c796}\index{時間@{時間}!cNanoSecToSec@{cNanoSecToSec}}
+\index{cNanoSecToSec@{cNanoSecToSec}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{cNanoSecToSec}{cNanoSecToSec}}
+{\footnotesize\ttfamily \label{group___math_time_gab6707621e28a56ca027603851a73c796} 
+template$<$Arithmetic T$>$ \\
+T halloween::\+math::\+c\+Nano\+Sec\+To\+Sec = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_ga88ea35f08936d0550dec93fc16190fe6}{c\+Sec\+To\+Nano\+Sec}}$<$T$>$\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+
+
+
+ナノ秒 -\/\texorpdfstring{$>$}{>} 秒に変換するための係数です。 
+
+\Hypertarget{group___math_time_gaa30c0edb67715c12070b0763ff70c7c6}\index{時間@{時間}!cSecToH@{cSecToH}}
+\index{cSecToH@{cSecToH}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{cSecToH}{cSecToH}}
+{\footnotesize\ttfamily \label{group___math_time_gaa30c0edb67715c12070b0763ff70c7c6} 
+template$<$Arithmetic T$>$ \\
+T halloween::\+math::\+c\+Sec\+ToH = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_ga107e2ca17abd838cbc0232e24db96bdf}{c\+HTo\+Sec}}$<$T$>$\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+
+
+
+秒 -\/\texorpdfstring{$>$}{>} 時間に変換するための係数です。 
+
+\Hypertarget{group___math_time_gad300ffe21f9889016be67b338337fd5e}\index{時間@{時間}!cSecToMicroSec@{cSecToMicroSec}}
+\index{cSecToMicroSec@{cSecToMicroSec}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{cSecToMicroSec}{cSecToMicroSec}}
+{\footnotesize\ttfamily \label{group___math_time_gad300ffe21f9889016be67b338337fd5e} 
+template$<$Arithmetic T$>$ \\
+T halloween::\+math::\+c\+Sec\+To\+Micro\+Sec = static\+\_\+cast$<$T$>$(1\textquotesingle{}000\textquotesingle{}000)\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+
+
+
+秒 -\/\texorpdfstring{$>$}{>} マイクロ秒に変換するための係数です。 
+
+\Hypertarget{group___math_time_gab8774cd55ec1ec932038dc6d42bb761d}\index{時間@{時間}!cSecToMilliSec@{cSecToMilliSec}}
+\index{cSecToMilliSec@{cSecToMilliSec}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{cSecToMilliSec}{cSecToMilliSec}}
+{\footnotesize\ttfamily \label{group___math_time_gab8774cd55ec1ec932038dc6d42bb761d} 
+template$<$Arithmetic T$>$ \\
+T halloween::\+math::\+c\+Sec\+To\+Milli\+Sec = static\+\_\+cast$<$T$>$(1\textquotesingle{}000)\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+
+
+
+秒 -\/\texorpdfstring{$>$}{>} ミリ秒に変換するための係数です。 
+
+\Hypertarget{group___math_time_ga0a04d8f67a6b01bec72075a2787721e1}\index{時間@{時間}!cSecToMin@{cSecToMin}}
+\index{cSecToMin@{cSecToMin}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{cSecToMin}{cSecToMin}}
+{\footnotesize\ttfamily \label{group___math_time_ga0a04d8f67a6b01bec72075a2787721e1} 
+template$<$Arithmetic T$>$ \\
+T halloween::\+math::\+c\+Sec\+To\+Min = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_ga9f3aca6a2805ec6c7bf469668d9e5fb9}{c\+Min\+To\+Sec}}$<$T$>$\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+
+
+
+秒 -\/\texorpdfstring{$>$}{>} 分に変換するための係数です。 
+
+\Hypertarget{group___math_time_ga88ea35f08936d0550dec93fc16190fe6}\index{時間@{時間}!cSecToNanoSec@{cSecToNanoSec}}
+\index{cSecToNanoSec@{cSecToNanoSec}!時間@{時間}}
+\doxysubsubsection{\texorpdfstring{cSecToNanoSec}{cSecToNanoSec}}
+{\footnotesize\ttfamily \label{group___math_time_ga88ea35f08936d0550dec93fc16190fe6} 
+template$<$Arithmetic T$>$ \\
+T halloween::\+math::\+c\+Sec\+To\+Nano\+Sec = static\+\_\+cast$<$T$>$(1\textquotesingle{}000\textquotesingle{}000\textquotesingle{}000)\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+
+
+
+秒 -\/\texorpdfstring{$>$}{>} ナノ秒に変換するための係数です。 
+

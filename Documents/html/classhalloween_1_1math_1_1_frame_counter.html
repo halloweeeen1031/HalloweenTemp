@@ -116,7 +116,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classhalloween
 </div>
 
 <div class="header">
-  <div class="headertitle"><div class="title">halloween::math::FrameCounter&lt; T &gt; クラステンプレート<span class="mlabels"><span class="mlabel final">final</span></span></div></div>
+  <div class="headertitle"><div class="title">halloween::math::FrameCounter&lt; T &gt; クラステンプレート<span class="mlabels"><span class="mlabel final">final</span></span><div class="ingroups"><a class="el" href="group___math_time.html">時間</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -127,9 +127,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classhalloween
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 公開型</h2></td></tr>
-<tr class="memitem:a66f7299dfecfe9995ef5124abf0010a0" id="r_a66f7299dfecfe9995ef5124abf0010a0"><td class="memItemLeft"><a id="a66f7299dfecfe9995ef5124abf0010a0" name="a66f7299dfecfe9995ef5124abf0010a0"></a>
-using&#160;</td><td class="memItemRight"><b>ValueType</b> = T</td></tr>
-<tr class="memdesc:a66f7299dfecfe9995ef5124abf0010a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">値の型です。 <br /></td></tr>
+<tr class="memitem:a66f7299dfecfe9995ef5124abf0010a0" id="r_a66f7299dfecfe9995ef5124abf0010a0"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a66f7299dfecfe9995ef5124abf0010a0">ValueType</a> = T</td></tr>
+<tr class="memdesc:a66f7299dfecfe9995ef5124abf0010a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">値の型です。  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 公開メンバ関数</h2></td></tr>
@@ -173,7 +172,26 @@ class halloween::math::FrameCounter&lt; T &gt;</div><p>経過フレーム数を�
   </table>
   </dd>
 </dl>
-</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">構築子と解体子</h2>
+</div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">型定義メンバ詳解</h2>
+<a id="a66f7299dfecfe9995ef5124abf0010a0" name="a66f7299dfecfe9995ef5124abf0010a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a66f7299dfecfe9995ef5124abf0010a0">&#9670;&#160;</a></span>ValueType</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classhalloween_1_1math_1_1_frame_counter.html">halloween::math::FrameCounter</a>&lt; T &gt;::ValueType = T</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>値の型です。 </p>
+
+</div>
+</div>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">構築子と解体子</h2>
 <a id="aa1cad1ab12812b8c748c21d7308b0cca" name="aa1cad1ab12812b8c748c21d7308b0cca"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa1cad1ab12812b8c748c21d7308b0cca">&#9670;&#160;</a></span>FrameCounter() <span class="overload">[1/2]</span></h2>
 
@@ -234,7 +252,7 @@ template&lt;std::integral U&gt; </div>
 <p>コンストラクタです。 </p>
 <dl class="tparams"><dt>テンプレート引数</dt><dd>
   <table class="tparams">
-    <tr><td class="paramname">U</td><td>整数型です。 </td></tr>
+    <tr><td class="paramname">U</td><td>整数型です。</td></tr>
   </table>
   </dd>
 </dl>
@@ -276,6 +294,12 @@ template&lt;std::integral U&gt; </div>
 </div><div class="memdoc">
 
 <p>フレーム数を加算します。 </p>
+<dl class="tparams"><dt>テンプレート引数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">U</td><td>整数型です。</td></tr>
+  </table>
+  </dd>
+</dl>
 <dl class="params"><dt>引数</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">f</td><td>加算するフレーム数です。 </td></tr>
@@ -313,7 +337,19 @@ template&lt;std::integral U&gt; </div>
 </div><div class="memdoc">
 
 <p>指定フレーム数を過ぎているか取得します。 </p>
-<dl class="section return"><dt>戻り値</dt><dd>経過フレーム数が引数 f より大きい場合は true 、それ以外の場合は false を返します。 </dd></dl>
+<dl class="tparams"><dt>テンプレート引数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">U</td><td>整数型です。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>戻り値</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">true</td><td>経過フレーム数が引数 f より大きいです。 </td></tr>
+    <tr><td class="paramname">false</td><td>経過フレーム数が引数 f 以下です。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -345,7 +381,19 @@ template&lt;std::integral U&gt; </div>
 </div><div class="memdoc">
 
 <p>指定フレーム数を経過しているか取得します。 </p>
-<dl class="section return"><dt>戻り値</dt><dd>経過フレーム数が引数 f 以上の場合は true 、それ以外の場合は false を返します。 </dd></dl>
+<dl class="tparams"><dt>テンプレート引数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">U</td><td>整数型です。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>戻り値</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">true</td><td>経過フレーム数が引数 f 以上です。 </td></tr>
+    <tr><td class="paramname">false</td><td>経過フレーム数が引数 f より小さいです。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -377,7 +425,19 @@ template&lt;std::integral U&gt; </div>
 </div><div class="memdoc">
 
 <p>指定フレーム数を経過していないか取得します。 </p>
-<dl class="section return"><dt>戻り値</dt><dd>経過フレーム数が引数 f より小さい場合は true 、それ以外の場合は false を返します。 </dd></dl>
+<dl class="tparams"><dt>テンプレート引数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">U</td><td>整数型です。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>戻り値</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">true</td><td>経過フレーム数が引数 f より小さいです。 </td></tr>
+    <tr><td class="paramname">false</td><td>経過フレーム数が引数 f 以上です。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -409,7 +469,19 @@ template&lt;std::integral U&gt; </div>
 </div><div class="memdoc">
 
 <p>指定フレーム数が経過していない、または丁度経過したか取得します。 </p>
-<dl class="section return"><dt>戻り値</dt><dd>経過フレーム数が引数 f 以下の場合は true 、それ以外の場合は false を返します。 </dd></dl>
+<dl class="tparams"><dt>テンプレート引数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">U</td><td>整数型です。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>戻り値</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">true</td><td>経過フレーム数が引数 f 以下です。 </td></tr>
+    <tr><td class="paramname">false</td><td>経過フレーム数が引数 f より大きいです。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -439,7 +511,13 @@ template&lt;std::floating_point T&gt; </div>
 </div><div class="memdoc">
 
 <p>経過フレーム数がゼロか取得します。 </p>
-<dl class="section return"><dt>戻り値</dt><dd>経過フレーム数がゼロの場合は true 、それ以外の場合は false を返します。 </dd></dl>
+<dl class="retval"><dt>戻り値</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">true</td><td>経過フレーム数が 0 です。 </td></tr>
+    <tr><td class="paramname">false</td><td>経過フレーム数が 0 以外の値です。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -501,6 +579,12 @@ template&lt;std::integral U&gt; </div>
 </div><div class="memdoc">
 
 <p>フレーム数を設定します。 </p>
+<dl class="tparams"><dt>テンプレート引数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">U</td><td>整数型です。</td></tr>
+  </table>
+  </dd>
+</dl>
 <dl class="params"><dt>引数</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">f</td><td>設定するフレーム数です。 </td></tr>
@@ -538,6 +622,12 @@ template&lt;std::integral U&gt; </div>
 </div><div class="memdoc">
 
 <p>フレーム数を減算します。 </p>
+<dl class="tparams"><dt>テンプレート引数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">U</td><td>整数型です。</td></tr>
+  </table>
+  </dd>
+</dl>
 <dl class="params"><dt>引数</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">f</td><td>減算するフレーム数です。 </td></tr>
@@ -560,7 +650,7 @@ template&lt;std::integral U&gt; </div>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><b>halloween</b></li><li class="navelem"><b>math</b></li><li class="navelem"><a href="classhalloween_1_1math_1_1_frame_counter.html">FrameCounter</a></li>
+    <li class="navelem"><a href="namespacehalloween.html">halloween</a></li><li class="navelem"><a href="namespacehalloween_1_1math.html">math</a></li><li class="navelem"><a href="classhalloween_1_1math_1_1_frame_counter.html">FrameCounter</a></li>
     <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
   </ul>
 </div>

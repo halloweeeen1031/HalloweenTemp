@@ -12,11 +12,9 @@
 \doxysubsubsection*{公開型}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{classhalloween_1_1math_1_1_frame_a859e8e7e62e1ae6a4fc21c61d3b4636c}\label{classhalloween_1_1math_1_1_frame_a859e8e7e62e1ae6a4fc21c61d3b4636c} 
-using {\bfseries Value\+Type} = T
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_a859e8e7e62e1ae6a4fc21c61d3b4636c}{Value\+Type}} = T
 \begin{DoxyCompactList}\small\item\em 値の型です。 \end{DoxyCompactList}\item 
-\Hypertarget{classhalloween_1_1math_1_1_frame_a998bda910aa022b0f0d65c25a7b4a1a4}\label{classhalloween_1_1math_1_1_frame_a998bda910aa022b0f0d65c25a7b4a1a4} 
-using {\bfseries Scaler} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_a859e8e7e62e1ae6a4fc21c61d3b4636c}{Value\+Type}}
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_a998bda910aa022b0f0d65c25a7b4a1a4}{Scaler}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_a859e8e7e62e1ae6a4fc21c61d3b4636c}{Value\+Type}}
 \begin{DoxyCompactList}\small\item\em スカラーの型です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{公開メンバ関数}
 \begin{DoxyCompactItemize}
@@ -65,6 +63,33 @@ class halloween::\+math::\+\+Frame$<$ T $>$}
 \end{DoxyTemplParams}
 
 
+\label{classhalloween_1_1math_1_1_frame_doc-typedef-members}
+\Hypertarget{classhalloween_1_1math_1_1_frame_doc-typedef-members}
+\doxysubsection{型定義メンバ詳解}
+\Hypertarget{classhalloween_1_1math_1_1_frame_a998bda910aa022b0f0d65c25a7b4a1a4}\index{halloween::math::Frame$<$ T $>$@{halloween::math::Frame$<$ T $>$}!Scaler@{Scaler}}
+\index{Scaler@{Scaler}!halloween::math::Frame$<$ T $>$@{halloween::math::Frame$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Scaler}{Scaler}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_frame_a998bda910aa022b0f0d65c25a7b4a1a4} 
+template$<$std::\+integral T$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame}{halloween::\+math::\+\+Frame}}$<$ T $>$::\+\+Scaler = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_a859e8e7e62e1ae6a4fc21c61d3b4636c}{Value\+Type}}}
+
+
+
+スカラーの型です。 
+
+\Hypertarget{classhalloween_1_1math_1_1_frame_a859e8e7e62e1ae6a4fc21c61d3b4636c}\index{halloween::math::Frame$<$ T $>$@{halloween::math::Frame$<$ T $>$}!ValueType@{ValueType}}
+\index{ValueType@{ValueType}!halloween::math::Frame$<$ T $>$@{halloween::math::Frame$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{ValueType}{ValueType}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_frame_a859e8e7e62e1ae6a4fc21c61d3b4636c} 
+template$<$std::\+integral T$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame}{halloween::\+math::\+\+Frame}}$<$ T $>$::\+\+Value\+Type = T}
+
+
+
+値の型です。 
+
+
+
 \label{classhalloween_1_1math_1_1_frame_doc-constructors}
 \Hypertarget{classhalloween_1_1math_1_1_frame_doc-constructors}
 \doxysubsection{構築子と解体子}
@@ -111,9 +136,13 @@ bool \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame}{halloween::\+math::\
 
 ゼロか取得します。 
 
-\begin{DoxyReturn}{戻り値}
-フレーム数がゼロの場合は true 、それ以外の場合は false を返します。 
-\end{DoxyReturn}
+
+\begin{DoxyRetVals}{戻り値}
+{\em true} & フレーム数が 0 です。 \\
+\hline
+{\em false} & フレーム数が 0 以外の値です。 \\
+\hline
+\end{DoxyRetVals}
 \Hypertarget{classhalloween_1_1math_1_1_frame_a52e65d59d2167a0ba80e0bd1ba5a6b04}\index{halloween::math::Frame$<$ T $>$@{halloween::math::Frame$<$ T $>$}!operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}}
 \index{operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}!halloween::math::Frame$<$ T $>$@{halloween::math::Frame$<$ T $>$}}
 \doxysubsubsection{\texorpdfstring{operator\texorpdfstring{$\ast$}{*}()}{operator*()}}
@@ -127,7 +156,7 @@ template$<$std::\+integral T$>$ \\
 
 
 \begin{DoxyParams}[1]{引数}
-\doxymbox{\texttt{in}}  & {\em scaler} & 乗算するフレーム数です。 \\
+\doxymbox{\texttt{in}}  & {\em scaler} & 乗算するスカラ値です。\\
 \hline
 \end{DoxyParams}
 \begin{DoxyReturn}{戻り値}
@@ -146,7 +175,7 @@ template$<$std::\+integral T$>$ \\
 
 
 \begin{DoxyParams}[1]{引数}
-\doxymbox{\texttt{in}}  & {\em scaler} & 乗算するフレーム数です。 \\
+\doxymbox{\texttt{in}}  & {\em scaler} & 乗算するスカラ値です。\\
 \hline
 \end{DoxyParams}
 \begin{DoxyReturn}{戻り値}
@@ -179,7 +208,7 @@ template$<$std::\+integral T$>$ \\
 
 
 \begin{DoxyParams}[1]{引数}
-\doxymbox{\texttt{in}}  & {\em f} & 加算するフレーム数です。 \\
+\doxymbox{\texttt{in}}  & {\em f} & 加算するフレーム数です。\\
 \hline
 \end{DoxyParams}
 \begin{DoxyReturn}{戻り値}
@@ -198,7 +227,7 @@ template$<$std::\+integral T$>$ \\
 
 
 \begin{DoxyParams}[1]{引数}
-\doxymbox{\texttt{in}}  & {\em f} & 加算するフレーム数です。 \\
+\doxymbox{\texttt{in}}  & {\em f} & 加算するフレーム数です。\\
 \hline
 \end{DoxyParams}
 \begin{DoxyReturn}{戻り値}
@@ -231,7 +260,7 @@ template$<$std::\+integral T$>$ \\
 
 
 \begin{DoxyParams}[1]{引数}
-\doxymbox{\texttt{in}}  & {\em f} & 減算するフレーム数です。 \\
+\doxymbox{\texttt{in}}  & {\em f} & 減算するフレーム数です。\\
 \hline
 \end{DoxyParams}
 \begin{DoxyReturn}{戻り値}
@@ -250,7 +279,7 @@ template$<$std::\+integral T$>$ \\
 
 
 \begin{DoxyParams}[1]{引数}
-\doxymbox{\texttt{in}}  & {\em f} & 減算するフレーム数です。 \\
+\doxymbox{\texttt{in}}  & {\em f} & 減算するフレーム数です。\\
 \hline
 \end{DoxyParams}
 \begin{DoxyReturn}{戻り値}
@@ -269,9 +298,12 @@ template$<$std::\+integral T$>$ \\
 
 
 \begin{DoxyParams}[1]{引数}
-\doxymbox{\texttt{in}}  & {\em scaler} & 除算するフレーム数です。 \\
+\doxymbox{\texttt{in}}  & {\em scaler} & 除算するスカラ値です。\\
 \hline
 \end{DoxyParams}
+\begin{DoxyPrecond}{事前条件}
+引数 scaler は 0 以外の値を指定してください。
+\end{DoxyPrecond}
 \begin{DoxyReturn}{戻り値}
 除算結果のフレーム数を返します。 
 \end{DoxyReturn}
@@ -288,9 +320,12 @@ template$<$std::\+integral T$>$ \\
 
 
 \begin{DoxyParams}[1]{引数}
-\doxymbox{\texttt{in}}  & {\em scaler} & 除算するフレーム数です。 \\
+\doxymbox{\texttt{in}}  & {\em scaler} & 除算するスカラ値です。\\
 \hline
 \end{DoxyParams}
+\begin{DoxyPrecond}{事前条件}
+引数 scaler は 0 以外の値を指定してください。
+\end{DoxyPrecond}
 \begin{DoxyReturn}{戻り値}
 除算結果の自身の参照を返します。 
 \end{DoxyReturn}
@@ -307,7 +342,7 @@ auto \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame}{halloween::\+math::\
 
 
 \begin{DoxyParams}[1]{引数}
-\doxymbox{\texttt{in}}  & {\em other} & 比較対象です。 \\
+\doxymbox{\texttt{in}}  & {\em other} & 比較対象です。\\
 \hline
 \end{DoxyParams}
 \begin{DoxyReturn}{戻り値}

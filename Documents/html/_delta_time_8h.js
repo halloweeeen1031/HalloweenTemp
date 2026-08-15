@@ -1,9 +1,6 @@
 var _delta_time_8h =
 [
-    [ "halloween::math::MilliSecondUnitTag", "structhalloween_1_1math_1_1_milli_second_unit_tag.html", "structhalloween_1_1math_1_1_milli_second_unit_tag" ],
-    [ "halloween::math::MicroSecondUnitTag", "structhalloween_1_1math_1_1_micro_second_unit_tag.html", "structhalloween_1_1math_1_1_micro_second_unit_tag" ],
-    [ "halloween::math::NanoSecondUnitTag", "structhalloween_1_1math_1_1_nano_second_unit_tag.html", "structhalloween_1_1math_1_1_nano_second_unit_tag" ],
-    [ "halloween::math::DeltaTime&lt; T &gt;", "classhalloween_1_1math_1_1_delta_time.html", "classhalloween_1_1math_1_1_delta_time" ],
-    [ "halloween::math::DeltaTimef", "_delta_time_8h.html#a779a304b59994367557343a37c337013", null ],
-    [ "halloween::math::cMilliSecondUnitTag", "_delta_time_8h.html#a2637ab92d27791929f513fd0f94044b3", null ]
+    [ "halloween::math::DeltaTimed", "group___math_time.html#ga11a0405b8175b3aacbf17248ddf455d1", null ],
+    [ "halloween::math::DeltaTimef", "group___math_time.html#ga779a304b59994367557343a37c337013", null ],
+    [ "halloween::math::DeltaTimeld", "group___math_time.html#ga12d9bf873469b70edee597461b783aef", null ]
 ];

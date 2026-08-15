@@ -1,7 +1,7 @@
 var annotated_dup =
 [
-    [ "halloween", null, [
-      [ "math", null, [
+    [ "halloween", "namespacehalloween.html", [
+      [ "math", "namespacehalloween_1_1math.html", [
         [ "DeltaTime", "classhalloween_1_1math_1_1_delta_time.html", "classhalloween_1_1math_1_1_delta_time" ],
         [ "Frame", "classhalloween_1_1math_1_1_frame.html", "classhalloween_1_1math_1_1_frame" ],
         [ "FrameCounter", "classhalloween_1_1math_1_1_frame_counter.html", "classhalloween_1_1math_1_1_frame_counter" ],
@@ -14,6 +14,7 @@ var annotated_dup =
         [ "Position2", "structhalloween_1_1math_1_1_position2.html", "structhalloween_1_1math_1_1_position2" ],
         [ "PositionTag", "structhalloween_1_1math_1_1_position_tag.html", "structhalloween_1_1math_1_1_position_tag" ],
         [ "Quaternion", "structhalloween_1_1math_1_1_quaternion.html", "structhalloween_1_1math_1_1_quaternion" ],
+        [ "SecondUnitTag", "structhalloween_1_1math_1_1_second_unit_tag.html", "structhalloween_1_1math_1_1_second_unit_tag" ],
         [ "Transform", "classhalloween_1_1math_1_1_transform.html", "classhalloween_1_1math_1_1_transform" ],
         [ "Vector2", "structhalloween_1_1math_1_1_vector2.html", "structhalloween_1_1math_1_1_vector2" ],
         [ "Vector4", "structhalloween_1_1math_1_1_vector4.html", "structhalloween_1_1math_1_1_vector4" ],

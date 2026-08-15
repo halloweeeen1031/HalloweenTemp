@@ -1,0 +1,645 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Halloween: 時間</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Halloween<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Halloween フレームワーク</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="検索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group___math_time.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">時間 </div></div>
+</div><!--header-->
+<div class="contents">
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+クラス</h2></td></tr>
+<tr class="memitem:halloween_3A_3Amath_3A_3ADeltaTime_3C_20T_20_3E" id="r_halloween_3A_3Amath_3A_3ADeltaTime_3C_20T_20_3E"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classhalloween_1_1math_1_1_delta_time.html">halloween::math::DeltaTime&lt; T &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">デルタタイムを表します。  <a href="classhalloween_1_1math_1_1_delta_time.html#details">[詳解]</a><br /></td></tr>
+<tr class="memitem:halloween_3A_3Amath_3A_3AFrame_3C_20T_20_3E" id="r_halloween_3A_3Amath_3A_3AFrame_3C_20T_20_3E"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classhalloween_1_1math_1_1_frame.html">halloween::math::Frame&lt; T &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">フレーム数を表します。  <a href="classhalloween_1_1math_1_1_frame.html#details">[詳解]</a><br /></td></tr>
+<tr class="memitem:halloween_3A_3Amath_3A_3AFrameCounter_3C_20T_20_3E" id="r_halloween_3A_3Amath_3A_3AFrameCounter_3C_20T_20_3E"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classhalloween_1_1math_1_1_frame_counter.html">halloween::math::FrameCounter&lt; T &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">経過フレーム数をカウントします。  <a href="classhalloween_1_1math_1_1_frame_counter.html#details">[詳解]</a><br /></td></tr>
+<tr class="memitem:halloween_3A_3Amath_3A_3AFrameTime_3C_20T_20_3E" id="r_halloween_3A_3Amath_3A_3AFrameTime_3C_20T_20_3E"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classhalloween_1_1math_1_1_frame_time.html">halloween::math::FrameTime&lt; T &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">フレーム時間を表します。  <a href="classhalloween_1_1math_1_1_frame_time.html#details">[詳解]</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+型定義</h2></td></tr>
+<tr class="memitem:ga779a304b59994367557343a37c337013" id="r_ga779a304b59994367557343a37c337013"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ga779a304b59994367557343a37c337013">halloween::math::DeltaTimef</a> = <a class="el" href="classhalloween_1_1math_1_1_delta_time.html">DeltaTime</a>&lt;float&gt;</td></tr>
+<tr class="memitem:ga11a0405b8175b3aacbf17248ddf455d1" id="r_ga11a0405b8175b3aacbf17248ddf455d1"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ga11a0405b8175b3aacbf17248ddf455d1">halloween::math::DeltaTimed</a> = <a class="el" href="classhalloween_1_1math_1_1_delta_time.html">DeltaTime</a>&lt;double&gt;</td></tr>
+<tr class="memitem:ga12d9bf873469b70edee597461b783aef" id="r_ga12d9bf873469b70edee597461b783aef"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ga12d9bf873469b70edee597461b783aef">halloween::math::DeltaTimeld</a> = <a class="el" href="classhalloween_1_1math_1_1_delta_time.html">DeltaTime</a>&lt;long double&gt;</td></tr>
+<tr class="memitem:gaea9eea6dee7ba739177461c418bdee92" id="r_gaea9eea6dee7ba739177461c418bdee92"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#gaea9eea6dee7ba739177461c418bdee92">halloween::math::Framei</a> = <a class="el" href="classhalloween_1_1math_1_1_frame.html">Frame</a>&lt;std::int32_t&gt;</td></tr>
+<tr class="memitem:ga6a8b19f69fdea22d2408748fd230e0dc" id="r_ga6a8b19f69fdea22d2408748fd230e0dc"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ga6a8b19f69fdea22d2408748fd230e0dc">halloween::math::Framell</a> = <a class="el" href="classhalloween_1_1math_1_1_frame.html">Frame</a>&lt;std::int64_t&gt;</td></tr>
+<tr class="memitem:ga03f41e01bb1e85834422b2782865010a" id="r_ga03f41e01bb1e85834422b2782865010a"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ga03f41e01bb1e85834422b2782865010a">halloween::math::Frameu</a> = <a class="el" href="classhalloween_1_1math_1_1_frame.html">Frame</a>&lt;std::uint32_t&gt;</td></tr>
+<tr class="memitem:ga2483a04077b7101a58becf12604ae0f8" id="r_ga2483a04077b7101a58becf12604ae0f8"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ga2483a04077b7101a58becf12604ae0f8">halloween::math::Frameull</a> = <a class="el" href="classhalloween_1_1math_1_1_frame.html">Frame</a>&lt;std::uint64_t&gt;</td></tr>
+<tr class="memitem:ga1e0518e468b6764154729843752eab84" id="r_ga1e0518e468b6764154729843752eab84"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ga1e0518e468b6764154729843752eab84">halloween::math::FrameCounterf</a> = <a class="el" href="classhalloween_1_1math_1_1_frame_counter.html">FrameCounter</a>&lt;float&gt;</td></tr>
+<tr class="memitem:ga518ea56cba0689cdeab25c6029f3095a" id="r_ga518ea56cba0689cdeab25c6029f3095a"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ga518ea56cba0689cdeab25c6029f3095a">halloween::math::FrameCounterd</a> = <a class="el" href="classhalloween_1_1math_1_1_frame_counter.html">FrameCounter</a>&lt;double&gt;</td></tr>
+<tr class="memitem:gaeb2ed6975054ac6ce25b705864895d40" id="r_gaeb2ed6975054ac6ce25b705864895d40"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#gaeb2ed6975054ac6ce25b705864895d40">halloween::math::FrameCounterld</a> = <a class="el" href="classhalloween_1_1math_1_1_frame_counter.html">FrameCounter</a>&lt;long double&gt;</td></tr>
+<tr class="memitem:ga5ff3940468afa910d0bac541110ca12a" id="r_ga5ff3940468afa910d0bac541110ca12a"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ga5ff3940468afa910d0bac541110ca12a">halloween::math::FrameTimef</a> = <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">FrameTime</a>&lt;float&gt;</td></tr>
+<tr class="memitem:ga43854eb4fe529b8b7c7e6973b5705cb9" id="r_ga43854eb4fe529b8b7c7e6973b5705cb9"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ga43854eb4fe529b8b7c7e6973b5705cb9">halloween::math::FrameTimed</a> = <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">FrameTime</a>&lt;double&gt;</td></tr>
+<tr class="memitem:gacab42b95ca38c46fda75fb4c65c2c539" id="r_gacab42b95ca38c46fda75fb4c65c2c539"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#gacab42b95ca38c46fda75fb4c65c2c539">halloween::math::FrameTimeld</a> = <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">FrameTime</a>&lt;long double&gt;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+変数</h2></td></tr>
+<tr class="memitem:ga107e2ca17abd838cbc0232e24db96bdf" id="r_ga107e2ca17abd838cbc0232e24db96bdf"><td class="memTemplParams" colspan="2">template&lt;Arithmetic T&gt; </td></tr>
+<tr class="memitem:ga107e2ca17abd838cbc0232e24db96bdf template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="#ga107e2ca17abd838cbc0232e24db96bdf">halloween::math::cHToSec</a> = static_cast&lt;T&gt;(60 * 60)</td></tr>
+<tr class="memdesc:ga107e2ca17abd838cbc0232e24db96bdf"><td class="mdescLeft">&#160;</td><td class="mdescRight">時間 -&gt; 秒に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:ga9f3aca6a2805ec6c7bf469668d9e5fb9" id="r_ga9f3aca6a2805ec6c7bf469668d9e5fb9"><td class="memTemplParams" colspan="2">template&lt;Arithmetic T&gt; </td></tr>
+<tr class="memitem:ga9f3aca6a2805ec6c7bf469668d9e5fb9 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="#ga9f3aca6a2805ec6c7bf469668d9e5fb9">halloween::math::cMinToSec</a> = static_cast&lt;T&gt;(60)</td></tr>
+<tr class="memdesc:ga9f3aca6a2805ec6c7bf469668d9e5fb9"><td class="mdescLeft">&#160;</td><td class="mdescRight">分 -&gt; 秒に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:gab8774cd55ec1ec932038dc6d42bb761d" id="r_gab8774cd55ec1ec932038dc6d42bb761d"><td class="memTemplParams" colspan="2">template&lt;Arithmetic T&gt; </td></tr>
+<tr class="memitem:gab8774cd55ec1ec932038dc6d42bb761d template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="#gab8774cd55ec1ec932038dc6d42bb761d">halloween::math::cSecToMilliSec</a> = static_cast&lt;T&gt;(1'000)</td></tr>
+<tr class="memdesc:gab8774cd55ec1ec932038dc6d42bb761d"><td class="mdescLeft">&#160;</td><td class="mdescRight">秒 -&gt; ミリ秒に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:gad300ffe21f9889016be67b338337fd5e" id="r_gad300ffe21f9889016be67b338337fd5e"><td class="memTemplParams" colspan="2">template&lt;Arithmetic T&gt; </td></tr>
+<tr class="memitem:gad300ffe21f9889016be67b338337fd5e template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="#gad300ffe21f9889016be67b338337fd5e">halloween::math::cSecToMicroSec</a> = static_cast&lt;T&gt;(1'000'000)</td></tr>
+<tr class="memdesc:gad300ffe21f9889016be67b338337fd5e"><td class="mdescLeft">&#160;</td><td class="mdescRight">秒 -&gt; マイクロ秒に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:ga88ea35f08936d0550dec93fc16190fe6" id="r_ga88ea35f08936d0550dec93fc16190fe6"><td class="memTemplParams" colspan="2">template&lt;Arithmetic T&gt; </td></tr>
+<tr class="memitem:ga88ea35f08936d0550dec93fc16190fe6 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="#ga88ea35f08936d0550dec93fc16190fe6">halloween::math::cSecToNanoSec</a> = static_cast&lt;T&gt;(1'000'000'000)</td></tr>
+<tr class="memdesc:ga88ea35f08936d0550dec93fc16190fe6"><td class="mdescLeft">&#160;</td><td class="mdescRight">秒 -&gt; ナノ秒に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:ga0bee7df4e64e2e0b361d3ed7a5da32e6" id="r_ga0bee7df4e64e2e0b361d3ed7a5da32e6"><td class="memTemplParams" colspan="2">template&lt;Arithmetic T&gt; </td></tr>
+<tr class="memitem:ga0bee7df4e64e2e0b361d3ed7a5da32e6 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="#ga0bee7df4e64e2e0b361d3ed7a5da32e6">halloween::math::cMilliSecToSec</a> = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="#gab8774cd55ec1ec932038dc6d42bb761d">cSecToMilliSec</a>&lt;T&gt;</td></tr>
+<tr class="memdesc:ga0bee7df4e64e2e0b361d3ed7a5da32e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">ミリ秒 -&gt; 秒に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:gaf7990d694ca6a82b76948e1879c3c8f4" id="r_gaf7990d694ca6a82b76948e1879c3c8f4"><td class="memTemplParams" colspan="2">template&lt;Arithmetic T&gt; </td></tr>
+<tr class="memitem:gaf7990d694ca6a82b76948e1879c3c8f4 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="#gaf7990d694ca6a82b76948e1879c3c8f4">halloween::math::cMicroSecToSec</a> = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="#gad300ffe21f9889016be67b338337fd5e">cSecToMicroSec</a>&lt;T&gt;</td></tr>
+<tr class="memdesc:gaf7990d694ca6a82b76948e1879c3c8f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">マイクロ秒 -&gt; 秒に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:gab6707621e28a56ca027603851a73c796" id="r_gab6707621e28a56ca027603851a73c796"><td class="memTemplParams" colspan="2">template&lt;Arithmetic T&gt; </td></tr>
+<tr class="memitem:gab6707621e28a56ca027603851a73c796 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="#gab6707621e28a56ca027603851a73c796">halloween::math::cNanoSecToSec</a> = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="#ga88ea35f08936d0550dec93fc16190fe6">cSecToNanoSec</a>&lt;T&gt;</td></tr>
+<tr class="memdesc:gab6707621e28a56ca027603851a73c796"><td class="mdescLeft">&#160;</td><td class="mdescRight">ナノ秒 -&gt; 秒に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:gaa30c0edb67715c12070b0763ff70c7c6" id="r_gaa30c0edb67715c12070b0763ff70c7c6"><td class="memTemplParams" colspan="2">template&lt;Arithmetic T&gt; </td></tr>
+<tr class="memitem:gaa30c0edb67715c12070b0763ff70c7c6 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="#gaa30c0edb67715c12070b0763ff70c7c6">halloween::math::cSecToH</a> = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="#ga107e2ca17abd838cbc0232e24db96bdf">cHToSec</a>&lt;T&gt;</td></tr>
+<tr class="memdesc:gaa30c0edb67715c12070b0763ff70c7c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">秒 -&gt; 時間に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:ga0a04d8f67a6b01bec72075a2787721e1" id="r_ga0a04d8f67a6b01bec72075a2787721e1"><td class="memTemplParams" colspan="2">template&lt;Arithmetic T&gt; </td></tr>
+<tr class="memitem:ga0a04d8f67a6b01bec72075a2787721e1 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="#ga0a04d8f67a6b01bec72075a2787721e1">halloween::math::cSecToMin</a> = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="#ga9f3aca6a2805ec6c7bf469668d9e5fb9">cMinToSec</a>&lt;T&gt;</td></tr>
+<tr class="memdesc:ga0a04d8f67a6b01bec72075a2787721e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">秒 -&gt; 分に変換するための係数です。  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
+<div class="textblock"></div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">型定義詳解</h2>
+<a id="ga11a0405b8175b3aacbf17248ddf455d1" name="ga11a0405b8175b3aacbf17248ddf455d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga11a0405b8175b3aacbf17248ddf455d1">&#9670;&#160;</a></span>DeltaTimed</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ga11a0405b8175b3aacbf17248ddf455d1">halloween::math::DeltaTimed</a> = <a class="el" href="classhalloween_1_1math_1_1_delta_time.html">DeltaTime</a>&lt;double&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ga779a304b59994367557343a37c337013" name="ga779a304b59994367557343a37c337013"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga779a304b59994367557343a37c337013">&#9670;&#160;</a></span>DeltaTimef</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ga779a304b59994367557343a37c337013">halloween::math::DeltaTimef</a> = <a class="el" href="classhalloween_1_1math_1_1_delta_time.html">DeltaTime</a>&lt;float&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ga12d9bf873469b70edee597461b783aef" name="ga12d9bf873469b70edee597461b783aef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga12d9bf873469b70edee597461b783aef">&#9670;&#160;</a></span>DeltaTimeld</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ga12d9bf873469b70edee597461b783aef">halloween::math::DeltaTimeld</a> = <a class="el" href="classhalloween_1_1math_1_1_delta_time.html">DeltaTime</a>&lt;long double&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ga518ea56cba0689cdeab25c6029f3095a" name="ga518ea56cba0689cdeab25c6029f3095a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga518ea56cba0689cdeab25c6029f3095a">&#9670;&#160;</a></span>FrameCounterd</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ga518ea56cba0689cdeab25c6029f3095a">halloween::math::FrameCounterd</a> = <a class="el" href="classhalloween_1_1math_1_1_frame_counter.html">FrameCounter</a>&lt;double&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ga1e0518e468b6764154729843752eab84" name="ga1e0518e468b6764154729843752eab84"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1e0518e468b6764154729843752eab84">&#9670;&#160;</a></span>FrameCounterf</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ga1e0518e468b6764154729843752eab84">halloween::math::FrameCounterf</a> = <a class="el" href="classhalloween_1_1math_1_1_frame_counter.html">FrameCounter</a>&lt;float&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="gaeb2ed6975054ac6ce25b705864895d40" name="gaeb2ed6975054ac6ce25b705864895d40"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaeb2ed6975054ac6ce25b705864895d40">&#9670;&#160;</a></span>FrameCounterld</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#gaeb2ed6975054ac6ce25b705864895d40">halloween::math::FrameCounterld</a> = <a class="el" href="classhalloween_1_1math_1_1_frame_counter.html">FrameCounter</a>&lt;long double&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="gaea9eea6dee7ba739177461c418bdee92" name="gaea9eea6dee7ba739177461c418bdee92"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaea9eea6dee7ba739177461c418bdee92">&#9670;&#160;</a></span>Framei</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#gaea9eea6dee7ba739177461c418bdee92">halloween::math::Framei</a> = <a class="el" href="classhalloween_1_1math_1_1_frame.html">Frame</a>&lt;std::int32_t&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ga6a8b19f69fdea22d2408748fd230e0dc" name="ga6a8b19f69fdea22d2408748fd230e0dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6a8b19f69fdea22d2408748fd230e0dc">&#9670;&#160;</a></span>Framell</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ga6a8b19f69fdea22d2408748fd230e0dc">halloween::math::Framell</a> = <a class="el" href="classhalloween_1_1math_1_1_frame.html">Frame</a>&lt;std::int64_t&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ga43854eb4fe529b8b7c7e6973b5705cb9" name="ga43854eb4fe529b8b7c7e6973b5705cb9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga43854eb4fe529b8b7c7e6973b5705cb9">&#9670;&#160;</a></span>FrameTimed</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ga43854eb4fe529b8b7c7e6973b5705cb9">halloween::math::FrameTimed</a> = <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">FrameTime</a>&lt;double&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ga5ff3940468afa910d0bac541110ca12a" name="ga5ff3940468afa910d0bac541110ca12a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5ff3940468afa910d0bac541110ca12a">&#9670;&#160;</a></span>FrameTimef</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ga5ff3940468afa910d0bac541110ca12a">halloween::math::FrameTimef</a> = <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">FrameTime</a>&lt;float&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="gacab42b95ca38c46fda75fb4c65c2c539" name="gacab42b95ca38c46fda75fb4c65c2c539"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gacab42b95ca38c46fda75fb4c65c2c539">&#9670;&#160;</a></span>FrameTimeld</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#gacab42b95ca38c46fda75fb4c65c2c539">halloween::math::FrameTimeld</a> = <a class="el" href="classhalloween_1_1math_1_1_frame_time.html">FrameTime</a>&lt;long double&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ga03f41e01bb1e85834422b2782865010a" name="ga03f41e01bb1e85834422b2782865010a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga03f41e01bb1e85834422b2782865010a">&#9670;&#160;</a></span>Frameu</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ga03f41e01bb1e85834422b2782865010a">halloween::math::Frameu</a> = <a class="el" href="classhalloween_1_1math_1_1_frame.html">Frame</a>&lt;std::uint32_t&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ga2483a04077b7101a58becf12604ae0f8" name="ga2483a04077b7101a58becf12604ae0f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2483a04077b7101a58becf12604ae0f8">&#9670;&#160;</a></span>Frameull</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ga2483a04077b7101a58becf12604ae0f8">halloween::math::Frameull</a> = <a class="el" href="classhalloween_1_1math_1_1_frame.html">Frame</a>&lt;std::uint64_t&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">変数詳解</h2>
+<a id="ga107e2ca17abd838cbc0232e24db96bdf" name="ga107e2ca17abd838cbc0232e24db96bdf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga107e2ca17abd838cbc0232e24db96bdf">&#9670;&#160;</a></span>cHToSec</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Arithmetic T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T halloween::math::cHToSec = static_cast&lt;T&gt;(60 * 60)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>時間 -&gt; 秒に変換するための係数です。 </p>
+
+</div>
+</div>
+<a id="gaf7990d694ca6a82b76948e1879c3c8f4" name="gaf7990d694ca6a82b76948e1879c3c8f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf7990d694ca6a82b76948e1879c3c8f4">&#9670;&#160;</a></span>cMicroSecToSec</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Arithmetic T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T halloween::math::cMicroSecToSec = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="#gad300ffe21f9889016be67b338337fd5e">cSecToMicroSec</a>&lt;T&gt;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>マイクロ秒 -&gt; 秒に変換するための係数です。 </p>
+
+</div>
+</div>
+<a id="ga0bee7df4e64e2e0b361d3ed7a5da32e6" name="ga0bee7df4e64e2e0b361d3ed7a5da32e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0bee7df4e64e2e0b361d3ed7a5da32e6">&#9670;&#160;</a></span>cMilliSecToSec</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Arithmetic T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T halloween::math::cMilliSecToSec = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="#gab8774cd55ec1ec932038dc6d42bb761d">cSecToMilliSec</a>&lt;T&gt;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>ミリ秒 -&gt; 秒に変換するための係数です。 </p>
+
+</div>
+</div>
+<a id="ga9f3aca6a2805ec6c7bf469668d9e5fb9" name="ga9f3aca6a2805ec6c7bf469668d9e5fb9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9f3aca6a2805ec6c7bf469668d9e5fb9">&#9670;&#160;</a></span>cMinToSec</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Arithmetic T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T halloween::math::cMinToSec = static_cast&lt;T&gt;(60)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>分 -&gt; 秒に変換するための係数です。 </p>
+
+</div>
+</div>
+<a id="gab6707621e28a56ca027603851a73c796" name="gab6707621e28a56ca027603851a73c796"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab6707621e28a56ca027603851a73c796">&#9670;&#160;</a></span>cNanoSecToSec</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Arithmetic T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T halloween::math::cNanoSecToSec = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="#ga88ea35f08936d0550dec93fc16190fe6">cSecToNanoSec</a>&lt;T&gt;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>ナノ秒 -&gt; 秒に変換するための係数です。 </p>
+
+</div>
+</div>
+<a id="gaa30c0edb67715c12070b0763ff70c7c6" name="gaa30c0edb67715c12070b0763ff70c7c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa30c0edb67715c12070b0763ff70c7c6">&#9670;&#160;</a></span>cSecToH</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Arithmetic T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T halloween::math::cSecToH = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="#ga107e2ca17abd838cbc0232e24db96bdf">cHToSec</a>&lt;T&gt;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>秒 -&gt; 時間に変換するための係数です。 </p>
+
+</div>
+</div>
+<a id="gad300ffe21f9889016be67b338337fd5e" name="gad300ffe21f9889016be67b338337fd5e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad300ffe21f9889016be67b338337fd5e">&#9670;&#160;</a></span>cSecToMicroSec</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Arithmetic T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T halloween::math::cSecToMicroSec = static_cast&lt;T&gt;(1'000'000)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>秒 -&gt; マイクロ秒に変換するための係数です。 </p>
+
+</div>
+</div>
+<a id="gab8774cd55ec1ec932038dc6d42bb761d" name="gab8774cd55ec1ec932038dc6d42bb761d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab8774cd55ec1ec932038dc6d42bb761d">&#9670;&#160;</a></span>cSecToMilliSec</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Arithmetic T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T halloween::math::cSecToMilliSec = static_cast&lt;T&gt;(1'000)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>秒 -&gt; ミリ秒に変換するための係数です。 </p>
+
+</div>
+</div>
+<a id="ga0a04d8f67a6b01bec72075a2787721e1" name="ga0a04d8f67a6b01bec72075a2787721e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0a04d8f67a6b01bec72075a2787721e1">&#9670;&#160;</a></span>cSecToMin</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Arithmetic T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T halloween::math::cSecToMin = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="#ga9f3aca6a2805ec6c7bf469668d9e5fb9">cMinToSec</a>&lt;T&gt;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>秒 -&gt; 分に変換するための係数です。 </p>
+
+</div>
+</div>
+<a id="ga88ea35f08936d0550dec93fc16190fe6" name="ga88ea35f08936d0550dec93fc16190fe6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga88ea35f08936d0550dec93fc16190fe6">&#9670;&#160;</a></span>cSecToNanoSec</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;Arithmetic T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T halloween::math::cSecToNanoSec = static_cast&lt;T&gt;(1'000'000'000)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>秒 -&gt; ナノ秒に変換するための係数です。 </p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+</body>
+</html>
