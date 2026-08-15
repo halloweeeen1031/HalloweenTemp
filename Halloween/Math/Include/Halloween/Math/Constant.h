@@ -15,6 +15,11 @@
 //------------------------------------------------------------------------------
 namespace halloween::math {
 //------------------------------------------------------------------------------
+/*!
+ *  @addtogroup MathUnit 単位
+ *  @{
+ */
+//------------------------------------------------------------------------------
 template<Arithmetic T>
 inline constexpr T cZero = static_cast<T>(0); //!< ゼロです。
 //------------------------------------------------------------------------------
@@ -24,23 +29,36 @@ inline constexpr T cOne = static_cast<T>(1); //!< 単位値です。
 template<std::floating_point T>
 inline constexpr T cEpsilon = std::numeric_limits<T>::epsilon(); //!< イプシロンです。
 //------------------------------------------------------------------------------
-template<Arithmetic T>
-inline constexpr T cSecToMilliSec = static_cast<T>(1'000);
+/*! 
+ *  @} 
+ */
+//------------------------------------------------------------------------------
+/*!
+ *  @addtogroup MathTime 時間
+ *  @{
+ */
 //------------------------------------------------------------------------------
 template<Arithmetic T>
-inline constexpr T cSecToMicroSec = static_cast<T>(1'000'000);
+inline constexpr T cSecToMilliSec = static_cast<T>(1'000); //!< 秒 -> ミリ秒に変換するための係数です。
 //------------------------------------------------------------------------------
 template<Arithmetic T>
-inline constexpr T cSecToNanoSec = static_cast<T>(1'000'000'000);
+inline constexpr T cSecToMicroSec = static_cast<T>(1'000'000); //!< 秒 -> マイクロ秒に変換するための係数です。
 //------------------------------------------------------------------------------
 template<Arithmetic T>
-inline constexpr T cMilliSecToSec = cOne<T> / cSecToMilliSec<T>;
+inline constexpr T cSecToNanoSec = static_cast<T>(1'000'000'000); //!< 秒 -> ナノ秒に変換するための係数です。
 //------------------------------------------------------------------------------
 template<Arithmetic T>
-inline constexpr T cMicroSecToSec = cOne<T> / cSecToMicroSec<T>;
+inline constexpr T cMilliSecToSec = cOne<T> / cSecToMilliSec<T>; //!< ミリ秒 -> 秒に変換するための係数です。
 //------------------------------------------------------------------------------
 template<Arithmetic T>
-inline constexpr T cNanoSecToSec = cOne<T> / cSecToNanoSec<T>;
+inline constexpr T cMicroSecToSec = cOne<T> / cSecToMicroSec<T>; //!< マイクロ秒 -> 秒に変換するための係数です。
+//------------------------------------------------------------------------------
+template<Arithmetic T>
+inline constexpr T cNanoSecToSec = cOne<T> / cSecToNanoSec<T>; //!< ナノ秒 -> 秒に変換するための係数です。
+//------------------------------------------------------------------------------
+/*! 
+ *  @} 
+ */
 //------------------------------------------------------------------------------
 } // namespace halloween::math
 //------------------------------------------------------------------------------
