@@ -70,8 +70,8 @@ public:
 
     TEST_METHOD(Constructor_From_FrameTime)
     {
-        FrameTimef prev{1.0f};
-        FrameTimef curr{1.5f};
+        FrameTimef prev{cSecondUnitTag, 1.0f};
+        FrameTimef curr{cSecondUnitTag, 1.5f};
         DeltaTimef dt{prev, curr};
         Assert::AreEqual(0.5f, dt.seconds(), 1e-6f);
         Assert::AreEqual(500.f, dt.milliSeconds(), 1e-6f);

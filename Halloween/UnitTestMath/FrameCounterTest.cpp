@@ -48,6 +48,9 @@ public:
 
         fc.sub(Framei{3});
         Assert::IsTrue(fc.isLessThanOrEqualTo(Framei{5}));
+
+        fc.add(Framei{3});
+        Assert::IsTrue(fc.isGreaterThanOrEqualTo(Framei{5}));
     }
 };
 //------------------------------------------------------------------------------

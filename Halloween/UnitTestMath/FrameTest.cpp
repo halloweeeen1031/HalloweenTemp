@@ -30,14 +30,14 @@ public:
 
     TEST_METHOD(Constructor_ValueStored)
     {
-        Framei f(static_cast<Framei::ValueType>(5));
+        Framei f{static_cast<Framei::ValueType>(5)};
         Assert::IsFalse(f.isZero());
         Assert::IsTrue(f.value() == static_cast<Framei::ValueType>(5));
     }
 
     TEST_METHOD(UnaryPlusAndMinus)
     {
-        Framei a(static_cast<Framei::ValueType>(3));
+        Framei a{static_cast<Framei::ValueType>(3)};
         Assert::IsTrue((+a) == a);
 
         Framei b = -a;
@@ -46,8 +46,8 @@ public:
 
     TEST_METHOD(AdditionAndSubtraction)
     {
-        Framei a(static_cast<Framei::ValueType>(7));
-        Framei b(static_cast<Framei::ValueType>(2));
+        Framei a{static_cast<Framei::ValueType>(7)};
+        Framei b{static_cast<Framei::ValueType>(2)};
 
         Framei sum = a + b;
         Assert::IsTrue(sum.value() == static_cast<Framei::ValueType>(9));
@@ -64,7 +64,7 @@ public:
 
     TEST_METHOD(ScalarMultiplicationAndDivision)
     {
-        Framei a(static_cast<Framei::ValueType>(6));
+        Framei a{static_cast<Framei::ValueType>(6)};
 
         Framei mul = a * static_cast<Framei::Scaler>(3);
         Assert::IsTrue(mul.value() == static_cast<Framei::ValueType>(18));
@@ -81,8 +81,8 @@ public:
 
     TEST_METHOD(ComparisonOperators)
     {
-        Framei a(static_cast<Framei::ValueType>(1));
-        Framei b(static_cast<Framei::ValueType>(2));
+        Framei a{static_cast<Framei::ValueType>(1)};
+        Framei b{static_cast<Framei::ValueType>(2)};
 
         Assert::IsTrue(a < b);
         Assert::IsTrue(b > a);
