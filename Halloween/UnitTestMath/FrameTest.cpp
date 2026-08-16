@@ -65,16 +65,16 @@ public:
     {
         Framei a{static_cast<Framei::ValueType>(6)};
 
-        Framei mul = a * static_cast<Framei::Scaler>(3);
+        Framei mul = a * static_cast<Framei::ScalarType>(3);
         Assert::IsTrue(mul.value() == static_cast<Framei::ValueType>(18));
 
-        Framei div = a / static_cast<Framei::Scaler>(2);
+        Framei div = a / static_cast<Framei::ScalarType>(2);
         Assert::IsTrue(div.value() == static_cast<Framei::ValueType>(3));
 
-        a *= static_cast<Framei::Scaler>(2);
+        a *= static_cast<Framei::ScalarType>(2);
         Assert::IsTrue(a.value() == static_cast<Framei::ValueType>(12));
 
-        a /= static_cast<Framei::Scaler>(3);
+        a /= static_cast<Framei::ScalarType>(3);
         Assert::IsTrue(a.value() == static_cast<Framei::ValueType>(4));
     }
 

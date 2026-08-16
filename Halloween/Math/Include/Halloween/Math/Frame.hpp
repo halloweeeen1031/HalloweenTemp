@@ -101,7 +101,7 @@ constexpr Frame<T>& Frame<T>::operator-=(const Frame f) noexcept
 */
 //------------------------------------------------------------------------------
 template<std::integral T>
-constexpr Frame<T> Frame<T>::operator*(const Scaler scalar) const noexcept
+constexpr Frame<T> Frame<T>::operator*(const ScalarType scalar) const noexcept
 {
     Self tmp = (*this);
     {
@@ -111,7 +111,7 @@ constexpr Frame<T> Frame<T>::operator*(const Scaler scalar) const noexcept
 }
 //------------------------------------------------------------------------------
 template<std::integral T>
-constexpr Frame<T> Frame<T>::operator/(const Scaler scalar) const noexcept
+constexpr Frame<T> Frame<T>::operator/(const ScalarType scalar) const noexcept
 {
     assert(scalar != cZero<ValueType>);
 
@@ -123,7 +123,7 @@ constexpr Frame<T> Frame<T>::operator/(const Scaler scalar) const noexcept
 }
 //------------------------------------------------------------------------------
 template<std::integral T>
-constexpr Frame<T>& Frame<T>::operator*=(const Scaler scalar) noexcept
+constexpr Frame<T>& Frame<T>::operator*=(const ScalarType scalar) noexcept
 {
     mValue *= scalar;
 
@@ -131,7 +131,7 @@ constexpr Frame<T>& Frame<T>::operator*=(const Scaler scalar) noexcept
 }
 //------------------------------------------------------------------------------
 template<std::integral T>
-constexpr Frame<T>& Frame<T>::operator/=(const Scaler scalar) noexcept
+constexpr Frame<T>& Frame<T>::operator/=(const ScalarType scalar) noexcept
 {
     assert(scalar != cZero<ValueType>);
 

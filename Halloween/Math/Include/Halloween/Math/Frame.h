@@ -45,7 +45,7 @@ public:
     /*!
      *  @brief スカラーの型です。
      */
-    using Scaler = ValueType;
+    using ScalarType = ValueType;
 
 public:
     /*!
@@ -148,7 +148,7 @@ public:
      * 
      *  @return 乗算結果のフレーム数を返します。
      */
-    HW_NODISCARD constexpr Frame operator*(Scaler scalar) const noexcept;
+    HW_NODISCARD constexpr Frame operator*(ScalarType scalar) const noexcept;
 
     /*!
      *  @brief '/' 演算子です。
@@ -159,7 +159,7 @@ public:
      * 
      *  @return 除算結果のフレーム数を返します。
      */
-    HW_NODISCARD constexpr Frame operator/(Scaler scalar) const noexcept;
+    HW_NODISCARD constexpr Frame operator/(ScalarType scalar) const noexcept;
 
     /*!
      *  @brief '*=' 演算子です。
@@ -168,7 +168,7 @@ public:
      * 
      *  @return 乗算結果の自身の参照を返します。
      */
-    constexpr Frame& operator*=(Scaler scalar) noexcept;
+    constexpr Frame& operator*=(ScalarType scalar) noexcept;
 
     /*!
      *  @brief '/=' 演算子です。
@@ -179,7 +179,7 @@ public:
      * 
      *  @return 除算結果の自身の参照を返します。
      */
-    constexpr Frame& operator/=(Scaler scalar) noexcept;
+    constexpr Frame& operator/=(ScalarType scalar) noexcept;
 
 private:
     ValueType mValue = cZero<ValueType>; //!< フレーム数です。
