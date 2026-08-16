@@ -184,6 +184,9 @@
     <ClInclude Include="pch.h" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\Algo\Algo.vcxproj">
+      <Project>{43bf9efa-d7df-4bcd-8015-44f14bc8f11a}</Project>
+    </ProjectReference>
     <ProjectReference Include="..\Math\Math.vcxproj">
       <Project>{243ecbe3-d89d-4fb7-a109-a4c7844cc2f3}</Project>
     </ProjectReference>
