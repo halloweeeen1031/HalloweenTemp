@@ -122,14 +122,16 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_vector4_8h.ht
 
 <p>4 成分の 3 次元ベクトルを表すクラスです。  
 <a href="#details">[詳解]</a></p>
-<div class="textblock"><code>#include &quot;<a class="el" href="_length_8h_source.html">Halloween/Math/Length.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="_concept_8h_source.html">Halloween/Math/Concept.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="_constant_8h_source.html">Halloween/Math/Constant.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="_length_8h_source.html">Halloween/Math/Length.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="_macro_define_8h_source.html">Halloween/Math/MacroDefine.h</a>&quot;</code><br />
 <code>#include &lt;compare&gt;</code><br />
-<code>#include &lt;concepts&gt;</code><br />
 <code>#include &quot;Halloween/Math/Vector4.hpp&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Vector4.h の依存先関係図:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="_vector4_8h__incl.svg" width="547" height="187"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="_vector4_8h__incl.svg" width="827" height="336"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div><div class="textblock"><div class="dynheader">
 被依存関係図:</div>
@@ -145,8 +147,8 @@ Vector4.h の依存先関係図:</div>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">4 成分の 3 次元空間上の座標を表すタグです。  <a href="structhalloween_1_1math_1_1_position_tag.html#details">[詳解]</a><br /></td></tr>
 <tr class="memitem:halloween_3A_3Amath_3A_3AVectorTag" id="r_halloween_3A_3Amath_3A_3AVectorTag"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structhalloween_1_1math_1_1_vector_tag.html">halloween::math::VectorTag</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">4 成分の 3 次元空間上のベクトルを表すタグです。  <a href="structhalloween_1_1math_1_1_vector_tag.html#details">[詳解]</a><br /></td></tr>
-<tr class="memitem:halloween_3A_3Amath_3A_3AVector4_3C_20T_20_3E" id="r_halloween_3A_3Amath_3A_3AVector4_3C_20T_20_3E"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structhalloween_1_1math_1_1_vector4.html">halloween::math::Vector4&lt; T &gt;</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">4 成分の 3 次元空間上のベクトルを表します。  <a href="structhalloween_1_1math_1_1_vector4.html#details">[詳解]</a><br /></td></tr>
+<tr class="memitem:halloween_3A_3Amath_3A_3AVector4_3C_20T_20_3E" id="r_halloween_3A_3Amath_3A_3AVector4_3C_20T_20_3E"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classhalloween_1_1math_1_1_vector4.html">halloween::math::Vector4&lt; T &gt;</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">4 成分の 3 次元空間上のベクトルを表します。  <a href="classhalloween_1_1math_1_1_vector4.html#details">[詳解]</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 名前空間</h2></td></tr>
@@ -155,10 +157,14 @@ Vector4.h の依存先関係図:</div>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 型定義</h2></td></tr>
-<tr class="memitem:a28e648e7ecb3e3a6be72e097ec8c4151" id="r_a28e648e7ecb3e3a6be72e097ec8c4151"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="namespacehalloween_1_1math.html#a28e648e7ecb3e3a6be72e097ec8c4151">halloween::math::Vector4f</a> = <a class="el" href="structhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;float&gt;</td></tr>
-<tr class="memdesc:a28e648e7ecb3e3a6be72e097ec8c4151"><td class="mdescLeft">&#160;</td><td class="mdescRight">エイリアス  <br /></td></tr>
-<tr class="memitem:af4831a305259534fb4de9f6d5545b033" id="r_af4831a305259534fb4de9f6d5545b033"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="namespacehalloween_1_1math.html#af4831a305259534fb4de9f6d5545b033">halloween::math::Vector4d</a> = <a class="el" href="structhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;double&gt;</td></tr>
-<tr class="memitem:a3d0ee9dfa44df9f6dc79f3ab01fef0fe" id="r_a3d0ee9dfa44df9f6dc79f3ab01fef0fe"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="namespacehalloween_1_1math.html#a3d0ee9dfa44df9f6dc79f3ab01fef0fe">halloween::math::Vector4ld</a> = <a class="el" href="structhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;long double&gt;</td></tr>
+<tr class="memitem:a28e648e7ecb3e3a6be72e097ec8c4151" id="r_a28e648e7ecb3e3a6be72e097ec8c4151"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="namespacehalloween_1_1math.html#a28e648e7ecb3e3a6be72e097ec8c4151">halloween::math::Vector4f</a> = <a class="el" href="classhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;float&gt;</td></tr>
+<tr class="memitem:af4831a305259534fb4de9f6d5545b033" id="r_af4831a305259534fb4de9f6d5545b033"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="namespacehalloween_1_1math.html#af4831a305259534fb4de9f6d5545b033">halloween::math::Vector4d</a> = <a class="el" href="classhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;double&gt;</td></tr>
+<tr class="memitem:a3d0ee9dfa44df9f6dc79f3ab01fef0fe" id="r_a3d0ee9dfa44df9f6dc79f3ab01fef0fe"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="namespacehalloween_1_1math.html#a3d0ee9dfa44df9f6dc79f3ab01fef0fe">halloween::math::Vector4ld</a> = <a class="el" href="classhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;long double&gt;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+変数</h2></td></tr>
+<tr class="memitem:a74069da6a2e4e06447cd3a702f6686b7" id="r_a74069da6a2e4e06447cd3a702f6686b7"><td class="memItemLeft">constexpr <a class="el" href="structhalloween_1_1math_1_1_position_tag.html">PositionTag</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacehalloween_1_1math.html#a74069da6a2e4e06447cd3a702f6686b7">halloween::math::cPositionTag</a> {}</td></tr>
+<tr class="memitem:ae21b12656856895594870a0384a1db1f" id="r_ae21b12656856895594870a0384a1db1f"><td class="memItemLeft">constexpr <a class="el" href="structhalloween_1_1math_1_1_vector_tag.html">VectorTag</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacehalloween_1_1math.html#ae21b12656856895594870a0384a1db1f">halloween::math::cVectorTag</a> {}</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
 <div class="textblock"><p>4 成分の 3 次元ベクトルを表すクラスです。 </p>

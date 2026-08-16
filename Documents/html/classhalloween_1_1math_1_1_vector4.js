@@ -1,0 +1,26 @@
+var classhalloween_1_1math_1_1_vector4 =
+[
+    [ "LengthType", "classhalloween_1_1math_1_1_vector4.html#a8f0f0486dea9e6fb1fd69ca8a0197fcb", null ],
+    [ "ValueType", "classhalloween_1_1math_1_1_vector4.html#a42b995066703b0088d48b0afdb0ad44c", null ],
+    [ "Vector4", "classhalloween_1_1math_1_1_vector4.html#a8cfbf45fcd4168f93e86963be6e33c34", null ],
+    [ "Vector4", "classhalloween_1_1math_1_1_vector4.html#ae421871e02ef1d96ba385363ed385222", null ],
+    [ "Vector4", "classhalloween_1_1math_1_1_vector4.html#ad1bbb1a16a832f747f7353844fac99b1", null ],
+    [ "Vector4", "classhalloween_1_1math_1_1_vector4.html#aa7a5ab95803b2888aa596cf05a91f604", null ],
+    [ "cross", "classhalloween_1_1math_1_1_vector4.html#a542cba9218cffce794a5da0ff7a878bd", null ],
+    [ "dot", "classhalloween_1_1math_1_1_vector4.html#a4c58e28556e586377444cf0bcd1673e1", null ],
+    [ "length", "classhalloween_1_1math_1_1_vector4.html#a837e51b9e49641f340a59b1a9fcf1417", null ],
+    [ "normalize", "classhalloween_1_1math_1_1_vector4.html#afc6d5ece3738a4589ba147a79ce716c6", null ],
+    [ "operator*", "classhalloween_1_1math_1_1_vector4.html#a08ed6e4fe4bf1c495f411b1e25e35d1e", null ],
+    [ "operator*=", "classhalloween_1_1math_1_1_vector4.html#a3097c68e1d3f37c7d0a761a02324a384", null ],
+    [ "operator+", "classhalloween_1_1math_1_1_vector4.html#a3e984a41c94254700720469e3cc9680a", null ],
+    [ "operator+=", "classhalloween_1_1math_1_1_vector4.html#ae9cc9a943c9450c133cbcf8141f2622e", null ],
+    [ "operator-", "classhalloween_1_1math_1_1_vector4.html#a0ede3f6e3b604b9e42e1dd1fabc05b5e", null ],
+    [ "operator-=", "classhalloween_1_1math_1_1_vector4.html#ac742e62cfdfec5c3eabf123d5c259014", null ],
+    [ "operator/", "classhalloween_1_1math_1_1_vector4.html#ad864abb29b79bb5f815f2202dc422ec6", null ],
+    [ "operator/=", "classhalloween_1_1math_1_1_vector4.html#af5d34e792a4d4bfd851fbfcd2946471a", null ],
+    [ "operator<=>", "classhalloween_1_1math_1_1_vector4.html#a0f742af6e2c3582aac5b5faee73b1584", null ],
+    [ "w", "classhalloween_1_1math_1_1_vector4.html#a007f1595b9de4733168172d8eeea1aca", null ],
+    [ "x", "classhalloween_1_1math_1_1_vector4.html#aeb59846d8155b0165675f57f764ecc4b", null ],
+    [ "y", "classhalloween_1_1math_1_1_vector4.html#ab36fc8d27b346b753db4bc77a1c56368", null ],
+    [ "z", "classhalloween_1_1math_1_1_vector4.html#ac5dd45f2b8520af80e4683b49cb49857", null ]
+];

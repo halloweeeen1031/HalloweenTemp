@@ -1,0 +1,611 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Halloween: halloween::math::Quaternion&lt; T &gt; クラステンプレート</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Halloween<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Halloween フレームワーク</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="検索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('classhalloween_1_1math_1_1_quaternion.html','','classhalloween_1_1math_1_1_quaternion-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">halloween::math::Quaternion&lt; T &gt; クラステンプレート<span class="mlabels"><span class="mlabel final">final</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>回転を扱います。  
+ <a href="#details">[詳解]</a></p>
+
+<p><code>#include &lt;<a class="el" href="_quaternion_8h_source.html">Quaternion.h</a>&gt;</code></p>
+<div class="dynheader">
+halloween::math::Quaternion&lt; T &gt; 連携図</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classhalloween_1_1math_1_1_quaternion__coll__graph.svg" width="230" height="200"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">凡例</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+公開型</h2></td></tr>
+<tr class="memitem:a2c16eb0ed7493b9999d672dc43fa2082" id="r_a2c16eb0ed7493b9999d672dc43fa2082"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a2c16eb0ed7493b9999d672dc43fa2082">ValueType</a> = T</td></tr>
+<tr class="memdesc:a2c16eb0ed7493b9999d672dc43fa2082"><td class="mdescLeft">&#160;</td><td class="mdescRight">値の型です。  <br /></td></tr>
+<tr class="memitem:afff5071a05e794ae1d670dccc8d7ab94" id="r_afff5071a05e794ae1d670dccc8d7ab94"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#afff5071a05e794ae1d670dccc8d7ab94">AxisType</a> = <a class="el" href="classhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;<a class="el" href="#a2c16eb0ed7493b9999d672dc43fa2082">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:afff5071a05e794ae1d670dccc8d7ab94"><td class="mdescLeft">&#160;</td><td class="mdescRight">回転軸の型です。  <br /></td></tr>
+<tr class="memitem:a34ec0426737cfead2b69506f9bf64c2b" id="r_a34ec0426737cfead2b69506f9bf64c2b"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a34ec0426737cfead2b69506f9bf64c2b">VectorType</a> = <a class="el" href="classhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;<a class="el" href="#a2c16eb0ed7493b9999d672dc43fa2082">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:a34ec0426737cfead2b69506f9bf64c2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">ベクトルの型です。  <br /></td></tr>
+<tr class="memitem:a1cb1f755aeb12b10cc64107a4a80675c" id="r_a1cb1f755aeb12b10cc64107a4a80675c"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a1cb1f755aeb12b10cc64107a4a80675c">LengthType</a> = <a class="el" href="classhalloween_1_1math_1_1_length.html">Length</a>&lt;<a class="el" href="#a2c16eb0ed7493b9999d672dc43fa2082">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:a1cb1f755aeb12b10cc64107a4a80675c"><td class="mdescLeft">&#160;</td><td class="mdescRight">長さの型です。  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:a5d8cbd6cdaf35ddb9f25001c1fd604f9" id="r_a5d8cbd6cdaf35ddb9f25001c1fd604f9"><td class="memItemLeft">constexpr&#160;</td><td class="memItemRight"><a class="el" href="#a5d8cbd6cdaf35ddb9f25001c1fd604f9">Quaternion</a> (const <a class="el" href="#afff5071a05e794ae1d670dccc8d7ab94">AxisType</a> &amp;axis, <a class="el" href="#a2c16eb0ed7493b9999d672dc43fa2082">ValueType</a> rad) noexcept</td></tr>
+<tr class="memdesc:a5d8cbd6cdaf35ddb9f25001c1fd604f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">コンストラクタです。  <br /></td></tr>
+<tr class="memitem:a9da548264cb62e033ce4c3981c77b7df" id="r_a9da548264cb62e033ce4c3981c77b7df"><td class="memItemLeft">constexpr <a class="el" href="#a1cb1f755aeb12b10cc64107a4a80675c">LengthType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9da548264cb62e033ce4c3981c77b7df">length</a> () const noexcept</td></tr>
+<tr class="memdesc:a9da548264cb62e033ce4c3981c77b7df"><td class="mdescLeft">&#160;</td><td class="mdescRight">長さを取得します。  <br /></td></tr>
+<tr class="memitem:aa5e5c73a9f5a33840fda331d91238ce4" id="r_aa5e5c73a9f5a33840fda331d91238ce4"><td class="memItemLeft">constexpr <a class="el" href="#a1cb1f755aeb12b10cc64107a4a80675c">LengthType</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa5e5c73a9f5a33840fda331d91238ce4">lengthSquared</a> () const noexcept</td></tr>
+<tr class="memdesc:aa5e5c73a9f5a33840fda331d91238ce4"><td class="mdescLeft">&#160;</td><td class="mdescRight">長さの 2 乗を取得します。  <br /></td></tr>
+<tr class="memitem:a34bb379cbdd45b3aeae0af06a725529c" id="r_a34bb379cbdd45b3aeae0af06a725529c"><td class="memItemLeft">constexpr std::optional&lt; <a class="el" href="#a5d8cbd6cdaf35ddb9f25001c1fd604f9">Quaternion</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a34bb379cbdd45b3aeae0af06a725529c">inverse</a> () const noexcept</td></tr>
+<tr class="memdesc:a34bb379cbdd45b3aeae0af06a725529c"><td class="mdescLeft">&#160;</td><td class="mdescRight">逆クォータニオンを取得します。  <br /></td></tr>
+<tr class="memitem:ab9abae3b10ff15978a8ffa8ae41b04f1" id="r_ab9abae3b10ff15978a8ffa8ae41b04f1"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ab9abae3b10ff15978a8ffa8ae41b04f1">operator&lt;=&gt;</a> (const <a class="el" href="#a5d8cbd6cdaf35ddb9f25001c1fd604f9">Quaternion</a> &amp;other) const noexcept=default</td></tr>
+<tr class="memdesc:ab9abae3b10ff15978a8ffa8ae41b04f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">三方比較演算子です。  <br /></td></tr>
+<tr class="memitem:ad859063f9fedfbd2e6fbb0202250f9c0" id="r_ad859063f9fedfbd2e6fbb0202250f9c0"><td class="memItemLeft">constexpr <a class="el" href="#a5d8cbd6cdaf35ddb9f25001c1fd604f9">Quaternion</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad859063f9fedfbd2e6fbb0202250f9c0">operator*</a> (const <a class="el" href="#a5d8cbd6cdaf35ddb9f25001c1fd604f9">Quaternion</a> &amp;q) const noexcept</td></tr>
+<tr class="memdesc:ad859063f9fedfbd2e6fbb0202250f9c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">'*' 演算子です。  <br /></td></tr>
+<tr class="memitem:a2114ff3704ad13ffe39c4524e6e332c2" id="r_a2114ff3704ad13ffe39c4524e6e332c2"><td class="memItemLeft">constexpr <a class="el" href="#a5d8cbd6cdaf35ddb9f25001c1fd604f9">Quaternion</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a2114ff3704ad13ffe39c4524e6e332c2">operator*=</a> (const <a class="el" href="#a5d8cbd6cdaf35ddb9f25001c1fd604f9">Quaternion</a> &amp;q) noexcept</td></tr>
+<tr class="memdesc:a2114ff3704ad13ffe39c4524e6e332c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">'*=' 演算子です。  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+公開変数類</h2></td></tr>
+<tr class="memitem:acaddcb3b3045ed5120b9672f65e672fb" id="r_acaddcb3b3045ed5120b9672f65e672fb"><td class="memItemLeft">T&#160;</td><td class="memItemRight"><a class="el" href="#acaddcb3b3045ed5120b9672f65e672fb">x</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a></td></tr>
+<tr class="memdesc:acaddcb3b3045ed5120b9672f65e672fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">X 成分です。  <br /></td></tr>
+<tr class="memitem:a51d2d91917a10d2887034e14db4d0f85" id="r_a51d2d91917a10d2887034e14db4d0f85"><td class="memItemLeft">T&#160;</td><td class="memItemRight"><a class="el" href="#a51d2d91917a10d2887034e14db4d0f85">y</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a></td></tr>
+<tr class="memdesc:a51d2d91917a10d2887034e14db4d0f85"><td class="mdescLeft">&#160;</td><td class="mdescRight">Y 成分です。  <br /></td></tr>
+<tr class="memitem:a9ebb75ba771d22d46c5e7da64ac18aef" id="r_a9ebb75ba771d22d46c5e7da64ac18aef"><td class="memItemLeft">T&#160;</td><td class="memItemRight"><a class="el" href="#a9ebb75ba771d22d46c5e7da64ac18aef">z</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a></td></tr>
+<tr class="memdesc:a9ebb75ba771d22d46c5e7da64ac18aef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Z 成分です。  <br /></td></tr>
+<tr class="memitem:aa2b851d687f01b1ad9cec1bcf9ce2ccb" id="r_aa2b851d687f01b1ad9cec1bcf9ce2ccb"><td class="memItemLeft">T&#160;</td><td class="memItemRight"><a class="el" href="#aa2b851d687f01b1ad9cec1bcf9ce2ccb">w</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a></td></tr>
+<tr class="memdesc:aa2b851d687f01b1ad9cec1bcf9ce2ccb"><td class="mdescLeft">&#160;</td><td class="mdescRight">W 成分です。  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;std::floating_point T&gt;<br />
+class halloween::math::Quaternion&lt; T &gt;</div><p>回転を扱います。 </p>
+<dl class="tparams"><dt>テンプレート引数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>浮動小数点数型です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+</div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">型定義メンバ詳解</h2>
+<a id="afff5071a05e794ae1d670dccc8d7ab94" name="afff5071a05e794ae1d670dccc8d7ab94"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afff5071a05e794ae1d670dccc8d7ab94">&#9670;&#160;</a></span>AxisType</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classhalloween_1_1math_1_1_quaternion.html">halloween::math::Quaternion</a>&lt; T &gt;::AxisType = <a class="el" href="classhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;<a class="el" href="#a2c16eb0ed7493b9999d672dc43fa2082">ValueType</a>&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>回転軸の型です。 </p>
+
+</div>
+</div>
+<a id="a1cb1f755aeb12b10cc64107a4a80675c" name="a1cb1f755aeb12b10cc64107a4a80675c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1cb1f755aeb12b10cc64107a4a80675c">&#9670;&#160;</a></span>LengthType</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classhalloween_1_1math_1_1_quaternion.html">halloween::math::Quaternion</a>&lt; T &gt;::LengthType = <a class="el" href="classhalloween_1_1math_1_1_length.html">Length</a>&lt;<a class="el" href="#a2c16eb0ed7493b9999d672dc43fa2082">ValueType</a>&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>長さの型です。 </p>
+
+</div>
+</div>
+<a id="a2c16eb0ed7493b9999d672dc43fa2082" name="a2c16eb0ed7493b9999d672dc43fa2082"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c16eb0ed7493b9999d672dc43fa2082">&#9670;&#160;</a></span>ValueType</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classhalloween_1_1math_1_1_quaternion.html">halloween::math::Quaternion</a>&lt; T &gt;::ValueType = T</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>値の型です。 </p>
+
+</div>
+</div>
+<a id="a34ec0426737cfead2b69506f9bf64c2b" name="a34ec0426737cfead2b69506f9bf64c2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34ec0426737cfead2b69506f9bf64c2b">&#9670;&#160;</a></span>VectorType</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classhalloween_1_1math_1_1_quaternion.html">halloween::math::Quaternion</a>&lt; T &gt;::VectorType = <a class="el" href="classhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;<a class="el" href="#a2c16eb0ed7493b9999d672dc43fa2082">ValueType</a>&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>ベクトルの型です。 </p>
+
+</div>
+</div>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">構築子と解体子</h2>
+<a id="a5d8cbd6cdaf35ddb9f25001c1fd604f9" name="a5d8cbd6cdaf35ddb9f25001c1fd604f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d8cbd6cdaf35ddb9f25001c1fd604f9">&#9670;&#160;</a></span>Quaternion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classhalloween_1_1math_1_1_quaternion.html">halloween::math::Quaternion</a>&lt; T &gt;::Quaternion </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#afff5071a05e794ae1d670dccc8d7ab94">AxisType</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>axis</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a2c16eb0ed7493b9999d672dc43fa2082">ValueType</a></td>          <td class="paramname"><span class="paramname"><em>rad</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>コンストラクタです。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">axis</td><td>正規化された回転軸です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rad</td><td>ラジアン単位の回転角です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">関数詳解</h2>
+<a id="a34bb379cbdd45b3aeae0af06a725529c" name="a34bb379cbdd45b3aeae0af06a725529c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34bb379cbdd45b3aeae0af06a725529c">&#9670;&#160;</a></span>inverse()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; <a class="el" href="#a5d8cbd6cdaf35ddb9f25001c1fd604f9">Quaternion</a> &gt; <a class="el" href="classhalloween_1_1math_1_1_quaternion.html">halloween::math::Quaternion</a>&lt; T &gt;::inverse </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>逆クォータニオンを取得します。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>逆クォータニオンを返します。</dd></dl>
+<p>逆クォータニオンが存在しない場合は無効値として nullopt を返します。 </p>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classhalloween_1_1math_1_1_quaternion_a34bb379cbdd45b3aeae0af06a725529c_cgraph.svg" width="434" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a9da548264cb62e033ce4c3981c77b7df" name="a9da548264cb62e033ce4c3981c77b7df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9da548264cb62e033ce4c3981c77b7df">&#9670;&#160;</a></span>length()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a1cb1f755aeb12b10cc64107a4a80675c">LengthType</a> <a class="el" href="classhalloween_1_1math_1_1_quaternion.html">halloween::math::Quaternion</a>&lt; T &gt;::length </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>長さを取得します。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>クォータニオンの長さを返します。 </dd></dl>
+
+</div>
+</div>
+<a id="aa5e5c73a9f5a33840fda331d91238ce4" name="aa5e5c73a9f5a33840fda331d91238ce4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa5e5c73a9f5a33840fda331d91238ce4">&#9670;&#160;</a></span>lengthSquared()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a1cb1f755aeb12b10cc64107a4a80675c">LengthType</a> <a class="el" href="classhalloween_1_1math_1_1_quaternion.html">halloween::math::Quaternion</a>&lt; T &gt;::lengthSquared </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>長さの 2 乗を取得します。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>クォータニオンの長さの 2 乗を返します。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classhalloween_1_1math_1_1_quaternion_aa5e5c73a9f5a33840fda331d91238ce4_cgraph.svg" width="199" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ad859063f9fedfbd2e6fbb0202250f9c0" name="ad859063f9fedfbd2e6fbb0202250f9c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad859063f9fedfbd2e6fbb0202250f9c0">&#9670;&#160;</a></span>operator*()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a5d8cbd6cdaf35ddb9f25001c1fd604f9">Quaternion</a> <a class="el" href="classhalloween_1_1math_1_1_quaternion.html">halloween::math::Quaternion</a>&lt; T &gt;::operator* </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5d8cbd6cdaf35ddb9f25001c1fd604f9">Quaternion</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>q</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>'*' 演算子です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">q</td><td>乗算するクォータニオンです。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>乗算結果のクォータニオンを返します。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classhalloween_1_1math_1_1_quaternion_ad859063f9fedfbd2e6fbb0202250f9c0_cgraph.svg" width="434" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a2114ff3704ad13ffe39c4524e6e332c2" name="a2114ff3704ad13ffe39c4524e6e332c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2114ff3704ad13ffe39c4524e6e332c2">&#9670;&#160;</a></span>operator*=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a5d8cbd6cdaf35ddb9f25001c1fd604f9">Quaternion</a> &amp; <a class="el" href="classhalloween_1_1math_1_1_quaternion.html">halloween::math::Quaternion</a>&lt; T &gt;::operator*= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5d8cbd6cdaf35ddb9f25001c1fd604f9">Quaternion</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>q</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>'*=' 演算子です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">q</td><td>乗算するクォータニオンです。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>乗算結果の自身の参照を返します。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classhalloween_1_1math_1_1_quaternion_a2114ff3704ad13ffe39c4524e6e332c2_cgraph.svg" width="434" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ab9abae3b10ff15978a8ffa8ae41b04f1" name="ab9abae3b10ff15978a8ffa8ae41b04f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9abae3b10ff15978a8ffa8ae41b04f1">&#9670;&#160;</a></span>operator&lt;=&gt;()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto <a class="el" href="classhalloween_1_1math_1_1_quaternion.html">halloween::math::Quaternion</a>&lt; T &gt;::operator&lt;=&gt; </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5d8cbd6cdaf35ddb9f25001c1fd604f9">Quaternion</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel default">default</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>三方比較演算子です。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>比較対象です。</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>戻り値</dt><dd>比較結果を返します。 </dd></dl>
+<div class="dynheader">
+呼び出し関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classhalloween_1_1math_1_1_quaternion_ab9abae3b10ff15978a8ffa8ae41b04f1_cgraph.svg" width="434" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">メンバ詳解</h2>
+<a id="aa2b851d687f01b1ad9cec1bcf9ce2ccb" name="aa2b851d687f01b1ad9cec1bcf9ce2ccb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa2b851d687f01b1ad9cec1bcf9ce2ccb">&#9670;&#160;</a></span>w</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">T <a class="el" href="classhalloween_1_1math_1_1_quaternion.html">halloween::math::Quaternion</a>&lt; T &gt;::w = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>W 成分です。 </p>
+
+</div>
+</div>
+<a id="acaddcb3b3045ed5120b9672f65e672fb" name="acaddcb3b3045ed5120b9672f65e672fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acaddcb3b3045ed5120b9672f65e672fb">&#9670;&#160;</a></span>x</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">T <a class="el" href="classhalloween_1_1math_1_1_quaternion.html">halloween::math::Quaternion</a>&lt; T &gt;::x = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>X 成分です。 </p>
+
+</div>
+</div>
+<a id="a51d2d91917a10d2887034e14db4d0f85" name="a51d2d91917a10d2887034e14db4d0f85"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51d2d91917a10d2887034e14db4d0f85">&#9670;&#160;</a></span>y</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">T <a class="el" href="classhalloween_1_1math_1_1_quaternion.html">halloween::math::Quaternion</a>&lt; T &gt;::y = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Y 成分です。 </p>
+
+</div>
+</div>
+<a id="a9ebb75ba771d22d46c5e7da64ac18aef" name="a9ebb75ba771d22d46c5e7da64ac18aef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ebb75ba771d22d46c5e7da64ac18aef">&#9670;&#160;</a></span>z</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::floating_point T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">T <a class="el" href="classhalloween_1_1math_1_1_quaternion.html">halloween::math::Quaternion</a>&lt; T &gt;::z = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Z 成分です。 </p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacehalloween.html">halloween</a></li><li class="navelem"><a href="namespacehalloween_1_1math.html">math</a></li><li class="navelem"><a href="classhalloween_1_1math_1_1_quaternion.html">Quaternion</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+</body>
+</html>

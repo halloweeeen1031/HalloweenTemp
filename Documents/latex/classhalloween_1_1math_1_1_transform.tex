@@ -12,7 +12,7 @@
 \doxysubsubsection*{公開型}
 \begin{DoxyCompactItemize}
 \item 
-using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a891b7745dd2135dee01984f67dc1b3d8}{Vector\+Type}} = \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector4}{Vector4}}$<$T$>$
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a891b7745dd2135dee01984f67dc1b3d8}{Vector\+Type}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector4}{Vector4}}$<$T$>$
 \begin{DoxyCompactList}\small\item\em ベクトルの型です。 \end{DoxyCompactList}\item 
 using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_abbd4d9f5781b77408dbf9a1c906e3068}{Matrix\+Type}} = \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{Matrix4x4}}$<$T$>$
 \begin{DoxyCompactList}\small\item\em 行列の型です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
@@ -27,11 +27,11 @@ constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_abbd4d9f5781
 \begin{DoxyCompactItemize}
 \item 
 \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a891b7745dd2135dee01984f67dc1b3d8}{Vector\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_aee6118d0a8247deb1074f3a7429297bf}{translation}} \{\}
-\begin{DoxyCompactList}\small\item\em 位置 \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em 位置です。 \end{DoxyCompactList}\item 
 \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a891b7745dd2135dee01984f67dc1b3d8}{Vector\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a2d553dce53981b8994fa70948e6036a2}{rotation}} \{\}
-\begin{DoxyCompactList}\small\item\em 回転 \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em 回転です。 \end{DoxyCompactList}\item 
 \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a891b7745dd2135dee01984f67dc1b3d8}{Vector\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform_a7ad16a92223c9afc1f8404fea6264f48}{scale}} \{\}
-\begin{DoxyCompactList}\small\item\em スケール \end{DoxyCompactList}\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em スケールです。 \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{詳解}
@@ -65,7 +65,7 @@ using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform}{halloween::\+ma
 \doxysubsubsection{\texorpdfstring{VectorType}{VectorType}}
 {\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_transform_a891b7745dd2135dee01984f67dc1b3d8} 
 template$<$std::\+floating\+\_\+point T$>$ \\
-using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform}{halloween::\+math::\+\+Transform}}$<$ T $>$::\+\+Vector\+Type = \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector4}{Vector4}}$<$T$>$}
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_transform}{halloween::\+math::\+\+Transform}}$<$ T $>$::\+\+Vector\+Type = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector4}{Vector4}}$<$T$>$}
 
 
 
@@ -89,7 +89,9 @@ template$<$std::\+floating\+\_\+point T$>$ \\
 
 自身の行列を計算します。 
 
-ローカル座標系です。 \begin{DoxyReturn}{戻り値}
+ローカル座標系です。
+
+\begin{DoxyReturn}{戻り値}
 計算結果のマトリクスを返します。 
 \end{DoxyReturn}
 \Hypertarget{classhalloween_1_1math_1_1_transform_a352547c493cf82b8385fba3f30947c4f}\index{halloween::math::Transform$<$ T $>$@{halloween::math::Transform$<$ T $>$}!view@{view}}
@@ -103,7 +105,9 @@ template$<$std::\+floating\+\_\+point T$>$ \\
 
 自身の行列を計算します。 
 
-ビュー座標系です。 \begin{DoxyReturn}{戻り値}
+ビュー座標系です。
+
+\begin{DoxyReturn}{戻り値}
 計算結果のマトリクスを返します。 
 \end{DoxyReturn}
 呼び出し関係図:\+\nopagebreak
@@ -127,7 +131,7 @@ template$<$std::\+floating\+\_\+point T$>$ \\
 
 
 
-回転 
+回転です。 
 
 \Hypertarget{classhalloween_1_1math_1_1_transform_a7ad16a92223c9afc1f8404fea6264f48}\index{halloween::math::Transform$<$ T $>$@{halloween::math::Transform$<$ T $>$}!scale@{scale}}
 \index{scale@{scale}!halloween::math::Transform$<$ T $>$@{halloween::math::Transform$<$ T $>$}}
@@ -138,7 +142,7 @@ template$<$std::\+floating\+\_\+point T$>$ \\
 
 
 
-スケール 
+スケールです。 
 
 \Hypertarget{classhalloween_1_1math_1_1_transform_aee6118d0a8247deb1074f3a7429297bf}\index{halloween::math::Transform$<$ T $>$@{halloween::math::Transform$<$ T $>$}!translation@{translation}}
 \index{translation@{translation}!halloween::math::Transform$<$ T $>$@{halloween::math::Transform$<$ T $>$}}
@@ -149,5 +153,5 @@ template$<$std::\+floating\+\_\+point T$>$ \\
 
 
 
-位置 
+位置です。 
 

@@ -11,11 +11,13 @@ var searchData=
   ['cnanosecondunittag_8',['cNanoSecondUnitTag',['../group___math_tags.html#gaa5cf4a1770e8ce646246669d0647f2ba',1,'halloween::math']]],
   ['cnanosectosec_9',['cNanoSecToSec',['../group___math_time.html#gab6707621e28a56ca027603851a73c796',1,'halloween::math']]],
   ['cone_10',['cOne',['../group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a',1,'halloween::math']]],
-  ['csecondunittag_11',['cSecondUnitTag',['../group___math_tags.html#ga0ad25df8a9bdca65cb61d1bb09d798c5',1,'halloween::math']]],
-  ['csectoh_12',['cSecToH',['../group___math_time.html#gaa30c0edb67715c12070b0763ff70c7c6',1,'halloween::math']]],
-  ['csectomicrosec_13',['cSecToMicroSec',['../group___math_time.html#gad300ffe21f9889016be67b338337fd5e',1,'halloween::math']]],
-  ['csectomillisec_14',['cSecToMilliSec',['../group___math_time.html#gab8774cd55ec1ec932038dc6d42bb761d',1,'halloween::math']]],
-  ['csectomin_15',['cSecToMin',['../group___math_time.html#ga0a04d8f67a6b01bec72075a2787721e1',1,'halloween::math']]],
-  ['csectonanosec_16',['cSecToNanoSec',['../group___math_time.html#ga88ea35f08936d0550dec93fc16190fe6',1,'halloween::math']]],
-  ['czero_17',['cZero',['../group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515',1,'halloween::math']]]
+  ['cpositiontag_11',['cPositionTag',['../namespacehalloween_1_1math.html#a74069da6a2e4e06447cd3a702f6686b7',1,'halloween::math']]],
+  ['csecondunittag_12',['cSecondUnitTag',['../group___math_tags.html#ga0ad25df8a9bdca65cb61d1bb09d798c5',1,'halloween::math']]],
+  ['csectoh_13',['cSecToH',['../group___math_time.html#gaa30c0edb67715c12070b0763ff70c7c6',1,'halloween::math']]],
+  ['csectomicrosec_14',['cSecToMicroSec',['../group___math_time.html#gad300ffe21f9889016be67b338337fd5e',1,'halloween::math']]],
+  ['csectomillisec_15',['cSecToMilliSec',['../group___math_time.html#gab8774cd55ec1ec932038dc6d42bb761d',1,'halloween::math']]],
+  ['csectomin_16',['cSecToMin',['../group___math_time.html#ga0a04d8f67a6b01bec72075a2787721e1',1,'halloween::math']]],
+  ['csectonanosec_17',['cSecToNanoSec',['../group___math_time.html#ga88ea35f08936d0550dec93fc16190fe6',1,'halloween::math']]],
+  ['cvectortag_18',['cVectorTag',['../namespacehalloween_1_1math.html#ae21b12656856895594870a0384a1db1f',1,'halloween::math']]],
+  ['czero_19',['cZero',['../group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515',1,'halloween::math']]]
 ];

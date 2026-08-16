@@ -1,0 +1,396 @@
+\doxysection{halloween::\+math::\+Vector2\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} クラステンプレート}
+\hypertarget{classhalloween_1_1math_1_1_vector2}{}\label{classhalloween_1_1math_1_1_vector2}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+
+
+2 次元空間上の移動量を表します。  
+
+
+
+
+{\ttfamily \+\#include $<$Vector2.\+h$>$}
+
+
+
+halloween::\+math::\+Vector2\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} 連携図
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=230pt]{classhalloween_1_1math_1_1_vector2__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{公開型}
+\begin{DoxyCompactItemize}
+\item 
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{Value\+Type}} = T
+\begin{DoxyCompactList}\small\item\em 値の型です。 \end{DoxyCompactList}\item 
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a7514530176d447c0438b7d8550efff0d}{Length\+Type}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_length}{Length}}$<$\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{Value\+Type}}$>$
+\begin{DoxyCompactList}\small\item\em ベクトルの長さの型です。 \end{DoxyCompactList}\item 
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a07467d72b3b782a9a1530224f2cf1ef0}{Scalar\+Type}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{Value\+Type}}
+\begin{DoxyCompactList}\small\item\em スカラーの型です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} () noexcept=default
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a6b80520043d074614561ae7ab3717ca2}{Vector2}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{Value\+Type}} x\+\_\+, \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{Value\+Type}} y\+\_\+) noexcept
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a7514530176d447c0438b7d8550efff0d}{Length\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a634d0b7feb5235f64ac6d95516af394b}{length}} () const noexcept
+\begin{DoxyCompactList}\small\item\em ベクトルの長さを取得します。 \end{DoxyCompactList}\item 
+constexpr void \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_ac70731be163634c08b013291bc4e0f13}{normalize}} () noexcept
+\begin{DoxyCompactList}\small\item\em 正規化します。 \end{DoxyCompactList}\item 
+auto \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a312a4256494494c123e4d8593542be6c}{operator$<$=$>$}} (const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \&other) const noexcept=default
+\begin{DoxyCompactList}\small\item\em 三方比較演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a172808c983583a7719588eb0f84368cb}{operator+}} (const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \&v) const noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}+\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a53ede35617b56794302da552790824f5}{operator-\/}} (const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \&v) const noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}-\/\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_ab3b8e5055602e2317c4db215e6eb5b7b}{operator+=}} (const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \&v) noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}+=\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_ad675fb52172e6b5ed7d1f0a7a1914818}{operator-\/=}} (const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \&v) noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}-\/=\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a4c9461c58dd8fbb09227925080d85660}{operator\texorpdfstring{$\ast$}{*}}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a07467d72b3b782a9a1530224f2cf1ef0}{Scalar\+Type}} scalar) const noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}\texorpdfstring{$\ast$}{*}\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a1f84776a62380f2742581d422e127638}{operator/\+}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a07467d72b3b782a9a1530224f2cf1ef0}{Scalar\+Type}} scalar) const noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}/\+\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a3bb5e015ec2af27df794459c057ebda8}{operator\texorpdfstring{$\ast$}{*}=}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a07467d72b3b782a9a1530224f2cf1ef0}{Scalar\+Type}} scalar) noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}\texorpdfstring{$\ast$}{*}=\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a1b4321d61e5f8618505bde2dc33cdedc}{operator/\+=}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a07467d72b3b782a9a1530224f2cf1ef0}{Scalar\+Type}} scalar) noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}/\+=\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a15aac1727fcd088577f26b7d85b2bcb5}{operator-\/}} () const noexcept
+\begin{DoxyCompactList}\small\item\em 逆の移動量を取得します。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{公開変数類}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_ad9720710767fc5a18e6d7d1106634faa}{x}} = \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{c\+Zero}}
+\begin{DoxyCompactList}\small\item\em X 成分です。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a3eb574f3f59617c3875e6f39caf55540}{y}} = \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{c\+Zero}}
+\begin{DoxyCompactList}\small\item\em Y 成分です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+\subsubsection*{template$<$std::\+floating\+\_\+point T$>$\newline
+class halloween::\+math::\+\+Vector2$<$ T $>$}
+2 次元空間上の移動量を表します。 
+
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em T} & 浮動小数点数型です。 \\
+\hline
+\end{DoxyTemplParams}
+
+
+\label{classhalloween_1_1math_1_1_vector2_doc-typedef-members}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_doc-typedef-members}
+\doxysubsection{型定義メンバ詳解}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_a7514530176d447c0438b7d8550efff0d}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!LengthType@{LengthType}}
+\index{LengthType@{LengthType}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{LengthType}{LengthType}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_a7514530176d447c0438b7d8550efff0d} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+\+Length\+Type = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_length}{Length}}$<$\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{Value\+Type}}$>$}
+
+
+
+ベクトルの長さの型です。 
+
+\Hypertarget{classhalloween_1_1math_1_1_vector2_a07467d72b3b782a9a1530224f2cf1ef0}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!ScalarType@{ScalarType}}
+\index{ScalarType@{ScalarType}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{ScalarType}{ScalarType}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_a07467d72b3b782a9a1530224f2cf1ef0} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+\+Scalar\+Type = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{Value\+Type}}}
+
+
+
+スカラーの型です。 
+
+\Hypertarget{classhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!ValueType@{ValueType}}
+\index{ValueType@{ValueType}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{ValueType}{ValueType}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+\+Value\+Type = T}
+
+
+
+値の型です。 
+
+
+
+\label{classhalloween_1_1math_1_1_vector2_doc-constructors}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_doc-constructors}
+\doxysubsection{構築子と解体子}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!Vector2@{Vector2}}
+\index{Vector2@{Vector2}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Vector2()}{Vector2()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+\+Vector2 (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [default]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+\Hypertarget{classhalloween_1_1math_1_1_vector2_a6b80520043d074614561ae7ab3717ca2}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!Vector2@{Vector2}}
+\index{Vector2@{Vector2}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Vector2()}{Vector2()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_a6b80520043d074614561ae7ab3717ca2} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+\+Vector2 (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{Value\+Type}}}]{x\+\_\+}{, }\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{Value\+Type}}}]{y\+\_\+}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+
+
+\label{classhalloween_1_1math_1_1_vector2_doc-func-members}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_doc-func-members}
+\doxysubsection{関数詳解}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_a634d0b7feb5235f64ac6d95516af394b}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!length@{length}}
+\index{length@{length}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{length()}{length()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_a634d0b7feb5235f64ac6d95516af394b} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a7514530176d447c0438b7d8550efff0d}{Length\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+length (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+ベクトルの長さを取得します。 
+
+\begin{DoxyReturn}{戻り値}
+ベクトルの長さを返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_ac70731be163634c08b013291bc4e0f13}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!normalize@{normalize}}
+\index{normalize@{normalize}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{normalize()}{normalize()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_ac70731be163634c08b013291bc4e0f13} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+void \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+normalize (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+正規化します。 
+
+\begin{DoxyPrecond}{事前条件}
+ゼロベクトルでは呼び出さないようにしてください。 
+\end{DoxyPrecond}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_a4c9461c58dd8fbb09227925080d85660}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}}
+\index{operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator\texorpdfstring{$\ast$}{*}()}{operator*()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_a4c9461c58dd8fbb09227925080d85660} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+operator\texorpdfstring{$\ast$}{*} (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a07467d72b3b782a9a1530224f2cf1ef0}{Scalar\+Type}}}]{scalar}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}\texorpdfstring{$\ast$}{*}\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em scalar} & 乗算するスカラーです。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+乗算結果の移動量を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_a3bb5e015ec2af27df794459c057ebda8}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!operator\texorpdfstring{$\ast$}{*}=@{operator\texorpdfstring{$\ast$}{*}=}}
+\index{operator\texorpdfstring{$\ast$}{*}=@{operator\texorpdfstring{$\ast$}{*}=}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator\texorpdfstring{$\ast$}{*}=()}{operator*=()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_a3bb5e015ec2af27df794459c057ebda8} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+operator\texorpdfstring{$\ast$}{*}= (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a07467d72b3b782a9a1530224f2cf1ef0}{Scalar\+Type}}}]{scalar}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}\texorpdfstring{$\ast$}{*}=\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em scalar} & 乗算するスカラーです。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+乗算結果の自身の参照を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_a172808c983583a7719588eb0f84368cb}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!operator+@{operator+}}
+\index{operator+@{operator+}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator+()}{operator+()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_a172808c983583a7719588eb0f84368cb} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+operator+ (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}$<$ T $>$ \&}]{v}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}+\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em v} & 加算する移動量です。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+加算結果の移動量を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_ab3b8e5055602e2317c4db215e6eb5b7b}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!operator+=@{operator+=}}
+\index{operator+=@{operator+=}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator+=()}{operator+=()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_ab3b8e5055602e2317c4db215e6eb5b7b} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+operator+= (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}$<$ T $>$ \&}]{v}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}+=\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em v} & 加算する移動量です。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+加算結果の自身の参照を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_a15aac1727fcd088577f26b7d85b2bcb5}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!operator-\/@{operator-\/}}
+\index{operator-\/@{operator-\/}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator-\/()}{operator-()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_a15aac1727fcd088577f26b7d85b2bcb5} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+operator-\/ (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+逆の移動量を取得します。 
+
+\begin{DoxyReturn}{戻り値}
+逆の移動量を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_a53ede35617b56794302da552790824f5}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!operator-\/@{operator-\/}}
+\index{operator-\/@{operator-\/}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator-\/()}{operator-()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_a53ede35617b56794302da552790824f5} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+operator-\/ (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}$<$ T $>$ \&}]{v}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}-\/\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em v} & 減算する移動量です。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+減算結果の移動量を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_ad675fb52172e6b5ed7d1f0a7a1914818}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!operator-\/=@{operator-\/=}}
+\index{operator-\/=@{operator-\/=}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator-\/=()}{operator-=()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_ad675fb52172e6b5ed7d1f0a7a1914818} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+operator-\/= (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}$<$ T $>$ \&}]{v}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}-\/=\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em v} & 減算する移動量です。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+減算結果の自身の参照を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_a1f84776a62380f2742581d422e127638}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!operator/@{operator/}}
+\index{operator/@{operator/}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator/()}{operator/()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_a1f84776a62380f2742581d422e127638} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+operator/\+ (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a07467d72b3b782a9a1530224f2cf1ef0}{Scalar\+Type}}}]{scalar}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}/\+\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em scalar} & 除算するスカラーです。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{事前条件}
+引数 scalar は 0 以外の値を指定してください。
+\end{DoxyPrecond}
+\begin{DoxyReturn}{戻り値}
+除算結果の移動量を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_a1b4321d61e5f8618505bde2dc33cdedc}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!operator/=@{operator/=}}
+\index{operator/=@{operator/=}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator/=()}{operator/=()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_a1b4321d61e5f8618505bde2dc33cdedc} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+operator/\+= (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a07467d72b3b782a9a1530224f2cf1ef0}{Scalar\+Type}}}]{scalar}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}/\+=\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em scalar} & 除算するスカラーです。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{事前条件}
+引数 scalar は 0 以外の値を指定してください。
+\end{DoxyPrecond}
+\begin{DoxyReturn}{戻り値}
+除算結果の自身の参照を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_a312a4256494494c123e4d8593542be6c}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!operator$<$=$>$@{operator$<$=$>$}}
+\index{operator$<$=$>$@{operator$<$=$>$}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator$<$=$>$()}{operator<=>()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_a312a4256494494c123e4d8593542be6c} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+auto \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+operator$<$=$>$ (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a5d1a05070266ed421c61b1c3edacdd0d}{Vector2}}$<$ T $>$ \&}]{other}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [default]}, {\ttfamily [noexcept]}}
+
+
+
+三方比較演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em other} & 比較対象です。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+比較結果を返します。 
+\end{DoxyReturn}
+
+
+\label{classhalloween_1_1math_1_1_vector2_doc-variable-members}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_doc-variable-members}
+\doxysubsection{メンバ詳解}
+\Hypertarget{classhalloween_1_1math_1_1_vector2_ad9720710767fc5a18e6d7d1106634faa}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!x@{x}}
+\index{x@{x}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{x}{x}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_ad9720710767fc5a18e6d7d1106634faa} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+x = \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{c\+Zero}}}
+
+
+
+X 成分です。 
+
+\Hypertarget{classhalloween_1_1math_1_1_vector2_a3eb574f3f59617c3875e6f39caf55540}\index{halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}!y@{y}}
+\index{y@{y}!halloween::math::Vector2$<$ T $>$@{halloween::math::Vector2$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{y}{y}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_vector2_a3eb574f3f59617c3875e6f39caf55540} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2_a6a77fe5b9f59c0752d417f0b8fd87831}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector2}{halloween::\+math::\+\+Vector2}}$<$ T $>$::\+y = \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{c\+Zero}}}
+
+
+
+Y 成分です。 
+

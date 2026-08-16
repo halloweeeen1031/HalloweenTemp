@@ -1,5 +1,5 @@
 var searchData=
 [
   ['deltatime_0',['DeltaTime',['../classhalloween_1_1math_1_1_delta_time.html#ab3cbf1a4e1f36cc03ab57288e3aaf563',1,'halloween::math::DeltaTime::DeltaTime(ValueType sec) noexcept'],['../classhalloween_1_1math_1_1_delta_time.html#a0dd6ed422501bf05cbd8dec6704e8555',1,'halloween::math::DeltaTime::DeltaTime(MilliSecondUnitTag, U prev_ts, U current_ts) noexcept'],['../classhalloween_1_1math_1_1_delta_time.html#a2499154f6d10fbd0e5d1b751ec24109f',1,'halloween::math::DeltaTime::DeltaTime(MicroSecondUnitTag, U prev_ts, U current_ts) noexcept'],['../classhalloween_1_1math_1_1_delta_time.html#a0ff1299cd35a3b2418d8c22d25054421',1,'halloween::math::DeltaTime::DeltaTime(NanoSecondUnitTag, U prev_ts, U current_ts) noexcept'],['../classhalloween_1_1math_1_1_delta_time.html#a2efc96cd541a5b9a6e63327f22cfaf5d',1,'halloween::math::DeltaTime::DeltaTime(FrameTimeType prev_ts, FrameTimeType current_ts) noexcept']]],
-  ['dot_1',['dot',['../structhalloween_1_1math_1_1_vector4.html#a4c58e28556e586377444cf0bcd1673e1',1,'halloween::math::Vector4']]]
+  ['dot_1',['dot',['../classhalloween_1_1math_1_1_vector4.html#a4c58e28556e586377444cf0bcd1673e1',1,'halloween::math::Vector4']]]
 ];

@@ -12,7 +12,7 @@ var structhalloween_1_1math_1_1_matrix4x4 =
     [ "operator*", "structhalloween_1_1math_1_1_matrix4x4.html#a2458cd41312ae6853dd30f5224d6d1d7", null ],
     [ "operator*", "structhalloween_1_1math_1_1_matrix4x4.html#a403d1ea48f7269d6543b75d77f7cb7b4", null ],
     [ "operator*=", "structhalloween_1_1math_1_1_matrix4x4.html#a90a3b026c1ab63e730b3063d17a85169", null ],
-    [ "operator==", "structhalloween_1_1math_1_1_matrix4x4.html#aaa92f50978b16a984ffaecf90fed9278", null ],
+    [ "operator==", "structhalloween_1_1math_1_1_matrix4x4.html#a3cc968a0fe45b6074b05d458e389d71f", null ],
     [ "transpose", "structhalloween_1_1math_1_1_matrix4x4.html#a7051490f6a578a29e4c33c2341c0ff2f", null ],
     [ "m_0_0", "structhalloween_1_1math_1_1_matrix4x4.html#a77b8ae5178ffeb9de8baf59907b15b1a", null ],
     [ "m_0_1", "structhalloween_1_1math_1_1_matrix4x4.html#a0ec6aa0ed3d32d738cb6619b9bb46d98", null ],

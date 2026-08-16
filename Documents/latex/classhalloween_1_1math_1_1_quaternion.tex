@@ -1,0 +1,337 @@
+\doxysection{halloween::\+math::\+Quaternion\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} クラステンプレート}
+\hypertarget{classhalloween_1_1math_1_1_quaternion}{}\label{classhalloween_1_1math_1_1_quaternion}\index{halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}}
+
+
+回転を扱います。  
+
+
+
+
+{\ttfamily \+\#include $<$Quaternion.\+h$>$}
+
+
+
+halloween::\+math::\+Quaternion\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} 連携図
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=244pt]{classhalloween_1_1math_1_1_quaternion__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{公開型}
+\begin{DoxyCompactItemize}
+\item 
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a2c16eb0ed7493b9999d672dc43fa2082}{Value\+Type}} = T
+\begin{DoxyCompactList}\small\item\em 値の型です。 \end{DoxyCompactList}\item 
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_afff5071a05e794ae1d670dccc8d7ab94}{Axis\+Type}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector4}{Vector4}}$<$\doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a2c16eb0ed7493b9999d672dc43fa2082}{Value\+Type}}$>$
+\begin{DoxyCompactList}\small\item\em 回転軸の型です。 \end{DoxyCompactList}\item 
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a34ec0426737cfead2b69506f9bf64c2b}{Vector\+Type}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector4}{Vector4}}$<$\doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a2c16eb0ed7493b9999d672dc43fa2082}{Value\+Type}}$>$
+\begin{DoxyCompactList}\small\item\em ベクトルの型です。 \end{DoxyCompactList}\item 
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a1cb1f755aeb12b10cc64107a4a80675c}{Length\+Type}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_length}{Length}}$<$\doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a2c16eb0ed7493b9999d672dc43fa2082}{Value\+Type}}$>$
+\begin{DoxyCompactList}\small\item\em 長さの型です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a5d8cbd6cdaf35ddb9f25001c1fd604f9}{Quaternion}} (const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_afff5071a05e794ae1d670dccc8d7ab94}{Axis\+Type}} \&axis, \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a2c16eb0ed7493b9999d672dc43fa2082}{Value\+Type}} rad) noexcept
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a1cb1f755aeb12b10cc64107a4a80675c}{Length\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a9da548264cb62e033ce4c3981c77b7df}{length}} () const noexcept
+\begin{DoxyCompactList}\small\item\em 長さを取得します。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a1cb1f755aeb12b10cc64107a4a80675c}{Length\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_aa5e5c73a9f5a33840fda331d91238ce4}{length\+Squared}} () const noexcept
+\begin{DoxyCompactList}\small\item\em 長さの 2 乗を取得します。 \end{DoxyCompactList}\item 
+constexpr std::\+optional$<$ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a5d8cbd6cdaf35ddb9f25001c1fd604f9}{Quaternion}} $>$ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a34bb379cbdd45b3aeae0af06a725529c}{inverse}} () const noexcept
+\begin{DoxyCompactList}\small\item\em 逆クォータニオンを取得します。 \end{DoxyCompactList}\item 
+auto \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_ab9abae3b10ff15978a8ffa8ae41b04f1}{operator$<$=$>$}} (const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a5d8cbd6cdaf35ddb9f25001c1fd604f9}{Quaternion}} \&other) const noexcept=default
+\begin{DoxyCompactList}\small\item\em 三方比較演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a5d8cbd6cdaf35ddb9f25001c1fd604f9}{Quaternion}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_ad859063f9fedfbd2e6fbb0202250f9c0}{operator\texorpdfstring{$\ast$}{*}}} (const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a5d8cbd6cdaf35ddb9f25001c1fd604f9}{Quaternion}} \&q) const noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}\texorpdfstring{$\ast$}{*}\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a5d8cbd6cdaf35ddb9f25001c1fd604f9}{Quaternion}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a2114ff3704ad13ffe39c4524e6e332c2}{operator\texorpdfstring{$\ast$}{*}=}} (const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a5d8cbd6cdaf35ddb9f25001c1fd604f9}{Quaternion}} \&q) noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}\texorpdfstring{$\ast$}{*}=\textquotesingle{} 演算子です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{公開変数類}
+\begin{DoxyCompactItemize}
+\item 
+T \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_acaddcb3b3045ed5120b9672f65e672fb}{x}} = \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{c\+Zero}}
+\begin{DoxyCompactList}\small\item\em X 成分です。 \end{DoxyCompactList}\item 
+T \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a51d2d91917a10d2887034e14db4d0f85}{y}} = \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{c\+Zero}}
+\begin{DoxyCompactList}\small\item\em Y 成分です。 \end{DoxyCompactList}\item 
+T \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a9ebb75ba771d22d46c5e7da64ac18aef}{z}} = \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{c\+Zero}}
+\begin{DoxyCompactList}\small\item\em Z 成分です。 \end{DoxyCompactList}\item 
+T \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_aa2b851d687f01b1ad9cec1bcf9ce2ccb}{w}} = \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{c\+Zero}}
+\begin{DoxyCompactList}\small\item\em W 成分です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+\subsubsection*{template$<$std::\+floating\+\_\+point T$>$\newline
+class halloween::\+math::\+\+Quaternion$<$ T $>$}
+回転を扱います。 
+
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em T} & 浮動小数点数型です。 \\
+\hline
+\end{DoxyTemplParams}
+
+
+\label{classhalloween_1_1math_1_1_quaternion_doc-typedef-members}
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_doc-typedef-members}
+\doxysubsection{型定義メンバ詳解}
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_afff5071a05e794ae1d670dccc8d7ab94}\index{halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}!AxisType@{AxisType}}
+\index{AxisType@{AxisType}!halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{AxisType}{AxisType}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_quaternion_afff5071a05e794ae1d670dccc8d7ab94} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion}{halloween::\+math::\+\+Quaternion}}$<$ T $>$::\+\+Axis\+Type = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector4}{Vector4}}$<$\doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a2c16eb0ed7493b9999d672dc43fa2082}{Value\+Type}}$>$}
+
+
+
+回転軸の型です。 
+
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_a1cb1f755aeb12b10cc64107a4a80675c}\index{halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}!LengthType@{LengthType}}
+\index{LengthType@{LengthType}!halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{LengthType}{LengthType}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_quaternion_a1cb1f755aeb12b10cc64107a4a80675c} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion}{halloween::\+math::\+\+Quaternion}}$<$ T $>$::\+\+Length\+Type = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_length}{Length}}$<$\doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a2c16eb0ed7493b9999d672dc43fa2082}{Value\+Type}}$>$}
+
+
+
+長さの型です。 
+
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_a2c16eb0ed7493b9999d672dc43fa2082}\index{halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}!ValueType@{ValueType}}
+\index{ValueType@{ValueType}!halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{ValueType}{ValueType}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_quaternion_a2c16eb0ed7493b9999d672dc43fa2082} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion}{halloween::\+math::\+\+Quaternion}}$<$ T $>$::\+\+Value\+Type = T}
+
+
+
+値の型です。 
+
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_a34ec0426737cfead2b69506f9bf64c2b}\index{halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}!VectorType@{VectorType}}
+\index{VectorType@{VectorType}!halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{VectorType}{VectorType}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_quaternion_a34ec0426737cfead2b69506f9bf64c2b} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion}{halloween::\+math::\+\+Quaternion}}$<$ T $>$::\+\+Vector\+Type = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector4}{Vector4}}$<$\doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a2c16eb0ed7493b9999d672dc43fa2082}{Value\+Type}}$>$}
+
+
+
+ベクトルの型です。 
+
+
+
+\label{classhalloween_1_1math_1_1_quaternion_doc-constructors}
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_doc-constructors}
+\doxysubsection{構築子と解体子}
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_a5d8cbd6cdaf35ddb9f25001c1fd604f9}\index{halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}!Quaternion@{Quaternion}}
+\index{Quaternion@{Quaternion}!halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Quaternion()}{Quaternion()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_quaternion_a5d8cbd6cdaf35ddb9f25001c1fd604f9} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion}{halloween::\+math::\+\+Quaternion}}$<$ T $>$::\+\+Quaternion (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_afff5071a05e794ae1d670dccc8d7ab94}{Axis\+Type}} \&}]{axis}{, }\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a2c16eb0ed7493b9999d672dc43fa2082}{Value\+Type}}}]{rad}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em axis} & 正規化された回転軸です。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em rad} & ラジアン単位の回転角です。 \\
+\hline
+\end{DoxyParams}
+
+
+\label{classhalloween_1_1math_1_1_quaternion_doc-func-members}
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_doc-func-members}
+\doxysubsection{関数詳解}
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_a34bb379cbdd45b3aeae0af06a725529c}\index{halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}!inverse@{inverse}}
+\index{inverse@{inverse}!halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{inverse()}{inverse()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_quaternion_a34bb379cbdd45b3aeae0af06a725529c} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+std::\+optional$<$ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a5d8cbd6cdaf35ddb9f25001c1fd604f9}{Quaternion}} $>$ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion}{halloween::\+math::\+\+Quaternion}}$<$ T $>$::\+inverse (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+逆クォータニオンを取得します。 
+
+\begin{DoxyReturn}{戻り値}
+逆クォータニオンを返します。
+\end{DoxyReturn}
+逆クォータニオンが存在しない場合は無効値として nullopt を返します。 呼び出し関係図:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classhalloween_1_1math_1_1_quaternion_a34bb379cbdd45b3aeae0af06a725529c_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_a9da548264cb62e033ce4c3981c77b7df}\index{halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}!length@{length}}
+\index{length@{length}!halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{length()}{length()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_quaternion_a9da548264cb62e033ce4c3981c77b7df} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a1cb1f755aeb12b10cc64107a4a80675c}{Length\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion}{halloween::\+math::\+\+Quaternion}}$<$ T $>$::\+length (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+長さを取得します。 
+
+\begin{DoxyReturn}{戻り値}
+クォータニオンの長さを返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_aa5e5c73a9f5a33840fda331d91238ce4}\index{halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}!lengthSquared@{lengthSquared}}
+\index{lengthSquared@{lengthSquared}!halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{lengthSquared()}{lengthSquared()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_quaternion_aa5e5c73a9f5a33840fda331d91238ce4} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a1cb1f755aeb12b10cc64107a4a80675c}{Length\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion}{halloween::\+math::\+\+Quaternion}}$<$ T $>$::\+length\+Squared (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+長さの 2 乗を取得します。 
+
+\begin{DoxyReturn}{戻り値}
+クォータニオンの長さの 2 乗を返します。 
+\end{DoxyReturn}
+呼び出し関係図:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=221pt]{classhalloween_1_1math_1_1_quaternion_aa5e5c73a9f5a33840fda331d91238ce4_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_ad859063f9fedfbd2e6fbb0202250f9c0}\index{halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}!operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}}
+\index{operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}!halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator\texorpdfstring{$\ast$}{*}()}{operator*()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_quaternion_ad859063f9fedfbd2e6fbb0202250f9c0} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a5d8cbd6cdaf35ddb9f25001c1fd604f9}{Quaternion}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion}{halloween::\+math::\+\+Quaternion}}$<$ T $>$::\+operator\texorpdfstring{$\ast$}{*} (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a5d8cbd6cdaf35ddb9f25001c1fd604f9}{Quaternion}}$<$ T $>$ \&}]{q}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}\texorpdfstring{$\ast$}{*}\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em q} & 乗算するクォータニオンです。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+乗算結果のクォータニオンを返します。 
+\end{DoxyReturn}
+呼び出し関係図:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classhalloween_1_1math_1_1_quaternion_ad859063f9fedfbd2e6fbb0202250f9c0_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_a2114ff3704ad13ffe39c4524e6e332c2}\index{halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}!operator\texorpdfstring{$\ast$}{*}=@{operator\texorpdfstring{$\ast$}{*}=}}
+\index{operator\texorpdfstring{$\ast$}{*}=@{operator\texorpdfstring{$\ast$}{*}=}!halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator\texorpdfstring{$\ast$}{*}=()}{operator*=()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_quaternion_a2114ff3704ad13ffe39c4524e6e332c2} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a5d8cbd6cdaf35ddb9f25001c1fd604f9}{Quaternion}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion}{halloween::\+math::\+\+Quaternion}}$<$ T $>$::\+operator\texorpdfstring{$\ast$}{*}= (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a5d8cbd6cdaf35ddb9f25001c1fd604f9}{Quaternion}}$<$ T $>$ \&}]{q}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}\texorpdfstring{$\ast$}{*}=\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em q} & 乗算するクォータニオンです。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+乗算結果の自身の参照を返します。 
+\end{DoxyReturn}
+呼び出し関係図:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classhalloween_1_1math_1_1_quaternion_a2114ff3704ad13ffe39c4524e6e332c2_cgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_ab9abae3b10ff15978a8ffa8ae41b04f1}\index{halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}!operator$<$=$>$@{operator$<$=$>$}}
+\index{operator$<$=$>$@{operator$<$=$>$}!halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator$<$=$>$()}{operator<=>()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_quaternion_ab9abae3b10ff15978a8ffa8ae41b04f1} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+auto \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion}{halloween::\+math::\+\+Quaternion}}$<$ T $>$::\+operator$<$=$>$ (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion_a5d8cbd6cdaf35ddb9f25001c1fd604f9}{Quaternion}}$<$ T $>$ \&}]{other}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [default]}, {\ttfamily [noexcept]}}
+
+
+
+三方比較演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em other} & 比較対象です。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+比較結果を返します。 
+\end{DoxyReturn}
+呼び出し関係図:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classhalloween_1_1math_1_1_quaternion_ab9abae3b10ff15978a8ffa8ae41b04f1_cgraph}
+\end{center}
+\end{figure}
+
+
+\label{classhalloween_1_1math_1_1_quaternion_doc-variable-members}
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_doc-variable-members}
+\doxysubsection{メンバ詳解}
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_aa2b851d687f01b1ad9cec1bcf9ce2ccb}\index{halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}!w@{w}}
+\index{w@{w}!halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{w}{w}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_quaternion_aa2b851d687f01b1ad9cec1bcf9ce2ccb} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+T \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion}{halloween::\+math::\+\+Quaternion}}$<$ T $>$::\+w = \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{c\+Zero}}}
+
+
+
+W 成分です。 
+
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_acaddcb3b3045ed5120b9672f65e672fb}\index{halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}!x@{x}}
+\index{x@{x}!halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{x}{x}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_quaternion_acaddcb3b3045ed5120b9672f65e672fb} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+T \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion}{halloween::\+math::\+\+Quaternion}}$<$ T $>$::\+x = \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{c\+Zero}}}
+
+
+
+X 成分です。 
+
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_a51d2d91917a10d2887034e14db4d0f85}\index{halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}!y@{y}}
+\index{y@{y}!halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{y}{y}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_quaternion_a51d2d91917a10d2887034e14db4d0f85} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+T \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion}{halloween::\+math::\+\+Quaternion}}$<$ T $>$::\+y = \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{c\+Zero}}}
+
+
+
+Y 成分です。 
+
+\Hypertarget{classhalloween_1_1math_1_1_quaternion_a9ebb75ba771d22d46c5e7da64ac18aef}\index{halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}!z@{z}}
+\index{z@{z}!halloween::math::Quaternion$<$ T $>$@{halloween::math::Quaternion$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{z}{z}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_quaternion_a9ebb75ba771d22d46c5e7da64ac18aef} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+T \doxymbox{\hyperlink{classhalloween_1_1math_1_1_quaternion}{halloween::\+math::\+\+Quaternion}}$<$ T $>$::\+z = \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{c\+Zero}}}
+
+
+
+Z 成分です。 
+

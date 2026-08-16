@@ -3,127 +3,107 @@
 \doxymbox{\hyperlink{_matrix4x4_8h}{\+[詳解]\+}}
 \begin{DoxyCode}{0}
 \DoxyCodeLine{00001\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
-\DoxyCodeLine{00007\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
-\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#pragma\ once}}
-\DoxyCodeLine{00009\ }
-\DoxyCodeLine{00010\ \textcolor{comment}{//\ math}}
-\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_vector4_8h}{Halloween/Math/Vector4.h}}"{}}}
-\DoxyCodeLine{00012\ }
-\DoxyCodeLine{00013\ \textcolor{comment}{//\ std}}
-\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ <concepts>}}
-\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ <optional>}}
-\DoxyCodeLine{00016\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
-\DoxyCodeLine{00017\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespacehalloween_1_1math}{halloween::math}}\ \{}
-\DoxyCodeLine{00018\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
-\DoxyCodeLine{00024\ \textcolor{keyword}{template}<std::\textcolor{keywordtype}{float}ing\_po\textcolor{keywordtype}{int}\ T>}
-\DoxyCodeLine{00025\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ final}
-\DoxyCodeLine{00026\ \{}
-\DoxyCodeLine{00027\ \textcolor{keyword}{private}:}
-\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keyword}{using\ }Self\ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}};}
-\DoxyCodeLine{00030\ }
-\DoxyCodeLine{00031\ \textcolor{keyword}{private}:}
-\DoxyCodeLine{00032\ \ \ \ \ \textcolor{comment}{//\ TODO()\ 共通定義に移行する}}
-\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ T\ cZero\ =\ \textcolor{keyword}{static\_cast<}T\textcolor{keyword}{>}(0);\ \ }
-\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ T\ cOne\ \ =\ \textcolor{keyword}{static\_cast<}T\textcolor{keyword}{>}(1);\ \ }
-\DoxyCodeLine{00035\ }
-\DoxyCodeLine{00036\ \textcolor{keyword}{public}:}
-\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ =\ T;}
-\DoxyCodeLine{00041\ }
-\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{RowType}}\ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector4}{Vector4<ValueType>}};}
-\DoxyCodeLine{00046\ }
-\DoxyCodeLine{00050\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{VectorType}}\ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_vector4}{Vector4<ValueType>}};}
-\DoxyCodeLine{00051\ }
-\DoxyCodeLine{00052\ \textcolor{keyword}{public}:}
-\DoxyCodeLine{00057\ \ \ \ \ [[nodiscard]]}
-\DoxyCodeLine{00058\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a643e355f3c17fc2354078bca8d784463}{Identity}}()\ noexcept;}
-\DoxyCodeLine{00059\ }
-\DoxyCodeLine{00060\ public:}
-\DoxyCodeLine{00068\ \ \ \ \ [[nodiscard]]}
-\DoxyCodeLine{00069\ \ \ \ \ static\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ad3b9dcfc298097c8943f8e57521e22c7}{Scale}}(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ x,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ y,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ z)\ noexcept;}
-\DoxyCodeLine{00070\ }
-\DoxyCodeLine{00071\ public:}
-\DoxyCodeLine{00077\ \ \ \ \ [[nodiscard]]}
-\DoxyCodeLine{00078\ \ \ \ \ static\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ab3f14752cd87faaf2209e2a07cecf05d}{RotationX}}(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ rad)\ noexcept;}
+\DoxyCodeLine{00006\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{comment}{//\ math}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_concept_8h}{Halloween/Math/Concept.h}}"{}}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_constant_8h}{Halloween/Math/Constant.h}}"{}}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_macro_define_8h}{Halloween/Math/MacroDefine.h}}"{}}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_vector4_8h}{Halloween/Math/Vector4.h}}"{}}}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ \textcolor{comment}{//\ std}}
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#include\ <optional>}}
+\DoxyCodeLine{00017\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00018\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespacehalloween_1_1math}{halloween::math}}\ \{}
+\DoxyCodeLine{00019\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00027\ \textcolor{keyword}{template}<std::\textcolor{keywordtype}{float}ing\_po\textcolor{keywordtype}{int}\ T>}
+\DoxyCodeLine{00028\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ final}
+\DoxyCodeLine{00029\ \{}
+\DoxyCodeLine{00030\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keyword}{using\ }Self\ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}};}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00034\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ =\ T;}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00043\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{RowType}}\ =\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector4}{Vector4<ValueType>}};}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00048\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{VectorType}}\ =\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_vector4}{Vector4<ValueType>}};}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00050\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00056\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a643e355f3c17fc2354078bca8d784463}{Identity}}()\ noexcept;}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00058\ public:}
+\DoxyCodeLine{00068\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ static\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ad3b9dcfc298097c8943f8e57521e22c7}{Scale}}(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ x,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ y,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ z)\ noexcept;}
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00070\ public:}
+\DoxyCodeLine{00078\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ static\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ab3f14752cd87faaf2209e2a07cecf05d}{RotationX}}(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ rad)\ noexcept;}
 \DoxyCodeLine{00079\ }
-\DoxyCodeLine{00085\ \ \ \ \ [[nodiscard]]}
-\DoxyCodeLine{00086\ \ \ \ \ static\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ad77aedfb8478edcffa992d5fe879ae8a}{RotationY}}(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ rad)\ noexcept;}
-\DoxyCodeLine{00087\ }
-\DoxyCodeLine{00093\ \ \ \ \ [[nodiscard]]}
-\DoxyCodeLine{00094\ \ \ \ \ static\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a9002b6ee84267d33181b3a73a753a9da}{RotationZ}}(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ rad)\ noexcept;}
-\DoxyCodeLine{00095\ }
-\DoxyCodeLine{00096\ public:}
-\DoxyCodeLine{00104\ \ \ \ \ [[nodiscard]]}
-\DoxyCodeLine{00105\ \ \ \ \ static\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ab538f20c9ce3f8812895860c76fb2327}{Translation}}(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ x,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ y,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ z)\ noexcept;}
-\DoxyCodeLine{00106\ }
-\DoxyCodeLine{00107\ public:}
-\DoxyCodeLine{00112\ \ \ \ \ [[nodiscard]]}
-\DoxyCodeLine{00113\ \ \ \ \ explicit\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}()\ noexcept\ =\ default;}
-\DoxyCodeLine{00114\ }
-\DoxyCodeLine{00134\ \ \ \ \ [[nodiscard]]}
-\DoxyCodeLine{00135\ \ \ \ \ explicit\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_0\_0\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_0\_1\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_0\_2\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_0\_3\_,}
-\DoxyCodeLine{00136\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_1\_0\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_1\_1\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_1\_2\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_1\_3\_,}
-\DoxyCodeLine{00137\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_2\_0\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_2\_1\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_2\_2\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_2\_3\_,}
-\DoxyCodeLine{00138\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_3\_0\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_3\_1\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_3\_2\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_3\_3\_)\ noexcept;}
-\DoxyCodeLine{00139\ }
-\DoxyCodeLine{00147\ \ \ \ \ [[nodiscard]]}
-\DoxyCodeLine{00148\ \ \ \ \ explicit\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}(const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{RowType}}\&\ row\_0,\ const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{RowType}}\&\ row\_1,\ const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{RowType}}\&\ row\_2,\ const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{RowType}}\&\ row\_3)\ noexcept;}
-\DoxyCodeLine{00149\ }
-\DoxyCodeLine{00150\ public:}
-\DoxyCodeLine{00156\ \ \ \ \ [[nodiscard]]}
-\DoxyCodeLine{00157\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{VectorType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a0882cbe24f0b4f2118600481d96afa35}{getRow}}(std::uint8\_t\ index)\ const\ noexcept;}
-\DoxyCodeLine{00158\ }
-\DoxyCodeLine{00164\ \ \ \ \ [[nodiscard]]}
-\DoxyCodeLine{00165\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{VectorType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_af25ff30c4ccf19fe37967d0453cd1e60}{getColumn}}(std::uint8\_t\ index)\ const\ noexcept;}
-\DoxyCodeLine{00166\ }
-\DoxyCodeLine{00167\ public:}
-\DoxyCodeLine{00173\ \ \ \ \ [[nodiscard]]}
-\DoxyCodeLine{00174\ \ \ \ \ constexpr\ std::optional<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}>\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ad99d4c404e9253514ad1422bea698a6c}{inverse}}()\ const\ noexcept;}
-\DoxyCodeLine{00175\ }
-\DoxyCodeLine{00181\ \ \ \ \ [[nodiscard]]}
-\DoxyCodeLine{00182\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a7051490f6a578a29e4c33c2341c0ff2f}{transpose}}()\ const\ noexcept;}
-\DoxyCodeLine{00183\ }
-\DoxyCodeLine{00184\ public:}
-\DoxyCodeLine{00190\ \ \ \ \ [[nodiscard]]}
-\DoxyCodeLine{00191\ \ \ \ \ \textcolor{keywordtype}{bool}\ operator==(const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\&\ other)\ const\ noexcept\ =\ default;}
-\DoxyCodeLine{00192\ }
-\DoxyCodeLine{00198\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\&\ operator*=(const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\&\ mtx)\ noexcept;}
-\DoxyCodeLine{00199\ }
-\DoxyCodeLine{00205\ \ \ \ \ [[nodiscard]]}
-\DoxyCodeLine{00206\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ operator*(const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\&\ mtx)\ const\ noexcept;}
-\DoxyCodeLine{00207\ }
-\DoxyCodeLine{00208\ public:}
-\DoxyCodeLine{00214\ \ \ \ \ [[nodiscard]]}
-\DoxyCodeLine{00215\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{VectorType}}\ operator*(const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{VectorType}}\&\ v)\ const\ noexcept;}
-\DoxyCodeLine{00216\ }
-\DoxyCodeLine{00217\ public:}
-\DoxyCodeLine{00218\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a77b8ae5178ffeb9de8baf59907b15b1a}{m\_0\_0}}\ =\ cZero;\ \ }
-\DoxyCodeLine{00219\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a0ec6aa0ed3d32d738cb6619b9bb46d98}{m\_0\_1}}\ =\ cZero;\ \ }
-\DoxyCodeLine{00220\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a491bef830ab5b36e01431603f902403c}{m\_0\_2}}\ =\ cZero;\ \ }
-\DoxyCodeLine{00221\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a3e0af8c1e818b98b64e30fb87def3bea}{m\_0\_3}}\ =\ cZero;\ \ }
-\DoxyCodeLine{00222\ }
-\DoxyCodeLine{00223\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa5fd8c24bb8aee879c60f01596760ad2}{m\_1\_0}}\ =\ cZero;\ \ }
-\DoxyCodeLine{00224\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ad5cd80f60a0a9292739217719e6f7262}{m\_1\_1}}\ =\ cZero;\ \ }
-\DoxyCodeLine{00225\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa3f6c94d2e0b00e10f1f6fde0c3a17fe}{m\_1\_2}}\ =\ cZero;\ \ }
-\DoxyCodeLine{00226\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a60667fe725c8de26b2d98ae28177e97d}{m\_1\_3}}\ =\ cZero;\ \ }
-\DoxyCodeLine{00227\ }
-\DoxyCodeLine{00228\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a689c1093ea4e92391e070ca7894c9a56}{m\_2\_0}}\ =\ cZero;\ \ }
-\DoxyCodeLine{00229\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a8573d2dba7ad7d1069c47ea9159b4b19}{m\_2\_1}}\ =\ cZero;\ \ }
-\DoxyCodeLine{00230\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a5d71c0bb258483091c31c1a213f937cb}{m\_2\_2}}\ =\ cZero;\ \ }
-\DoxyCodeLine{00231\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ada9d6c8a01aa3c2ce40d7a596736affb}{m\_2\_3}}\ =\ cZero;\ \ }
-\DoxyCodeLine{00232\ }
-\DoxyCodeLine{00233\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a7eb15cfec74ac030f902dcf816ebbfc0}{m\_3\_0}}\ =\ cZero;\ \ }
-\DoxyCodeLine{00234\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_acd9d74fa2c1c3da616e108802dce3d3f}{m\_3\_1}}\ =\ cZero;\ \ }
-\DoxyCodeLine{00235\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa2de1fef4b3858785e12c12ea9a96895}{m\_3\_2}}\ =\ cZero;\ \ }
-\DoxyCodeLine{00236\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a35bfd0eda08df64a5bc1cad0a3321b31}{m\_3\_3}}\ =\ cZero;\ \ }
-\DoxyCodeLine{00237\ \};}
-\DoxyCodeLine{00238\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
-\DoxyCodeLine{00242\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
-\DoxyCodeLine{00243\ using\ \doxymbox{\hyperlink{namespacehalloween_1_1math_a7f2c4b28062fced67002b653f11cbd74}{Matrix4x4f}}\ \ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{Matrix4x4}}<\textcolor{keywordtype}{float}>;}
-\DoxyCodeLine{00244\ using\ \doxymbox{\hyperlink{namespacehalloween_1_1math_a1753aadf5a65dcd7b139836936cff7f3}{Matrix4x4d}}\ \ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{Matrix4x4}}<\textcolor{keywordtype}{double}>;}
-\DoxyCodeLine{00245\ using\ \doxymbox{\hyperlink{namespacehalloween_1_1math_a75cd49a377675c2327cd37983f2edb34}{Matrix4x4ld}}\ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{Matrix4x4}}<\textcolor{keywordtype}{long}\ \textcolor{keywordtype}{double}>;}
-\DoxyCodeLine{00246\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
-\DoxyCodeLine{00247\ \}\ \textcolor{comment}{//\ namespace\ halloween::math}}
-\DoxyCodeLine{00248\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
-\DoxyCodeLine{00249\ \textcolor{preprocessor}{\#include\ "{}Halloween/Math/Matrix4x4.hpp"{}}}
+\DoxyCodeLine{00087\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ static\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ad77aedfb8478edcffa992d5fe879ae8a}{RotationY}}(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ rad)\ noexcept;}
+\DoxyCodeLine{00088\ }
+\DoxyCodeLine{00096\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ static\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a9002b6ee84267d33181b3a73a753a9da}{RotationZ}}(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ rad)\ noexcept;}
+\DoxyCodeLine{00097\ }
+\DoxyCodeLine{00098\ public:}
+\DoxyCodeLine{00108\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ static\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ab538f20c9ce3f8812895860c76fb2327}{Translation}}(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ x,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ y,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ z)\ noexcept;}
+\DoxyCodeLine{00109\ }
+\DoxyCodeLine{00110\ public:}
+\DoxyCodeLine{00116\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ explicit\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}()\ noexcept\ =\ default;}
+\DoxyCodeLine{00117\ }
+\DoxyCodeLine{00141\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ explicit\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_0\_0\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_0\_1\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_0\_2\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_0\_3\_,}
+\DoxyCodeLine{00142\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_1\_0\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_1\_1\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_1\_2\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_1\_3\_,}
+\DoxyCodeLine{00143\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_2\_0\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_2\_1\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_2\_2\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_2\_3\_,}
+\DoxyCodeLine{00144\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_3\_0\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_3\_1\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_3\_2\_,\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ m\_3\_3\_)\ noexcept;}
+\DoxyCodeLine{00145\ }
+\DoxyCodeLine{00154\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ explicit\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}(const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{RowType}}\&\ row\_0,\ const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{RowType}}\&\ row\_1,\ const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{RowType}}\&\ row\_2,\ const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa81cdfc232d40f56eb3dae1456821ff6}{RowType}}\&\ row\_3)\ noexcept;}
+\DoxyCodeLine{00155\ }
+\DoxyCodeLine{00156\ public:}
+\DoxyCodeLine{00166\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{VectorType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a0882cbe24f0b4f2118600481d96afa35}{getRow}}(std::uint8\_t\ index)\ const\ noexcept;}
+\DoxyCodeLine{00167\ }
+\DoxyCodeLine{00177\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{VectorType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_af25ff30c4ccf19fe37967d0453cd1e60}{getColumn}}(std::uint8\_t\ index)\ const\ noexcept;}
+\DoxyCodeLine{00178\ }
+\DoxyCodeLine{00179\ public:}
+\DoxyCodeLine{00187\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ constexpr\ std::optional<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}>\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ad99d4c404e9253514ad1422bea698a6c}{inverse}}()\ const\ noexcept;}
+\DoxyCodeLine{00188\ }
+\DoxyCodeLine{00196\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a7051490f6a578a29e4c33c2341c0ff2f}{transpose}}()\ const\ noexcept;}
+\DoxyCodeLine{00197\ }
+\DoxyCodeLine{00198\ public:}
+\DoxyCodeLine{00207\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ constexpr\ \textcolor{keywordtype}{bool}\ operator==(const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\&\ other)\ const\ noexcept\ =\ default;}
+\DoxyCodeLine{00208\ }
+\DoxyCodeLine{00216\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\ operator*(const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\&\ mtx)\ const\ noexcept;}
+\DoxyCodeLine{00217\ }
+\DoxyCodeLine{00225\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\&\ operator*=(const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae4c6818c5e519958c604c6af9214fab8}{Matrix4x4}}\&\ mtx)\ noexcept;}
+\DoxyCodeLine{00226\ }
+\DoxyCodeLine{00227\ public:}
+\DoxyCodeLine{00235\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ constexpr\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{VectorType}}\ operator*(const\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ae517d747db8677100f4bc251d7e3cf9a}{VectorType}}\&\ v)\ const\ noexcept;}
+\DoxyCodeLine{00236\ }
+\DoxyCodeLine{00237\ public:}
+\DoxyCodeLine{00238\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a77b8ae5178ffeb9de8baf59907b15b1a}{m\_0\_0}}\ =\ \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{cZero}}<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}>;\ \ }
+\DoxyCodeLine{00239\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a0ec6aa0ed3d32d738cb6619b9bb46d98}{m\_0\_1}}\ =\ \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{cZero}}<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}>;\ \ }
+\DoxyCodeLine{00240\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a491bef830ab5b36e01431603f902403c}{m\_0\_2}}\ =\ \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{cZero}}<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}>;\ \ }
+\DoxyCodeLine{00241\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a3e0af8c1e818b98b64e30fb87def3bea}{m\_0\_3}}\ =\ \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{cZero}}<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}>;\ \ }
+\DoxyCodeLine{00242\ }
+\DoxyCodeLine{00243\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa5fd8c24bb8aee879c60f01596760ad2}{m\_1\_0}}\ =\ \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{cZero}}<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}>;\ \ }
+\DoxyCodeLine{00244\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ad5cd80f60a0a9292739217719e6f7262}{m\_1\_1}}\ =\ \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{cZero}}<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}>;\ \ }
+\DoxyCodeLine{00245\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa3f6c94d2e0b00e10f1f6fde0c3a17fe}{m\_1\_2}}\ =\ \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{cZero}}<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}>;\ \ }
+\DoxyCodeLine{00246\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a60667fe725c8de26b2d98ae28177e97d}{m\_1\_3}}\ =\ \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{cZero}}<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}>;\ \ }
+\DoxyCodeLine{00247\ }
+\DoxyCodeLine{00248\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a689c1093ea4e92391e070ca7894c9a56}{m\_2\_0}}\ =\ \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{cZero}}<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}>;\ \ }
+\DoxyCodeLine{00249\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a8573d2dba7ad7d1069c47ea9159b4b19}{m\_2\_1}}\ =\ \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{cZero}}<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}>;\ \ }
+\DoxyCodeLine{00250\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a5d71c0bb258483091c31c1a213f937cb}{m\_2\_2}}\ =\ \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{cZero}}<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}>;\ \ }
+\DoxyCodeLine{00251\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_ada9d6c8a01aa3c2ce40d7a596736affb}{m\_2\_3}}\ =\ \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{cZero}}<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}>;\ \ }
+\DoxyCodeLine{00252\ }
+\DoxyCodeLine{00253\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a7eb15cfec74ac030f902dcf816ebbfc0}{m\_3\_0}}\ =\ \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{cZero}}<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}>;\ \ }
+\DoxyCodeLine{00254\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_acd9d74fa2c1c3da616e108802dce3d3f}{m\_3\_1}}\ =\ \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{cZero}}<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}>;\ \ }
+\DoxyCodeLine{00255\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_aa2de1fef4b3858785e12c12ea9a96895}{m\_3\_2}}\ =\ \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{cZero}}<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}>;\ \ }
+\DoxyCodeLine{00256\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a35bfd0eda08df64a5bc1cad0a3321b31}{m\_3\_3}}\ =\ \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{cZero}}<\doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4_a54e83ed1945355cf6df910d8d480556d}{ValueType}}>;\ \ }
+\DoxyCodeLine{00257\ \};}
+\DoxyCodeLine{00258\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00259\ using\ \doxymbox{\hyperlink{namespacehalloween_1_1math_a7f2c4b28062fced67002b653f11cbd74}{Matrix4x4f}}\ \ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{Matrix4x4}}<\textcolor{keywordtype}{float}>;}
+\DoxyCodeLine{00260\ using\ \doxymbox{\hyperlink{namespacehalloween_1_1math_a1753aadf5a65dcd7b139836936cff7f3}{Matrix4x4d}}\ \ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{Matrix4x4}}<\textcolor{keywordtype}{double}>;}
+\DoxyCodeLine{00261\ using\ \doxymbox{\hyperlink{namespacehalloween_1_1math_a75cd49a377675c2327cd37983f2edb34}{Matrix4x4ld}}\ =\ \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{Matrix4x4}}<\textcolor{keywordtype}{long}\ \textcolor{keywordtype}{double}>;}
+\DoxyCodeLine{00262\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00263\ \}\ \textcolor{comment}{//\ namespace\ halloween::math}}
+\DoxyCodeLine{00264\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00265\ \textcolor{preprocessor}{\#include\ "{}Halloween/Math/Matrix4x4.hpp"{}}}
 
 \end{DoxyCode}

@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['scalartype_0',['ScalarType',['../structhalloween_1_1math_1_1_length.html#ad438099e713061045e9dde513b774f80',1,'halloween::math::Length::ScalarType'],['../structhalloween_1_1math_1_1_vector2.html#a07467d72b3b782a9a1530224f2cf1ef0',1,'halloween::math::Vector2::ScalarType']]],
+  ['scalartype_0',['ScalarType',['../classhalloween_1_1math_1_1_length.html#ad438099e713061045e9dde513b774f80',1,'halloween::math::Length::ScalarType'],['../classhalloween_1_1math_1_1_vector2.html#a07467d72b3b782a9a1530224f2cf1ef0',1,'halloween::math::Vector2::ScalarType']]],
   ['scale_1',['Scale',['../structhalloween_1_1math_1_1_matrix4x4.html#ad3b9dcfc298097c8943f8e57521e22c7',1,'halloween::math::Matrix4x4']]],
   ['scale_2',['scale',['../classhalloween_1_1math_1_1_transform.html#a7ad16a92223c9afc1f8404fea6264f48',1,'halloween::math::Transform']]],
   ['scaler_3',['Scaler',['../classhalloween_1_1math_1_1_frame.html#a998bda910aa022b0f0d65c25a7b4a1a4',1,'halloween::math::Frame']]],

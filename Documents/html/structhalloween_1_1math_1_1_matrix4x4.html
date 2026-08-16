@@ -134,9 +134,9 @@ halloween::math::Matrix4x4&lt; T &gt; 連携図</div>
 公開型</h2></td></tr>
 <tr class="memitem:a54e83ed1945355cf6df910d8d480556d" id="r_a54e83ed1945355cf6df910d8d480556d"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> = T</td></tr>
 <tr class="memdesc:a54e83ed1945355cf6df910d8d480556d"><td class="mdescLeft">&#160;</td><td class="mdescRight">値の型です。  <br /></td></tr>
-<tr class="memitem:aa81cdfc232d40f56eb3dae1456821ff6" id="r_aa81cdfc232d40f56eb3dae1456821ff6"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#aa81cdfc232d40f56eb3dae1456821ff6">RowType</a> = <a class="el" href="structhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memitem:aa81cdfc232d40f56eb3dae1456821ff6" id="r_aa81cdfc232d40f56eb3dae1456821ff6"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#aa81cdfc232d40f56eb3dae1456821ff6">RowType</a> = <a class="el" href="classhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
 <tr class="memdesc:aa81cdfc232d40f56eb3dae1456821ff6"><td class="mdescLeft">&#160;</td><td class="mdescRight">行の型です。  <br /></td></tr>
-<tr class="memitem:ae517d747db8677100f4bc251d7e3cf9a" id="r_ae517d747db8677100f4bc251d7e3cf9a"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ae517d747db8677100f4bc251d7e3cf9a">VectorType</a> = <a class="el" href="structhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memitem:ae517d747db8677100f4bc251d7e3cf9a" id="r_ae517d747db8677100f4bc251d7e3cf9a"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ae517d747db8677100f4bc251d7e3cf9a">VectorType</a> = <a class="el" href="classhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
 <tr class="memdesc:ae517d747db8677100f4bc251d7e3cf9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">ベクトルの型です。  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -155,20 +155,14 @@ halloween::math::Matrix4x4&lt; T &gt; 連携図</div>
 <tr class="memdesc:ad99d4c404e9253514ad1422bea698a6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">逆行列を取得します。  <br /></td></tr>
 <tr class="memitem:a7051490f6a578a29e4c33c2341c0ff2f" id="r_a7051490f6a578a29e4c33c2341c0ff2f"><td class="memItemLeft">constexpr <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7051490f6a578a29e4c33c2341c0ff2f">transpose</a> () const noexcept</td></tr>
 <tr class="memdesc:a7051490f6a578a29e4c33c2341c0ff2f"><td class="mdescLeft">&#160;</td><td class="mdescRight">転置行列を取得します。  <br /></td></tr>
-<tr class="memitem:aaa92f50978b16a984ffaecf90fed9278" id="r_aaa92f50978b16a984ffaecf90fed9278"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aaa92f50978b16a984ffaecf90fed9278">operator==</a> (const <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a> &amp;other) const noexcept=default</td></tr>
-<tr class="memdesc:aaa92f50978b16a984ffaecf90fed9278"><td class="mdescLeft">&#160;</td><td class="mdescRight">== 演算子です。  <br /></td></tr>
-<tr class="memitem:a90a3b026c1ab63e730b3063d17a85169" id="r_a90a3b026c1ab63e730b3063d17a85169"><td class="memItemLeft">constexpr <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a90a3b026c1ab63e730b3063d17a85169">operator*=</a> (const <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a> &amp;mtx) noexcept</td></tr>
-<tr class="memdesc:a90a3b026c1ab63e730b3063d17a85169"><td class="mdescLeft">&#160;</td><td class="mdescRight">*= 演算子です。  <br /></td></tr>
+<tr class="memitem:a3cc968a0fe45b6074b05d458e389d71f" id="r_a3cc968a0fe45b6074b05d458e389d71f"><td class="memItemLeft">constexpr bool&#160;</td><td class="memItemRight"><a class="el" href="#a3cc968a0fe45b6074b05d458e389d71f">operator==</a> (const <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a> &amp;other) const noexcept=default</td></tr>
+<tr class="memdesc:a3cc968a0fe45b6074b05d458e389d71f"><td class="mdescLeft">&#160;</td><td class="mdescRight">'==' 演算子です。  <br /></td></tr>
 <tr class="memitem:a2458cd41312ae6853dd30f5224d6d1d7" id="r_a2458cd41312ae6853dd30f5224d6d1d7"><td class="memItemLeft">constexpr <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a2458cd41312ae6853dd30f5224d6d1d7">operator*</a> (const <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a> &amp;mtx) const noexcept</td></tr>
-<tr class="memdesc:a2458cd41312ae6853dd30f5224d6d1d7"><td class="mdescLeft">&#160;</td><td class="mdescRight"><ul>
-<li>演算子です。 </li>
-</ul>
- <br /></td></tr>
+<tr class="memdesc:a2458cd41312ae6853dd30f5224d6d1d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">'*' 演算子です。  <br /></td></tr>
+<tr class="memitem:a90a3b026c1ab63e730b3063d17a85169" id="r_a90a3b026c1ab63e730b3063d17a85169"><td class="memItemLeft">constexpr <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a90a3b026c1ab63e730b3063d17a85169">operator*=</a> (const <a class="el" href="#ae4c6818c5e519958c604c6af9214fab8">Matrix4x4</a> &amp;mtx) noexcept</td></tr>
+<tr class="memdesc:a90a3b026c1ab63e730b3063d17a85169"><td class="mdescLeft">&#160;</td><td class="mdescRight">'*=' 演算子です。  <br /></td></tr>
 <tr class="memitem:a403d1ea48f7269d6543b75d77f7cb7b4" id="r_a403d1ea48f7269d6543b75d77f7cb7b4"><td class="memItemLeft">constexpr <a class="el" href="#ae517d747db8677100f4bc251d7e3cf9a">VectorType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a403d1ea48f7269d6543b75d77f7cb7b4">operator*</a> (const <a class="el" href="#ae517d747db8677100f4bc251d7e3cf9a">VectorType</a> &amp;v) const noexcept</td></tr>
-<tr class="memdesc:a403d1ea48f7269d6543b75d77f7cb7b4"><td class="mdescLeft">&#160;</td><td class="mdescRight"><ul>
-<li>演算子です。 </li>
-</ul>
- <br /></td></tr>
+<tr class="memdesc:a403d1ea48f7269d6543b75d77f7cb7b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">'*' 演算子です。  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 静的公開メンバ関数</h2></td></tr>
@@ -187,43 +181,44 @@ halloween::math::Matrix4x4&lt; T &gt; 連携図</div>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 公開変数類</h2></td></tr>
-<tr class="memitem:a77b8ae5178ffeb9de8baf59907b15b1a" id="r_a77b8ae5178ffeb9de8baf59907b15b1a"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a77b8ae5178ffeb9de8baf59907b15b1a">m_0_0</a> = cZero</td></tr>
-<tr class="memdesc:a77b8ae5178ffeb9de8baf59907b15b1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">0 行 0 列の成分  <br /></td></tr>
-<tr class="memitem:a0ec6aa0ed3d32d738cb6619b9bb46d98" id="r_a0ec6aa0ed3d32d738cb6619b9bb46d98"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0ec6aa0ed3d32d738cb6619b9bb46d98">m_0_1</a> = cZero</td></tr>
-<tr class="memdesc:a0ec6aa0ed3d32d738cb6619b9bb46d98"><td class="mdescLeft">&#160;</td><td class="mdescRight">0 行 1 列の成分  <br /></td></tr>
-<tr class="memitem:a491bef830ab5b36e01431603f902403c" id="r_a491bef830ab5b36e01431603f902403c"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a491bef830ab5b36e01431603f902403c">m_0_2</a> = cZero</td></tr>
-<tr class="memdesc:a491bef830ab5b36e01431603f902403c"><td class="mdescLeft">&#160;</td><td class="mdescRight">0 行 2 列の成分  <br /></td></tr>
-<tr class="memitem:a3e0af8c1e818b98b64e30fb87def3bea" id="r_a3e0af8c1e818b98b64e30fb87def3bea"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3e0af8c1e818b98b64e30fb87def3bea">m_0_3</a> = cZero</td></tr>
-<tr class="memdesc:a3e0af8c1e818b98b64e30fb87def3bea"><td class="mdescLeft">&#160;</td><td class="mdescRight">0 行 3 列の成分  <br /></td></tr>
-<tr class="memitem:aa5fd8c24bb8aee879c60f01596760ad2" id="r_aa5fd8c24bb8aee879c60f01596760ad2"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa5fd8c24bb8aee879c60f01596760ad2">m_1_0</a> = cZero</td></tr>
-<tr class="memdesc:aa5fd8c24bb8aee879c60f01596760ad2"><td class="mdescLeft">&#160;</td><td class="mdescRight">1 行 0 列の成分  <br /></td></tr>
-<tr class="memitem:ad5cd80f60a0a9292739217719e6f7262" id="r_ad5cd80f60a0a9292739217719e6f7262"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad5cd80f60a0a9292739217719e6f7262">m_1_1</a> = cZero</td></tr>
-<tr class="memdesc:ad5cd80f60a0a9292739217719e6f7262"><td class="mdescLeft">&#160;</td><td class="mdescRight">1 行 1 列の成分  <br /></td></tr>
-<tr class="memitem:aa3f6c94d2e0b00e10f1f6fde0c3a17fe" id="r_aa3f6c94d2e0b00e10f1f6fde0c3a17fe"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa3f6c94d2e0b00e10f1f6fde0c3a17fe">m_1_2</a> = cZero</td></tr>
-<tr class="memdesc:aa3f6c94d2e0b00e10f1f6fde0c3a17fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">1 行 2 列の成分  <br /></td></tr>
-<tr class="memitem:a60667fe725c8de26b2d98ae28177e97d" id="r_a60667fe725c8de26b2d98ae28177e97d"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a60667fe725c8de26b2d98ae28177e97d">m_1_3</a> = cZero</td></tr>
-<tr class="memdesc:a60667fe725c8de26b2d98ae28177e97d"><td class="mdescLeft">&#160;</td><td class="mdescRight">1 行 3 列の成分  <br /></td></tr>
-<tr class="memitem:a689c1093ea4e92391e070ca7894c9a56" id="r_a689c1093ea4e92391e070ca7894c9a56"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a689c1093ea4e92391e070ca7894c9a56">m_2_0</a> = cZero</td></tr>
-<tr class="memdesc:a689c1093ea4e92391e070ca7894c9a56"><td class="mdescLeft">&#160;</td><td class="mdescRight">2 行 0 列の成分  <br /></td></tr>
-<tr class="memitem:a8573d2dba7ad7d1069c47ea9159b4b19" id="r_a8573d2dba7ad7d1069c47ea9159b4b19"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8573d2dba7ad7d1069c47ea9159b4b19">m_2_1</a> = cZero</td></tr>
-<tr class="memdesc:a8573d2dba7ad7d1069c47ea9159b4b19"><td class="mdescLeft">&#160;</td><td class="mdescRight">2 行 1 列の成分  <br /></td></tr>
-<tr class="memitem:a5d71c0bb258483091c31c1a213f937cb" id="r_a5d71c0bb258483091c31c1a213f937cb"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5d71c0bb258483091c31c1a213f937cb">m_2_2</a> = cZero</td></tr>
-<tr class="memdesc:a5d71c0bb258483091c31c1a213f937cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">2 行 2 列の成分  <br /></td></tr>
-<tr class="memitem:ada9d6c8a01aa3c2ce40d7a596736affb" id="r_ada9d6c8a01aa3c2ce40d7a596736affb"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#ada9d6c8a01aa3c2ce40d7a596736affb">m_2_3</a> = cZero</td></tr>
-<tr class="memdesc:ada9d6c8a01aa3c2ce40d7a596736affb"><td class="mdescLeft">&#160;</td><td class="mdescRight">2 行 3 列の成分  <br /></td></tr>
-<tr class="memitem:a7eb15cfec74ac030f902dcf816ebbfc0" id="r_a7eb15cfec74ac030f902dcf816ebbfc0"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7eb15cfec74ac030f902dcf816ebbfc0">m_3_0</a> = cZero</td></tr>
-<tr class="memdesc:a7eb15cfec74ac030f902dcf816ebbfc0"><td class="mdescLeft">&#160;</td><td class="mdescRight">3 行 0 列の成分  <br /></td></tr>
-<tr class="memitem:acd9d74fa2c1c3da616e108802dce3d3f" id="r_acd9d74fa2c1c3da616e108802dce3d3f"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#acd9d74fa2c1c3da616e108802dce3d3f">m_3_1</a> = cZero</td></tr>
-<tr class="memdesc:acd9d74fa2c1c3da616e108802dce3d3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">3 行 1 列の成分  <br /></td></tr>
-<tr class="memitem:aa2de1fef4b3858785e12c12ea9a96895" id="r_aa2de1fef4b3858785e12c12ea9a96895"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa2de1fef4b3858785e12c12ea9a96895">m_3_2</a> = cZero</td></tr>
-<tr class="memdesc:aa2de1fef4b3858785e12c12ea9a96895"><td class="mdescLeft">&#160;</td><td class="mdescRight">3 行 2 列の成分  <br /></td></tr>
-<tr class="memitem:a35bfd0eda08df64a5bc1cad0a3321b31" id="r_a35bfd0eda08df64a5bc1cad0a3321b31"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a35bfd0eda08df64a5bc1cad0a3321b31">m_3_3</a> = cZero</td></tr>
-<tr class="memdesc:a35bfd0eda08df64a5bc1cad0a3321b31"><td class="mdescLeft">&#160;</td><td class="mdescRight">3 行 3 列の成分  <br /></td></tr>
+<tr class="memitem:a77b8ae5178ffeb9de8baf59907b15b1a" id="r_a77b8ae5178ffeb9de8baf59907b15b1a"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a77b8ae5178ffeb9de8baf59907b15b1a">m_0_0</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:a77b8ae5178ffeb9de8baf59907b15b1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">0 行 0 列の成分です。  <br /></td></tr>
+<tr class="memitem:a0ec6aa0ed3d32d738cb6619b9bb46d98" id="r_a0ec6aa0ed3d32d738cb6619b9bb46d98"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0ec6aa0ed3d32d738cb6619b9bb46d98">m_0_1</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:a0ec6aa0ed3d32d738cb6619b9bb46d98"><td class="mdescLeft">&#160;</td><td class="mdescRight">0 行 1 列の成分です。  <br /></td></tr>
+<tr class="memitem:a491bef830ab5b36e01431603f902403c" id="r_a491bef830ab5b36e01431603f902403c"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a491bef830ab5b36e01431603f902403c">m_0_2</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:a491bef830ab5b36e01431603f902403c"><td class="mdescLeft">&#160;</td><td class="mdescRight">0 行 2 列の成分です。  <br /></td></tr>
+<tr class="memitem:a3e0af8c1e818b98b64e30fb87def3bea" id="r_a3e0af8c1e818b98b64e30fb87def3bea"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3e0af8c1e818b98b64e30fb87def3bea">m_0_3</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:a3e0af8c1e818b98b64e30fb87def3bea"><td class="mdescLeft">&#160;</td><td class="mdescRight">0 行 3 列の成分です。  <br /></td></tr>
+<tr class="memitem:aa5fd8c24bb8aee879c60f01596760ad2" id="r_aa5fd8c24bb8aee879c60f01596760ad2"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa5fd8c24bb8aee879c60f01596760ad2">m_1_0</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:aa5fd8c24bb8aee879c60f01596760ad2"><td class="mdescLeft">&#160;</td><td class="mdescRight">1 行 0 列の成分です。  <br /></td></tr>
+<tr class="memitem:ad5cd80f60a0a9292739217719e6f7262" id="r_ad5cd80f60a0a9292739217719e6f7262"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad5cd80f60a0a9292739217719e6f7262">m_1_1</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:ad5cd80f60a0a9292739217719e6f7262"><td class="mdescLeft">&#160;</td><td class="mdescRight">1 行 1 列の成分です。  <br /></td></tr>
+<tr class="memitem:aa3f6c94d2e0b00e10f1f6fde0c3a17fe" id="r_aa3f6c94d2e0b00e10f1f6fde0c3a17fe"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa3f6c94d2e0b00e10f1f6fde0c3a17fe">m_1_2</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:aa3f6c94d2e0b00e10f1f6fde0c3a17fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">1 行 2 列の成分です。  <br /></td></tr>
+<tr class="memitem:a60667fe725c8de26b2d98ae28177e97d" id="r_a60667fe725c8de26b2d98ae28177e97d"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a60667fe725c8de26b2d98ae28177e97d">m_1_3</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:a60667fe725c8de26b2d98ae28177e97d"><td class="mdescLeft">&#160;</td><td class="mdescRight">1 行 3 列の成分です。  <br /></td></tr>
+<tr class="memitem:a689c1093ea4e92391e070ca7894c9a56" id="r_a689c1093ea4e92391e070ca7894c9a56"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a689c1093ea4e92391e070ca7894c9a56">m_2_0</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:a689c1093ea4e92391e070ca7894c9a56"><td class="mdescLeft">&#160;</td><td class="mdescRight">2 行 0 列の成分です。  <br /></td></tr>
+<tr class="memitem:a8573d2dba7ad7d1069c47ea9159b4b19" id="r_a8573d2dba7ad7d1069c47ea9159b4b19"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8573d2dba7ad7d1069c47ea9159b4b19">m_2_1</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:a8573d2dba7ad7d1069c47ea9159b4b19"><td class="mdescLeft">&#160;</td><td class="mdescRight">2 行 1 列の成分です。  <br /></td></tr>
+<tr class="memitem:a5d71c0bb258483091c31c1a213f937cb" id="r_a5d71c0bb258483091c31c1a213f937cb"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5d71c0bb258483091c31c1a213f937cb">m_2_2</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:a5d71c0bb258483091c31c1a213f937cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">2 行 2 列の成分です。  <br /></td></tr>
+<tr class="memitem:ada9d6c8a01aa3c2ce40d7a596736affb" id="r_ada9d6c8a01aa3c2ce40d7a596736affb"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#ada9d6c8a01aa3c2ce40d7a596736affb">m_2_3</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:ada9d6c8a01aa3c2ce40d7a596736affb"><td class="mdescLeft">&#160;</td><td class="mdescRight">2 行 3 列の成分です。  <br /></td></tr>
+<tr class="memitem:a7eb15cfec74ac030f902dcf816ebbfc0" id="r_a7eb15cfec74ac030f902dcf816ebbfc0"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7eb15cfec74ac030f902dcf816ebbfc0">m_3_0</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:a7eb15cfec74ac030f902dcf816ebbfc0"><td class="mdescLeft">&#160;</td><td class="mdescRight">3 行 0 列の成分です。  <br /></td></tr>
+<tr class="memitem:acd9d74fa2c1c3da616e108802dce3d3f" id="r_acd9d74fa2c1c3da616e108802dce3d3f"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#acd9d74fa2c1c3da616e108802dce3d3f">m_3_1</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:acd9d74fa2c1c3da616e108802dce3d3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">3 行 1 列の成分です。  <br /></td></tr>
+<tr class="memitem:aa2de1fef4b3858785e12c12ea9a96895" id="r_aa2de1fef4b3858785e12c12ea9a96895"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa2de1fef4b3858785e12c12ea9a96895">m_3_2</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:aa2de1fef4b3858785e12c12ea9a96895"><td class="mdescLeft">&#160;</td><td class="mdescRight">3 行 2 列の成分です。  <br /></td></tr>
+<tr class="memitem:a35bfd0eda08df64a5bc1cad0a3321b31" id="r_a35bfd0eda08df64a5bc1cad0a3321b31"><td class="memItemLeft"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a35bfd0eda08df64a5bc1cad0a3321b31">m_3_3</a> = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td></tr>
+<tr class="memdesc:a35bfd0eda08df64a5bc1cad0a3321b31"><td class="mdescLeft">&#160;</td><td class="mdescRight">3 行 3 列の成分です。  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;std::floating_point T&gt;<br />
 struct halloween::math::Matrix4x4&lt; T &gt;</div><p>行列を表します。 </p>
-<p>行優先です。 </p><dl class="tparams"><dt>テンプレート引数</dt><dd>
+<p>行優先です。</p>
+<dl class="tparams"><dt>テンプレート引数</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">T</td><td>浮動小数点数型です。 </td></tr>
   </table>
@@ -239,7 +234,7 @@ struct halloween::math::Matrix4x4&lt; T &gt;</div><p>行列を表します。 </
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">using <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::RowType = <a class="el" href="structhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
+          <td class="memname">using <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::RowType = <a class="el" href="classhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -275,7 +270,7 @@ template&lt;std::floating_point T&gt; </div>
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">using <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::VectorType = <a class="el" href="structhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
+          <td class="memname">using <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::VectorType = <a class="el" href="classhalloween_1_1math_1_1_vector4.html">Vector4</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -420,15 +415,15 @@ template&lt;std::floating_point T&gt; </div>
     <tr><td class="paramdir">[in]</td><td class="paramname">m_0_0_</td><td>0 行 0 列の成分です。 </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">m_0_1_</td><td>0 行 1 列の成分です。 </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">m_0_2_</td><td>0 行 2 列の成分です。 </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">m_0_3_</td><td>0 行 3 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_0_3_</td><td>0 行 3 列の成分です。</td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">m_1_0_</td><td>1 行 0 列の成分です。 </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">m_1_1_</td><td>1 行 1 列の成分です。 </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">m_1_2_</td><td>1 行 2 列の成分です。 </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">m_1_3_</td><td>1 行 3 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_1_3_</td><td>1 行 3 列の成分です。</td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">m_2_0_</td><td>2 行 0 列の成分です。 </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">m_2_1_</td><td>2 行 1 列の成分です。 </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">m_2_2_</td><td>2 行 2 列の成分です。 </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">m_2_3_</td><td>2 行 3 列の成分です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">m_2_3_</td><td>2 行 3 列の成分です。</td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">m_3_0_</td><td>3 行 0 列の成分です。 </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">m_3_1_</td><td>3 行 1 列の成分です。 </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">m_3_2_</td><td>3 行 2 列の成分です。 </td></tr>
@@ -520,10 +515,11 @@ template&lt;std::floating_point T&gt; </div>
 <p>列の成分を取得します。 </p>
 <dl class="params"><dt>引数</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">index</td><td>列のインデックスです。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">index</td><td>列のインデックスです。</td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section pre"><dt>事前条件</dt><dd>引数 index は 0 以上、4 未満の値を指定してください。</dd></dl>
 <dl class="section return"><dt>戻り値</dt><dd>指定インデックスの列の成分を返します。 </dd></dl>
 
 </div>
@@ -556,10 +552,11 @@ template&lt;std::floating_point T&gt; </div>
 <p>行の成分を取得します。 </p>
 <dl class="params"><dt>引数</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">index</td><td>行のインデックスです。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">index</td><td>行のインデックスです。</td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section pre"><dt>事前条件</dt><dd>引数 index は 0 以上、4 未満の値を指定してください。</dd></dl>
 <dl class="section return"><dt>戻り値</dt><dd>指定インデックスの行の成分を返します。 </dd></dl>
 
 </div>
@@ -650,13 +647,10 @@ template&lt;std::floating_point T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p><ul>
-<li>演算子です。 </li>
-</ul>
-</p>
+<p>'*' 演算子です。 </p>
 <dl class="params"><dt>引数</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">mtx</td><td>乗算する行列です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">mtx</td><td>乗算する行列です。</td></tr>
   </table>
   </dd>
 </dl>
@@ -689,13 +683,10 @@ template&lt;std::floating_point T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p><ul>
-<li>演算子です。 </li>
-</ul>
-</p>
+<p>'*' 演算子です。 </p>
 <dl class="params"><dt>引数</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>乗算する列ベクトルです。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">v</td><td>乗算する列ベクトルです。</td></tr>
   </table>
   </dd>
 </dl>
@@ -728,10 +719,10 @@ template&lt;std::floating_point T&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>*= 演算子です。 </p>
+<p>'*=' 演算子です。 </p>
 <dl class="params"><dt>引数</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">mtx</td><td>乗算する行列です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">mtx</td><td>乗算する行列です。</td></tr>
   </table>
   </dd>
 </dl>
@@ -739,8 +730,8 @@ template&lt;std::floating_point T&gt; </div>
 
 </div>
 </div>
-<a id="aaa92f50978b16a984ffaecf90fed9278" name="aaa92f50978b16a984ffaecf90fed9278"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aaa92f50978b16a984ffaecf90fed9278">&#9670;&#160;</a></span>operator==()</h2>
+<a id="a3cc968a0fe45b6074b05d458e389d71f" name="a3cc968a0fe45b6074b05d458e389d71f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3cc968a0fe45b6074b05d458e389d71f">&#9670;&#160;</a></span>operator==()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -759,19 +750,25 @@ template&lt;std::floating_point T&gt; </div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel default">default</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel default">default</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>== 演算子です。 </p>
+<p>'==' 演算子です。 </p>
 <dl class="params"><dt>引数</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>比較対象です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>比較対象です。</td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>戻り値</dt><dd>等しい場合は true 、それ以外の場合は false を返します。 </dd></dl>
+<dl class="retval"><dt>戻り値</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">true</td><td>比較対象と等しいです。 </td></tr>
+    <tr><td class="paramname">false</td><td>比較対象と等しくないです。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -803,7 +800,7 @@ template&lt;std::floating_point T&gt; </div>
 <p>X 軸の回転行列を取得します。 </p>
 <dl class="params"><dt>引数</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">rad</td><td>回転角度 [ラジアン] です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rad</td><td>ラジアン単位の回転角度です。</td></tr>
   </table>
   </dd>
 </dl>
@@ -839,7 +836,7 @@ template&lt;std::floating_point T&gt; </div>
 <p>Y 軸の回転行列を取得します。 </p>
 <dl class="params"><dt>引数</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">rad</td><td>回転角度 [ラジアン] です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rad</td><td>ラジアン単位の回転角度です。</td></tr>
   </table>
   </dd>
 </dl>
@@ -875,7 +872,7 @@ template&lt;std::floating_point T&gt; </div>
 <p>Z 軸の回転行列を取得します。 </p>
 <dl class="params"><dt>引数</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">rad</td><td>回転角度 [ラジアン] です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">rad</td><td>ラジアン単位の回転角度です。</td></tr>
   </table>
   </dd>
 </dl>
@@ -922,7 +919,7 @@ template&lt;std::floating_point T&gt; </div>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>X 軸のスケーリング値です。 </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">y</td><td>Y 軸のスケーリング値です。 </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">z</td><td>Z 軸のスケーリング値です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">z</td><td>Z 軸のスケーリング値です。</td></tr>
   </table>
   </dd>
 </dl>
@@ -969,7 +966,7 @@ template&lt;std::floating_point T&gt; </div>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">x</td><td>X 軸に対する移動量です。 </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">y</td><td>Y 軸に対する移動量です。 </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">z</td><td>Z 軸に対する移動量です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">z</td><td>Z 軸に対する移動量です。</td></tr>
   </table>
   </dd>
 </dl>
@@ -1018,12 +1015,12 @@ template&lt;std::floating_point T&gt; </div>
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_0_0 = cZero</td>
+          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_0_0 = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>0 行 0 列の成分 </p>
+<p>0 行 0 列の成分です。 </p>
 
 </div>
 </div>
@@ -1036,12 +1033,12 @@ template&lt;std::floating_point T&gt; </div>
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_0_1 = cZero</td>
+          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_0_1 = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>0 行 1 列の成分 </p>
+<p>0 行 1 列の成分です。 </p>
 
 </div>
 </div>
@@ -1054,12 +1051,12 @@ template&lt;std::floating_point T&gt; </div>
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_0_2 = cZero</td>
+          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_0_2 = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>0 行 2 列の成分 </p>
+<p>0 行 2 列の成分です。 </p>
 
 </div>
 </div>
@@ -1072,12 +1069,12 @@ template&lt;std::floating_point T&gt; </div>
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_0_3 = cZero</td>
+          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_0_3 = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>0 行 3 列の成分 </p>
+<p>0 行 3 列の成分です。 </p>
 
 </div>
 </div>
@@ -1090,12 +1087,12 @@ template&lt;std::floating_point T&gt; </div>
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_1_0 = cZero</td>
+          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_1_0 = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>1 行 0 列の成分 </p>
+<p>1 行 0 列の成分です。 </p>
 
 </div>
 </div>
@@ -1108,12 +1105,12 @@ template&lt;std::floating_point T&gt; </div>
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_1_1 = cZero</td>
+          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_1_1 = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>1 行 1 列の成分 </p>
+<p>1 行 1 列の成分です。 </p>
 
 </div>
 </div>
@@ -1126,12 +1123,12 @@ template&lt;std::floating_point T&gt; </div>
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_1_2 = cZero</td>
+          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_1_2 = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>1 行 2 列の成分 </p>
+<p>1 行 2 列の成分です。 </p>
 
 </div>
 </div>
@@ -1144,12 +1141,12 @@ template&lt;std::floating_point T&gt; </div>
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_1_3 = cZero</td>
+          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_1_3 = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>1 行 3 列の成分 </p>
+<p>1 行 3 列の成分です。 </p>
 
 </div>
 </div>
@@ -1162,12 +1159,12 @@ template&lt;std::floating_point T&gt; </div>
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_2_0 = cZero</td>
+          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_2_0 = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>2 行 0 列の成分 </p>
+<p>2 行 0 列の成分です。 </p>
 
 </div>
 </div>
@@ -1180,12 +1177,12 @@ template&lt;std::floating_point T&gt; </div>
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_2_1 = cZero</td>
+          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_2_1 = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>2 行 1 列の成分 </p>
+<p>2 行 1 列の成分です。 </p>
 
 </div>
 </div>
@@ -1198,12 +1195,12 @@ template&lt;std::floating_point T&gt; </div>
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_2_2 = cZero</td>
+          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_2_2 = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>2 行 2 列の成分 </p>
+<p>2 行 2 列の成分です。 </p>
 
 </div>
 </div>
@@ -1216,12 +1213,12 @@ template&lt;std::floating_point T&gt; </div>
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_2_3 = cZero</td>
+          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_2_3 = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>2 行 3 列の成分 </p>
+<p>2 行 3 列の成分です。 </p>
 
 </div>
 </div>
@@ -1234,12 +1231,12 @@ template&lt;std::floating_point T&gt; </div>
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_3_0 = cZero</td>
+          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_3_0 = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>3 行 0 列の成分 </p>
+<p>3 行 0 列の成分です。 </p>
 
 </div>
 </div>
@@ -1252,12 +1249,12 @@ template&lt;std::floating_point T&gt; </div>
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_3_1 = cZero</td>
+          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_3_1 = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>3 行 1 列の成分 </p>
+<p>3 行 1 列の成分です。 </p>
 
 </div>
 </div>
@@ -1270,12 +1267,12 @@ template&lt;std::floating_point T&gt; </div>
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_3_2 = cZero</td>
+          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_3_2 = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>3 行 2 列の成分 </p>
+<p>3 行 2 列の成分です。 </p>
 
 </div>
 </div>
@@ -1288,12 +1285,12 @@ template&lt;std::floating_point T&gt; </div>
 template&lt;std::floating_point T&gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_3_3 = cZero</td>
+          <td class="memname"><a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a> <a class="el" href="structhalloween_1_1math_1_1_matrix4x4.html">halloween::math::Matrix4x4</a>&lt; T &gt;::m_3_3 = <a class="el" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="el" href="#a54e83ed1945355cf6df910d8d480556d">ValueType</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>3 行 3 列の成分 </p>
+<p>3 行 3 列の成分です。 </p>
 
 </div>
 </div>
