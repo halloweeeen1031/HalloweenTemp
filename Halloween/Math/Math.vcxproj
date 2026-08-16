@@ -169,6 +169,9 @@
   <ItemGroup>
     <ClInclude Include="Include\Halloween\Math\DeltaTime.h" />
     <ClInclude Include="Include\Halloween\Math\DeltaTime.hpp" />
+    <ClInclude Include="Include\Halloween\Math\Distance.h" />
+    <ClInclude Include="Include\Halloween\Math\Distance.hpp" />
+    <ClInclude Include="Include\Halloween\Math\DistanceUnitTag.h" />
     <ClInclude Include="Include\Halloween\Math\FrameCounter.h" />
     <ClInclude Include="Include\Halloween\Math\FrameCounter.hpp" />
     <ClInclude Include="Include\Halloween\Math\FrameTime.hpp" />
