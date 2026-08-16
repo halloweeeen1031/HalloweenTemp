@@ -144,7 +144,7 @@ public:
     /*!
      *  @brief '*' 演算子です。
      * 
-     *  @param[in] scalar 乗算するスカラ値です。
+     *  @param[in] scalar 乗算するスカラー値です。
      * 
      *  @return 乗算結果のフレーム数を返します。
      */
@@ -153,7 +153,7 @@ public:
     /*!
      *  @brief '/' 演算子です。
      * 
-     *  @param[in] scalar 除算するスカラ値です。
+     *  @param[in] scalar 除算するスカラー値です。
      * 
      *  @pre 引数 scalar は 0 以外の値を指定してください。
      * 
@@ -164,7 +164,7 @@ public:
     /*!
      *  @brief '*=' 演算子です。
      * 
-     *  @param[in] scalar 乗算するスカラ値です。
+     *  @param[in] scalar 乗算するスカラー値です。
      * 
      *  @return 乗算結果の自身の参照を返します。
      */
@@ -173,7 +173,7 @@ public:
     /*!
      *  @brief '/=' 演算子です。
      * 
-     *  @param[in] scalar 除算するスカラ値です。
+     *  @param[in] scalar 除算するスカラー値です。
      * 
      *  @pre 引数 scalar は 0 以外の値を指定してください。
      * 
