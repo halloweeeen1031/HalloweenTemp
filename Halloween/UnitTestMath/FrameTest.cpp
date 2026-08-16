@@ -1,9 +1,8 @@
 ﻿//------------------------------------------------------------------------------
-/*! @file
- *  @brief      Frame クラスをテストします。
- *  @author     Halloween
- *  @copyright  (C) Halloween
- */
+//! @file
+//! @brief      Frame クラスをテストします。
+//! @author     Halloween
+//! @copyright  (C) Halloween
 //------------------------------------------------------------------------------
 
 // math
@@ -23,7 +22,7 @@ public:
 
     TEST_METHOD(DefaultConstructor_IsZero)
     {
-        Framei f;
+        Framei f{};
         Assert::IsTrue(f.isZero());
         Assert::IsTrue(f.value() == static_cast<Framei::ValueType>(0));
     }

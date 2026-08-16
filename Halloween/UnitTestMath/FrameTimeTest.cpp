@@ -1,9 +1,8 @@
 ﻿//------------------------------------------------------------------------------
-/*! @file
-*  @brief      FrameTime クラスをテストします。
-*  @author     Halloween
-*  @copyright  (C) Halloween
-*/
+//! @file
+//! @brief      FrameTime クラスをテストします。
+//! @author     Halloween
+//! @copyright  (C) Halloween
 //------------------------------------------------------------------------------
 
 // math

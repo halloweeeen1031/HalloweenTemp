@@ -1,9 +1,8 @@
 ﻿//------------------------------------------------------------------------------
-/*! @file
- *  @brief      FrameCounter クラスをテストします。
- *  @author     Halloween
- *  @copyright  (C) Halloween
- */
+//! @file
+//! @brief      FrameCounter クラスをテストします。
+//! @author     Halloween
+//! @copyright  (C) Halloween
 //------------------------------------------------------------------------------
 #include "CppUnitTest.h"
 

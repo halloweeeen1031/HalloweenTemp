@@ -1,9 +1,8 @@
 ﻿//------------------------------------------------------------------------------
-/*! @file
- *  @brief      DeltaTime クラスをテストします。
- *  @author     Halloween
- *  @copyright  (C) Halloween
- */
+//! @file
+//! @brief      DeltaTime クラスをテストします。
+//! @author     Halloween
+//! @copyright  (C) Halloween
 //------------------------------------------------------------------------------
 
 // math
