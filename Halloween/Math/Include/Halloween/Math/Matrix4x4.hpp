@@ -1,9 +1,8 @@
 ﻿//------------------------------------------------------------------------------
-/*! @file
-*  @brief     行列を表すクラスです。
-*  @author    Halloween
-*  @copyright (C) Halloween
-*/
+//! @file
+//! @brief     行列を表すクラスです。
+//! @author    Halloween
+//! @copyright (C) Halloween
 //------------------------------------------------------------------------------
 #pragma once
 
@@ -25,10 +24,10 @@ constexpr Matrix4x4<T> Matrix4x4<T>::Identity() noexcept
 {
     Matrix4x4 mtx{};
     {
-        mtx.m_0_0 = cOne;
-        mtx.m_1_1 = cOne;
-        mtx.m_2_2 = cOne;
-        mtx.m_3_3 = cOne;
+        mtx.m_0_0 = cOne<ValueType>;
+        mtx.m_1_1 = cOne<ValueType>;
+        mtx.m_2_2 = cOne<ValueType>;
+        mtx.m_3_3 = cOne<ValueType>;
     }
     return mtx;
 }
@@ -277,14 +276,14 @@ constexpr std::optional<Matrix4x4<T>> Matrix4x4<T>::inverse() const noexcept
                              + m_0_2 * (m_1_0 * m_2_1 - m_1_1 * m_2_0));
 
     const ValueType det = ((m_0_0 * c_0_0) + (m_0_1 * c_0_1) + (m_0_2 * c_0_2) + (m_0_3 * c_0_3));
-    if (det == static_cast<ValueType>(0))
+    if (det == cZero<ValueType>)
     {
         // NOTE() 元の行列の行列式が 0 の場合、逆行列は存在しません。
         return std::nullopt;
     }
 
     // 計算速度の向上のため、逆数に変換する
-    const ValueType inv_det = (static_cast<ValueType>(1) / det);
+    const ValueType inv_det = (cOne<ValueType> / det);
 
     // 余因子行列を転置する
     Matrix4x4 mtx{};
@@ -348,6 +347,16 @@ constexpr Matrix4x4<T> Matrix4x4<T>::transpose() const noexcept
  */
 //------------------------------------------------------------------------------
 template<std::floating_point T>
+constexpr Matrix4x4<T> Matrix4x4<T>::operator*(const Matrix4x4& mtx) const noexcept
+{
+    Self tmp = (*this);
+    {
+        tmp *= mtx;
+    }
+    return tmp;
+}
+//------------------------------------------------------------------------------
+template<std::floating_point T>
 constexpr Matrix4x4<T>& Matrix4x4<T>::operator*=(const Matrix4x4& mtx) noexcept
 {
     // NOTE() 計算をしやすくするために、行列の各行をベクトルとして扱う
@@ -383,16 +392,6 @@ constexpr Matrix4x4<T>& Matrix4x4<T>::operator*=(const Matrix4x4& mtx) noexcept
     m_3_3 = row_3.dot(col_3);
 
     return (*this);
-}
-//------------------------------------------------------------------------------
-template<std::floating_point T>
-constexpr Matrix4x4<T> Matrix4x4<T>::operator*(const Matrix4x4& mtx) const noexcept
-{
-    Self tmp = (*this);
-    {
-        tmp *= mtx;
-    }
-    return tmp;
 }
 //------------------------------------------------------------------------------
 /*!

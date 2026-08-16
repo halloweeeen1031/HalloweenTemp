@@ -1,14 +1,16 @@
 ﻿//------------------------------------------------------------------------------
-/*! @file
-*  @brief     2 次元空間上の移動量
-*  @author    Halloween
-*  @copyright (C) Halloween
-*/
+//! @file
+//! @brief     2 次元空間上の移動量
+//! @author    Halloween
+//! @copyright (C) Halloween
 //------------------------------------------------------------------------------
 #pragma once
 
 // math
 #include "Halloween/Math/Vector2.h"
+
+// std
+#include <cassert>
 //------------------------------------------------------------------------------
 namespace halloween::math {
 //------------------------------------------------------------------------------
@@ -20,7 +22,8 @@ template<std::floating_point T>
 constexpr Vector2<T>::Vector2(const ValueType x_, const ValueType y_) noexcept
     : x{x_}
     , y{y_}
-{}
+{
+}
 //------------------------------------------------------------------------------
 /*!
  *  ベクトル演算群
@@ -45,7 +48,7 @@ constexpr void Vector2<T>::normalize() noexcept
 template<std::floating_point T>
 constexpr Vector2<T> Vector2<T>::operator+(const Vector2& v) const noexcept
 {
-    Vector2 tmp = (*this);
+    Self tmp = (*this);
     {
         tmp += v;
     }
@@ -55,7 +58,7 @@ constexpr Vector2<T> Vector2<T>::operator+(const Vector2& v) const noexcept
 template<std::floating_point T>
 constexpr Vector2<T> Vector2<T>::operator-(const Vector2& v) const noexcept
 {
-    Vector2 tmp = (*this);
+    Self tmp = (*this);
     {
         tmp -= v;
     }
@@ -87,7 +90,7 @@ constexpr Vector2<T>& Vector2<T>::operator-=(const Vector2& v) noexcept
 template<std::floating_point T>
 constexpr Vector2<T> Vector2<T>::operator*(const ScalarType scalar) const noexcept
 {
-    Vector2 tmp = (*this);
+    Self tmp = (*this);
     {
         tmp *= scalar;
     }
@@ -97,7 +100,9 @@ constexpr Vector2<T> Vector2<T>::operator*(const ScalarType scalar) const noexce
 template<std::floating_point T>
 constexpr Vector2<T> Vector2<T>::operator/(const ScalarType scalar) const noexcept
 {
-    Vector2 tmp = (*this);
+    assert(scalar != cZero<ValueType>);
+
+    Self tmp = (*this);
     {
         tmp /= scalar;
     }
@@ -116,6 +121,8 @@ constexpr Vector2<T>& Vector2<T>::operator*=(const ScalarType scalar) noexcept
 template<std::floating_point T>
 constexpr Vector2<T>& Vector2<T>::operator/=(const ScalarType scalar) noexcept
 {
+    assert(scalar != cZero<ValueType>);
+
     x /= scalar;
     y /= scalar;
 

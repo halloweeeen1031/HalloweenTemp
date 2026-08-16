@@ -1,9 +1,8 @@
 ﻿//------------------------------------------------------------------------------
-/*! @file
-*  @brief     位置、回転、スケールを扱うクラスです。
-*  @author    Halloween
-*  @copyright (C) Halloween
-*/
+//! @file
+//! @brief     位置、回転、スケールを扱うクラスです。
+//! @author    Halloween
+//! @copyright (C) Halloween
 //------------------------------------------------------------------------------
 #pragma once
 
@@ -53,14 +52,14 @@ template<std::floating_point T>
 constexpr std::optional<Quaternion<T>> Quaternion<T>::inverse() const noexcept
 {
     const auto len = lengthSquared();
-    if (len.value() == cZero)
+    if (len.value() == cZero<ValueType>)
     {
         return std::nullopt;
     }
 
     Self tmp = (*this);
     {
-        const ValueType inv = (cOne / len.value());
+        const ValueType inv = (cOne<ValueType> / len.value());
 
         tmp.x *= -inv;
         tmp.y *= -inv;

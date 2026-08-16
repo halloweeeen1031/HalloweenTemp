@@ -26,6 +26,9 @@ template<Arithmetic T>
 inline constexpr T cOne = static_cast<T>(1); //!< 単位値です。
 //------------------------------------------------------------------------------
 template<std::floating_point T>
+static constexpr T cHalf = static_cast<T>(0.5); //!< 1/2 を行うための値です。
+//------------------------------------------------------------------------------
+template<std::floating_point T>
 inline constexpr T cEpsilon = std::numeric_limits<T>::epsilon(); //!< イプシロンです。
 //------------------------------------------------------------------------------
 /*! 

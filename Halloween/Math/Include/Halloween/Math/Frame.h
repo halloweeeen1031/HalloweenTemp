@@ -144,42 +144,42 @@ public:
     /*!
      *  @brief '*' 演算子です。
      * 
-     *  @param[in] scaler 乗算するスカラ値です。
+     *  @param[in] scalar 乗算するスカラ値です。
      * 
      *  @return 乗算結果のフレーム数を返します。
      */
-    HW_NODISCARD constexpr Frame operator*(Scaler scaler) const noexcept;
+    HW_NODISCARD constexpr Frame operator*(Scaler scalar) const noexcept;
 
     /*!
      *  @brief '/' 演算子です。
      * 
-     *  @param[in] scaler 除算するスカラ値です。
+     *  @param[in] scalar 除算するスカラ値です。
      * 
-     *  @pre 引数 scaler は 0 以外の値を指定してください。
+     *  @pre 引数 scalar は 0 以外の値を指定してください。
      * 
      *  @return 除算結果のフレーム数を返します。
      */
-    HW_NODISCARD constexpr Frame operator/(Scaler scaler) const noexcept;
+    HW_NODISCARD constexpr Frame operator/(Scaler scalar) const noexcept;
 
     /*!
      *  @brief '*=' 演算子です。
      * 
-     *  @param[in] scaler 乗算するスカラ値です。
+     *  @param[in] scalar 乗算するスカラ値です。
      * 
      *  @return 乗算結果の自身の参照を返します。
      */
-    constexpr Frame& operator*=(Scaler scaler) noexcept;
+    constexpr Frame& operator*=(Scaler scalar) noexcept;
 
     /*!
      *  @brief '/=' 演算子です。
      * 
-     *  @param[in] scaler 除算するスカラ値です。
+     *  @param[in] scalar 除算するスカラ値です。
      * 
-     *  @pre 引数 scaler は 0 以外の値を指定してください。
+     *  @pre 引数 scalar は 0 以外の値を指定してください。
      * 
      *  @return 除算結果の自身の参照を返します。
      */
-    constexpr Frame& operator/=(Scaler scaler) noexcept;
+    constexpr Frame& operator/=(Scaler scalar) noexcept;
 
 private:
     ValueType mValue = cZero<ValueType>; //!< フレーム数です。

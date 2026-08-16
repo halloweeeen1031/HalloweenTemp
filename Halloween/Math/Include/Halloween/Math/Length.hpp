@@ -1,14 +1,16 @@
 ﻿//------------------------------------------------------------------------------
-/*! @file
-*  @brief     長さを表すクラスです。
-*  @author    Halloween
-*  @copyright (C) Halloween
-*/
+//! @file
+//! @brief     長さを表すクラスです。
+//! @author    Halloween
+//! @copyright (C) Halloween
 //------------------------------------------------------------------------------
 #pragma once
 
 // math
 #include "Halloween/Math/Length.h"
+
+// std
+#include <cassert>
 //------------------------------------------------------------------------------
 namespace halloween::math {
 //------------------------------------------------------------------------------
@@ -19,7 +21,8 @@ namespace halloween::math {
 template<std::floating_point T>
 constexpr Length<T>::Length(const ValueType value_) noexcept
     : mValue{value_}
-{}
+{
+}
 //------------------------------------------------------------------------------
 /*!
  *  ゲッター群
@@ -38,7 +41,7 @@ constexpr Length<T>::ValueType Length<T>::value() const noexcept
 template<std::floating_point T>
 constexpr Length<T> Length<T>::operator+(const Length len) const noexcept
 {
-    Length tmp = (*this);
+    Self tmp = (*this);
     {
         tmp += len;
     }
@@ -48,7 +51,7 @@ constexpr Length<T> Length<T>::operator+(const Length len) const noexcept
 template<std::floating_point T>
 constexpr Length<T> Length<T>::operator-(const Length len) const noexcept
 {
-    Length tmp = (*this;);
+    Self tmp = (*this;);
     {
         tmp -= len;
     }
@@ -58,7 +61,7 @@ constexpr Length<T> Length<T>::operator-(const Length len) const noexcept
 template<std::floating_point T>
 constexpr Length<T>& Length<T>::operator+=(const Length len) noexcept
 {
-    mValue += len.value();
+    mValue += len.mValue;
 
     return (*this);
 }
@@ -66,7 +69,7 @@ constexpr Length<T>& Length<T>::operator+=(const Length len) noexcept
 template<std::floating_point T>
 constexpr Length<T>& Length<T>::operator-=(const Length len) noexcept
 {
-    mValue -= len.value();
+    mValue -= len.mValue;
 
     return (*this);
 }
@@ -78,7 +81,7 @@ constexpr Length<T>& Length<T>::operator-=(const Length len) noexcept
 template<std::floating_point T>
 constexpr Length<T> Length<T>::operator*(const ScalarType scalar) const noexcept
 {
-    Length tmp = (*this);
+    Self tmp = (*this);
     {
         tmp *= scalar;
     }
@@ -88,7 +91,9 @@ constexpr Length<T> Length<T>::operator*(const ScalarType scalar) const noexcept
 template<std::floating_point T>
 constexpr Length<T> Length<T>::operator/(const ScalarType scalar) const noexcept
 {
-    Length tmp = (*this);
+    assert(scalar != cZero<ValueType>);
+
+    Self tmp = (*this);
     {
         tmp /= scalar;
     }
@@ -106,6 +111,8 @@ constexpr Length<T>& Length<T>::operator*=(const ScalarType scalar) noexcept
 template<std::floating_point T>
 constexpr Length<T>& Length<T>::operator/=(const ScalarType scalar) noexcept
 {
+    assert(scalar != cZero<ValueType>);
+
     mValue /= scalar;
 
     return (*this);
