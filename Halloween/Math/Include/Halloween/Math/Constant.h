@@ -26,7 +26,7 @@ template<Arithmetic T>
 inline constexpr T cOne = static_cast<T>(1); //!< 単位値です。
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-static constexpr T cHalf = static_cast<T>(0.5); //!< 1/2 を行うための値です。
+inline constexpr T cHalf = static_cast<T>(0.5); //!< 1/2 を行うための値です。
 //------------------------------------------------------------------------------
 template<std::floating_point T>
 inline constexpr T cEpsilon = std::numeric_limits<T>::epsilon(); //!< イプシロンです。
@@ -69,6 +69,27 @@ inline constexpr T cSecToH = cOne<T> / cHToSec<T>; //!< 秒 -> 時間に変換�
 //------------------------------------------------------------------------------
 template<Arithmetic T>
 inline constexpr T cSecToMin = cOne<T> / cMinToSec<T>; //!< 秒 -> 分に変換するための係数です。
+//------------------------------------------------------------------------------
+/*! 
+ *  @} 
+ */
+//------------------------------------------------------------------------------
+/*!
+ *  @addtogroup MathMotion 運動
+ *  @{
+ */
+//------------------------------------------------------------------------------
+template<Arithmetic T>
+inline constexpr T cKmToM = static_cast<T>(1000); //!< キロメートル -> メートルに変換するための係数です。
+//------------------------------------------------------------------------------
+template<Arithmetic T>
+inline constexpr T cMToCm = static_cast<T>(100); //!< メートル -> センチメートルに変換するための係数です。
+//------------------------------------------------------------------------------
+template<Arithmetic T>
+inline constexpr T cMToKm = cOne<T> / cKmToM<T>; //!< メートル -> キロメートルに変換するための係数です。
+//------------------------------------------------------------------------------
+template<Arithmetic T>
+inline constexpr T cCmToM = cOne<T> / cMToCm<T>; //!< センチメートル -> メートルに変換するための係数です。
 //------------------------------------------------------------------------------
 /*! 
  *  @} 
