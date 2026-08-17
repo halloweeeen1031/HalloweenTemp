@@ -8,18 +8,26 @@ namespace \doxymbox{\hyperlink{namespacehalloween_1_1math_1_1literals}{literals}
 \doxysubsubsection*{クラス}
 \begin{DoxyCompactItemize}
 \item 
+struct \doxymbox{\hyperlink{structhalloween_1_1math_1_1_centimeter_unit_tag}{Centimeter\+Unit\+Tag}}
+\begin{DoxyCompactList}\small\item\em センチメートルの単位を表すタグです。 \end{DoxyCompactList}\item 
 class \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{Delta\+Time}}
 \begin{DoxyCompactList}\small\item\em デルタタイムを表します。 \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{Distance}}
+\begin{DoxyCompactList}\small\item\em 距離を表します。 \end{DoxyCompactList}\item 
 class \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame}{Frame}}
 \begin{DoxyCompactList}\small\item\em フレーム数を表します。 \end{DoxyCompactList}\item 
 class \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_counter}{Frame\+Counter}}
 \begin{DoxyCompactList}\small\item\em 経過フレーム数をカウントします。 \end{DoxyCompactList}\item 
 class \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame_time}{Frame\+Time}}
 \begin{DoxyCompactList}\small\item\em フレーム時間を表します。 \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structhalloween_1_1math_1_1_kilometer_unit_tag}{Kilometer\+Unit\+Tag}}
+\begin{DoxyCompactList}\small\item\em キロメートルの単位を表すタグです。 \end{DoxyCompactList}\item 
 class \doxymbox{\hyperlink{classhalloween_1_1math_1_1_length}{Length}}
 \begin{DoxyCompactList}\small\item\em 長さを表します。 \end{DoxyCompactList}\item 
 struct \doxymbox{\hyperlink{structhalloween_1_1math_1_1_matrix4x4}{Matrix4x4}}
 \begin{DoxyCompactList}\small\item\em 行列を表します。 \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structhalloween_1_1math_1_1_meter_unit_tag}{Meter\+Unit\+Tag}}
+\begin{DoxyCompactList}\small\item\em メートルの単位を表すタグです。 \end{DoxyCompactList}\item 
 struct \doxymbox{\hyperlink{structhalloween_1_1math_1_1_micro_second_unit_tag}{Micro\+Second\+Unit\+Tag}}
 \begin{DoxyCompactList}\small\item\em マイクロ秒の単位を表すタグです。 \end{DoxyCompactList}\item 
 struct \doxymbox{\hyperlink{structhalloween_1_1math_1_1_milli_second_unit_tag}{Milli\+Second\+Unit\+Tag}}
@@ -55,6 +63,12 @@ using \doxymbox{\hyperlink{group___math_time_ga779a304b59994367557343a37c337013}
 using \doxymbox{\hyperlink{group___math_time_ga11a0405b8175b3aacbf17248ddf455d1}{Delta\+Timed}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{Delta\+Time}}$<$double$>$
 \item 
 using \doxymbox{\hyperlink{group___math_time_ga12d9bf873469b70edee597461b783aef}{Delta\+Timeld}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_delta_time}{Delta\+Time}}$<$long double$>$
+\item 
+using \doxymbox{\hyperlink{group___math_motion_gabc5cb37aad17214a701274f2ad6afae1}{Distancef}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{Distance}}$<$float$>$
+\item 
+using \doxymbox{\hyperlink{group___math_motion_ga2940ec07e75007f6cfb4b3390e2fb3b8}{Distanced}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{Distance}}$<$double$>$
+\item 
+using \doxymbox{\hyperlink{group___math_motion_ga65119c215bb2ab866d2d5a8c084cdb73}{Distanceld}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{Distance}}$<$long double$>$
 \item 
 using \doxymbox{\hyperlink{group___math_time_gaea9eea6dee7ba739177461c418bdee92}{Framei}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_frame}{Frame}}$<$std::\+int32\+\_\+t$>$
 \item 
@@ -109,6 +123,12 @@ using \doxymbox{\hyperlink{namespacehalloween_1_1math_a3d0ee9dfa44df9f6dc79f3ab0
 \doxysubsubsection*{関数}
 \begin{DoxyCompactItemize}
 \item 
+constexpr \doxymbox{\hyperlink{group___math_motion_gabc5cb37aad17214a701274f2ad6afae1}{Distancef}} \doxymbox{\hyperlink{namespacehalloween_1_1math_1_1literals_a00c42142d9fbeac6c25e67be1ca6c728}{operator"{}"{}\+\_\+km}} (long double val) noexcept
+\begin{DoxyCompactList}\small\item\em 距離を表すリテラル定義です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{group___math_motion_gabc5cb37aad17214a701274f2ad6afae1}{Distancef}} \doxymbox{\hyperlink{namespacehalloween_1_1math_1_1literals_a85a7a713fc1d107e3f0fe46f16b077a8}{operator"{}"{}\+\_\+m}} (long double val) noexcept
+\begin{DoxyCompactList}\small\item\em 距離を表すリテラル定義です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{group___math_motion_gabc5cb37aad17214a701274f2ad6afae1}{Distancef}} \doxymbox{\hyperlink{namespacehalloween_1_1math_1_1literals_a68a3fed68fff4960c101b0be0a51a092}{operator"{}"{}\+\_\+cm}} (long double val) noexcept
+\begin{DoxyCompactList}\small\item\em 距離を表すリテラル定義です。 \end{DoxyCompactList}\item 
 constexpr \doxymbox{\hyperlink{group___math_time_gaea9eea6dee7ba739177461c418bdee92}{Framei}} \doxymbox{\hyperlink{namespacehalloween_1_1math_1_1literals_afc1bc5f0e67e96b5651c3f30cd97ac29}{operator"{}"{}\+\_\+\+Fi}} (unsigned long long val) noexcept
 \begin{DoxyCompactList}\small\item\em フレーム数を表すリテラル定義です。 \end{DoxyCompactList}\item 
 constexpr \doxymbox{\hyperlink{group___math_time_ga6a8b19f69fdea22d2408748fd230e0dc}{Framell}} \doxymbox{\hyperlink{namespacehalloween_1_1math_1_1literals_ab7a3507462f33892dba473e26f1097ae}{operator"{}"{}\+\_\+\+Fll}} (unsigned long long val) noexcept
@@ -124,6 +144,8 @@ constexpr \doxymbox{\hyperlink{group___math_time_ga2483a04077b7101a58becf12604ae
 \begin{DoxyCompactList}\small\item\em ゼロです。 \end{DoxyCompactList}\item 
 {\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}} = static\+\_\+cast$<$T$>$(1)
 \begin{DoxyCompactList}\small\item\em 単位値です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_units_gab336430956425d387b5305b78f0c1ab8}{c\+Half}} = static\+\_\+cast$<$T$>$(0.\+5)
+\begin{DoxyCompactList}\small\item\em 1/\+2 を行うための値です。 \end{DoxyCompactList}\item 
 {\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_units_ga472b6db7d447f6c3e4c32c32790bf539}{c\+Epsilon}} = std::\+numeric\+\_\+limits$<$T$>$::\+epsilon()
 \begin{DoxyCompactList}\small\item\em イプシロンです。 \end{DoxyCompactList}\item 
 {\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_ga107e2ca17abd838cbc0232e24db96bdf}{c\+HTo\+Sec}} = static\+\_\+cast$<$T$>$(60 \texorpdfstring{$\ast$}{*} 60)
@@ -146,6 +168,20 @@ constexpr \doxymbox{\hyperlink{group___math_time_ga2483a04077b7101a58becf12604ae
 \begin{DoxyCompactList}\small\item\em 秒 -\/\texorpdfstring{$>$}{>} 時間に変換するための係数です。 \end{DoxyCompactList}\item 
 {\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_ga0a04d8f67a6b01bec72075a2787721e1}{c\+Sec\+To\+Min}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_ga9f3aca6a2805ec6c7bf469668d9e5fb9}{c\+Min\+To\+Sec}}$<$T$>$
 \begin{DoxyCompactList}\small\item\em 秒 -\/\texorpdfstring{$>$}{>} 分に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_ga8bdce5a1bac11361de541a3723337a1a}{c\+Km\+ToM}} = static\+\_\+cast$<$T$>$(1000)
+\begin{DoxyCompactList}\small\item\em キロメートル -\/\texorpdfstring{$>$}{>} メートルに変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_gaf47b858e27b20be14351b518fd709b16}{c\+MTo\+Cm}} = static\+\_\+cast$<$T$>$(100)
+\begin{DoxyCompactList}\small\item\em メートル -\/\texorpdfstring{$>$}{>} センチメートルに変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_gaf661847297116d484d8e525d4d04428a}{c\+MTo\+Km}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_motion_ga8bdce5a1bac11361de541a3723337a1a}{c\+Km\+ToM}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em メートル -\/\texorpdfstring{$>$}{>} キロメートルに変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_gab93e2c80ca060fec715e8d266479d193}{c\+Cm\+ToM}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_motion_gaf47b858e27b20be14351b518fd709b16}{c\+MTo\+Cm}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em センチメートル -\/\texorpdfstring{$>$}{>} メートルに変換するための係数です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_kilometer_unit_tag}{Kilometer\+Unit\+Tag}} \doxymbox{\hyperlink{group___math_tags_gace0a74f671b85e277717cae703eca351}{c\+Kilometer\+Unit\+Tag}} \{\}
+\item 
+constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_meter_unit_tag}{Meter\+Unit\+Tag}} \doxymbox{\hyperlink{group___math_tags_ga3292c800a51797cb68fb5cbb11a1b2b8}{c\+Meter\+Unit\+Tag}} \{\}
+\item 
+constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_centimeter_unit_tag}{Centimeter\+Unit\+Tag}} \doxymbox{\hyperlink{group___math_tags_ga736c8184c0650d85f9fe230b62b7c649}{c\+Centimeter\+Unit\+Tag}} \{\}
+\item 
 constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_second_unit_tag}{Second\+Unit\+Tag}} \doxymbox{\hyperlink{group___math_tags_ga0ad25df8a9bdca65cb61d1bb09d798c5}{c\+Second\+Unit\+Tag}} \{\}
 \item 
 constexpr \doxymbox{\hyperlink{structhalloween_1_1math_1_1_milli_second_unit_tag}{Milli\+Second\+Unit\+Tag}} \doxymbox{\hyperlink{group___math_tags_ga2637ab92d27791929f513fd0f94044b3}{c\+Milli\+Second\+Unit\+Tag}} \{\}

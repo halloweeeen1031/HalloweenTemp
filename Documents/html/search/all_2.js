@@ -8,5 +8,14 @@ var searchData=
   ['deltatimed_5',['DeltaTimed',['../group___math_time.html#ga11a0405b8175b3aacbf17248ddf455d1',1,'halloween::math']]],
   ['deltatimef_6',['DeltaTimef',['../group___math_time.html#ga779a304b59994367557343a37c337013',1,'halloween::math']]],
   ['deltatimeld_7',['DeltaTimeld',['../group___math_time.html#ga12d9bf873469b70edee597461b783aef',1,'halloween::math']]],
-  ['dot_8',['dot',['../classhalloween_1_1math_1_1_vector4.html#a4c58e28556e586377444cf0bcd1673e1',1,'halloween::math::Vector4']]]
+  ['distance_8',['Distance',['../classhalloween_1_1math_1_1_distance.html',1,'halloween::math::Distance&lt; T &gt;'],['../classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05',1,'halloween::math::Distance::Distance() noexcept=default'],['../classhalloween_1_1math_1_1_distance.html#afe1eaf104d0e3712f51d3bca4100d2d3',1,'halloween::math::Distance::Distance(KilometerUnitTag, ValueType km) noexcept'],['../classhalloween_1_1math_1_1_distance.html#a27adc417b65af69f10faca04e59b3a37',1,'halloween::math::Distance::Distance(MeterUnitTag, ValueType m) noexcept'],['../classhalloween_1_1math_1_1_distance.html#a41e47118be3786b1baaa8405c6dcf58a',1,'halloween::math::Distance::Distance(CentimeterUnitTag, ValueType cm) noexcept']]],
+  ['distance_2eh_9',['Distance.h',['../_distance_8h.html',1,'']]],
+  ['distance_3c_20double_20_3e_10',['Distance&lt; double &gt;',['../classhalloween_1_1math_1_1_distance.html',1,'halloween::math']]],
+  ['distance_3c_20float_20_3e_11',['Distance&lt; float &gt;',['../classhalloween_1_1math_1_1_distance.html',1,'halloween::math']]],
+  ['distance_3c_20long_20double_20_3e_12',['Distance&lt; long double &gt;',['../classhalloween_1_1math_1_1_distance.html',1,'halloween::math']]],
+  ['distanced_13',['Distanced',['../group___math_motion.html#ga2940ec07e75007f6cfb4b3390e2fb3b8',1,'halloween::math']]],
+  ['distancef_14',['Distancef',['../group___math_motion.html#gabc5cb37aad17214a701274f2ad6afae1',1,'halloween::math']]],
+  ['distanceld_15',['Distanceld',['../group___math_motion.html#ga65119c215bb2ab866d2d5a8c084cdb73',1,'halloween::math']]],
+  ['distanceunittag_2eh_16',['DistanceUnitTag.h',['../_distance_unit_tag_8h.html',1,'']]],
+  ['dot_17',['dot',['../classhalloween_1_1math_1_1_vector4.html#a4c58e28556e586377444cf0bcd1673e1',1,'halloween::math::Vector4']]]
 ];

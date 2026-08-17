@@ -22,7 +22,7 @@
 \DoxyCodeLine{00026\ \textcolor{keyword}{inline}\ \textcolor{keyword}{constexpr}\ T\ \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{cOne}}\ =\ \textcolor{keyword}{static\_cast<}T\textcolor{keyword}{>}(1);\ }
 \DoxyCodeLine{00027\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
 \DoxyCodeLine{00028\ \textcolor{keyword}{template}<std::\textcolor{keywordtype}{float}ing\_po\textcolor{keywordtype}{int}\ T>}
-\DoxyCodeLine{00029\ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ T\ cHalf\ =\ \textcolor{keyword}{static\_cast<}T\textcolor{keyword}{>}(0.5);\ }
+\DoxyCodeLine{00029\ \textcolor{keyword}{inline}\ \textcolor{keyword}{constexpr}\ T\ \doxymbox{\hyperlink{group___math_units_gab336430956425d387b5305b78f0c1ab8}{cHalf}}\ =\ \textcolor{keyword}{static\_cast<}T\textcolor{keyword}{>}(0.5);\ }
 \DoxyCodeLine{00030\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
 \DoxyCodeLine{00031\ \textcolor{keyword}{template}<std::\textcolor{keywordtype}{float}ing\_po\textcolor{keywordtype}{int}\ T>}
 \DoxyCodeLine{00032\ \textcolor{keyword}{inline}\ \textcolor{keyword}{constexpr}\ T\ \doxymbox{\hyperlink{group___math_units_ga472b6db7d447f6c3e4c32c32790bf539}{cEpsilon}}\ =\ std::numeric\_limits<T>::epsilon();\ }
@@ -60,7 +60,21 @@
 \DoxyCodeLine{00071\ \textcolor{keyword}{inline}\ \textcolor{keyword}{constexpr}\ T\ \doxymbox{\hyperlink{group___math_time_ga0a04d8f67a6b01bec72075a2787721e1}{cSecToMin}}\ =\ \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{cOne<T>}}\ /\ \doxymbox{\hyperlink{group___math_time_ga9f3aca6a2805ec6c7bf469668d9e5fb9}{cMinToSec<T>}};\ }
 \DoxyCodeLine{00072\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
 \DoxyCodeLine{00076\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
-\DoxyCodeLine{00077\ \}\ \textcolor{comment}{//\ namespace\ halloween::math}}
-\DoxyCodeLine{00078\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00081\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00082\ \textcolor{keyword}{template}<Arithmetic\ T>}
+\DoxyCodeLine{00083\ \textcolor{keyword}{inline}\ \textcolor{keyword}{constexpr}\ T\ \doxymbox{\hyperlink{group___math_motion_ga8bdce5a1bac11361de541a3723337a1a}{cKmToM}}\ =\ \textcolor{keyword}{static\_cast<}T\textcolor{keyword}{>}(1000);\ }
+\DoxyCodeLine{00084\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00085\ \textcolor{keyword}{template}<Arithmetic\ T>}
+\DoxyCodeLine{00086\ \textcolor{keyword}{inline}\ \textcolor{keyword}{constexpr}\ T\ \doxymbox{\hyperlink{group___math_motion_gaf47b858e27b20be14351b518fd709b16}{cMToCm}}\ =\ \textcolor{keyword}{static\_cast<}T\textcolor{keyword}{>}(100);\ }
+\DoxyCodeLine{00087\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00088\ \textcolor{keyword}{template}<Arithmetic\ T>}
+\DoxyCodeLine{00089\ \textcolor{keyword}{inline}\ \textcolor{keyword}{constexpr}\ T\ \doxymbox{\hyperlink{group___math_motion_gaf661847297116d484d8e525d4d04428a}{cMToKm}}\ =\ \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{cOne<T>}}\ /\ \doxymbox{\hyperlink{group___math_motion_ga8bdce5a1bac11361de541a3723337a1a}{cKmToM<T>}};\ }
+\DoxyCodeLine{00090\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00091\ \textcolor{keyword}{template}<Arithmetic\ T>}
+\DoxyCodeLine{00092\ \textcolor{keyword}{inline}\ \textcolor{keyword}{constexpr}\ T\ \doxymbox{\hyperlink{group___math_motion_gab93e2c80ca060fec715e8d266479d193}{cCmToM}}\ =\ \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{cOne<T>}}\ /\ \doxymbox{\hyperlink{group___math_motion_gaf47b858e27b20be14351b518fd709b16}{cMToCm<T>}};\ }
+\DoxyCodeLine{00093\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00097\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00098\ \}\ \textcolor{comment}{//\ namespace\ halloween::math}}
+\DoxyCodeLine{00099\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
 
 \end{DoxyCode}

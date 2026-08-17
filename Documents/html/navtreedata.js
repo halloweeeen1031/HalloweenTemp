@@ -41,7 +41,7 @@ var NAVTREE =
       [ "クラス一覧", "annotated.html", "annotated_dup" ],
       [ "クラス索引", "classes.html", null ],
       [ "クラスメンバ", "functions.html", [
-        [ "全て", "functions.html", null ],
+        [ "全て", "functions.html", "functions_dup" ],
         [ "関数", "functions_func.html", null ],
         [ "変数", "functions_vars.html", null ],
         [ "型定義", "functions_type.html", null ]
@@ -60,7 +60,8 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "_concept_8h.html",
-"classhalloween_1_1math_1_1_vector4.html#ab36fc8d27b346b753db4bc77a1c56368"
+"classhalloween_1_1math_1_1_vector4.html#a08ed6e4fe4bf1c495f411b1e25e35d1e",
+"structhalloween_1_1math_1_1_vector_tag.html#a8d2aa09a20265ad59eb4c3c21062e1ad"
 ];
 
 const SYNCONMSG = 'クリックで同期表示が無効になります';

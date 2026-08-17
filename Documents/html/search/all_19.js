@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['単位_0',['単位',['../group___math_units.html',1,'']]]
+  ['ユーザー定義リテラル_0',['ユーザー定義リテラル',['../group___math_literals.html',1,'']]]
 ];

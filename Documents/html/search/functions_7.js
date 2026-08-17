@@ -1,8 +1,7 @@
 var searchData=
 [
-  ['matrix4x4_0',['Matrix4x4',['../structhalloween_1_1math_1_1_matrix4x4.html#ae4c6818c5e519958c604c6af9214fab8',1,'halloween::math::Matrix4x4::Matrix4x4() noexcept=default'],['../structhalloween_1_1math_1_1_matrix4x4.html#a073eb5bdeae8705912cfd7673090ef5d',1,'halloween::math::Matrix4x4::Matrix4x4(ValueType m_0_0_, ValueType m_0_1_, ValueType m_0_2_, ValueType m_0_3_, ValueType m_1_0_, ValueType m_1_1_, ValueType m_1_2_, ValueType m_1_3_, ValueType m_2_0_, ValueType m_2_1_, ValueType m_2_2_, ValueType m_2_3_, ValueType m_3_0_, ValueType m_3_1_, ValueType m_3_2_, ValueType m_3_3_) noexcept'],['../structhalloween_1_1math_1_1_matrix4x4.html#af605ec4c98e110c1f19e47b04b84e71d',1,'halloween::math::Matrix4x4::Matrix4x4(const RowType &amp;row_0, const RowType &amp;row_1, const RowType &amp;row_2, const RowType &amp;row_3) noexcept']]],
-  ['microseconds_1',['microSeconds',['../classhalloween_1_1math_1_1_delta_time.html#af6581fb8d61b0ec9b448488144cdb7aa',1,'halloween::math::DeltaTime']]],
-  ['microsecondunittag_2',['MicroSecondUnitTag',['../structhalloween_1_1math_1_1_micro_second_unit_tag.html#a89ba5c9a88e59c4c49f497b5cc9630b8',1,'halloween::math::MicroSecondUnitTag']]],
-  ['milliseconds_3',['milliSeconds',['../classhalloween_1_1math_1_1_delta_time.html#acc60f1badde044aa65a85b65091c71eb',1,'halloween::math::DeltaTime']]],
-  ['millisecondunittag_4',['MilliSecondUnitTag',['../structhalloween_1_1math_1_1_milli_second_unit_tag.html#a879787fcf49bcae8fe8b822ceaae4925',1,'halloween::math::MilliSecondUnitTag']]]
+  ['length_0',['Length',['../classhalloween_1_1math_1_1_length.html#ac0902496595894bf4cbca5c171b45940',1,'halloween::math::Length::Length() noexcept=default'],['../classhalloween_1_1math_1_1_length.html#aca5bdb03388c6e610757dc40b520fe8b',1,'halloween::math::Length::Length(ValueType value_) noexcept']]],
+  ['length_1',['length',['../classhalloween_1_1math_1_1_quaternion.html#a9da548264cb62e033ce4c3981c77b7df',1,'halloween::math::Quaternion::length()'],['../classhalloween_1_1math_1_1_vector2.html#a634d0b7feb5235f64ac6d95516af394b',1,'halloween::math::Vector2::length()'],['../classhalloween_1_1math_1_1_vector4.html#a837e51b9e49641f340a59b1a9fcf1417',1,'halloween::math::Vector4::length()']]],
+  ['lengthsquared_2',['lengthSquared',['../classhalloween_1_1math_1_1_quaternion.html#aa5e5c73a9f5a33840fda331d91238ce4',1,'halloween::math::Quaternion']]],
+  ['local_3',['local',['../classhalloween_1_1math_1_1_transform.html#acf95d8ef0c9b22073fc266bd306db1ef',1,'halloween::math::Transform']]]
 ];

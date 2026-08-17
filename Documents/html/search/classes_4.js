@@ -1,4 +1,8 @@
 var searchData=
 [
-  ['nanosecondunittag_0',['NanoSecondUnitTag',['../structhalloween_1_1math_1_1_nano_second_unit_tag.html',1,'halloween::math']]]
+  ['length_0',['Length',['../classhalloween_1_1math_1_1_length.html',1,'halloween::math']]],
+  ['length_3c_20double_20_3e_1',['Length&lt; double &gt;',['../classhalloween_1_1math_1_1_length.html',1,'halloween::math']]],
+  ['length_3c_20float_20_3e_2',['Length&lt; float &gt;',['../classhalloween_1_1math_1_1_length.html',1,'halloween::math']]],
+  ['length_3c_20long_20double_20_3e_3',['Length&lt; long double &gt;',['../classhalloween_1_1math_1_1_length.html',1,'halloween::math']]],
+  ['length_3c_20valuetype_20_3e_4',['Length&lt; ValueType &gt;',['../classhalloween_1_1math_1_1_length.html',1,'halloween::math']]]
 ];

@@ -1,0 +1,420 @@
+\doxysection{halloween::\+math::\+Distance\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} クラステンプレート}
+\hypertarget{classhalloween_1_1math_1_1_distance}{}\label{classhalloween_1_1math_1_1_distance}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+
+
+距離を表します。  
+
+
+
+
+{\ttfamily \+\#include $<$Distance.\+h$>$}
+
+\doxysubsubsection*{公開型}
+\begin{DoxyCompactItemize}
+\item 
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Value\+Type}} = T
+\begin{DoxyCompactList}\small\item\em 値の型です。 \end{DoxyCompactList}\item 
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a564cff610dcaf516248f8dacdb5052af}{Scalar\+Type}} = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Value\+Type}}
+\begin{DoxyCompactList}\small\item\em スカラーの型です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} () noexcept=default
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afe1eaf104d0e3712f51d3bca4100d2d3}{Distance}} (\doxymbox{\hyperlink{structhalloween_1_1math_1_1_kilometer_unit_tag}{Kilometer\+Unit\+Tag}}, \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Value\+Type}} km) noexcept
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a27adc417b65af69f10faca04e59b3a37}{Distance}} (\doxymbox{\hyperlink{structhalloween_1_1math_1_1_meter_unit_tag}{Meter\+Unit\+Tag}}, \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Value\+Type}} m) noexcept
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a41e47118be3786b1baaa8405c6dcf58a}{Distance}} (\doxymbox{\hyperlink{structhalloween_1_1math_1_1_centimeter_unit_tag}{Centimeter\+Unit\+Tag}}, \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Value\+Type}} cm) noexcept
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a62fe2ad3b37ad6cf43079154fa7c66b7}{km}} () const noexcept
+\begin{DoxyCompactList}\small\item\em 距離を取得します。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_aa088118d8bd6ef6243e7788883711e77}{m}} () const noexcept
+\begin{DoxyCompactList}\small\item\em 距離を取得します。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_aa6c1c4b94250e7c1b90e836e2a1a8e29}{cm}} () const noexcept
+\begin{DoxyCompactList}\small\item\em 距離を取得します。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a5fe7741882bea1b7e9bae30b8f098d72}{operator+}} () const noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}+\textquotesingle{} 単項演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a32b709c3245029fc9aaaa14ba21d4178}{operator-\/}} () const noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}-\/\textquotesingle{} 単項演算子です。 \end{DoxyCompactList}\item 
+auto \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_af39e274ab10c5d52e6b527fb691a8be6}{operator$<$=$>$}} (const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \&other) const noexcept=default
+\begin{DoxyCompactList}\small\item\em 三方比較演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_ac3b7696da2c9a7eb4b8362e7e42ffd11}{operator+}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} dist) const noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}+\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a8fddf42857983e38f085b5beedc5744d}{operator-\/}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} dist) const noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}-\/\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_ac4d96c52db733f38ce581a13d05098a3}{operator+=}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} dist) noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}+=\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a3624f9ffb23be68bf6460975185e6481}{operator-\/=}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} dist) noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}-\/=\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_ac462a1f1559a9ea5c68c5f6de961f24b}{operator\texorpdfstring{$\ast$}{*}}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a564cff610dcaf516248f8dacdb5052af}{Scalar\+Type}} scalar) const noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}\texorpdfstring{$\ast$}{*}\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a82799ab3ded6c2b706ce3be6f32c02a1}{operator/\+}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a564cff610dcaf516248f8dacdb5052af}{Scalar\+Type}} scalar) const noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}/\+\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_ae584f70e467373ed18d78f7a9cabe4f9}{operator\texorpdfstring{$\ast$}{*}=}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a564cff610dcaf516248f8dacdb5052af}{Scalar\+Type}} scalar) noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}\texorpdfstring{$\ast$}{*}=\textquotesingle{} 演算子です。 \end{DoxyCompactList}\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a899374efbb0ce428c3adbdb55ff0833a}{operator/\+=}} (\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a564cff610dcaf516248f8dacdb5052af}{Scalar\+Type}} scalar) noexcept
+\begin{DoxyCompactList}\small\item\em \textquotesingle{}/\+=\textquotesingle{} 演算子です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+\subsubsection*{template$<$std::\+floating\+\_\+point T$>$\newline
+class halloween::\+math::\+\+Distance$<$ T $>$}
+距離を表します。 
+
+メートル基準です。
+
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em T} & 浮動小数点数型です。 \\
+\hline
+\end{DoxyTemplParams}
+
+
+\label{classhalloween_1_1math_1_1_distance_doc-typedef-members}
+\Hypertarget{classhalloween_1_1math_1_1_distance_doc-typedef-members}
+\doxysubsection{型定義メンバ詳解}
+\Hypertarget{classhalloween_1_1math_1_1_distance_a564cff610dcaf516248f8dacdb5052af}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!ScalarType@{ScalarType}}
+\index{ScalarType@{ScalarType}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{ScalarType}{ScalarType}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_a564cff610dcaf516248f8dacdb5052af} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+\+Scalar\+Type = \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Value\+Type}}}
+
+
+
+スカラーの型です。 
+
+\Hypertarget{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!ValueType@{ValueType}}
+\index{ValueType@{ValueType}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{ValueType}{ValueType}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+\+Value\+Type = T}
+
+
+
+値の型です。 
+
+
+
+\label{classhalloween_1_1math_1_1_distance_doc-constructors}
+\Hypertarget{classhalloween_1_1math_1_1_distance_doc-constructors}
+\doxysubsection{構築子と解体子}
+\Hypertarget{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!Distance@{Distance}}
+\index{Distance@{Distance}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Distance()}{Distance()}\hspace{0.1cm}{\footnotesize\ttfamily [1/4]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+\+Distance (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [default]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+\Hypertarget{classhalloween_1_1math_1_1_distance_afe1eaf104d0e3712f51d3bca4100d2d3}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!Distance@{Distance}}
+\index{Distance@{Distance}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Distance()}{Distance()}\hspace{0.1cm}{\footnotesize\ttfamily [2/4]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_afe1eaf104d0e3712f51d3bca4100d2d3} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+\+Distance (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_kilometer_unit_tag}{Kilometer\+Unit\+Tag}}}]{}{, }\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Value\+Type}}}]{km}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em タグです。} & \\
+\hline
+\doxymbox{\texttt{in}}  & {\em km} & キロメートル単位の距離です。 \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classhalloween_1_1math_1_1_distance_a27adc417b65af69f10faca04e59b3a37}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!Distance@{Distance}}
+\index{Distance@{Distance}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Distance()}{Distance()}\hspace{0.1cm}{\footnotesize\ttfamily [3/4]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_a27adc417b65af69f10faca04e59b3a37} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+\+Distance (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_meter_unit_tag}{Meter\+Unit\+Tag}}}]{}{, }\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Value\+Type}}}]{m}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em タグです。} & \\
+\hline
+\doxymbox{\texttt{in}}  & {\em m} & メートル単位の距離です。 \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classhalloween_1_1math_1_1_distance_a41e47118be3786b1baaa8405c6dcf58a}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!Distance@{Distance}}
+\index{Distance@{Distance}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Distance()}{Distance()}\hspace{0.1cm}{\footnotesize\ttfamily [4/4]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_a41e47118be3786b1baaa8405c6dcf58a} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+\+Distance (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structhalloween_1_1math_1_1_centimeter_unit_tag}{Centimeter\+Unit\+Tag}}}]{}{, }\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Value\+Type}}}]{cm}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em タグです。} & \\
+\hline
+\doxymbox{\texttt{in}}  & {\em cm} & センチメートル単位の距離です。 \\
+\hline
+\end{DoxyParams}
+
+
+\label{classhalloween_1_1math_1_1_distance_doc-func-members}
+\Hypertarget{classhalloween_1_1math_1_1_distance_doc-func-members}
+\doxysubsection{関数詳解}
+\Hypertarget{classhalloween_1_1math_1_1_distance_aa6c1c4b94250e7c1b90e836e2a1a8e29}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!cm@{cm}}
+\index{cm@{cm}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{cm()}{cm()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_aa6c1c4b94250e7c1b90e836e2a1a8e29} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+cm (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+距離を取得します。 
+
+\begin{DoxyReturn}{戻り値}
+センチメートル単位の距離を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_distance_a62fe2ad3b37ad6cf43079154fa7c66b7}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!km@{km}}
+\index{km@{km}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{km()}{km()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_a62fe2ad3b37ad6cf43079154fa7c66b7} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+km (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+距離を取得します。 
+
+\begin{DoxyReturn}{戻り値}
+キロメートル単位の距離を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_distance_aa088118d8bd6ef6243e7788883711e77}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!m@{m}}
+\index{m@{m}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{m()}{m()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_aa088118d8bd6ef6243e7788883711e77} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+m (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+距離を取得します。 
+
+\begin{DoxyReturn}{戻り値}
+メートル単位の距離を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_distance_ac462a1f1559a9ea5c68c5f6de961f24b}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}}
+\index{operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator\texorpdfstring{$\ast$}{*}()}{operator*()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_ac462a1f1559a9ea5c68c5f6de961f24b} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+operator\texorpdfstring{$\ast$}{*} (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a564cff610dcaf516248f8dacdb5052af}{Scalar\+Type}}}]{scalar}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}\texorpdfstring{$\ast$}{*}\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em scalar} & 乗算するスカラー値です。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+乗算結果の距離を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_distance_ae584f70e467373ed18d78f7a9cabe4f9}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!operator\texorpdfstring{$\ast$}{*}=@{operator\texorpdfstring{$\ast$}{*}=}}
+\index{operator\texorpdfstring{$\ast$}{*}=@{operator\texorpdfstring{$\ast$}{*}=}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator\texorpdfstring{$\ast$}{*}=()}{operator*=()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_ae584f70e467373ed18d78f7a9cabe4f9} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+operator\texorpdfstring{$\ast$}{*}= (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a564cff610dcaf516248f8dacdb5052af}{Scalar\+Type}}}]{scalar}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}\texorpdfstring{$\ast$}{*}=\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em scalar} & 乗算するスカラー値です。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+乗算結果の自身の参照を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_distance_a5fe7741882bea1b7e9bae30b8f098d72}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!operator+@{operator+}}
+\index{operator+@{operator+}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator+()}{operator+()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_a5fe7741882bea1b7e9bae30b8f098d72} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+operator+ (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}+\textquotesingle{} 単項演算子です。 
+
+\begin{DoxyReturn}{戻り値}
+元の距離のプラスを返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_distance_ac3b7696da2c9a7eb4b8362e7e42ffd11}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!operator+@{operator+}}
+\index{operator+@{operator+}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator+()}{operator+()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_ac3b7696da2c9a7eb4b8362e7e42ffd11} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+operator+ (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}$<$ T $>$}]{dist}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}+\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em dist} & 加算する距離です。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+加算結果の距離を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_distance_ac4d96c52db733f38ce581a13d05098a3}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!operator+=@{operator+=}}
+\index{operator+=@{operator+=}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator+=()}{operator+=()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_ac4d96c52db733f38ce581a13d05098a3} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+operator+= (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}$<$ T $>$}]{dist}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}+=\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em dist} & 加算する距離です。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+加算結果の自身の参照を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_distance_a32b709c3245029fc9aaaa14ba21d4178}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!operator-\/@{operator-\/}}
+\index{operator-\/@{operator-\/}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator-\/()}{operator-()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_a32b709c3245029fc9aaaa14ba21d4178} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+operator-\/ (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}-\/\textquotesingle{} 単項演算子です。 
+
+\begin{DoxyReturn}{戻り値}
+元の距離のマイナスを返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_distance_a8fddf42857983e38f085b5beedc5744d}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!operator-\/@{operator-\/}}
+\index{operator-\/@{operator-\/}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator-\/()}{operator-()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_a8fddf42857983e38f085b5beedc5744d} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+operator-\/ (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}$<$ T $>$}]{dist}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}-\/\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em dist} & 減算する距離です。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+減算結果の距離を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_distance_a3624f9ffb23be68bf6460975185e6481}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!operator-\/=@{operator-\/=}}
+\index{operator-\/=@{operator-\/=}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator-\/=()}{operator-=()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_a3624f9ffb23be68bf6460975185e6481} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+operator-\/= (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}$<$ T $>$}]{dist}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}-\/=\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em dist} & 減算する距離です。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+減算結果の自身の参照を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_distance_a82799ab3ded6c2b706ce3be6f32c02a1}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!operator/@{operator/}}
+\index{operator/@{operator/}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator/()}{operator/()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_a82799ab3ded6c2b706ce3be6f32c02a1} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+operator/\+ (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a564cff610dcaf516248f8dacdb5052af}{Scalar\+Type}}}]{scalar}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}/\+\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em scalar} & 除算するスカラー値です。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{事前条件}
+引数 scalar は 0 以外の値を指定してください。
+\end{DoxyPrecond}
+\begin{DoxyReturn}{戻り値}
+除算結果の距離を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_distance_a899374efbb0ce428c3adbdb55ff0833a}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!operator/=@{operator/=}}
+\index{operator/=@{operator/=}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator/=()}{operator/=()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_a899374efbb0ce428c3adbdb55ff0833a} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}} \& \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+operator/\+= (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a564cff610dcaf516248f8dacdb5052af}{Scalar\+Type}}}]{scalar}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+\textquotesingle{}/\+=\textquotesingle{} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em scalar} & 除算するスカラー値です。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{事前条件}
+引数 scalar は 0 以外の値を指定してください。
+\end{DoxyPrecond}
+\begin{DoxyReturn}{戻り値}
+除算結果の自身の参照を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1math_1_1_distance_af39e274ab10c5d52e6b527fb691a8be6}\index{halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}!operator$<$=$>$@{operator$<$=$>$}}
+\index{operator$<$=$>$@{operator$<$=$>$}!halloween::math::Distance$<$ T $>$@{halloween::math::Distance$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{operator$<$=$>$()}{operator<=>()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1math_1_1_distance_af39e274ab10c5d52e6b527fb691a8be6} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+auto \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{halloween::\+math::\+\+Distance}}$<$ T $>$::\+operator$<$=$>$ (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}$<$ T $>$ \&}]{other}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [nodiscard]}, {\ttfamily [default]}, {\ttfamily [noexcept]}}
+
+
+
+三方比較演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em other} & 比較対象です。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+比較結果を返します。 
+\end{DoxyReturn}

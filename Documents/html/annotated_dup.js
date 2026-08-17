@@ -2,12 +2,16 @@ var annotated_dup =
 [
     [ "halloween", "namespacehalloween.html", [
       [ "math", "namespacehalloween_1_1math.html", [
+        [ "CentimeterUnitTag", "structhalloween_1_1math_1_1_centimeter_unit_tag.html", "structhalloween_1_1math_1_1_centimeter_unit_tag" ],
         [ "DeltaTime", "classhalloween_1_1math_1_1_delta_time.html", "classhalloween_1_1math_1_1_delta_time" ],
+        [ "Distance", "classhalloween_1_1math_1_1_distance.html", "classhalloween_1_1math_1_1_distance" ],
         [ "Frame", "classhalloween_1_1math_1_1_frame.html", "classhalloween_1_1math_1_1_frame" ],
         [ "FrameCounter", "classhalloween_1_1math_1_1_frame_counter.html", "classhalloween_1_1math_1_1_frame_counter" ],
         [ "FrameTime", "classhalloween_1_1math_1_1_frame_time.html", "classhalloween_1_1math_1_1_frame_time" ],
+        [ "KilometerUnitTag", "structhalloween_1_1math_1_1_kilometer_unit_tag.html", "structhalloween_1_1math_1_1_kilometer_unit_tag" ],
         [ "Length", "classhalloween_1_1math_1_1_length.html", "classhalloween_1_1math_1_1_length" ],
         [ "Matrix4x4", "structhalloween_1_1math_1_1_matrix4x4.html", "structhalloween_1_1math_1_1_matrix4x4" ],
+        [ "MeterUnitTag", "structhalloween_1_1math_1_1_meter_unit_tag.html", "structhalloween_1_1math_1_1_meter_unit_tag" ],
         [ "MicroSecondUnitTag", "structhalloween_1_1math_1_1_micro_second_unit_tag.html", "structhalloween_1_1math_1_1_micro_second_unit_tag" ],
         [ "MilliSecondUnitTag", "structhalloween_1_1math_1_1_milli_second_unit_tag.html", "structhalloween_1_1math_1_1_milli_second_unit_tag" ],
         [ "NanoSecondUnitTag", "structhalloween_1_1math_1_1_nano_second_unit_tag.html", "structhalloween_1_1math_1_1_nano_second_unit_tag" ],

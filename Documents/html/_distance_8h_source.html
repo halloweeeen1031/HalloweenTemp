@@ -1,0 +1,269 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Halloween: Halloween/Math/Distance.h ソースファイル</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Halloween<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Halloween フレームワーク</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="検索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_distance_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Distance.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_distance_8h.html">[詳解]</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment">// math</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="_concept_8h.html">Halloween/Math/Concept.h</a>&quot;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="_constant_8h.html">Halloween/Math/Constant.h</a>&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="_distance_unit_tag_8h.html">Halloween/Math/DistanceUnitTag.h</a>&quot;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;<a class="code" href="_macro_define_8h.html">Halloween/Math/MacroDefine.h</a>&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment">// std</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &lt;compare&gt;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacehalloween_1_1math.html">halloween::math</a> {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00033" data-start="{" data-end="};">
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html">   33</a></span><span class="keyword">class </span><a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a> final</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>{</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="keyword">using </span>Self = <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a>;</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#afb49c0ceb1096a11a735acf24ebd7a08">   45</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#afb49c0ceb1096a11a735acf24ebd7a08">ValueType</a> = T;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#a564cff610dcaf516248f8dacdb5052af">   50</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#a564cff610dcaf516248f8dacdb5052af">ScalarType</a> = <a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#afb49c0ceb1096a11a735acf24ebd7a08">ValueType</a>;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">   56</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> <span class="keyword">explicit</span> <span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a>() noexcept = default;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#afe1eaf104d0e3712f51d3bca4100d2d3">   64</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> explicit constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a>(<a class="code hl_struct" href="structhalloween_1_1math_1_1_kilometer_unit_tag.html">KilometerUnitTag</a>, <a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#afb49c0ceb1096a11a735acf24ebd7a08">ValueType</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a62fe2ad3b37ad6cf43079154fa7c66b7">km</a>) noexcept;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#a27adc417b65af69f10faca04e59b3a37">   72</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> explicit constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a>(<a class="code hl_struct" href="structhalloween_1_1math_1_1_meter_unit_tag.html">MeterUnitTag</a>, <a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#afb49c0ceb1096a11a735acf24ebd7a08">ValueType</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#aa088118d8bd6ef6243e7788883711e77">m</a>) noexcept;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span></div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#a41e47118be3786b1baaa8405c6dcf58a">   80</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> explicit constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a>(<a class="code hl_struct" href="structhalloween_1_1math_1_1_centimeter_unit_tag.html">CentimeterUnitTag</a>, <a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#afb49c0ceb1096a11a735acf24ebd7a08">ValueType</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#aa6c1c4b94250e7c1b90e836e2a1a8e29">cm</a>) noexcept;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span> </div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>public:</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#a62fe2ad3b37ad6cf43079154fa7c66b7">   88</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> constexpr <a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#afb49c0ceb1096a11a735acf24ebd7a08">ValueType</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a62fe2ad3b37ad6cf43079154fa7c66b7">km</a>() const noexcept;</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#aa088118d8bd6ef6243e7788883711e77">   95</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> constexpr <a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#afb49c0ceb1096a11a735acf24ebd7a08">ValueType</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#aa088118d8bd6ef6243e7788883711e77">m</a>() const noexcept;</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span></div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#aa6c1c4b94250e7c1b90e836e2a1a8e29">  102</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> constexpr <a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#afb49c0ceb1096a11a735acf24ebd7a08">ValueType</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#aa6c1c4b94250e7c1b90e836e2a1a8e29">cm</a>() const noexcept;</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span> </div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>public:</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#a5fe7741882bea1b7e9bae30b8f098d72">  110</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a> operator+() const noexcept;</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span></div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#a32b709c3245029fc9aaaa14ba21d4178">  117</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a> operator-() const noexcept;</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span> </div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>public:</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#af39e274ab10c5d52e6b527fb691a8be6">  127</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> auto operator&lt;=&gt;(const <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a>&amp; other) const noexcept = default;</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span> </div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>public:</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#ac3b7696da2c9a7eb4b8362e7e42ffd11">  137</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a> operator+(<a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a> dist) const noexcept;</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span></div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#a8fddf42857983e38f085b5beedc5744d">  146</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a> operator-(<a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a> dist) const noexcept;</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span></div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#ac4d96c52db733f38ce581a13d05098a3">  155</a></span>    constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a>&amp; operator+=(<a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a> dist) noexcept;</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span></div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#a3624f9ffb23be68bf6460975185e6481">  164</a></span>    constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a>&amp; operator-=(<a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a> dist) noexcept;</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span> </div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>public:</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#ac462a1f1559a9ea5c68c5f6de961f24b">  174</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a> operator*(<a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#a564cff610dcaf516248f8dacdb5052af">ScalarType</a> scalar) const noexcept;</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span></div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#a82799ab3ded6c2b706ce3be6f32c02a1">  185</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a> operator/(<a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#a564cff610dcaf516248f8dacdb5052af">ScalarType</a> scalar) const noexcept;</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span></div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#ae584f70e467373ed18d78f7a9cabe4f9">  194</a></span>    constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a>&amp; operator*=(<a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#a564cff610dcaf516248f8dacdb5052af">ScalarType</a> scalar) noexcept;</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span></div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_distance.html#a899374efbb0ce428c3adbdb55ff0833a">  205</a></span>    constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">Distance</a>&amp; operator/=(<a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#a564cff610dcaf516248f8dacdb5052af">ScalarType</a> scalar) noexcept;</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span> </div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>private:</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>    <a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#afb49c0ceb1096a11a735acf24ebd7a08">ValueType</a> mMeter = <a class="code hl_variable" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#afb49c0ceb1096a11a735acf24ebd7a08">ValueType</a>&gt;;  </div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>};</div>
+</div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno"><a class="line" href="group___math_motion.html#gabc5cb37aad17214a701274f2ad6afae1">  211</a></span>using <a class="code hl_typedef" href="group___math_motion.html#gabc5cb37aad17214a701274f2ad6afae1">Distancef</a>  = <a class="code hl_class" href="classhalloween_1_1math_1_1_distance.html">Distance</a>&lt;<span class="keywordtype">float</span>&gt;;</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno"><a class="line" href="group___math_motion.html#ga2940ec07e75007f6cfb4b3390e2fb3b8">  212</a></span>using <a class="code hl_typedef" href="group___math_motion.html#ga2940ec07e75007f6cfb4b3390e2fb3b8">Distanced</a>  = <a class="code hl_class" href="classhalloween_1_1math_1_1_distance.html">Distance</a>&lt;<span class="keywordtype">double</span>&gt;;</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno"><a class="line" href="group___math_motion.html#ga65119c215bb2ab866d2d5a8c084cdb73">  213</a></span>using <a class="code hl_typedef" href="group___math_motion.html#ga65119c215bb2ab866d2d5a8c084cdb73">Distanceld</a> = <a class="code hl_class" href="classhalloween_1_1math_1_1_distance.html">Distance</a>&lt;<span class="keywordtype">long</span> <span class="keywordtype">double</span>&gt;;</div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span> <span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="foldopen" id="foldopen00224" data-start="{" data-end="}">
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno"><a class="line" href="namespacehalloween_1_1math_1_1literals.html">  224</a></span>inline namespace <a class="code hl_namespace" href="namespacehalloween_1_1math_1_1literals.html">literals</a> {</div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="foldopen" id="foldopen00233" data-start="{" data-end="}">
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno"><a class="line" href="namespacehalloween_1_1math_1_1literals.html#a00c42142d9fbeac6c25e67be1ca6c728">  233</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> <a class="code hl_typedef" href="group___math_motion.html#gabc5cb37aad17214a701274f2ad6afae1">Distancef</a> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_km(<span class="keywordtype">long</span> <span class="keywordtype">double</span> val) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>{</div>
+<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>    <span class="keywordflow">return</span> <a class="code hl_typedef" href="group___math_motion.html#gabc5cb37aad17214a701274f2ad6afae1">Distancef</a>(<a class="code hl_variable" href="group___math_tags.html#gace0a74f671b85e277717cae703eca351">cKilometerUnitTag</a>, <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#afb49c0ceb1096a11a735acf24ebd7a08">Distancef::ValueType</a><span class="keyword">&gt;</span>(val));</div>
+<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span>}</div>
+</div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="foldopen" id="foldopen00245" data-start="{" data-end="}">
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno"><a class="line" href="namespacehalloween_1_1math_1_1literals.html#a85a7a713fc1d107e3f0fe46f16b077a8">  245</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> <a class="code hl_typedef" href="group___math_motion.html#gabc5cb37aad17214a701274f2ad6afae1">Distancef</a> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_m(<span class="keywordtype">long</span> <span class="keywordtype">double</span> val) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>{</div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>    <span class="keywordflow">return</span> <a class="code hl_typedef" href="group___math_motion.html#gabc5cb37aad17214a701274f2ad6afae1">Distancef</a>(<a class="code hl_variable" href="group___math_tags.html#ga3292c800a51797cb68fb5cbb11a1b2b8">cMeterUnitTag</a>, <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#afb49c0ceb1096a11a735acf24ebd7a08">Distancef::ValueType</a><span class="keyword">&gt;</span>(val));</div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>}</div>
+</div>
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="foldopen" id="foldopen00257" data-start="{" data-end="}">
+<div class="line"><a id="l00257" name="l00257"></a><span class="lineno"><a class="line" href="namespacehalloween_1_1math_1_1literals.html#a68a3fed68fff4960c101b0be0a51a092">  257</a></span><span class="keyword">inline</span> <span class="keyword">constexpr</span> <a class="code hl_typedef" href="group___math_motion.html#gabc5cb37aad17214a701274f2ad6afae1">Distancef</a> <span class="keyword">operator</span><span class="stringliteral">&quot;&quot;</span>_cm(<span class="keywordtype">long</span> <span class="keywordtype">double</span> val) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>{</div>
+<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>    <span class="keywordflow">return</span> <a class="code hl_typedef" href="group___math_motion.html#gabc5cb37aad17214a701274f2ad6afae1">Distancef</a>(<a class="code hl_variable" href="group___math_tags.html#ga736c8184c0650d85f9fe230b62b7c649">cCentimeterUnitTag</a>, <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="classhalloween_1_1math_1_1_distance.html#afb49c0ceb1096a11a735acf24ebd7a08">Distancef::ValueType</a><span class="keyword">&gt;</span>(val));</div>
+<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>}</div>
+</div>
+<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>} <span class="comment">// namespace halloween::math::literals</span></div>
+</div>
+<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>} <span class="comment">// namespace halloween::math</span></div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span><span class="preprocessor">#include &quot;Halloween/Math/Distance.hpp&quot;</span></div>
+<div class="ttc" id="a_concept_8h_html"><div class="ttname"><a href="_concept_8h.html">Concept.h</a></div><div class="ttdoc">コンセプト定義です。</div></div>
+<div class="ttc" id="a_constant_8h_html"><div class="ttname"><a href="_constant_8h.html">Constant.h</a></div><div class="ttdoc">定数定義です。</div></div>
+<div class="ttc" id="a_distance_unit_tag_8h_html"><div class="ttname"><a href="_distance_unit_tag_8h.html">DistanceUnitTag.h</a></div><div class="ttdoc">距離の単位を表すタグです。</div></div>
+<div class="ttc" id="a_macro_define_8h_html"><div class="ttname"><a href="_macro_define_8h.html">MacroDefine.h</a></div><div class="ttdoc">マクロ定義です。</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_distance_html"><div class="ttname"><a href="classhalloween_1_1math_1_1_distance.html">halloween::math::Distance</a></div><div class="ttdoc">距離を表します。</div><div class="ttdef"><b>Definition</b> Distance.h:34</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_distance_html_a52729dec496bc74ac5ff0a28ed9bae05"><div class="ttname"><a href="classhalloween_1_1math_1_1_distance.html#a52729dec496bc74ac5ff0a28ed9bae05">halloween::math::Distance::Distance</a></div><div class="ttdeci">constexpr Distance() noexcept=default</div><div class="ttdoc">コンストラクタです。</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_distance_html_a564cff610dcaf516248f8dacdb5052af"><div class="ttname"><a href="classhalloween_1_1math_1_1_distance.html#a564cff610dcaf516248f8dacdb5052af">halloween::math::Distance::ScalarType</a></div><div class="ttdeci">ValueType ScalarType</div><div class="ttdoc">スカラーの型です。</div><div class="ttdef"><b>Definition</b> Distance.h:50</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_distance_html_a62fe2ad3b37ad6cf43079154fa7c66b7"><div class="ttname"><a href="classhalloween_1_1math_1_1_distance.html#a62fe2ad3b37ad6cf43079154fa7c66b7">halloween::math::Distance&lt; float &gt;::km</a></div><div class="ttdeci">constexpr ValueType km() const noexcept</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_distance_html_aa088118d8bd6ef6243e7788883711e77"><div class="ttname"><a href="classhalloween_1_1math_1_1_distance.html#aa088118d8bd6ef6243e7788883711e77">halloween::math::Distance&lt; float &gt;::m</a></div><div class="ttdeci">constexpr ValueType m() const noexcept</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_distance_html_aa6c1c4b94250e7c1b90e836e2a1a8e29"><div class="ttname"><a href="classhalloween_1_1math_1_1_distance.html#aa6c1c4b94250e7c1b90e836e2a1a8e29">halloween::math::Distance&lt; float &gt;::cm</a></div><div class="ttdeci">constexpr ValueType cm() const noexcept</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_distance_html_afb49c0ceb1096a11a735acf24ebd7a08"><div class="ttname"><a href="classhalloween_1_1math_1_1_distance.html#afb49c0ceb1096a11a735acf24ebd7a08">halloween::math::Distance::ValueType</a></div><div class="ttdeci">T ValueType</div><div class="ttdoc">値の型です。</div><div class="ttdef"><b>Definition</b> Distance.h:45</div></div>
+<div class="ttc" id="agroup___macros_html_ga028cf37ed7558c9f5a6621e98d2a7159"><div class="ttname"><a href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a></div><div class="ttdeci">#define HW_NODISCARD</div><div class="ttdoc">戻り値を破棄してはならないことをコンパイラに伝え、破棄した場合に警告するための属性です。</div><div class="ttdef"><b>Definition</b> MacroDefine.h:22</div></div>
+<div class="ttc" id="agroup___math_motion_html_ga2940ec07e75007f6cfb4b3390e2fb3b8"><div class="ttname"><a href="group___math_motion.html#ga2940ec07e75007f6cfb4b3390e2fb3b8">halloween::math::Distanced</a></div><div class="ttdeci">Distance&lt; double &gt; Distanced</div><div class="ttdef"><b>Definition</b> Distance.h:212</div></div>
+<div class="ttc" id="agroup___math_motion_html_ga65119c215bb2ab866d2d5a8c084cdb73"><div class="ttname"><a href="group___math_motion.html#ga65119c215bb2ab866d2d5a8c084cdb73">halloween::math::Distanceld</a></div><div class="ttdeci">Distance&lt; long double &gt; Distanceld</div><div class="ttdef"><b>Definition</b> Distance.h:213</div></div>
+<div class="ttc" id="agroup___math_motion_html_gabc5cb37aad17214a701274f2ad6afae1"><div class="ttname"><a href="group___math_motion.html#gabc5cb37aad17214a701274f2ad6afae1">halloween::math::Distancef</a></div><div class="ttdeci">Distance&lt; float &gt; Distancef</div><div class="ttdef"><b>Definition</b> Distance.h:211</div></div>
+<div class="ttc" id="agroup___math_tags_html_ga3292c800a51797cb68fb5cbb11a1b2b8"><div class="ttname"><a href="group___math_tags.html#ga3292c800a51797cb68fb5cbb11a1b2b8">halloween::math::cMeterUnitTag</a></div><div class="ttdeci">constexpr MeterUnitTag cMeterUnitTag</div><div class="ttdef"><b>Definition</b> DistanceUnitTag.h:51</div></div>
+<div class="ttc" id="agroup___math_tags_html_ga736c8184c0650d85f9fe230b62b7c649"><div class="ttname"><a href="group___math_tags.html#ga736c8184c0650d85f9fe230b62b7c649">halloween::math::cCentimeterUnitTag</a></div><div class="ttdeci">constexpr CentimeterUnitTag cCentimeterUnitTag</div><div class="ttdef"><b>Definition</b> DistanceUnitTag.h:52</div></div>
+<div class="ttc" id="agroup___math_tags_html_gace0a74f671b85e277717cae703eca351"><div class="ttname"><a href="group___math_tags.html#gace0a74f671b85e277717cae703eca351">halloween::math::cKilometerUnitTag</a></div><div class="ttdeci">constexpr KilometerUnitTag cKilometerUnitTag</div><div class="ttdef"><b>Definition</b> DistanceUnitTag.h:50</div></div>
+<div class="ttc" id="agroup___math_units_html_ga9f814c8becc0fb339d39d122aefa6515"><div class="ttname"><a href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">halloween::math::cZero</a></div><div class="ttdeci">constexpr T cZero</div><div class="ttdoc">ゼロです。</div><div class="ttdef"><b>Definition</b> Constant.h:23</div></div>
+<div class="ttc" id="anamespacehalloween_1_1math_1_1literals_html"><div class="ttname"><a href="namespacehalloween_1_1math_1_1literals.html">halloween::math::literals</a></div><div class="ttdef"><b>Definition</b> Distance.h:224</div></div>
+<div class="ttc" id="anamespacehalloween_1_1math_html"><div class="ttname"><a href="namespacehalloween_1_1math.html">halloween::math</a></div><div class="ttdef"><b>Definition</b> Concept.h:13</div></div>
+<div class="ttc" id="astructhalloween_1_1math_1_1_centimeter_unit_tag_html"><div class="ttname"><a href="structhalloween_1_1math_1_1_centimeter_unit_tag.html">halloween::math::CentimeterUnitTag</a></div><div class="ttdoc">センチメートルの単位を表すタグです。</div><div class="ttdef"><b>Definition</b> DistanceUnitTag.h:43</div></div>
+<div class="ttc" id="astructhalloween_1_1math_1_1_kilometer_unit_tag_html"><div class="ttname"><a href="structhalloween_1_1math_1_1_kilometer_unit_tag.html">halloween::math::KilometerUnitTag</a></div><div class="ttdoc">キロメートルの単位を表すタグです。</div><div class="ttdef"><b>Definition</b> DistanceUnitTag.h:21</div></div>
+<div class="ttc" id="astructhalloween_1_1math_1_1_meter_unit_tag_html"><div class="ttname"><a href="structhalloween_1_1math_1_1_meter_unit_tag.html">halloween::math::MeterUnitTag</a></div><div class="ttdoc">メートルの単位を表すタグです。</div><div class="ttdef"><b>Definition</b> DistanceUnitTag.h:32</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_413dbd5065206810beec7458801e0c9e.html">Halloween</a></li><li class="navelem"><a href="dir_d72790939244acaaf199e65f1e15b1a8.html">Math</a></li><li class="navelem"><a href="_distance_8h.html">Distance.h</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+</body>
+</html>

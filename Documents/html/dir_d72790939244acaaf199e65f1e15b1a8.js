@@ -3,6 +3,8 @@ var dir_d72790939244acaaf199e65f1e15b1a8 =
     [ "Concept.h", "_concept_8h.html", null ],
     [ "Constant.h", "_constant_8h.html", "_constant_8h" ],
     [ "DeltaTime.h", "_delta_time_8h.html", "_delta_time_8h" ],
+    [ "Distance.h", "_distance_8h.html", "_distance_8h" ],
+    [ "DistanceUnitTag.h", "_distance_unit_tag_8h.html", "_distance_unit_tag_8h" ],
     [ "Frame.h", "_frame_8h.html", "_frame_8h" ],
     [ "FrameCounter.h", "_frame_counter_8h.html", "_frame_counter_8h" ],
     [ "FrameTime.h", "_frame_time_8h.html", "_frame_time_8h" ],

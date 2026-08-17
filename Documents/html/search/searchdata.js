@@ -1,13 +1,13 @@
 var indexSectionsWithContent =
 {
-  0: "acdfghilmnopqrstvwxyzコタマユ単時",
-  1: "dflmnpqstv",
+  0: "acdfghiklmnopqrstvwxyzコタマユ単時運",
+  1: "cdfklmnpqstv",
   2: "h",
   3: "cdflmpqtv",
-  4: "acdfgilmnopqrstv",
+  4: "acdfgiklmnopqrstv",
   5: "cmrstwxyz",
   6: "adflmprsv",
-  7: "コタマユ単時",
+  7: "コタマユ単時運",
   8: "t",
   9: "a"
 };

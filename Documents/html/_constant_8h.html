@@ -132,7 +132,7 @@ Constant.h の依存先関係図:</div>
 </div><div class="textblock"><div class="dynheader">
 被依存関係図:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="_constant_8h__dep__incl.svg" width="1296" height="336"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="_constant_8h__dep__incl.svg" width="1308" height="336"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="_constant_8h_source.html">[ソースコード]</a></p>
@@ -150,6 +150,9 @@ Constant.h の依存先関係図:</div>
 <tr class="memitem:ga63f7097eb3e955e45dbca8037a4e1a1a" id="r_ga63f7097eb3e955e45dbca8037a4e1a1a"><td class="memTemplParams" colspan="2">template&lt;Arithmetic T&gt; </td></tr>
 <tr class="memitem:ga63f7097eb3e955e45dbca8037a4e1a1a template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">halloween::math::cOne</a> = static_cast&lt;T&gt;(1)</td></tr>
 <tr class="memdesc:ga63f7097eb3e955e45dbca8037a4e1a1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">単位値です。  <br /></td></tr>
+<tr class="memitem:gab336430956425d387b5305b78f0c1ab8" id="r_gab336430956425d387b5305b78f0c1ab8"><td class="memTemplParams" colspan="2">template&lt;std::floating_point T&gt; </td></tr>
+<tr class="memitem:gab336430956425d387b5305b78f0c1ab8 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_units.html#gab336430956425d387b5305b78f0c1ab8">halloween::math::cHalf</a> = static_cast&lt;T&gt;(0.5)</td></tr>
+<tr class="memdesc:gab336430956425d387b5305b78f0c1ab8"><td class="mdescLeft">&#160;</td><td class="mdescRight">1/2 を行うための値です。  <br /></td></tr>
 <tr class="memitem:ga472b6db7d447f6c3e4c32c32790bf539" id="r_ga472b6db7d447f6c3e4c32c32790bf539"><td class="memTemplParams" colspan="2">template&lt;std::floating_point T&gt; </td></tr>
 <tr class="memitem:ga472b6db7d447f6c3e4c32c32790bf539 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_units.html#ga472b6db7d447f6c3e4c32c32790bf539">halloween::math::cEpsilon</a> = std::numeric_limits&lt;T&gt;::epsilon()</td></tr>
 <tr class="memdesc:ga472b6db7d447f6c3e4c32c32790bf539"><td class="mdescLeft">&#160;</td><td class="mdescRight">イプシロンです。  <br /></td></tr>
@@ -183,6 +186,18 @@ Constant.h の依存先関係図:</div>
 <tr class="memitem:ga0a04d8f67a6b01bec72075a2787721e1" id="r_ga0a04d8f67a6b01bec72075a2787721e1"><td class="memTemplParams" colspan="2">template&lt;Arithmetic T&gt; </td></tr>
 <tr class="memitem:ga0a04d8f67a6b01bec72075a2787721e1 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_time.html#ga0a04d8f67a6b01bec72075a2787721e1">halloween::math::cSecToMin</a> = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="group___math_time.html#ga9f3aca6a2805ec6c7bf469668d9e5fb9">cMinToSec</a>&lt;T&gt;</td></tr>
 <tr class="memdesc:ga0a04d8f67a6b01bec72075a2787721e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">秒 -&gt; 分に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:ga8bdce5a1bac11361de541a3723337a1a" id="r_ga8bdce5a1bac11361de541a3723337a1a"><td class="memTemplParams" colspan="2">template&lt;Arithmetic T&gt; </td></tr>
+<tr class="memitem:ga8bdce5a1bac11361de541a3723337a1a template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_motion.html#ga8bdce5a1bac11361de541a3723337a1a">halloween::math::cKmToM</a> = static_cast&lt;T&gt;(1000)</td></tr>
+<tr class="memdesc:ga8bdce5a1bac11361de541a3723337a1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">キロメートル -&gt; メートルに変換するための係数です。  <br /></td></tr>
+<tr class="memitem:gaf47b858e27b20be14351b518fd709b16" id="r_gaf47b858e27b20be14351b518fd709b16"><td class="memTemplParams" colspan="2">template&lt;Arithmetic T&gt; </td></tr>
+<tr class="memitem:gaf47b858e27b20be14351b518fd709b16 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_motion.html#gaf47b858e27b20be14351b518fd709b16">halloween::math::cMToCm</a> = static_cast&lt;T&gt;(100)</td></tr>
+<tr class="memdesc:gaf47b858e27b20be14351b518fd709b16"><td class="mdescLeft">&#160;</td><td class="mdescRight">メートル -&gt; センチメートルに変換するための係数です。  <br /></td></tr>
+<tr class="memitem:gaf661847297116d484d8e525d4d04428a" id="r_gaf661847297116d484d8e525d4d04428a"><td class="memTemplParams" colspan="2">template&lt;Arithmetic T&gt; </td></tr>
+<tr class="memitem:gaf661847297116d484d8e525d4d04428a template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_motion.html#gaf661847297116d484d8e525d4d04428a">halloween::math::cMToKm</a> = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="group___math_motion.html#ga8bdce5a1bac11361de541a3723337a1a">cKmToM</a>&lt;T&gt;</td></tr>
+<tr class="memdesc:gaf661847297116d484d8e525d4d04428a"><td class="mdescLeft">&#160;</td><td class="mdescRight">メートル -&gt; キロメートルに変換するための係数です。  <br /></td></tr>
+<tr class="memitem:gab93e2c80ca060fec715e8d266479d193" id="r_gab93e2c80ca060fec715e8d266479d193"><td class="memTemplParams" colspan="2">template&lt;Arithmetic T&gt; </td></tr>
+<tr class="memitem:gab93e2c80ca060fec715e8d266479d193 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_motion.html#gab93e2c80ca060fec715e8d266479d193">halloween::math::cCmToM</a> = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="group___math_motion.html#gaf47b858e27b20be14351b518fd709b16">cMToCm</a>&lt;T&gt;</td></tr>
+<tr class="memdesc:gab93e2c80ca060fec715e8d266479d193"><td class="mdescLeft">&#160;</td><td class="mdescRight">センチメートル -&gt; メートルに変換するための係数です。  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
 <div class="textblock"><p>定数定義です。 </p>

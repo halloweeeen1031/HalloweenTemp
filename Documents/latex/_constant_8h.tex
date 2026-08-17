@@ -36,6 +36,8 @@ namespace \doxymbox{\hyperlink{namespacehalloween_1_1math}{halloween::\+math}}
 \begin{DoxyCompactList}\small\item\em ゼロです。 \end{DoxyCompactList}\item 
 {\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{halloween::\+math::\+c\+One}} = static\+\_\+cast$<$T$>$(1)
 \begin{DoxyCompactList}\small\item\em 単位値です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_units_gab336430956425d387b5305b78f0c1ab8}{halloween::\+math::\+c\+Half}} = static\+\_\+cast$<$T$>$(0.\+5)
+\begin{DoxyCompactList}\small\item\em 1/\+2 を行うための値です。 \end{DoxyCompactList}\item 
 {\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_units_ga472b6db7d447f6c3e4c32c32790bf539}{halloween::\+math::\+c\+Epsilon}} = std::\+numeric\+\_\+limits$<$T$>$::\+epsilon()
 \begin{DoxyCompactList}\small\item\em イプシロンです。 \end{DoxyCompactList}\item 
 {\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_ga107e2ca17abd838cbc0232e24db96bdf}{halloween::\+math::\+c\+HTo\+Sec}} = static\+\_\+cast$<$T$>$(60 \texorpdfstring{$\ast$}{*} 60)
@@ -57,7 +59,15 @@ namespace \doxymbox{\hyperlink{namespacehalloween_1_1math}{halloween::\+math}}
 {\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_gaa30c0edb67715c12070b0763ff70c7c6}{halloween::\+math::\+c\+Sec\+ToH}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_ga107e2ca17abd838cbc0232e24db96bdf}{c\+HTo\+Sec}}$<$T$>$
 \begin{DoxyCompactList}\small\item\em 秒 -\/\texorpdfstring{$>$}{>} 時間に変換するための係数です。 \end{DoxyCompactList}\item 
 {\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_ga0a04d8f67a6b01bec72075a2787721e1}{halloween::\+math::\+c\+Sec\+To\+Min}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_ga9f3aca6a2805ec6c7bf469668d9e5fb9}{c\+Min\+To\+Sec}}$<$T$>$
-\begin{DoxyCompactList}\small\item\em 秒 -\/\texorpdfstring{$>$}{>} 分に変換するための係数です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em 秒 -\/\texorpdfstring{$>$}{>} 分に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_ga8bdce5a1bac11361de541a3723337a1a}{halloween::\+math::\+c\+Km\+ToM}} = static\+\_\+cast$<$T$>$(1000)
+\begin{DoxyCompactList}\small\item\em キロメートル -\/\texorpdfstring{$>$}{>} メートルに変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_gaf47b858e27b20be14351b518fd709b16}{halloween::\+math::\+c\+MTo\+Cm}} = static\+\_\+cast$<$T$>$(100)
+\begin{DoxyCompactList}\small\item\em メートル -\/\texorpdfstring{$>$}{>} センチメートルに変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_gaf661847297116d484d8e525d4d04428a}{halloween::\+math::\+c\+MTo\+Km}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_motion_ga8bdce5a1bac11361de541a3723337a1a}{c\+Km\+ToM}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em メートル -\/\texorpdfstring{$>$}{>} キロメートルに変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_gab93e2c80ca060fec715e8d266479d193}{halloween::\+math::\+c\+Cm\+ToM}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_motion_gaf47b858e27b20be14351b518fd709b16}{c\+MTo\+Cm}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em センチメートル -\/\texorpdfstring{$>$}{>} メートルに変換するための係数です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{詳解}

@@ -1,0 +1,108 @@
+\doxysection{Distance.\+h}
+\hypertarget{_distance_8h_source}{}\label{_distance_8h_source}\index{Halloween/Math/Distance.h@{Halloween/Math/Distance.h}}
+\doxymbox{\hyperlink{_distance_8h}{\+[詳解]\+}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00006\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{comment}{//\ math}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_concept_8h}{Halloween/Math/Concept.h}}"{}}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_constant_8h}{Halloween/Math/Constant.h}}"{}}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_distance_unit_tag_8h}{Halloween/Math/DistanceUnitTag.h}}"{}}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_macro_define_8h}{Halloween/Math/MacroDefine.h}}"{}}}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ \textcolor{comment}{//\ std}}
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#include\ <compare>}}
+\DoxyCodeLine{00017\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00018\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespacehalloween_1_1math}{halloween::math}}\ \{}
+\DoxyCodeLine{00019\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00024\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00032\ \textcolor{keyword}{template}<std::\textcolor{keywordtype}{float}ing\_po\textcolor{keywordtype}{int}\ T>}
+\DoxyCodeLine{00033\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}\ final}
+\DoxyCodeLine{00034\ \{}
+\DoxyCodeLine{00035\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keyword}{using\ }Self\ =\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}};}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00041\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{ValueType}}\ =\ T;}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a564cff610dcaf516248f8dacdb5052af}{ScalarType}}\ =\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{ValueType}};}
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00052\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00056\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ \textcolor{keyword}{explicit}\ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}()\ noexcept\ =\ default;}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00064\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ explicit\ constexpr\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_kilometer_unit_tag}{KilometerUnitTag}},\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{ValueType}}\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a62fe2ad3b37ad6cf43079154fa7c66b7}{km}})\ noexcept;}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00072\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ explicit\ constexpr\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_meter_unit_tag}{MeterUnitTag}},\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{ValueType}}\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_aa088118d8bd6ef6243e7788883711e77}{m}})\ noexcept;}
+\DoxyCodeLine{00073\ }
+\DoxyCodeLine{00080\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ explicit\ constexpr\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}(\doxymbox{\hyperlink{structhalloween_1_1math_1_1_centimeter_unit_tag}{CentimeterUnitTag}},\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{ValueType}}\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_aa6c1c4b94250e7c1b90e836e2a1a8e29}{cm}})\ noexcept;}
+\DoxyCodeLine{00081\ }
+\DoxyCodeLine{00082\ public:}
+\DoxyCodeLine{00088\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ constexpr\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{ValueType}}\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a62fe2ad3b37ad6cf43079154fa7c66b7}{km}}()\ const\ noexcept;}
+\DoxyCodeLine{00089\ }
+\DoxyCodeLine{00095\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ constexpr\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{ValueType}}\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_aa088118d8bd6ef6243e7788883711e77}{m}}()\ const\ noexcept;}
+\DoxyCodeLine{00096\ }
+\DoxyCodeLine{00102\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ constexpr\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{ValueType}}\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_aa6c1c4b94250e7c1b90e836e2a1a8e29}{cm}}()\ const\ noexcept;}
+\DoxyCodeLine{00103\ }
+\DoxyCodeLine{00104\ public:}
+\DoxyCodeLine{00110\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ constexpr\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}\ operator+()\ const\ noexcept;}
+\DoxyCodeLine{00111\ }
+\DoxyCodeLine{00117\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ constexpr\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}\ operator-\/()\ const\ noexcept;}
+\DoxyCodeLine{00118\ }
+\DoxyCodeLine{00119\ public:}
+\DoxyCodeLine{00127\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ auto\ operator<=>(const\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}\&\ other)\ const\ noexcept\ =\ default;}
+\DoxyCodeLine{00128\ }
+\DoxyCodeLine{00129\ public:}
+\DoxyCodeLine{00137\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ constexpr\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}\ operator+(\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}\ dist)\ const\ noexcept;}
+\DoxyCodeLine{00138\ }
+\DoxyCodeLine{00146\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ constexpr\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}\ operator-\/(\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}\ dist)\ const\ noexcept;}
+\DoxyCodeLine{00147\ }
+\DoxyCodeLine{00155\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}\&\ operator+=(\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}\ dist)\ noexcept;}
+\DoxyCodeLine{00156\ }
+\DoxyCodeLine{00164\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}\&\ operator-\/=(\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}\ dist)\ noexcept;}
+\DoxyCodeLine{00165\ }
+\DoxyCodeLine{00166\ public:}
+\DoxyCodeLine{00174\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ constexpr\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}\ operator*(\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a564cff610dcaf516248f8dacdb5052af}{ScalarType}}\ scalar)\ const\ noexcept;}
+\DoxyCodeLine{00175\ }
+\DoxyCodeLine{00185\ \ \ \ \ \doxymbox{\hyperlink{group___macros_ga028cf37ed7558c9f5a6621e98d2a7159}{HW\_NODISCARD}}\ constexpr\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}\ operator/(\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a564cff610dcaf516248f8dacdb5052af}{ScalarType}}\ scalar)\ const\ noexcept;}
+\DoxyCodeLine{00186\ }
+\DoxyCodeLine{00194\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}\&\ operator*=(\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a564cff610dcaf516248f8dacdb5052af}{ScalarType}}\ scalar)\ noexcept;}
+\DoxyCodeLine{00195\ }
+\DoxyCodeLine{00205\ \ \ \ \ constexpr\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a52729dec496bc74ac5ff0a28ed9bae05}{Distance}}\&\ operator/=(\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_a564cff610dcaf516248f8dacdb5052af}{ScalarType}}\ scalar)\ noexcept;}
+\DoxyCodeLine{00206\ }
+\DoxyCodeLine{00207\ private:}
+\DoxyCodeLine{00208\ \ \ \ \ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{ValueType}}\ mMeter\ =\ \doxymbox{\hyperlink{group___math_units_ga9f814c8becc0fb339d39d122aefa6515}{cZero}}<\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{ValueType}}>;\ \ }
+\DoxyCodeLine{00209\ \};}
+\DoxyCodeLine{00210\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00211\ using\ \doxymbox{\hyperlink{group___math_motion_gabc5cb37aad17214a701274f2ad6afae1}{Distancef}}\ \ =\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{Distance}}<\textcolor{keywordtype}{float}>;}
+\DoxyCodeLine{00212\ using\ \doxymbox{\hyperlink{group___math_motion_ga2940ec07e75007f6cfb4b3390e2fb3b8}{Distanced}}\ \ =\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{Distance}}<\textcolor{keywordtype}{double}>;}
+\DoxyCodeLine{00213\ using\ \doxymbox{\hyperlink{group___math_motion_ga65119c215bb2ab866d2d5a8c084cdb73}{Distanceld}}\ =\ \doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance}{Distance}}<\textcolor{keywordtype}{long}\ \textcolor{keywordtype}{double}>;}
+\DoxyCodeLine{00214\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00218\ \ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00223\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00224\ inline\ namespace\ \doxymbox{\hyperlink{namespacehalloween_1_1math_1_1literals}{literals}}\ \{}
+\DoxyCodeLine{00225\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00233\ \textcolor{keyword}{inline}\ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{group___math_motion_gabc5cb37aad17214a701274f2ad6afae1}{Distancef}}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\_km(\textcolor{keywordtype}{long}\ \textcolor{keywordtype}{double}\ val)\ \textcolor{keyword}{noexcept}}
+\DoxyCodeLine{00234\ \{}
+\DoxyCodeLine{00235\ \ \ \ \ \textcolor{keywordflow}{return}\ \doxymbox{\hyperlink{group___math_motion_gabc5cb37aad17214a701274f2ad6afae1}{Distancef}}(\doxymbox{\hyperlink{group___math_tags_gace0a74f671b85e277717cae703eca351}{cKilometerUnitTag}},\ \textcolor{keyword}{static\_cast<}\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Distancef::ValueType}}\textcolor{keyword}{>}(val));}
+\DoxyCodeLine{00236\ \}}
+\DoxyCodeLine{00237\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00245\ \textcolor{keyword}{inline}\ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{group___math_motion_gabc5cb37aad17214a701274f2ad6afae1}{Distancef}}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\_m(\textcolor{keywordtype}{long}\ \textcolor{keywordtype}{double}\ val)\ \textcolor{keyword}{noexcept}}
+\DoxyCodeLine{00246\ \{}
+\DoxyCodeLine{00247\ \ \ \ \ \textcolor{keywordflow}{return}\ \doxymbox{\hyperlink{group___math_motion_gabc5cb37aad17214a701274f2ad6afae1}{Distancef}}(\doxymbox{\hyperlink{group___math_tags_ga3292c800a51797cb68fb5cbb11a1b2b8}{cMeterUnitTag}},\ \textcolor{keyword}{static\_cast<}\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Distancef::ValueType}}\textcolor{keyword}{>}(val));}
+\DoxyCodeLine{00248\ \}}
+\DoxyCodeLine{00249\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00257\ \textcolor{keyword}{inline}\ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{group___math_motion_gabc5cb37aad17214a701274f2ad6afae1}{Distancef}}\ \textcolor{keyword}{operator}\textcolor{stringliteral}{"{}"{}}\_cm(\textcolor{keywordtype}{long}\ \textcolor{keywordtype}{double}\ val)\ \textcolor{keyword}{noexcept}}
+\DoxyCodeLine{00258\ \{}
+\DoxyCodeLine{00259\ \ \ \ \ \textcolor{keywordflow}{return}\ \doxymbox{\hyperlink{group___math_motion_gabc5cb37aad17214a701274f2ad6afae1}{Distancef}}(\doxymbox{\hyperlink{group___math_tags_ga736c8184c0650d85f9fe230b62b7c649}{cCentimeterUnitTag}},\ \textcolor{keyword}{static\_cast<}\doxymbox{\hyperlink{classhalloween_1_1math_1_1_distance_afb49c0ceb1096a11a735acf24ebd7a08}{Distancef::ValueType}}\textcolor{keyword}{>}(val));}
+\DoxyCodeLine{00260\ \}}
+\DoxyCodeLine{00261\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00262\ \}\ \textcolor{comment}{//\ namespace\ halloween::math::literals}}
+\DoxyCodeLine{00263\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00267\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00268\ \}\ \textcolor{comment}{//\ namespace\ halloween::math}}
+\DoxyCodeLine{00269\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00270\ \textcolor{preprocessor}{\#include\ "{}Halloween/Math/Distance.hpp"{}}}
+
+\end{DoxyCode}
