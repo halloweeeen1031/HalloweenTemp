@@ -126,14 +126,14 @@
     <ClInclude Include="Include\Halloween\Math\TimeUnitTag.h">
       <Filter>ヘッダー ファイル\Core</Filter>
     </ClInclude>
-    <ClInclude Include="Include\Halloween\Math\Distance.h">
-      <Filter>ヘッダー ファイル\Motion</Filter>
-    </ClInclude>
     <ClInclude Include="Include\Halloween\Math\Distance.hpp">
       <Filter>ヘッダー ファイル\Motion</Filter>
     </ClInclude>
     <ClInclude Include="Include\Halloween\Math\DistanceUnitTag.h">
       <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\Distance.h">
+      <Filter>ヘッダー ファイル\Motion</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
