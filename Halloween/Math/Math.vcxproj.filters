@@ -135,6 +135,15 @@
     <ClInclude Include="Include\Halloween\Math\Distance.h">
       <Filter>ヘッダー ファイル\Motion</Filter>
     </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\Speed.h">
+      <Filter>ヘッダー ファイル\Motion</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\Speed.hpp">
+      <Filter>ヘッダー ファイル\Motion</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\SpeedUnitTag.h">
+      <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
