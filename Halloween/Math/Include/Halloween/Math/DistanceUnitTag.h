@@ -47,9 +47,9 @@ struct CentimeterUnitTag final
     explicit constexpr CentimeterUnitTag() noexcept = default;
 };
 //------------------------------------------------------------------------------
-inline constexpr KilometerUnitTag  cKilometerUnitTag{};
-inline constexpr MeterUnitTag      cMeterUnitTag{};
-inline constexpr CentimeterUnitTag cCentimeterUnitTag{};
+inline constexpr KilometerUnitTag  cKilometerUnit{};
+inline constexpr MeterUnitTag      cMeterUnit{};
+inline constexpr CentimeterUnitTag cCentimeterUnit{};
 //------------------------------------------------------------------------------
 /*!
  *  @}
