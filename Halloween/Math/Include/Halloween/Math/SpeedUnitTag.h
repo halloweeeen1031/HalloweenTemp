@@ -47,9 +47,9 @@ struct CentimeterPerMinuteUnitTag final
     explicit constexpr CentimeterPerMinuteUnitTag() noexcept = default;
 };
 //------------------------------------------------------------------------------
-inline constexpr KilometerPerHourUnitTag    cKilometerPerHourUnitTag{};
-inline constexpr MeterPerSecondUnitTag      cMeterPerSecondUnitTag{};
-inline constexpr CentimeterPerMinuteUnitTag cCentimeterPerMinuteUnitTag{};
+inline constexpr KilometerPerHourUnitTag    cKilometerPerHourUnit{};
+inline constexpr MeterPerSecondUnitTag      cMeterPerSecondUnit{};
+inline constexpr CentimeterPerMinuteUnitTag cCentimeterPerMinuteUnit{};
 //------------------------------------------------------------------------------
 /*!
  *  @}
