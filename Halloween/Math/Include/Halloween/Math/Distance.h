@@ -232,7 +232,7 @@ inline namespace literals {
  */
 inline constexpr Distancef operator""_km(long double val) noexcept
 {
-    return Distancef(cKilometerUnitTag, static_cast<Distancef::ValueType>(val));
+    return Distancef(cKilometerUnit, static_cast<Distancef::ValueType>(val));
 }
 //------------------------------------------------------------------------------
 /*!
@@ -244,7 +244,7 @@ inline constexpr Distancef operator""_km(long double val) noexcept
  */
 inline constexpr Distancef operator""_m(long double val) noexcept
 {
-    return Distancef(cMeterUnitTag, static_cast<Distancef::ValueType>(val));
+    return Distancef(cMeterUnit, static_cast<Distancef::ValueType>(val));
 }
 //------------------------------------------------------------------------------
 /*!
@@ -256,7 +256,7 @@ inline constexpr Distancef operator""_m(long double val) noexcept
  */
 inline constexpr Distancef operator""_cm(long double val) noexcept
 {
-    return Distancef(cCentimeterUnitTag, static_cast<Distancef::ValueType>(val));
+    return Distancef(cCentimeterUnit, static_cast<Distancef::ValueType>(val));
 }
 //------------------------------------------------------------------------------
 } // namespace halloween::math::literals
