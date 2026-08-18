@@ -58,10 +58,10 @@ struct NanoSecondUnitTag final
     explicit constexpr NanoSecondUnitTag() noexcept = default;
 };
 //------------------------------------------------------------------------------
-inline constexpr SecondUnitTag      cSecondUnitTag{};
-inline constexpr MilliSecondUnitTag cMilliSecondUnitTag{};
-inline constexpr MicroSecondUnitTag cMicroSecondUnitTag{};
-inline constexpr NanoSecondUnitTag  cNanoSecondUnitTag{};
+inline constexpr SecondUnitTag      cSecondUnit{};
+inline constexpr MilliSecondUnitTag cMilliSecondUnit{};
+inline constexpr MicroSecondUnitTag cMicroSecondUnit{};
+inline constexpr NanoSecondUnitTag  cNanoSecondUnit{};
 //------------------------------------------------------------------------------
 /*! 
  *  @} 
