@@ -35,41 +35,6 @@ inline constexpr T cEpsilon = std::numeric_limits<T>::epsilon(); //!< イプシ�
  *  @} 
  */
 //------------------------------------------------------------------------------
-/*!
- *  @addtogroup MathTime 時間
- *  @{
- */
-//------------------------------------------------------------------------------
-template<Arithmetic T>
-inline constexpr T cHToSec = static_cast<T>(60 * 60); //!< 時間 -> 秒に変換するための係数です。
-//------------------------------------------------------------------------------
-template<Arithmetic T>
-inline constexpr T cMinToSec = static_cast<T>(60); //!< 分 -> 秒に変換するための係数です。
-//------------------------------------------------------------------------------
-template<Arithmetic T>
-inline constexpr T cSecToMilliSec = static_cast<T>(1'000); //!< 秒 -> ミリ秒に変換するための係数です。
-//------------------------------------------------------------------------------
-template<Arithmetic T>
-inline constexpr T cSecToMicroSec = static_cast<T>(1'000'000); //!< 秒 -> マイクロ秒に変換するための係数です。
-//------------------------------------------------------------------------------
-template<Arithmetic T>
-inline constexpr T cSecToNanoSec = static_cast<T>(1'000'000'000); //!< 秒 -> ナノ秒に変換するための係数です。
-//------------------------------------------------------------------------------
-template<Arithmetic T>
-inline constexpr T cMilliSecToSec = cOne<T> / cSecToMilliSec<T>; //!< ミリ秒 -> 秒に変換するための係数です。
-//------------------------------------------------------------------------------
-template<Arithmetic T>
-inline constexpr T cMicroSecToSec = cOne<T> / cSecToMicroSec<T>; //!< マイクロ秒 -> 秒に変換するための係数です。
-//------------------------------------------------------------------------------
-template<Arithmetic T>
-inline constexpr T cNanoSecToSec = cOne<T> / cSecToNanoSec<T>; //!< ナノ秒 -> 秒に変換するための係数です。
-//------------------------------------------------------------------------------
-template<Arithmetic T>
-inline constexpr T cSecToH = cOne<T> / cHToSec<T>; //!< 秒 -> 時間に変換するための係数です。
-//------------------------------------------------------------------------------
-template<Arithmetic T>
-inline constexpr T cSecToMin = cOne<T> / cMinToSec<T>; //!< 秒 -> 分に変換するための係数です。
-//------------------------------------------------------------------------------
 /*! 
  *  @} 
  */

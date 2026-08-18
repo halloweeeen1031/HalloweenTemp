@@ -143,7 +143,7 @@ public:
     HW_NODISCARD constexpr ValueType nanoSeconds() const noexcept;
 
 private:
-    ValueType mValue = cZero<ValueType>; //!< 直前のフレームから現在のフレームまでの経過時間です。
+    ValueType mSeconds = cZero<ValueType>; //!< 直前のフレームから現在のフレームまでの経過時間です。
 };
 //------------------------------------------------------------------------------
 using DeltaTimef  = DeltaTime<float>;

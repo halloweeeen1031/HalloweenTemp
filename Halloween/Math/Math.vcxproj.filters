@@ -123,9 +123,6 @@
     <ClInclude Include="Include\Halloween\Math\FrameCounter.h">
       <Filter>ヘッダー ファイル\Time</Filter>
     </ClInclude>
-    <ClInclude Include="Include\Halloween\Math\TimeUnitTag.h">
-      <Filter>ヘッダー ファイル\Core</Filter>
-    </ClInclude>
     <ClInclude Include="Include\Halloween\Math\Distance.hpp">
       <Filter>ヘッダー ファイル\Motion</Filter>
     </ClInclude>
@@ -143,6 +140,12 @@
     </ClInclude>
     <ClInclude Include="Include\Halloween\Math\SpeedUnitTag.h">
       <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\TimeUnitTag.h">
+      <Filter>ヘッダー ファイル\Time</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\TimeConstant.h">
+      <Filter>ヘッダー ファイル\Time</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

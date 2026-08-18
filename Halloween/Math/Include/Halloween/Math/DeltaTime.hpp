@@ -8,6 +8,7 @@
 
 // math
 #include "Halloween/Math/DeltaTime.h"
+#include "Halloween/Math/TimeConstant.h"
 
 // std
 #include <cassert>
@@ -20,7 +21,7 @@ namespace halloween::math {
 //------------------------------------------------------------------------------
 template<std::floating_point T>
 constexpr DeltaTime<T>::DeltaTime(const ValueType sec) noexcept
-    : mValue{sec}
+    : mSeconds{sec}
 {
     assert(sec >= cZero<ValueType>);
 }
@@ -28,7 +29,7 @@ constexpr DeltaTime<T>::DeltaTime(const ValueType sec) noexcept
 template<std::floating_point T>
 template<Arithmetic U>
 constexpr DeltaTime<T>::DeltaTime(const MilliSecondUnitTag, const U prev_ts, const U current_ts) noexcept
-    : mValue{static_cast<ValueType>(current_ts - prev_ts) * cMilliSecToSec<ValueType>}
+    : mSeconds{static_cast<ValueType>(current_ts - prev_ts) * cMilliSecondToSecond<ValueType>}
 {
     assert(current_ts >= prev_ts);
 }
@@ -36,7 +37,7 @@ constexpr DeltaTime<T>::DeltaTime(const MilliSecondUnitTag, const U prev_ts, con
 template<std::floating_point T>
 template<Arithmetic U>
 constexpr DeltaTime<T>::DeltaTime(const MicroSecondUnitTag, const U prev_ts, const U current_ts) noexcept
-    : mValue{static_cast<ValueType>(current_ts - prev_ts) * cMicroSecToSec<ValueType>}
+    : mSeconds{static_cast<ValueType>(current_ts - prev_ts) * cMicroSecondToSecond<ValueType>}
 {
     assert(current_ts >= prev_ts);
 }
@@ -44,14 +45,14 @@ constexpr DeltaTime<T>::DeltaTime(const MicroSecondUnitTag, const U prev_ts, con
 template<std::floating_point T>
 template<Arithmetic U>
 constexpr DeltaTime<T>::DeltaTime(const NanoSecondUnitTag, const U prev_ts, const U current_ts) noexcept
-    : mValue{static_cast<ValueType>(current_ts - prev_ts) * cNanoSecToSec<ValueType>}
+    : mSeconds{static_cast<ValueType>(current_ts - prev_ts) * cNanoSecondToSecond<ValueType>}
 {
     assert(current_ts >= prev_ts);
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
 constexpr DeltaTime<T>::DeltaTime(const FrameTimeType prev_ts, const FrameTimeType current_ts) noexcept
-    : mValue{current_ts.seconds() - prev_ts.seconds()}
+    : mSeconds{current_ts.seconds() - prev_ts.seconds()}
 {
     assert(current_ts >= prev_ts);
 }
@@ -63,25 +64,25 @@ constexpr DeltaTime<T>::DeltaTime(const FrameTimeType prev_ts, const FrameTimeTy
 template<std::floating_point T>
 constexpr DeltaTime<T>::ValueType DeltaTime<T>::seconds() const noexcept
 {
-    return mValue;
+    return mSeconds;
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
 constexpr DeltaTime<T>::ValueType DeltaTime<T>::milliSeconds() const noexcept
 {
-    return mValue * cSecToMilliSec<ValueType>;
+    return mSeconds * cSecondToMilliSecond<ValueType>;
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
 constexpr DeltaTime<T>::ValueType DeltaTime<T>::microSeconds() const noexcept
 {
-    return mValue * cSecToMicroSec<ValueType>;
+    return mSeconds * cSecondToMicroSecond<ValueType>;
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
 constexpr DeltaTime<T>::ValueType DeltaTime<T>::nanoSeconds() const noexcept
 {
-    return mValue * cSecToNanoSec<ValueType>;
+    return mSeconds * cSecondToNanoSecond<ValueType>;
 }
 //------------------------------------------------------------------------------
 } // namespace halloween::math

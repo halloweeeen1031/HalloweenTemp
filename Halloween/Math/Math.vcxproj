@@ -188,6 +188,7 @@
     <ClInclude Include="Include\Halloween\Math\Quaternion.h" />
     <ClInclude Include="Include\Halloween\Math\Quaternion.hpp" />
     <ClInclude Include="Include\Halloween\Math\SpeedUnitTag.h" />
+    <ClInclude Include="Include\Halloween\Math\TimeConstant.h" />
     <ClInclude Include="Include\Halloween\Math\Transform.h" />
     <ClInclude Include="Include\Halloween\Math\Position2.h" />
     <ClInclude Include="Include\Halloween\Math\Transform.hpp" />
