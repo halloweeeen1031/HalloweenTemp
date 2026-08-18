@@ -8,6 +8,7 @@
 
 // math
 #include "Halloween/Math/Distance.h"
+#include "Halloween/Math/DistanceConstant.h"
 
 // std
 #include <cassert>
@@ -19,20 +20,20 @@ namespace halloween::math {
  */
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Distance<T>::Distance(KilometerUnitTag, ValueType km) noexcept
-    : mMeter{km * cKmToM<ValueType>}
+constexpr Distance<T>::Distance(KilometerUnitTag, const ValueType km) noexcept
+    : mMeter{km * cKilometerToMeter<ValueType>}
 {
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Distance<T>::Distance(MeterUnitTag, ValueType m) noexcept
+constexpr Distance<T>::Distance(MeterUnitTag, const ValueType m) noexcept
     : mMeter{m}
 {
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr Distance<T>::Distance(CentimeterUnitTag, ValueType cm) noexcept
-    : mMeter{cm * cCmToM<ValueType>}
+constexpr Distance<T>::Distance(CentimeterUnitTag, const ValueType cm) noexcept
+    : mMeter{cm * cCentimeterToMeter<ValueType>}
 {
 }
 //------------------------------------------------------------------------------
@@ -43,7 +44,7 @@ constexpr Distance<T>::Distance(CentimeterUnitTag, ValueType cm) noexcept
 template<std::floating_point T>
 constexpr Distance<T>::ValueType Distance<T>::km() const noexcept
 {
-    return mMeter * cMToKm<ValueType>;
+    return mMeter * cMeterToKilometer<ValueType>;
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
@@ -55,7 +56,7 @@ constexpr Distance<T>::ValueType Distance<T>::m() const noexcept
 template<std::floating_point T>
 constexpr Distance<T>::ValueType Distance<T>::cm() const noexcept
 {
-    return mMeter * cMToCm<ValueType>;
+    return mMeter * cMeterToCentimeter<ValueType>;
 }
 //------------------------------------------------------------------------------
 /*!
@@ -71,7 +72,7 @@ constexpr Distance<T> Distance<T>::operator+() const noexcept
 template<std::floating_point T>
 constexpr Distance<T> Distance<T>::operator-() const noexcept
 {
-    return Self(cMeterUnitTag, -mMeter);
+    return Self(cMeterUnit, -mMeter);
 }
 //------------------------------------------------------------------------------
 /*!
