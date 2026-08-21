@@ -21,7 +21,7 @@ template<std::floating_point T>
 inline constexpr T cHourToSecond = static_cast<T>(60 * 60); //!< 時間 -> 秒に変換するための係数です。
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-inline constexpr T cMinToSecond = static_cast<T>(60); //!< 分 -> 秒に変換するための係数です。
+inline constexpr T cMinuteToSecond = static_cast<T>(60); //!< 分 -> 秒に変換するための係数です。
 //------------------------------------------------------------------------------
 template<std::floating_point T>
 inline constexpr T cSecondToMilliSecond = static_cast<T>(1'000); //!< 秒 -> ミリ秒に変換するための係数です。
@@ -45,7 +45,7 @@ template<std::floating_point T>
 inline constexpr T cSecondToHour = cOne<T> / cHourToSecond<T>; //!< 秒 -> 時間に変換するための係数です。
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-inline constexpr T cSecondToMin = cOne<T> / cMinToSecond<T>; //!< 秒 -> 分に変換するための係数です。
+inline constexpr T cSecondToMinute = cOne<T> / cMinuteToSecond<T>; //!< 秒 -> 分に変換するための係数です。
 //------------------------------------------------------------------------------
 /*! 
  *  @} 
