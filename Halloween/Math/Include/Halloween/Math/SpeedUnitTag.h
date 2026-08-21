@@ -15,7 +15,7 @@ namespace halloween::math {
  */
 //------------------------------------------------------------------------------
 /*!
- *  @brief キロメートル / 時間の単位を表すタグです。
+ *  @brief km/h の単位を表すタグです。
  */
 struct KilometerPerHourUnitTag final
 {
@@ -26,7 +26,7 @@ struct KilometerPerHourUnitTag final
 };
 //------------------------------------------------------------------------------
 /*!
- *  @brief メートル / 秒の単位を表すタグです。
+ *  @brief m/s の単位を表すタグです。
  */
 struct MeterPerSecondUnitTag final
 {
@@ -37,19 +37,19 @@ struct MeterPerSecondUnitTag final
 };
 //------------------------------------------------------------------------------
 /*!
- *  @brief センチメートル / 分の単位を表すタグです。
+ *  @brief cm/ sの単位を表すタグです。
  */
-struct CentimeterPerMinuteUnitTag final
+struct CentimeterPerSecondUnitTag final
 {
     /*!
      *  @brief コンストラクタです。
      */
-    explicit constexpr CentimeterPerMinuteUnitTag() noexcept = default;
+    explicit constexpr CentimeterPerSecondUnitTag() noexcept = default;
 };
 //------------------------------------------------------------------------------
 inline constexpr KilometerPerHourUnitTag    cKilometerPerHourUnit{};
 inline constexpr MeterPerSecondUnitTag      cMeterPerSecondUnit{};
-inline constexpr CentimeterPerMinuteUnitTag cCentimeterPerMinuteUnit{};
+inline constexpr CentimeterPerSecondUnitTag cCentimeterPerSecondUnit{};
 //------------------------------------------------------------------------------
 /*!
  *  @}
