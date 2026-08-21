@@ -150,6 +150,9 @@
     <ClInclude Include="Include\Halloween\Math\DistanceConstant.h">
       <Filter>ヘッダー ファイル\Motion</Filter>
     </ClInclude>
+    <ClInclude Include="Include\Halloween\Math\SpeedConstant.h">
+      <Filter>ヘッダー ファイル\Motion</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
