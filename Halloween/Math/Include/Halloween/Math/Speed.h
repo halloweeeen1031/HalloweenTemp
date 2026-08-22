@@ -174,6 +174,55 @@ using Speedld = Speed<long double>;
  *  @}
  */
 //------------------------------------------------------------------------------
+/*!
+ *  @addtogroup MathLiterals ユーザー定義リテラル
+ *  @{
+ */
+//------------------------------------------------------------------------------
+inline namespace literals {
+//------------------------------------------------------------------------------
+/*!
+ *  @brief スピードを表すリテラル定義です。
+ *
+ *  @param[in] val 変換する値です。
+ *
+ *  @return km/h 単位のスピードを返します。
+ */
+inline constexpr Speedf operator""_kmph(long double val) noexcept
+{
+    return Speedf(cKilometerPerHourUnit, static_cast<Speedf::ValueType>(val));
+}
+//------------------------------------------------------------------------------
+/*!
+ *  @brief スピードを表すリテラル定義です。
+ *
+ *  @param[in] val 変換する値です。
+ *
+ *  @return m/s 単位のスピードを返します。
+ */
+inline constexpr Speedf operator""_mps(long double val) noexcept
+{
+    return Speedf(cMeterPerSecondUnit, static_cast<Speedf::ValueType>(val));
+}
+//------------------------------------------------------------------------------
+/*!
+ *  @brief スピードを表すリテラル定義です。
+ *
+ *  @param[in] val 変換する値です。
+ *
+ *  @return cm/s 単位のスピードを返します。
+ */
+inline constexpr Speedf operator""_cmps(long double val) noexcept
+{
+    return Speedf(cCentimeterPerSecondUnit, static_cast<Speedf::ValueType>(val));
+}
+//------------------------------------------------------------------------------
+} // namespace halloween::math::literals
+//------------------------------------------------------------------------------
+/*!
+ *  @}
+ */
+//------------------------------------------------------------------------------
 } // namespace halloween::math
 //------------------------------------------------------------------------------
 #include "Halloween/Math/Speed.hpp"
