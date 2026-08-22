@@ -62,25 +62,25 @@ constexpr DeltaTime<T>::DeltaTime(const FrameTimeType prev_ts, const FrameTimeTy
  */
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr DeltaTime<T>::ValueType DeltaTime<T>::seconds() const noexcept
+constexpr DeltaTime<T>::ValueType DeltaTime<T>::s() const noexcept
 {
     return mSeconds;
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr DeltaTime<T>::ValueType DeltaTime<T>::milliSeconds() const noexcept
+constexpr DeltaTime<T>::ValueType DeltaTime<T>::ms() const noexcept
 {
     return mSeconds * cSecondToMilliSecond<ValueType>;
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr DeltaTime<T>::ValueType DeltaTime<T>::microSeconds() const noexcept
+constexpr DeltaTime<T>::ValueType DeltaTime<T>::us() const noexcept
 {
     return mSeconds * cSecondToMicroSecond<ValueType>;
 }
 //------------------------------------------------------------------------------
 template<std::floating_point T>
-constexpr DeltaTime<T>::ValueType DeltaTime<T>::nanoSeconds() const noexcept
+constexpr DeltaTime<T>::ValueType DeltaTime<T>::ns() const noexcept
 {
     return mSeconds * cSecondToNanoSecond<ValueType>;
 }

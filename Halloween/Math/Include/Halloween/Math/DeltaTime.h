@@ -119,28 +119,28 @@ public:
      * 
      *  @return 秒単位のデルタタイムを返します。
      */
-    HW_NODISCARD constexpr ValueType seconds() const noexcept;
+    HW_NODISCARD constexpr ValueType s() const noexcept;
 
     /*!
      *  @brief  デルタタイムを取得します。
      * 
      *  @return ミリ秒単位のデルタタイムを返します。
      */
-    HW_NODISCARD constexpr ValueType milliSeconds() const noexcept;
+    HW_NODISCARD constexpr ValueType ms() const noexcept;
 
     /*!
      *  @brief  デルタタイムを取得します。
      * 
      *  @return マイクロ秒単位のデルタタイムを返します。
      */
-    HW_NODISCARD constexpr ValueType microSeconds() const noexcept;
+    HW_NODISCARD constexpr ValueType us() const noexcept;
 
     /*!
      *  @brief  デルタタイムを取得します。
      * 
      *  @return ナノ秒単位のデルタタイムを返します。
      */
-    HW_NODISCARD constexpr ValueType nanoSeconds() const noexcept;
+    HW_NODISCARD constexpr ValueType ns() const noexcept;
 
 private:
     ValueType mSeconds = cZero<ValueType>; //!< 直前のフレームから現在のフレームまでの経過時間です。
