@@ -1,0 +1,224 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Halloween: Halloween/Math/Speed.h ソースファイル</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Halloween<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Halloween フレームワーク</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="検索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_speed_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Speed.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_speed_8h.html">[詳解]</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment">// math</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="_concept_8h.html">Halloween/Math/Concept.h</a>&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="_constant_8h.html">Halloween/Math/Constant.h</a>&quot;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;<a class="code" href="_macro_define_8h.html">Halloween/Math/MacroDefine.h</a>&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;<a class="code" href="_speed_unit_tag_8h.html">Halloween/Math/SpeedUnitTag.h</a>&quot;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment">// std</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &lt;compare&gt;</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacehalloween_1_1math.html">halloween::math</a> {</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00029" data-start="{" data-end="};">
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html">   29</a></span><span class="keyword">class </span><a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed</a> final</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>{</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keyword">using </span>Self = <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed</a>;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">   41</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">ValueType</a> = T;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#a118be748a259ffae1c53360b51df1195">   46</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a118be748a259ffae1c53360b51df1195">ScalarType</a> = <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">ValueType</a>;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">   52</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> <span class="keyword">explicit</span> <span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed</a>() noexcept = default;</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#a1e95ff22771d10f3bd2d58be1f79b473">   60</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> explicit constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed</a>(<a class="code hl_struct" href="structhalloween_1_1math_1_1_kilometer_per_hour_unit_tag.html">KilometerPerHourUnitTag</a>, <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">ValueType</a> kmph_) noexcept;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#aa79297b58f05dfd68ec404edb64b676b">   68</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> explicit constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed</a>(<a class="code hl_struct" href="structhalloween_1_1math_1_1_meter_per_second_unit_tag.html">MeterPerSecondUnitTag</a>, <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">ValueType</a> mps_) noexcept;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span></div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#ace91df4b338e2e6756017d968598cf0c">   76</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> explicit constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed</a>(<a class="code hl_struct" href="structhalloween_1_1math_1_1_centimeter_per_second_unit_tag.html">CentimeterPerSecondUnitTag</a>, <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">ValueType</a> cmps_) noexcept;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>public:</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#aaabfaf12d6dcfe892729eba5dac8694b">   84</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> constexpr <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">ValueType</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#aaabfaf12d6dcfe892729eba5dac8694b">kmph</a>() const noexcept;</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span></div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#a64d5e66348bcd8b0afea18bd3ef1ac8d">   91</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> constexpr <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">ValueType</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a64d5e66348bcd8b0afea18bd3ef1ac8d">mps</a>() const noexcept;</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#aa0d3e9ffdf90769192662ad9c21d5cd6">   98</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> constexpr <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">ValueType</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#aa0d3e9ffdf90769192662ad9c21d5cd6">cmps</a>() const noexcept;</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span></div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#a47be929ecdf77d7fa231959a00b2e539">  107</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> constexpr <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">ValueType</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a47be929ecdf77d7fa231959a00b2e539">mpf</a>() const noexcept;</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span> </div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>public:</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#ae375ad711f1f5f5340517cb97e87fdd5">  117</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> auto operator&lt;=&gt;(const <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed</a>&amp; other) const noexcept = default;</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span> </div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>public:</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#a2203e388b31358db34536dc0c67152bd">  127</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed</a> operator*(<a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a118be748a259ffae1c53360b51df1195">ScalarType</a> scalar) const noexcept;</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span></div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#a5c2df5db78d80bbf01848a6583837860">  138</a></span>    <a class="code hl_define" href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a> constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed</a> operator/(<a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a118be748a259ffae1c53360b51df1195">ScalarType</a> scalar) const noexcept;</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span></div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#a0b5c0ddae79bcbf1119ab3d908a4f68f">  147</a></span>    constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed</a>&amp; operator*=(<a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a118be748a259ffae1c53360b51df1195">ScalarType</a> scalar) noexcept;</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span></div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#a8c88960abba1ca1d14da280f6384f009">  158</a></span>    constexpr <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed</a>&amp; operator/=(<a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a118be748a259ffae1c53360b51df1195">ScalarType</a> scalar) noexcept;</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span> </div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>private:</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>    <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">ValueType</a> mMeterPerSecond = <a class="code hl_variable" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero</a>&lt;<a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">ValueType</a>&gt;; </div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>};</div>
+</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno"><a class="line" href="namespacehalloween_1_1math.html#a1c9764021b9ed55dd46f1f7fc566761f">  164</a></span>using <a class="code hl_typedef" href="namespacehalloween_1_1math.html#a1c9764021b9ed55dd46f1f7fc566761f">Speedf</a>  = <a class="code hl_class" href="classhalloween_1_1math_1_1_speed.html">Speed</a>&lt;<span class="keywordtype">float</span>&gt;;</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno"><a class="line" href="namespacehalloween_1_1math.html#a578ebfa9356d5b92dd5d021326531b71">  165</a></span>using <a class="code hl_typedef" href="namespacehalloween_1_1math.html#a578ebfa9356d5b92dd5d021326531b71">Speedd</a>  = <a class="code hl_class" href="classhalloween_1_1math_1_1_speed.html">Speed</a>&lt;<span class="keywordtype">double</span>&gt;;</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno"><a class="line" href="namespacehalloween_1_1math.html#a8c57cb1778a132c34b1e7fb7d3ca78c9">  166</a></span>using <a class="code hl_typedef" href="namespacehalloween_1_1math.html#a8c57cb1778a132c34b1e7fb7d3ca78c9">Speedld</a> = <a class="code hl_class" href="classhalloween_1_1math_1_1_speed.html">Speed</a>&lt;<span class="keywordtype">long</span> <span class="keywordtype">double</span>&gt;;</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>} <span class="comment">// namespace halloween::math</span></div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span><span class="preprocessor">#include &quot;Halloween/Math/Speed.hpp&quot;</span></div>
+<div class="ttc" id="a_concept_8h_html"><div class="ttname"><a href="_concept_8h.html">Concept.h</a></div><div class="ttdoc">コンセプト定義です。</div></div>
+<div class="ttc" id="a_constant_8h_html"><div class="ttname"><a href="_constant_8h.html">Constant.h</a></div><div class="ttdoc">定数定義です。</div></div>
+<div class="ttc" id="a_macro_define_8h_html"><div class="ttname"><a href="_macro_define_8h.html">MacroDefine.h</a></div><div class="ttdoc">マクロ定義です。</div></div>
+<div class="ttc" id="a_speed_unit_tag_8h_html"><div class="ttname"><a href="_speed_unit_tag_8h.html">SpeedUnitTag.h</a></div><div class="ttdoc">スピードの単位を表すタグです。</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html">halloween::math::Speed</a></div><div class="ttdoc">スピードを表します。</div><div class="ttdef"><b>Definition</b> Speed.h:30</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_a04c58fb589247f6b01c4157a81e99cc7"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">halloween::math::Speed::ValueType</a></div><div class="ttdeci">T ValueType</div><div class="ttdoc">値の型です。</div><div class="ttdef"><b>Definition</b> Speed.h:41</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_a118be748a259ffae1c53360b51df1195"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#a118be748a259ffae1c53360b51df1195">halloween::math::Speed::ScalarType</a></div><div class="ttdeci">ValueType ScalarType</div><div class="ttdoc">スカラーの型です。</div><div class="ttdef"><b>Definition</b> Speed.h:46</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_a47be929ecdf77d7fa231959a00b2e539"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#a47be929ecdf77d7fa231959a00b2e539">halloween::math::Speed&lt; float &gt;::mpf</a></div><div class="ttdeci">constexpr ValueType mpf() const noexcept</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_a4b2c6bfa6ac3d7a68d508c1f39b954c3"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">halloween::math::Speed::Speed</a></div><div class="ttdeci">constexpr Speed() noexcept=default</div><div class="ttdoc">コンストラクタです。</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_a64d5e66348bcd8b0afea18bd3ef1ac8d"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#a64d5e66348bcd8b0afea18bd3ef1ac8d">halloween::math::Speed&lt; float &gt;::mps</a></div><div class="ttdeci">constexpr ValueType mps() const noexcept</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_aa0d3e9ffdf90769192662ad9c21d5cd6"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#aa0d3e9ffdf90769192662ad9c21d5cd6">halloween::math::Speed&lt; float &gt;::cmps</a></div><div class="ttdeci">constexpr ValueType cmps() const noexcept</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_aaabfaf12d6dcfe892729eba5dac8694b"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#aaabfaf12d6dcfe892729eba5dac8694b">halloween::math::Speed&lt; float &gt;::kmph</a></div><div class="ttdeci">constexpr ValueType kmph() const noexcept</div></div>
+<div class="ttc" id="agroup___macros_html_ga028cf37ed7558c9f5a6621e98d2a7159"><div class="ttname"><a href="group___macros.html#ga028cf37ed7558c9f5a6621e98d2a7159">HW_NODISCARD</a></div><div class="ttdeci">#define HW_NODISCARD</div><div class="ttdoc">戻り値を破棄してはならないことをコンパイラに伝え、破棄した場合に警告するための属性です。</div><div class="ttdef"><b>Definition</b> MacroDefine.h:22</div></div>
+<div class="ttc" id="agroup___math_units_html_ga9f814c8becc0fb339d39d122aefa6515"><div class="ttname"><a href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">halloween::math::cZero</a></div><div class="ttdeci">constexpr T cZero</div><div class="ttdoc">ゼロです。</div><div class="ttdef"><b>Definition</b> Constant.h:23</div></div>
+<div class="ttc" id="anamespacehalloween_1_1math_html"><div class="ttname"><a href="namespacehalloween_1_1math.html">halloween::math</a></div><div class="ttdef"><b>Definition</b> Concept.h:13</div></div>
+<div class="ttc" id="anamespacehalloween_1_1math_html_a1c9764021b9ed55dd46f1f7fc566761f"><div class="ttname"><a href="namespacehalloween_1_1math.html#a1c9764021b9ed55dd46f1f7fc566761f">halloween::math::Speedf</a></div><div class="ttdeci">Speed&lt; float &gt; Speedf</div><div class="ttdef"><b>Definition</b> Speed.h:164</div></div>
+<div class="ttc" id="anamespacehalloween_1_1math_html_a578ebfa9356d5b92dd5d021326531b71"><div class="ttname"><a href="namespacehalloween_1_1math.html#a578ebfa9356d5b92dd5d021326531b71">halloween::math::Speedd</a></div><div class="ttdeci">Speed&lt; double &gt; Speedd</div><div class="ttdef"><b>Definition</b> Speed.h:165</div></div>
+<div class="ttc" id="anamespacehalloween_1_1math_html_a8c57cb1778a132c34b1e7fb7d3ca78c9"><div class="ttname"><a href="namespacehalloween_1_1math.html#a8c57cb1778a132c34b1e7fb7d3ca78c9">halloween::math::Speedld</a></div><div class="ttdeci">Speed&lt; long double &gt; Speedld</div><div class="ttdef"><b>Definition</b> Speed.h:166</div></div>
+<div class="ttc" id="astructhalloween_1_1math_1_1_centimeter_per_second_unit_tag_html"><div class="ttname"><a href="structhalloween_1_1math_1_1_centimeter_per_second_unit_tag.html">halloween::math::CentimeterPerSecondUnitTag</a></div><div class="ttdoc">cm/ sの単位を表すタグです。</div><div class="ttdef"><b>Definition</b> SpeedUnitTag.h:43</div></div>
+<div class="ttc" id="astructhalloween_1_1math_1_1_kilometer_per_hour_unit_tag_html"><div class="ttname"><a href="structhalloween_1_1math_1_1_kilometer_per_hour_unit_tag.html">halloween::math::KilometerPerHourUnitTag</a></div><div class="ttdoc">km/h の単位を表すタグです。</div><div class="ttdef"><b>Definition</b> SpeedUnitTag.h:21</div></div>
+<div class="ttc" id="astructhalloween_1_1math_1_1_meter_per_second_unit_tag_html"><div class="ttname"><a href="structhalloween_1_1math_1_1_meter_per_second_unit_tag.html">halloween::math::MeterPerSecondUnitTag</a></div><div class="ttdoc">m/s の単位を表すタグです。</div><div class="ttdef"><b>Definition</b> SpeedUnitTag.h:32</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_413dbd5065206810beec7458801e0c9e.html">Halloween</a></li><li class="navelem"><a href="dir_d72790939244acaaf199e65f1e15b1a8.html">Math</a></li><li class="navelem"><a href="_speed_8h.html">Speed.h</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -17,14 +17,22 @@ using \doxymbox{\hyperlink{group___math_motion_ga65119c215bb2ab866d2d5a8c084cdb7
 \doxysubsubsection*{変数}
 \begin{DoxyCompactItemize}
 \item 
-{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_ga8bdce5a1bac11361de541a3723337a1a}{halloween::\+math::\+c\+Km\+ToM}} = static\+\_\+cast$<$T$>$(1000)
-\begin{DoxyCompactList}\small\item\em キロメートル -\/\texorpdfstring{$>$}{>} メートルに変換するための係数です。 \end{DoxyCompactList}\item 
-{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_gaf47b858e27b20be14351b518fd709b16}{halloween::\+math::\+c\+MTo\+Cm}} = static\+\_\+cast$<$T$>$(100)
-\begin{DoxyCompactList}\small\item\em メートル -\/\texorpdfstring{$>$}{>} センチメートルに変換するための係数です。 \end{DoxyCompactList}\item 
-{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_gaf661847297116d484d8e525d4d04428a}{halloween::\+math::\+c\+MTo\+Km}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_motion_ga8bdce5a1bac11361de541a3723337a1a}{c\+Km\+ToM}}$<$T$>$
-\begin{DoxyCompactList}\small\item\em メートル -\/\texorpdfstring{$>$}{>} キロメートルに変換するための係数です。 \end{DoxyCompactList}\item 
-{\footnotesize template$<$Arithmetic T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_gab93e2c80ca060fec715e8d266479d193}{halloween::\+math::\+c\+Cm\+ToM}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_motion_gaf47b858e27b20be14351b518fd709b16}{c\+MTo\+Cm}}$<$T$>$
-\begin{DoxyCompactList}\small\item\em センチメートル -\/\texorpdfstring{$>$}{>} メートルに変換するための係数です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_gab4432cc9327c31640549310d1887d85b}{halloween::\+math::\+c\+Kilometer\+To\+Meter}} = static\+\_\+cast$<$T$>$(1\textquotesingle{}000)
+\begin{DoxyCompactList}\small\item\em km -\/\texorpdfstring{$>$}{>} m に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_gaac6f3eeb6d8dd72f6e1b2998fb21cbde}{halloween::\+math::\+c\+Meter\+To\+Centimeter}} = static\+\_\+cast$<$T$>$(100)
+\begin{DoxyCompactList}\small\item\em m -\/\texorpdfstring{$>$}{>} cm に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_ga77241ba02b87ae5d14f38ed59037bf87}{halloween::\+math::\+c\+Meter\+To\+Kilometer}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_motion_gab4432cc9327c31640549310d1887d85b}{c\+Kilometer\+To\+Meter}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em m -\/\texorpdfstring{$>$}{>} km に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_gad03880f7db9a7e7ce206d8cf2691814a}{halloween::\+math::\+c\+Centimeter\+To\+Meter}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_motion_gaac6f3eeb6d8dd72f6e1b2998fb21cbde}{c\+Meter\+To\+Centimeter}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em cm -\/\texorpdfstring{$>$}{>} m に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_gae2cc1d50d4d1ff266033608f46d25d9f}{halloween::\+math::\+c\+Meter\+Per\+Second\+To\+Kilometer\+Per\+Hour}} = \doxymbox{\hyperlink{group___math_time_gafba330501ec0ed5e4c2b68e1991d9877}{c\+Hour\+To\+Second}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_motion_gab4432cc9327c31640549310d1887d85b}{c\+Kilometer\+To\+Meter}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em m/\+s -\/\texorpdfstring{$>$}{>} km/\+h に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_ga788e4cd2f91097c10733d47d48f36e40}{halloween::\+math::\+c\+Meter\+Per\+Second\+To\+Centimeter\+Per\+Second}} = \doxymbox{\hyperlink{group___math_motion_gaac6f3eeb6d8dd72f6e1b2998fb21cbde}{c\+Meter\+To\+Centimeter}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em m/\+s -\/\texorpdfstring{$>$}{>} cm/\+s に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_ga520b576164f4ad4030279507ffcdd5c5}{halloween::\+math::\+c\+Kilometer\+Per\+Hour\+To\+Meter\+Per\+Second}} = \doxymbox{\hyperlink{group___math_motion_gab4432cc9327c31640549310d1887d85b}{c\+Kilometer\+To\+Meter}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_gafba330501ec0ed5e4c2b68e1991d9877}{c\+Hour\+To\+Second}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em km/\+h -\/\texorpdfstring{$>$}{>} m/\+s に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_motion_ga29e6fc98facfd32a0e9116154983e97a}{halloween::\+math::\+c\+Centimeter\+Per\+Second\+To\+Meter\+Per\+Second}} = \doxymbox{\hyperlink{group___math_motion_gad03880f7db9a7e7ce206d8cf2691814a}{c\+Centimeter\+To\+Meter}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em cm/\+s -\/\texorpdfstring{$>$}{>} m/\+s に変換するための係数です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{詳解}
@@ -56,47 +64,91 @@ using \doxymbox{\hyperlink{group___math_motion_ga65119c215bb2ab866d2d5a8c084cdb7
 \label{group___math_motion_doc-var-members}
 \Hypertarget{group___math_motion_doc-var-members}
 \doxysubsection{変数詳解}
-\Hypertarget{group___math_motion_gab93e2c80ca060fec715e8d266479d193}\index{運動@{運動}!cCmToM@{cCmToM}}
-\index{cCmToM@{cCmToM}!運動@{運動}}
-\doxysubsubsection{\texorpdfstring{cCmToM}{cCmToM}}
-{\footnotesize\ttfamily \label{group___math_motion_gab93e2c80ca060fec715e8d266479d193} 
-template$<$Arithmetic T$>$ \\
-T halloween::\+math::\+c\+Cm\+ToM = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_motion_gaf47b858e27b20be14351b518fd709b16}{c\+MTo\+Cm}}$<$T$>$\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+\Hypertarget{group___math_motion_ga29e6fc98facfd32a0e9116154983e97a}\index{運動@{運動}!cCentimeterPerSecondToMeterPerSecond@{cCentimeterPerSecondToMeterPerSecond}}
+\index{cCentimeterPerSecondToMeterPerSecond@{cCentimeterPerSecondToMeterPerSecond}!運動@{運動}}
+\doxysubsubsection{\texorpdfstring{cCentimeterPerSecondToMeterPerSecond}{cCentimeterPerSecondToMeterPerSecond}}
+{\footnotesize\ttfamily \label{group___math_motion_ga29e6fc98facfd32a0e9116154983e97a} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+T halloween::\+math::\+c\+Centimeter\+Per\+Second\+To\+Meter\+Per\+Second = \doxymbox{\hyperlink{group___math_motion_gad03880f7db9a7e7ce206d8cf2691814a}{c\+Centimeter\+To\+Meter}}$<$T$>$\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
 
 
 
-センチメートル -\/\texorpdfstring{$>$}{>} メートルに変換するための係数です。 
+cm/\+s -\/\texorpdfstring{$>$}{>} m/\+s に変換するための係数です。 
 
-\Hypertarget{group___math_motion_ga8bdce5a1bac11361de541a3723337a1a}\index{運動@{運動}!cKmToM@{cKmToM}}
-\index{cKmToM@{cKmToM}!運動@{運動}}
-\doxysubsubsection{\texorpdfstring{cKmToM}{cKmToM}}
-{\footnotesize\ttfamily \label{group___math_motion_ga8bdce5a1bac11361de541a3723337a1a} 
-template$<$Arithmetic T$>$ \\
-T halloween::\+math::\+c\+Km\+ToM = static\+\_\+cast$<$T$>$(1000)\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
-
-
-
-キロメートル -\/\texorpdfstring{$>$}{>} メートルに変換するための係数です。 
-
-\Hypertarget{group___math_motion_gaf47b858e27b20be14351b518fd709b16}\index{運動@{運動}!cMToCm@{cMToCm}}
-\index{cMToCm@{cMToCm}!運動@{運動}}
-\doxysubsubsection{\texorpdfstring{cMToCm}{cMToCm}}
-{\footnotesize\ttfamily \label{group___math_motion_gaf47b858e27b20be14351b518fd709b16} 
-template$<$Arithmetic T$>$ \\
-T halloween::\+math::\+c\+MTo\+Cm = static\+\_\+cast$<$T$>$(100)\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+\Hypertarget{group___math_motion_gad03880f7db9a7e7ce206d8cf2691814a}\index{運動@{運動}!cCentimeterToMeter@{cCentimeterToMeter}}
+\index{cCentimeterToMeter@{cCentimeterToMeter}!運動@{運動}}
+\doxysubsubsection{\texorpdfstring{cCentimeterToMeter}{cCentimeterToMeter}}
+{\footnotesize\ttfamily \label{group___math_motion_gad03880f7db9a7e7ce206d8cf2691814a} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+T halloween::\+math::\+c\+Centimeter\+To\+Meter = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_motion_gaac6f3eeb6d8dd72f6e1b2998fb21cbde}{c\+Meter\+To\+Centimeter}}$<$T$>$\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
 
 
 
-メートル -\/\texorpdfstring{$>$}{>} センチメートルに変換するための係数です。 
+cm -\/\texorpdfstring{$>$}{>} m に変換するための係数です。 
 
-\Hypertarget{group___math_motion_gaf661847297116d484d8e525d4d04428a}\index{運動@{運動}!cMToKm@{cMToKm}}
-\index{cMToKm@{cMToKm}!運動@{運動}}
-\doxysubsubsection{\texorpdfstring{cMToKm}{cMToKm}}
-{\footnotesize\ttfamily \label{group___math_motion_gaf661847297116d484d8e525d4d04428a} 
-template$<$Arithmetic T$>$ \\
-T halloween::\+math::\+c\+MTo\+Km = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_motion_ga8bdce5a1bac11361de541a3723337a1a}{c\+Km\+ToM}}$<$T$>$\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+\Hypertarget{group___math_motion_ga520b576164f4ad4030279507ffcdd5c5}\index{運動@{運動}!cKilometerPerHourToMeterPerSecond@{cKilometerPerHourToMeterPerSecond}}
+\index{cKilometerPerHourToMeterPerSecond@{cKilometerPerHourToMeterPerSecond}!運動@{運動}}
+\doxysubsubsection{\texorpdfstring{cKilometerPerHourToMeterPerSecond}{cKilometerPerHourToMeterPerSecond}}
+{\footnotesize\ttfamily \label{group___math_motion_ga520b576164f4ad4030279507ffcdd5c5} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+T halloween::\+math::\+c\+Kilometer\+Per\+Hour\+To\+Meter\+Per\+Second = \doxymbox{\hyperlink{group___math_motion_gab4432cc9327c31640549310d1887d85b}{c\+Kilometer\+To\+Meter}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_gafba330501ec0ed5e4c2b68e1991d9877}{c\+Hour\+To\+Second}}$<$T$>$\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
 
 
 
-メートル -\/\texorpdfstring{$>$}{>} キロメートルに変換するための係数です。 
+km/\+h -\/\texorpdfstring{$>$}{>} m/\+s に変換するための係数です。 
+
+\Hypertarget{group___math_motion_gab4432cc9327c31640549310d1887d85b}\index{運動@{運動}!cKilometerToMeter@{cKilometerToMeter}}
+\index{cKilometerToMeter@{cKilometerToMeter}!運動@{運動}}
+\doxysubsubsection{\texorpdfstring{cKilometerToMeter}{cKilometerToMeter}}
+{\footnotesize\ttfamily \label{group___math_motion_gab4432cc9327c31640549310d1887d85b} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+T halloween::\+math::\+c\+Kilometer\+To\+Meter = static\+\_\+cast$<$T$>$(1\textquotesingle{}000)\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+
+
+
+km -\/\texorpdfstring{$>$}{>} m に変換するための係数です。 
+
+\Hypertarget{group___math_motion_ga788e4cd2f91097c10733d47d48f36e40}\index{運動@{運動}!cMeterPerSecondToCentimeterPerSecond@{cMeterPerSecondToCentimeterPerSecond}}
+\index{cMeterPerSecondToCentimeterPerSecond@{cMeterPerSecondToCentimeterPerSecond}!運動@{運動}}
+\doxysubsubsection{\texorpdfstring{cMeterPerSecondToCentimeterPerSecond}{cMeterPerSecondToCentimeterPerSecond}}
+{\footnotesize\ttfamily \label{group___math_motion_ga788e4cd2f91097c10733d47d48f36e40} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+T halloween::\+math::\+c\+Meter\+Per\+Second\+To\+Centimeter\+Per\+Second = \doxymbox{\hyperlink{group___math_motion_gaac6f3eeb6d8dd72f6e1b2998fb21cbde}{c\+Meter\+To\+Centimeter}}$<$T$>$\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+
+
+
+m/\+s -\/\texorpdfstring{$>$}{>} cm/\+s に変換するための係数です。 
+
+\Hypertarget{group___math_motion_gae2cc1d50d4d1ff266033608f46d25d9f}\index{運動@{運動}!cMeterPerSecondToKilometerPerHour@{cMeterPerSecondToKilometerPerHour}}
+\index{cMeterPerSecondToKilometerPerHour@{cMeterPerSecondToKilometerPerHour}!運動@{運動}}
+\doxysubsubsection{\texorpdfstring{cMeterPerSecondToKilometerPerHour}{cMeterPerSecondToKilometerPerHour}}
+{\footnotesize\ttfamily \label{group___math_motion_gae2cc1d50d4d1ff266033608f46d25d9f} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+T halloween::\+math::\+c\+Meter\+Per\+Second\+To\+Kilometer\+Per\+Hour = \doxymbox{\hyperlink{group___math_time_gafba330501ec0ed5e4c2b68e1991d9877}{c\+Hour\+To\+Second}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_motion_gab4432cc9327c31640549310d1887d85b}{c\+Kilometer\+To\+Meter}}$<$T$>$\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+
+
+
+m/\+s -\/\texorpdfstring{$>$}{>} km/\+h に変換するための係数です。 
+
+\Hypertarget{group___math_motion_gaac6f3eeb6d8dd72f6e1b2998fb21cbde}\index{運動@{運動}!cMeterToCentimeter@{cMeterToCentimeter}}
+\index{cMeterToCentimeter@{cMeterToCentimeter}!運動@{運動}}
+\doxysubsubsection{\texorpdfstring{cMeterToCentimeter}{cMeterToCentimeter}}
+{\footnotesize\ttfamily \label{group___math_motion_gaac6f3eeb6d8dd72f6e1b2998fb21cbde} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+T halloween::\+math::\+c\+Meter\+To\+Centimeter = static\+\_\+cast$<$T$>$(100)\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+
+
+
+m -\/\texorpdfstring{$>$}{>} cm に変換するための係数です。 
+
+\Hypertarget{group___math_motion_ga77241ba02b87ae5d14f38ed59037bf87}\index{運動@{運動}!cMeterToKilometer@{cMeterToKilometer}}
+\index{cMeterToKilometer@{cMeterToKilometer}!運動@{運動}}
+\doxysubsubsection{\texorpdfstring{cMeterToKilometer}{cMeterToKilometer}}
+{\footnotesize\ttfamily \label{group___math_motion_ga77241ba02b87ae5d14f38ed59037bf87} 
+template$<$std::\+floating\+\_\+point T$>$ \\
+T halloween::\+math::\+c\+Meter\+To\+Kilometer = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_motion_gab4432cc9327c31640549310d1887d85b}{c\+Kilometer\+To\+Meter}}$<$T$>$\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}}
+
+
+
+m -\/\texorpdfstring{$>$}{>} km に変換するための係数です。 
 

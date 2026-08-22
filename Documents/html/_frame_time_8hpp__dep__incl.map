@@ -1,0 +1,16 @@
+<map id="Halloween/Math/FrameTime.hpp" name="Halloween/Math/FrameTime.hpp">
+<area shape="rect" id="Node000001" title="フレーム時間を表すクラスです。" alt="" coords="106,5,317,32"/>
+<area shape="rect" id="Node000002" href="$_frame_time_8h.html" title="フレーム時間を表すクラスです。" alt="" coords="113,80,310,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="204,45,207,80,202,79,202,50"/>
+<area shape="poly" id="edge5_Node000002_Node000001" title=" " alt="" coords="218,64,217,35,220,30,223,65"/>
+<area shape="rect" id="Node000003" href="$_delta_time_8h.html" title="デルタタイムを表すクラスです。" alt="" coords="12,155,203,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="179,117,127,156,124,152,183,114"/>
+<area shape="rect" id="Node000005" href="$_speed_8hpp.html" title="スピードを表すクラスです。" alt="" coords="226,155,408,181"/>
+<area shape="poly" id="edge6_Node000002_Node000005" title=" " alt="" coords="243,113,301,154,296,154,242,118"/>
+<area shape="rect" id="Node000004" href="$_delta_time_8hpp.html" title="デルタタイムを表すクラスです。" alt="" coords="5,229,210,256"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="101,195,103,230,98,228,97,199"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="114,213,113,184,116,180,119,215"/>
+<area shape="rect" id="Node000006" href="$_speed_8h.html" title="スピードを表すクラスです。" alt="" coords="233,229,400,256"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="310,195,312,230,308,227,306,199"/>
+<area shape="poly" id="edge8_Node000006_Node000005" title=" " alt="" coords="323,212,322,184,326,180,328,215"/>
+</map>

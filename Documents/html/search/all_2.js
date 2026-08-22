@@ -13,9 +13,10 @@ var searchData=
   ['distance_3c_20double_20_3e_10',['Distance&lt; double &gt;',['../classhalloween_1_1math_1_1_distance.html',1,'halloween::math']]],
   ['distance_3c_20float_20_3e_11',['Distance&lt; float &gt;',['../classhalloween_1_1math_1_1_distance.html',1,'halloween::math']]],
   ['distance_3c_20long_20double_20_3e_12',['Distance&lt; long double &gt;',['../classhalloween_1_1math_1_1_distance.html',1,'halloween::math']]],
-  ['distanced_13',['Distanced',['../group___math_motion.html#ga2940ec07e75007f6cfb4b3390e2fb3b8',1,'halloween::math']]],
-  ['distancef_14',['Distancef',['../group___math_motion.html#gabc5cb37aad17214a701274f2ad6afae1',1,'halloween::math']]],
-  ['distanceld_15',['Distanceld',['../group___math_motion.html#ga65119c215bb2ab866d2d5a8c084cdb73',1,'halloween::math']]],
-  ['distanceunittag_2eh_16',['DistanceUnitTag.h',['../_distance_unit_tag_8h.html',1,'']]],
-  ['dot_17',['dot',['../classhalloween_1_1math_1_1_vector4.html#a4c58e28556e586377444cf0bcd1673e1',1,'halloween::math::Vector4']]]
+  ['distanceconstant_2eh_13',['DistanceConstant.h',['../_distance_constant_8h.html',1,'']]],
+  ['distanced_14',['Distanced',['../group___math_motion.html#ga2940ec07e75007f6cfb4b3390e2fb3b8',1,'halloween::math']]],
+  ['distancef_15',['Distancef',['../group___math_motion.html#gabc5cb37aad17214a701274f2ad6afae1',1,'halloween::math']]],
+  ['distanceld_16',['Distanceld',['../group___math_motion.html#ga65119c215bb2ab866d2d5a8c084cdb73',1,'halloween::math']]],
+  ['distanceunittag_2eh_17',['DistanceUnitTag.h',['../_distance_unit_tag_8h.html',1,'']]],
+  ['dot_18',['dot',['../classhalloween_1_1math_1_1_vector4.html#a4c58e28556e586377444cf0bcd1673e1',1,'halloween::math::Vector4']]]
 ];

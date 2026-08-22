@@ -11,7 +11,7 @@
 <!-- Node1 -->
 <g id="Node000001" class="node">
 <title>Node1</title>
-<g id="a_Node000001"><a xlink:title="*= 演算子です。">
+<g id="a_Node000001"><a xlink:title="&#39;*=&#39; 演算子です。">
 <polygon fill="#999999" stroke="#666666" points="136,-82 0,-82 0,-50 136,-50 136,-82"/>
 <text xml:space="preserve" text-anchor="start" x="8" y="-68.5" font-family="Helvetica,sans-Serif" font-size="10.00">halloween::math::Matrix4x4</text>
 <text xml:space="preserve" text-anchor="middle" x="68" y="-56.5" font-family="Helvetica,sans-Serif" font-size="10.00">::operator*=</text>
@@ -21,7 +21,7 @@
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="structhalloween_1_1math_1_1_vector4.html#abc9c4c2f90750fea6db2c7a6930b46a4" target="_top" xlink:title="内積を計算します。">
+<g id="a_Node000002"><a xlink:href="classhalloween_1_1math_1_1_vector4.html#abc9c4c2f90750fea6db2c7a6930b46a4" target="_top" xlink:title="内積を計算します。">
 <polygon fill="white" stroke="#666666" points="317.75,-120 172,-120 172,-100 317.75,-100 317.75,-120"/>
 <text xml:space="preserve" text-anchor="middle" x="244.88" y="-106.5" font-family="Helvetica,sans-Serif" font-size="10.00">halloween::math::Vector4::dot</text>
 </a>
@@ -77,7 +77,7 @@
 <!-- Node3 -->
 <g id="Node000003" class="node">
 <title>Node3</title>
-<g id="a_Node000003"><a xlink:href="structhalloween_1_1math_1_1_vector4.html#a8cfbf45fcd4168f93e86963be6e33c34" target="_top" xlink:title="コンストラクタです。">
+<g id="a_Node000003"><a xlink:href="classhalloween_1_1math_1_1_vector4.html#a8cfbf45fcd4168f93e86963be6e33c34" target="_top" xlink:title="コンストラクタです。">
 <polygon fill="white" stroke="#666666" points="480,-126 353.75,-126 353.75,-94 480,-94 480,-126"/>
 <text xml:space="preserve" text-anchor="start" x="361.75" y="-112.5" font-family="Helvetica,sans-Serif" font-size="10.00">halloween::math::Vector4</text>
 <text xml:space="preserve" text-anchor="middle" x="416.88" y="-100.5" font-family="Helvetica,sans-Serif" font-size="10.00">::Vector4</text>

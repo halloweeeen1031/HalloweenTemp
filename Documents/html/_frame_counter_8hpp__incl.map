@@ -1,0 +1,35 @@
+<map id="Halloween/Math/FrameCounter.hpp" name="Halloween/Math/FrameCounter.hpp">
+<area shape="rect" id="Node000001" title="フレームカウンタを表すクラスです。" alt="" coords="490,5,717,32"/>
+<area shape="rect" id="Node000002" href="$_frame_counter_8h.html" title="フレームカウンタを表すクラスです。" alt="" coords="497,80,710,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="598,30,597,66,592,63,595,35"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="735,80,792,107"/>
+<area shape="poly" id="edge19_Node000001_Node000014" title=" " alt="" coords="631,30,724,73,719,74,631,35"/>
+<area shape="poly" id="edge18_Node000002_Node000001" title=" " alt="" coords="608,78,611,50,614,45,613,81"/>
+<area shape="rect" id="Node000003" href="$_concept_8h.html" title="コンセプト定義です。" alt="" coords="588,304,768,331"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="610,105,635,159,661,229,675,290,671,288,656,230,630,161,608,109"/>
+<area shape="rect" id="Node000006" href="$_constant_8h.html" title="定数定義です。" alt="" coords="721,229,904,256"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="626,105,704,152,789,219,784,219,701,157,626,110"/>
+<area shape="rect" id="Node000008" href="$_frame_8h.html" title="フレームを表すクラスです。" alt="" coords="405,155,572,181"/>
+<area shape="poly" id="edge8_Node000002_Node000008" title=" " alt="" coords="586,106,523,148,521,144,581,109"/>
+<area shape="rect" id="Node000009" href="$_macro_define_8h.html" title="マクロ定義です。" alt="" coords="5,229,210,256"/>
+<area shape="poly" id="edge17_Node000002_Node000009" title=" " alt="" coords="556,109,394,157,164,227,162,222,392,152,561,106"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="589,379,663,405"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="671,330,645,368,643,364,667,332"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="688,379,770,405"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="688,329,714,367,709,365,686,334"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="792,256,716,299,714,294,787,257"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="792,304,844,331"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="815,254,818,290,814,287,812,259"/>
+<area shape="poly" id="edge9_Node000008_Node000003" title=" " alt="" coords="484,180,474,218,473,237,480,255,499,274,522,289,547,300,576,310,571,309,546,305,519,293,496,278,476,257,468,238,468,217,480,184"/>
+<area shape="poly" id="edge10_Node000008_Node000006" title=" " alt="" coords="546,179,744,225,739,226,546,185"/>
+<area shape="poly" id="edge11_Node000008_Node000009" title=" " alt="" coords="421,184,190,228,188,223,423,180"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="490,229,562,256"/>
+<area shape="poly" id="edge12_Node000008_Node000010" title=" " alt="" coords="496,179,515,216,510,215,494,184"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="585,229,646,256"/>
+<area shape="poly" id="edge13_Node000008_Node000011" title=" " alt="" coords="511,179,583,221,578,221,511,185"/>
+<area shape="rect" id="Node000012" href="$_frame_8hpp.html" title="フレームを表すクラスです。" alt="" coords="234,229,416,256"/>
+<area shape="poly" id="edge14_Node000008_Node000012" title=" " alt="" coords="451,183,361,225,359,220,456,181"/>
+<area shape="poly" id="edge15_Node000012_Node000008" title=" " alt="" coords="360,226,456,187,451,189,362,231"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="293,304,357,331"/>
+<area shape="poly" id="edge16_Node000012_Node000013" title=" " alt="" coords="326,254,327,290,323,287,323,259"/>
+</map>

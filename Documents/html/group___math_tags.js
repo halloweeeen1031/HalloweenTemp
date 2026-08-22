@@ -9,6 +9,15 @@ var group___math_tags =
     [ "halloween::math::CentimeterUnitTag", "structhalloween_1_1math_1_1_centimeter_unit_tag.html", [
       [ "CentimeterUnitTag", "structhalloween_1_1math_1_1_centimeter_unit_tag.html#a6caa3e0a091525df4ed2b71d25fc1d52", null ]
     ] ],
+    [ "halloween::math::KilometerPerHourUnitTag", "structhalloween_1_1math_1_1_kilometer_per_hour_unit_tag.html", [
+      [ "KilometerPerHourUnitTag", "structhalloween_1_1math_1_1_kilometer_per_hour_unit_tag.html#a8231f2cc8aa8d897e60676c7c23a8457", null ]
+    ] ],
+    [ "halloween::math::MeterPerSecondUnitTag", "structhalloween_1_1math_1_1_meter_per_second_unit_tag.html", [
+      [ "MeterPerSecondUnitTag", "structhalloween_1_1math_1_1_meter_per_second_unit_tag.html#a79244fe76463aa4464f4351dd9c07c38", null ]
+    ] ],
+    [ "halloween::math::CentimeterPerSecondUnitTag", "structhalloween_1_1math_1_1_centimeter_per_second_unit_tag.html", [
+      [ "CentimeterPerSecondUnitTag", "structhalloween_1_1math_1_1_centimeter_per_second_unit_tag.html#a44f9ac08e4ba7adb3b4416bbfd110a36", null ]
+    ] ],
     [ "halloween::math::SecondUnitTag", "structhalloween_1_1math_1_1_second_unit_tag.html", [
       [ "SecondUnitTag", "structhalloween_1_1math_1_1_second_unit_tag.html#aa425d8b8e14cb3eec23bb3882cb420b6", null ]
     ] ],
@@ -21,11 +30,14 @@ var group___math_tags =
     [ "halloween::math::NanoSecondUnitTag", "structhalloween_1_1math_1_1_nano_second_unit_tag.html", [
       [ "NanoSecondUnitTag", "structhalloween_1_1math_1_1_nano_second_unit_tag.html#ac3ca71dc06100118a7961d96b3cad2df", null ]
     ] ],
-    [ "halloween::math::cCentimeterUnitTag", "group___math_tags.html#ga736c8184c0650d85f9fe230b62b7c649", null ],
-    [ "halloween::math::cKilometerUnitTag", "group___math_tags.html#gace0a74f671b85e277717cae703eca351", null ],
-    [ "halloween::math::cMeterUnitTag", "group___math_tags.html#ga3292c800a51797cb68fb5cbb11a1b2b8", null ],
-    [ "halloween::math::cMicroSecondUnitTag", "group___math_tags.html#gaaee08061fc75b465eca589612c74df83", null ],
-    [ "halloween::math::cMilliSecondUnitTag", "group___math_tags.html#ga2637ab92d27791929f513fd0f94044b3", null ],
-    [ "halloween::math::cNanoSecondUnitTag", "group___math_tags.html#gaa5cf4a1770e8ce646246669d0647f2ba", null ],
-    [ "halloween::math::cSecondUnitTag", "group___math_tags.html#ga0ad25df8a9bdca65cb61d1bb09d798c5", null ]
+    [ "halloween::math::cCentimeterPerSecondUnit", "group___math_tags.html#gabce658b8a87d154d143ddbaca96e1899", null ],
+    [ "halloween::math::cCentimeterUnit", "group___math_tags.html#ga830df4c45b9debe24d6afbd7b1aa084e", null ],
+    [ "halloween::math::cKilometerPerHourUnit", "group___math_tags.html#gafe0515a8b875b6571e159bcc4e061576", null ],
+    [ "halloween::math::cKilometerUnit", "group___math_tags.html#ga5da5263512410cfb0659b749cdfb2e7b", null ],
+    [ "halloween::math::cMeterPerSecondUnit", "group___math_tags.html#gaf57768c9a603305fe07059d854698f12", null ],
+    [ "halloween::math::cMeterUnit", "group___math_tags.html#ga5c4768f2f4b22379d948ad74262119ce", null ],
+    [ "halloween::math::cMicroSecondUnit", "group___math_tags.html#ga255ff606875ce24c7b5fdd7a4974f606", null ],
+    [ "halloween::math::cMilliSecondUnit", "group___math_tags.html#ga73b64511e0e8a6ad598979bffc9078e4", null ],
+    [ "halloween::math::cNanoSecondUnit", "group___math_tags.html#ga65b150e619e2da8d373327726f2c0820", null ],
+    [ "halloween::math::cSecondUnit", "group___math_tags.html#ga6df409b15a9d4b76028e6cdf61332f3c", null ]
 ];

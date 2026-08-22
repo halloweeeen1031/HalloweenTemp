@@ -25,8 +25,12 @@ var group___math_motion =
     [ "halloween::math::Distanced", "group___math_motion.html#ga2940ec07e75007f6cfb4b3390e2fb3b8", null ],
     [ "halloween::math::Distancef", "group___math_motion.html#gabc5cb37aad17214a701274f2ad6afae1", null ],
     [ "halloween::math::Distanceld", "group___math_motion.html#ga65119c215bb2ab866d2d5a8c084cdb73", null ],
-    [ "halloween::math::cCmToM", "group___math_motion.html#gab93e2c80ca060fec715e8d266479d193", null ],
-    [ "halloween::math::cKmToM", "group___math_motion.html#ga8bdce5a1bac11361de541a3723337a1a", null ],
-    [ "halloween::math::cMToCm", "group___math_motion.html#gaf47b858e27b20be14351b518fd709b16", null ],
-    [ "halloween::math::cMToKm", "group___math_motion.html#gaf661847297116d484d8e525d4d04428a", null ]
+    [ "halloween::math::cCentimeterPerSecondToMeterPerSecond", "group___math_motion.html#ga29e6fc98facfd32a0e9116154983e97a", null ],
+    [ "halloween::math::cCentimeterToMeter", "group___math_motion.html#gad03880f7db9a7e7ce206d8cf2691814a", null ],
+    [ "halloween::math::cKilometerPerHourToMeterPerSecond", "group___math_motion.html#ga520b576164f4ad4030279507ffcdd5c5", null ],
+    [ "halloween::math::cKilometerToMeter", "group___math_motion.html#gab4432cc9327c31640549310d1887d85b", null ],
+    [ "halloween::math::cMeterPerSecondToCentimeterPerSecond", "group___math_motion.html#ga788e4cd2f91097c10733d47d48f36e40", null ],
+    [ "halloween::math::cMeterPerSecondToKilometerPerHour", "group___math_motion.html#gae2cc1d50d4d1ff266033608f46d25d9f", null ],
+    [ "halloween::math::cMeterToCentimeter", "group___math_motion.html#gaac6f3eeb6d8dd72f6e1b2998fb21cbde", null ],
+    [ "halloween::math::cMeterToKilometer", "group___math_motion.html#ga77241ba02b87ae5d14f38ed59037bf87", null ]
 ];

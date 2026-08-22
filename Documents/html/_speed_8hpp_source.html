@@ -1,0 +1,280 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Halloween: Halloween/Math/Speed.hpp ソースファイル</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Halloween<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Halloween フレームワーク</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="検索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_speed_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Speed.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_speed_8hpp.html">[詳解]</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment">// math</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="_frame_time_8h.html">Halloween/Math/FrameTime.h</a>&quot;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="_speed_8h.html">Halloween/Math/Speed.h</a>&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="_speed_constant_8h.html">Halloween/Math/SpeedConstant.h</a>&quot;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment">// std</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;cassert&gt;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacehalloween_1_1math.html">halloween::math</a> {</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00024" data-start="{" data-end="}">
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#a1e95ff22771d10f3bd2d58be1f79b473">   24</a></span><span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed&lt;T&gt;::Speed</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structhalloween_1_1math_1_1_kilometer_per_hour_unit_tag.html">KilometerPerHourUnitTag</a>, <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">ValueType</a> kmph_) noexcept</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    : mMeterPerSecond{kmph_ * <a class="code hl_variable" href="group___math_motion.html#ga520b576164f4ad4030279507ffcdd5c5">cKilometerPerHourToMeterPerSecond&lt;ValueType&gt;</a>}</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>{</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>}</div>
+</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00030" data-start="{" data-end="}">
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#aa79297b58f05dfd68ec404edb64b676b">   30</a></span><span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed&lt;T&gt;::Speed</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structhalloween_1_1math_1_1_meter_per_second_unit_tag.html">MeterPerSecondUnitTag</a>, <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">ValueType</a> mps_) noexcept</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    : mMeterPerSecond{mps_}</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>{</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>}</div>
+</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00036" data-start="{" data-end="}">
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#ace91df4b338e2e6756017d968598cf0c">   36</a></span><span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed&lt;T&gt;::Speed</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structhalloween_1_1math_1_1_centimeter_per_second_unit_tag.html">CentimeterPerSecondUnitTag</a>, <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">ValueType</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a2ef16be50083161ecff73c57106cdc48">cmps</a>) noexcept</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    : mMeterPerSecond{<a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a2ef16be50083161ecff73c57106cdc48">cmps</a> * <a class="code hl_variable" href="group___math_motion.html#ga29e6fc98facfd32a0e9116154983e97a">cCentimeterPerSecondToMeterPerSecond&lt;ValueType&gt;</a>}</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>{</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>}</div>
+</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00046" data-start="{" data-end="}">
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#aeab601ecc1c29667172bc07f1aa554c8">   46</a></span><span class="keyword">constexpr</span> <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">Speed&lt;T&gt;::ValueType</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#aeab601ecc1c29667172bc07f1aa554c8">Speed&lt;T&gt;::kmph</a>() const noexcept</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>{</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keywordflow">return</span> mMeterPerSecond * <a class="code hl_variable" href="group___math_motion.html#gae2cc1d50d4d1ff266033608f46d25d9f">cMeterPerSecondToKilometerPerHour&lt;ValueType&gt;</a>;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>}</div>
+</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00052" data-start="{" data-end="}">
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#a04535d1ed3e0dc3d8d545253c5132949">   52</a></span><span class="keyword">constexpr</span> <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">Speed&lt;T&gt;::ValueType</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a04535d1ed3e0dc3d8d545253c5132949">Speed&lt;T&gt;::mps</a>() const noexcept</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>{</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keywordflow">return</span> mMeterPerSecond;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>}</div>
+</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00058" data-start="{" data-end="}">
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#a2ef16be50083161ecff73c57106cdc48">   58</a></span><span class="keyword">constexpr</span> <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">Speed&lt;T&gt;::ValueType</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a2ef16be50083161ecff73c57106cdc48">Speed&lt;T&gt;::cmps</a>() const noexcept</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>{</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keywordflow">return</span> mMeterPerSecond * <a class="code hl_variable" href="group___math_motion.html#ga788e4cd2f91097c10733d47d48f36e40">cMeterPerSecondToCentimeterPerSecond&lt;ValueType&gt;</a>;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>}</div>
+</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00064" data-start="{" data-end="}">
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#a4c9e5389db7f8f80255a8b95f7d862af">   64</a></span><span class="keyword">constexpr</span> <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">Speed&lt;T&gt;::ValueType</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4c9e5389db7f8f80255a8b95f7d862af">Speed&lt;T&gt;::mpf</a>() const noexcept</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>{</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <span class="keywordflow">return</span> mMeterPerSecond / <a class="code hl_variable" href="classhalloween_1_1math_1_1_frame_time.html#a4231b0e110c8f02709501d15f8cc461d">FrameTime&lt;ValueType&gt;::cBaseFPS</a>;</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>}</div>
+</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> <span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00075" data-start="{" data-end="}">
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#aea3cc576af205c9d5cec10e77586501a">   75</a></span><span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed&lt;T&gt;</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#aea3cc576af205c9d5cec10e77586501a">Speed&lt;T&gt;::operator*</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a118be748a259ffae1c53360b51df1195">ScalarType</a> scalar) <span class="keyword">const</span> <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>{</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    Self tmp = (*this);</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    {</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>        tmp *= scalar;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    }</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <span class="keywordflow">return</span> tmp;</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>}</div>
+</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00085" data-start="{" data-end="}">
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#aca3f59ac8bf2a6bcd1e76778c07e887c">   85</a></span><span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed&lt;T&gt;</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#aca3f59ac8bf2a6bcd1e76778c07e887c">Speed&lt;T&gt;::operator/</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a118be748a259ffae1c53360b51df1195">ScalarType</a> scalar) <span class="keyword">const</span> <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>{</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    assert(scalar != <a class="code hl_variable" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero&lt;ValueType&gt;</a>);</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span> </div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    Self tmp = (*this);</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>    {</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>        tmp /= scalar;</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    }</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    <span class="keywordflow">return</span> tmp;</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>}</div>
+</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00097" data-start="{" data-end="}">
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#a628fa16fd24541ffdc6a9e447e9013d2">   97</a></span><span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed&lt;T&gt;</a>&amp; <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a628fa16fd24541ffdc6a9e447e9013d2">Speed&lt;T&gt;::operator*=</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a118be748a259ffae1c53360b51df1195">ScalarType</a> scalar) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>{</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    mMeterPerSecond *= scalar;</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span> </div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <span class="keywordflow">return</span> (*<span class="keyword">this</span>);</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>}</div>
+</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00105" data-start="{" data-end="}">
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_speed.html#a187cda1e2a16238f5c8d360096bbe9e7">  105</a></span><span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">Speed&lt;T&gt;</a>&amp; <a class="code hl_function" href="classhalloween_1_1math_1_1_speed.html#a187cda1e2a16238f5c8d360096bbe9e7">Speed&lt;T&gt;::operator/=</a>(<span class="keyword">const</span> <a class="code hl_typedef" href="classhalloween_1_1math_1_1_speed.html#a118be748a259ffae1c53360b51df1195">ScalarType</a> scalar) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>{</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>    assert(scalar != <a class="code hl_variable" href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">cZero&lt;ValueType&gt;</a>);</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span> </div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>    mMeterPerSecond /= scalar;</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span> </div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    <span class="keywordflow">return</span> (*<span class="keyword">this</span>);</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>}</div>
+</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>} <span class="comment">// namespace halloween::math</span></div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="ttc" id="a_frame_time_8h_html"><div class="ttname"><a href="_frame_time_8h.html">FrameTime.h</a></div><div class="ttdoc">フレーム時間を表すクラスです。</div></div>
+<div class="ttc" id="a_speed_8h_html"><div class="ttname"><a href="_speed_8h.html">Speed.h</a></div><div class="ttdoc">スピードを表すクラスです。</div></div>
+<div class="ttc" id="a_speed_constant_8h_html"><div class="ttname"><a href="_speed_constant_8h.html">SpeedConstant.h</a></div><div class="ttdoc">速度に関する定数定義です。</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_frame_time_html_a4231b0e110c8f02709501d15f8cc461d"><div class="ttname"><a href="classhalloween_1_1math_1_1_frame_time.html#a4231b0e110c8f02709501d15f8cc461d">halloween::math::FrameTime::cBaseFPS</a></div><div class="ttdeci">static constexpr ValueType cBaseFPS</div><div class="ttdoc">ベースの FPS です。</div><div class="ttdef"><b>Definition</b> FrameTime.h:47</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_a04535d1ed3e0dc3d8d545253c5132949"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#a04535d1ed3e0dc3d8d545253c5132949">halloween::math::Speed::mps</a></div><div class="ttdeci">constexpr ValueType mps() const noexcept</div><div class="ttdoc">スピードを返します。</div><div class="ttdef"><b>Definition</b> Speed.hpp:52</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_a04c58fb589247f6b01c4157a81e99cc7"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#a04c58fb589247f6b01c4157a81e99cc7">halloween::math::Speed::ValueType</a></div><div class="ttdeci">T ValueType</div><div class="ttdoc">値の型です。</div><div class="ttdef"><b>Definition</b> Speed.h:41</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_a118be748a259ffae1c53360b51df1195"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#a118be748a259ffae1c53360b51df1195">halloween::math::Speed::ScalarType</a></div><div class="ttdeci">ValueType ScalarType</div><div class="ttdoc">スカラーの型です。</div><div class="ttdef"><b>Definition</b> Speed.h:46</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_a187cda1e2a16238f5c8d360096bbe9e7"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#a187cda1e2a16238f5c8d360096bbe9e7">halloween::math::Speed::operator/=</a></div><div class="ttdeci">constexpr Speed &amp; operator/=(ScalarType scalar) noexcept</div><div class="ttdoc">&#39;/=&#39; 演算子です。</div><div class="ttdef"><b>Definition</b> Speed.hpp:105</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_a2ef16be50083161ecff73c57106cdc48"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#a2ef16be50083161ecff73c57106cdc48">halloween::math::Speed::cmps</a></div><div class="ttdeci">constexpr ValueType cmps() const noexcept</div><div class="ttdoc">スピードを返します。</div><div class="ttdef"><b>Definition</b> Speed.hpp:58</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_a4b2c6bfa6ac3d7a68d508c1f39b954c3"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#a4b2c6bfa6ac3d7a68d508c1f39b954c3">halloween::math::Speed::Speed</a></div><div class="ttdeci">constexpr Speed() noexcept=default</div><div class="ttdoc">コンストラクタです。</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_a4c9e5389db7f8f80255a8b95f7d862af"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#a4c9e5389db7f8f80255a8b95f7d862af">halloween::math::Speed::mpf</a></div><div class="ttdeci">constexpr ValueType mpf() const noexcept</div><div class="ttdoc">スピードを返します。</div><div class="ttdef"><b>Definition</b> Speed.hpp:64</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_a628fa16fd24541ffdc6a9e447e9013d2"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#a628fa16fd24541ffdc6a9e447e9013d2">halloween::math::Speed::operator*=</a></div><div class="ttdeci">constexpr Speed &amp; operator*=(ScalarType scalar) noexcept</div><div class="ttdoc">&#39;*=&#39; 演算子です。</div><div class="ttdef"><b>Definition</b> Speed.hpp:97</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_aca3f59ac8bf2a6bcd1e76778c07e887c"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#aca3f59ac8bf2a6bcd1e76778c07e887c">halloween::math::Speed::operator/</a></div><div class="ttdeci">constexpr Speed operator/(ScalarType scalar) const noexcept</div><div class="ttdoc">/ 演算子です。</div><div class="ttdef"><b>Definition</b> Speed.hpp:85</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_aea3cc576af205c9d5cec10e77586501a"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#aea3cc576af205c9d5cec10e77586501a">halloween::math::Speed::operator*</a></div><div class="ttdeci">constexpr Speed operator*(ScalarType scalar) const noexcept</div><div class="ttdoc">&#39;*&#39; 演算子です。</div><div class="ttdef"><b>Definition</b> Speed.hpp:75</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_speed_html_aeab601ecc1c29667172bc07f1aa554c8"><div class="ttname"><a href="classhalloween_1_1math_1_1_speed.html#aeab601ecc1c29667172bc07f1aa554c8">halloween::math::Speed::kmph</a></div><div class="ttdeci">constexpr ValueType kmph() const noexcept</div><div class="ttdoc">スピードを返します。</div><div class="ttdef"><b>Definition</b> Speed.hpp:46</div></div>
+<div class="ttc" id="agroup___math_motion_html_ga29e6fc98facfd32a0e9116154983e97a"><div class="ttname"><a href="group___math_motion.html#ga29e6fc98facfd32a0e9116154983e97a">halloween::math::cCentimeterPerSecondToMeterPerSecond</a></div><div class="ttdeci">constexpr T cCentimeterPerSecondToMeterPerSecond</div><div class="ttdoc">cm/s -&gt; m/s に変換するための係数です。</div><div class="ttdef"><b>Definition</b> SpeedConstant.h:31</div></div>
+<div class="ttc" id="agroup___math_motion_html_ga520b576164f4ad4030279507ffcdd5c5"><div class="ttname"><a href="group___math_motion.html#ga520b576164f4ad4030279507ffcdd5c5">halloween::math::cKilometerPerHourToMeterPerSecond</a></div><div class="ttdeci">constexpr T cKilometerPerHourToMeterPerSecond</div><div class="ttdoc">km/h -&gt; m/s に変換するための係数です。</div><div class="ttdef"><b>Definition</b> SpeedConstant.h:28</div></div>
+<div class="ttc" id="agroup___math_motion_html_ga788e4cd2f91097c10733d47d48f36e40"><div class="ttname"><a href="group___math_motion.html#ga788e4cd2f91097c10733d47d48f36e40">halloween::math::cMeterPerSecondToCentimeterPerSecond</a></div><div class="ttdeci">constexpr T cMeterPerSecondToCentimeterPerSecond</div><div class="ttdoc">m/s -&gt; cm/s に変換するための係数です。</div><div class="ttdef"><b>Definition</b> SpeedConstant.h:25</div></div>
+<div class="ttc" id="agroup___math_motion_html_gae2cc1d50d4d1ff266033608f46d25d9f"><div class="ttname"><a href="group___math_motion.html#gae2cc1d50d4d1ff266033608f46d25d9f">halloween::math::cMeterPerSecondToKilometerPerHour</a></div><div class="ttdeci">constexpr T cMeterPerSecondToKilometerPerHour</div><div class="ttdoc">m/s -&gt; km/h に変換するための係数です。</div><div class="ttdef"><b>Definition</b> SpeedConstant.h:22</div></div>
+<div class="ttc" id="agroup___math_units_html_ga9f814c8becc0fb339d39d122aefa6515"><div class="ttname"><a href="group___math_units.html#ga9f814c8becc0fb339d39d122aefa6515">halloween::math::cZero</a></div><div class="ttdeci">constexpr T cZero</div><div class="ttdoc">ゼロです。</div><div class="ttdef"><b>Definition</b> Constant.h:23</div></div>
+<div class="ttc" id="anamespacehalloween_1_1math_html"><div class="ttname"><a href="namespacehalloween_1_1math.html">halloween::math</a></div><div class="ttdef"><b>Definition</b> Concept.h:13</div></div>
+<div class="ttc" id="astructhalloween_1_1math_1_1_centimeter_per_second_unit_tag_html"><div class="ttname"><a href="structhalloween_1_1math_1_1_centimeter_per_second_unit_tag.html">halloween::math::CentimeterPerSecondUnitTag</a></div><div class="ttdoc">cm/ sの単位を表すタグです。</div><div class="ttdef"><b>Definition</b> SpeedUnitTag.h:43</div></div>
+<div class="ttc" id="astructhalloween_1_1math_1_1_kilometer_per_hour_unit_tag_html"><div class="ttname"><a href="structhalloween_1_1math_1_1_kilometer_per_hour_unit_tag.html">halloween::math::KilometerPerHourUnitTag</a></div><div class="ttdoc">km/h の単位を表すタグです。</div><div class="ttdef"><b>Definition</b> SpeedUnitTag.h:21</div></div>
+<div class="ttc" id="astructhalloween_1_1math_1_1_meter_per_second_unit_tag_html"><div class="ttname"><a href="structhalloween_1_1math_1_1_meter_per_second_unit_tag.html">halloween::math::MeterPerSecondUnitTag</a></div><div class="ttdoc">m/s の単位を表すタグです。</div><div class="ttdef"><b>Definition</b> SpeedUnitTag.h:32</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_413dbd5065206810beec7458801e0c9e.html">Halloween</a></li><li class="navelem"><a href="dir_d72790939244acaaf199e65f1e15b1a8.html">Math</a></li><li class="navelem"><a href="_speed_8hpp.html">Speed.hpp</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+</body>
+</html>

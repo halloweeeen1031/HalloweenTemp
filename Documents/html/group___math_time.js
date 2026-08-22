@@ -8,10 +8,10 @@ var group___math_time =
       [ "DeltaTime", "classhalloween_1_1math_1_1_delta_time.html#a2499154f6d10fbd0e5d1b751ec24109f", null ],
       [ "DeltaTime", "classhalloween_1_1math_1_1_delta_time.html#a0ff1299cd35a3b2418d8c22d25054421", null ],
       [ "DeltaTime", "classhalloween_1_1math_1_1_delta_time.html#a2efc96cd541a5b9a6e63327f22cfaf5d", null ],
-      [ "microSeconds", "classhalloween_1_1math_1_1_delta_time.html#af6581fb8d61b0ec9b448488144cdb7aa", null ],
-      [ "milliSeconds", "classhalloween_1_1math_1_1_delta_time.html#acc60f1badde044aa65a85b65091c71eb", null ],
-      [ "nanoSeconds", "classhalloween_1_1math_1_1_delta_time.html#af7912ee0bd5522eface35e46ae304542", null ],
-      [ "seconds", "classhalloween_1_1math_1_1_delta_time.html#ade0c488657ab82ab0abd93cdd0e55247", null ]
+      [ "ms", "classhalloween_1_1math_1_1_delta_time.html#af411ad1636eeb9708389f2bc2883d5d1", null ],
+      [ "ns", "classhalloween_1_1math_1_1_delta_time.html#a0519434019ebaf5e61d39e12964ac4e5", null ],
+      [ "s", "classhalloween_1_1math_1_1_delta_time.html#a56b287fa863bfec8c1ee2e18f9056358", null ],
+      [ "us", "classhalloween_1_1math_1_1_delta_time.html#a4e837c735ee41f71b9b408e022b9b6c6", null ]
     ] ],
     [ "halloween::math::Frame&lt; T &gt;", "classhalloween_1_1math_1_1_frame.html", [
       [ "ScalarType", "classhalloween_1_1math_1_1_frame.html#a97efca37accf25b865bf6dddf6edfa6e", null ],
@@ -74,14 +74,14 @@ var group___math_time =
     [ "halloween::math::FrameTimeld", "group___math_time.html#gacab42b95ca38c46fda75fb4c65c2c539", null ],
     [ "halloween::math::Frameu", "group___math_time.html#ga03f41e01bb1e85834422b2782865010a", null ],
     [ "halloween::math::Frameull", "group___math_time.html#ga2483a04077b7101a58becf12604ae0f8", null ],
-    [ "halloween::math::cHToSec", "group___math_time.html#ga107e2ca17abd838cbc0232e24db96bdf", null ],
-    [ "halloween::math::cMicroSecToSec", "group___math_time.html#gaf7990d694ca6a82b76948e1879c3c8f4", null ],
-    [ "halloween::math::cMilliSecToSec", "group___math_time.html#ga0bee7df4e64e2e0b361d3ed7a5da32e6", null ],
-    [ "halloween::math::cMinToSec", "group___math_time.html#ga9f3aca6a2805ec6c7bf469668d9e5fb9", null ],
-    [ "halloween::math::cNanoSecToSec", "group___math_time.html#gab6707621e28a56ca027603851a73c796", null ],
-    [ "halloween::math::cSecToH", "group___math_time.html#gaa30c0edb67715c12070b0763ff70c7c6", null ],
-    [ "halloween::math::cSecToMicroSec", "group___math_time.html#gad300ffe21f9889016be67b338337fd5e", null ],
-    [ "halloween::math::cSecToMilliSec", "group___math_time.html#gab8774cd55ec1ec932038dc6d42bb761d", null ],
-    [ "halloween::math::cSecToMin", "group___math_time.html#ga0a04d8f67a6b01bec72075a2787721e1", null ],
-    [ "halloween::math::cSecToNanoSec", "group___math_time.html#ga88ea35f08936d0550dec93fc16190fe6", null ]
+    [ "halloween::math::cHourToSecond", "group___math_time.html#gafba330501ec0ed5e4c2b68e1991d9877", null ],
+    [ "halloween::math::cMicroSecondToSecond", "group___math_time.html#ga63461a73ecf0954653a18710c030c56e", null ],
+    [ "halloween::math::cMilliSecondToSecond", "group___math_time.html#ga0bb0fe4d445c5317977e8fbe1f8baba3", null ],
+    [ "halloween::math::cMinuteToSecond", "group___math_time.html#ga747d9145fbad4711effaab449a3b3eda", null ],
+    [ "halloween::math::cNanoSecondToSecond", "group___math_time.html#ga3bb6cd5e66b134aacfa8040cc882494d", null ],
+    [ "halloween::math::cSecondToHour", "group___math_time.html#gada692c0807ab64bc540aa512c4a5b9da", null ],
+    [ "halloween::math::cSecondToMicroSecond", "group___math_time.html#gabaeb1e817ede822245573ff34f70479b", null ],
+    [ "halloween::math::cSecondToMilliSecond", "group___math_time.html#gaf1b153de4f3134f56520783b95545ce6", null ],
+    [ "halloween::math::cSecondToMinute", "group___math_time.html#ga8f20e8cf3900cacaba6464d082a1e719", null ],
+    [ "halloween::math::cSecondToNanoSecond", "group___math_time.html#ga52b1359fc1841d6acf76e1864a90a6ed", null ]
 ];

@@ -1,0 +1,29 @@
+<map id="Halloween/Math/Distance.hpp" name="Halloween/Math/Distance.hpp">
+<area shape="rect" id="Node000001" title="距離を表すクラスです。" alt="" coords="276,5,472,32"/>
+<area shape="rect" id="Node000002" href="$_distance_8h.html" title="距離を表すクラスです。" alt="" coords="282,80,465,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="368,30,367,65,362,63,365,35"/>
+<area shape="rect" id="Node000011" href="$_distance_constant_8h.html" title="距離に関する定数定義です。" alt="" coords="5,80,241,107"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="328,35,183,78,181,73,332,31"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="490,80,554,107"/>
+<area shape="poly" id="edge15_Node000001_Node000012" title=" " alt="" coords="400,30,485,72,479,73,399,35"/>
+<area shape="poly" id="edge11_Node000002_Node000001" title=" " alt="" coords="378,78,381,50,384,45,383,81"/>
+<area shape="rect" id="Node000003" href="$_concept_8h.html" title="コンセプト定義です。" alt="" coords="97,245,277,272"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="347,109,316,130,279,157,239,197,207,235,203,231,235,193,276,153,313,126,352,106"/>
+<area shape="rect" id="Node000006" href="$_constant_8h.html" title="定数定義です。" alt="" coords="31,163,215,189"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="333,109,178,160,176,155,336,105"/>
+<area shape="rect" id="Node000008" href="$_distance_unit_tag_8h.html" title="距離の単位を表すタグです。" alt="" coords="613,155,809,197"/>
+<area shape="poly" id="edge8_Node000002_Node000008" title=" " alt="" coords="427,105,612,150,607,151,427,110"/>
+<area shape="rect" id="Node000009" href="$_macro_define_8h.html" title="マクロ定義です。" alt="" coords="290,163,494,189"/>
+<area shape="poly" id="edge9_Node000002_Node000009" title=" " alt="" coords="378,105,389,149,384,147,375,110"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="518,163,589,189"/>
+<area shape="poly" id="edge10_Node000002_Node000010" title=" " alt="" coords="402,105,515,156,509,157,402,110"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="98,320,172,347"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="180,271,155,309,151,305,176,274"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="196,320,279,347"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="197,270,223,308,218,307,195,275"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="134,187,170,233,165,234,132,192"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="21,245,73,272"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="110,192,71,236,67,232,112,188"/>
+<area shape="poly" id="edge13_Node000011_Node000003" title=" " alt="" coords="80,109,48,128,33,141,21,156,14,176,21,196,49,222,85,240,80,243,46,226,17,199,9,176,17,153,29,137,45,123,83,105"/>
+<area shape="poly" id="edge14_Node000011_Node000006" title=" " alt="" coords="124,105,126,148,120,147,122,110"/>
+</map>

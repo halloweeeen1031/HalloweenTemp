@@ -1,0 +1,262 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Halloween: Halloween/Math/FrameTime.hpp ソースファイル</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Halloween<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Halloween フレームワーク</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="検索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_frame_time_8hpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">FrameTime.hpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_frame_time_8hpp.html">[詳解]</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment">// math</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="_frame_time_8h.html">Halloween/Math/FrameTime.h</a>&quot;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment">// std</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;cassert&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacehalloween_1_1math.html">halloween::math</a> {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00022" data-start="{" data-end="}">
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_frame_time.html#abfd76dc727de9c7d62e07d28e441a856">   22</a></span><span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#a3238a3a46c5997296770cef0cabec8c3">FrameTime&lt;T&gt;::FrameTime</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structhalloween_1_1math_1_1_second_unit_tag.html">SecondUnitTag</a>, <span class="keyword">const</span> <a class="code hl_typedef" href="classhalloween_1_1math_1_1_frame_time.html#abc9769ce78d12a63794996a45ed56001">ValueType</a> sec) noexcept</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    : mValue{sec}</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>{</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>}</div>
+</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">int</span>egral U&gt;</div>
+<div class="foldopen" id="foldopen00029" data-start="{" data-end="}">
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_frame_time.html#a2989e606f00c2362627b5d7f14ff338f">   29</a></span><span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#a3238a3a46c5997296770cef0cabec8c3">FrameTime&lt;T&gt;::FrameTime</a>(<span class="keyword">const</span> U fps) noexcept</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    : mValue{<a class="code hl_variable" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne&lt;ValueType&gt;</a> / <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="classhalloween_1_1math_1_1_frame_time.html#abc9769ce78d12a63794996a45ed56001">ValueType</a><span class="keyword">&gt;</span>(fps)}</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>{</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    assert(fps &gt; 0);</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>}</div>
+</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00040" data-start="{" data-end="}">
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_frame_time.html#abb3731876792833506953824766c3672">   40</a></span><span class="keyword">constexpr</span> <a class="code hl_typedef" href="classhalloween_1_1math_1_1_frame_time.html#abc9769ce78d12a63794996a45ed56001">FrameTime&lt;T&gt;::ValueType</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#abb3731876792833506953824766c3672">FrameTime&lt;T&gt;::seconds</a>() const noexcept</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>{</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keywordflow">return</span> mValue;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>}</div>
+</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00050" data-start="{" data-end="}">
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_frame_time.html#aedf6f8e7060d64443f0e135b0ed854f7">   50</a></span><span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#a3238a3a46c5997296770cef0cabec8c3">FrameTime&lt;T&gt;</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#aedf6f8e7060d64443f0e135b0ed854f7">FrameTime&lt;T&gt;::operator+</a>() const noexcept</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>{</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keywordflow">return</span> (*<span class="keyword">this</span>);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>}</div>
+</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00056" data-start="{" data-end="}">
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_frame_time.html#a1c8815cf3913491693553dde5d59d289">   56</a></span><span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#a3238a3a46c5997296770cef0cabec8c3">FrameTime&lt;T&gt;</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#a1c8815cf3913491693553dde5d59d289">FrameTime&lt;T&gt;::operator-</a>() const noexcept</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>{</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keywordflow">return</span> Self(<a class="code hl_variable" href="group___math_tags.html#ga6df409b15a9d4b76028e6cdf61332f3c">cSecondUnit</a>, -mValue);</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>}</div>
+</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00066" data-start="{" data-end="}">
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_frame_time.html#a17d8f5b6392e666b4c928eb437f12b6d">   66</a></span><span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#a3238a3a46c5997296770cef0cabec8c3">FrameTime&lt;T&gt;</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#aedf6f8e7060d64443f0e135b0ed854f7">FrameTime&lt;T&gt;::operator+</a>(<span class="keyword">const</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a> t) <span class="keyword">const</span> <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>{</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    Self tmp = (*this);</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    {</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        tmp += t;</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    }</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    <span class="keywordflow">return</span> tmp;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>}</div>
+</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00076" data-start="{" data-end="}">
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_frame_time.html#a565c12dc92d54d396f6a7a874c20076b">   76</a></span><span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#a3238a3a46c5997296770cef0cabec8c3">FrameTime&lt;T&gt;</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#a1c8815cf3913491693553dde5d59d289">FrameTime&lt;T&gt;::operator-</a>(<span class="keyword">const</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a> t) <span class="keyword">const</span> <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>{</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    Self tmp = (*this);</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    {</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>        tmp -= t;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    }</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    <span class="keywordflow">return</span> tmp;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>}</div>
+</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00086" data-start="{" data-end="}">
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_frame_time.html#a554a43efd28f60bd67979f281d738d9b">   86</a></span><span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#a3238a3a46c5997296770cef0cabec8c3">FrameTime&lt;T&gt;</a>&amp; <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#a554a43efd28f60bd67979f281d738d9b">FrameTime&lt;T&gt;::operator+=</a>(<span class="keyword">const</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a> t) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>{</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    mValue += t.mValue;</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span> </div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>    <span class="keywordflow">return</span> (*<span class="keyword">this</span>);</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>}</div>
+</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="foldopen" id="foldopen00094" data-start="{" data-end="}">
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_frame_time.html#a75b0e256ea888605a52db040841e6ef4">   94</a></span><span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#a3238a3a46c5997296770cef0cabec8c3">FrameTime&lt;T&gt;</a>&amp; <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#a75b0e256ea888605a52db040841e6ef4">FrameTime&lt;T&gt;::operator-=</a>(<span class="keyword">const</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#a3238a3a46c5997296770cef0cabec8c3">FrameTime</a> t) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>{</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    mValue -= t.mValue;</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span> </div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    <span class="keywordflow">return</span> (*<span class="keyword">this</span>);</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>}</div>
+</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">float</span>ing_po<span class="keywordtype">int</span> T&gt;</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span><span class="keyword">template</span>&lt;std::<span class="keywordtype">int</span>egral U&gt;</div>
+<div class="foldopen" id="foldopen00107" data-start="{" data-end="}">
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno"><a class="line" href="classhalloween_1_1math_1_1_frame_time.html#a5465483538e9d9b480f42ae44df18380">  107</a></span><span class="keyword">constexpr</span> <a class="code hl_typedef" href="classhalloween_1_1math_1_1_frame_time.html#abc9769ce78d12a63794996a45ed56001">FrameTime&lt;T&gt;::ValueType</a> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#a5465483538e9d9b480f42ae44df18380">FrameTime&lt;T&gt;::operator*</a>(<span class="keyword">const</span> <a class="code hl_class" href="classhalloween_1_1math_1_1_frame.html">Frame&lt;U&gt;</a> f) <span class="keyword">const</span> <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>{</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>    <span class="comment">// NOTE() 1 F あたりの秒数 * フレーム数</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="classhalloween_1_1math_1_1_frame_time.html#abb3731876792833506953824766c3672">seconds</a>() * <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="classhalloween_1_1math_1_1_frame_time.html#abc9769ce78d12a63794996a45ed56001">ValueType</a><span class="keyword">&gt;</span>(f.value());</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>}</div>
+</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>} <span class="comment">// namespace halloween::math</span></div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="ttc" id="a_frame_time_8h_html"><div class="ttname"><a href="_frame_time_8h.html">FrameTime.h</a></div><div class="ttdoc">フレーム時間を表すクラスです。</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_frame_html"><div class="ttname"><a href="classhalloween_1_1math_1_1_frame.html">halloween::math::Frame</a></div><div class="ttdoc">フレーム数を表します。</div><div class="ttdef"><b>Definition</b> Frame.h:32</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_frame_time_html_a1c8815cf3913491693553dde5d59d289"><div class="ttname"><a href="classhalloween_1_1math_1_1_frame_time.html#a1c8815cf3913491693553dde5d59d289">halloween::math::FrameTime::operator-</a></div><div class="ttdeci">constexpr FrameTime operator-() const noexcept</div><div class="ttdoc">&#39;-&#39; 単項演算子です。</div><div class="ttdef"><b>Definition</b> FrameTime.hpp:56</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_frame_time_html_a3238a3a46c5997296770cef0cabec8c3"><div class="ttname"><a href="classhalloween_1_1math_1_1_frame_time.html#a3238a3a46c5997296770cef0cabec8c3">halloween::math::FrameTime::FrameTime</a></div><div class="ttdeci">constexpr FrameTime() noexcept=default</div><div class="ttdoc">コンストラクタです。</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_frame_time_html_a5465483538e9d9b480f42ae44df18380"><div class="ttname"><a href="classhalloween_1_1math_1_1_frame_time.html#a5465483538e9d9b480f42ae44df18380">halloween::math::FrameTime::operator*</a></div><div class="ttdeci">constexpr ValueType operator*(Frame&lt; U &gt; f) const noexcept</div><div class="ttdoc">&#39;*&#39; 演算子です。</div><div class="ttdef"><b>Definition</b> FrameTime.hpp:107</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_frame_time_html_a554a43efd28f60bd67979f281d738d9b"><div class="ttname"><a href="classhalloween_1_1math_1_1_frame_time.html#a554a43efd28f60bd67979f281d738d9b">halloween::math::FrameTime::operator+=</a></div><div class="ttdeci">constexpr FrameTime &amp; operator+=(FrameTime t) noexcept</div><div class="ttdoc">&#39;+=&#39; 演算子です。</div><div class="ttdef"><b>Definition</b> FrameTime.hpp:86</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_frame_time_html_a75b0e256ea888605a52db040841e6ef4"><div class="ttname"><a href="classhalloween_1_1math_1_1_frame_time.html#a75b0e256ea888605a52db040841e6ef4">halloween::math::FrameTime::operator-=</a></div><div class="ttdeci">constexpr FrameTime &amp; operator-=(FrameTime t) noexcept</div><div class="ttdoc">&#39;-=&#39; 演算子です。</div><div class="ttdef"><b>Definition</b> FrameTime.hpp:94</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_frame_time_html_abb3731876792833506953824766c3672"><div class="ttname"><a href="classhalloween_1_1math_1_1_frame_time.html#abb3731876792833506953824766c3672">halloween::math::FrameTime::seconds</a></div><div class="ttdeci">constexpr ValueType seconds() const noexcept</div><div class="ttdoc">1 フレームあたりの時間です。</div><div class="ttdef"><b>Definition</b> FrameTime.hpp:40</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_frame_time_html_abc9769ce78d12a63794996a45ed56001"><div class="ttname"><a href="classhalloween_1_1math_1_1_frame_time.html#abc9769ce78d12a63794996a45ed56001">halloween::math::FrameTime::ValueType</a></div><div class="ttdeci">T ValueType</div><div class="ttdoc">値の型です。</div><div class="ttdef"><b>Definition</b> FrameTime.h:44</div></div>
+<div class="ttc" id="aclasshalloween_1_1math_1_1_frame_time_html_aedf6f8e7060d64443f0e135b0ed854f7"><div class="ttname"><a href="classhalloween_1_1math_1_1_frame_time.html#aedf6f8e7060d64443f0e135b0ed854f7">halloween::math::FrameTime::operator+</a></div><div class="ttdeci">constexpr FrameTime operator+() const noexcept</div><div class="ttdoc">&#39;+&#39; 単項演算子です。</div><div class="ttdef"><b>Definition</b> FrameTime.hpp:50</div></div>
+<div class="ttc" id="agroup___math_tags_html_ga6df409b15a9d4b76028e6cdf61332f3c"><div class="ttname"><a href="group___math_tags.html#ga6df409b15a9d4b76028e6cdf61332f3c">halloween::math::cSecondUnit</a></div><div class="ttdeci">constexpr SecondUnitTag cSecondUnit</div><div class="ttdef"><b>Definition</b> TimeUnitTag.h:61</div></div>
+<div class="ttc" id="agroup___math_units_html_ga63f7097eb3e955e45dbca8037a4e1a1a"><div class="ttname"><a href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">halloween::math::cOne</a></div><div class="ttdeci">constexpr T cOne</div><div class="ttdoc">単位値です。</div><div class="ttdef"><b>Definition</b> Constant.h:26</div></div>
+<div class="ttc" id="anamespacehalloween_1_1math_html"><div class="ttname"><a href="namespacehalloween_1_1math.html">halloween::math</a></div><div class="ttdef"><b>Definition</b> Concept.h:13</div></div>
+<div class="ttc" id="astructhalloween_1_1math_1_1_second_unit_tag_html"><div class="ttname"><a href="structhalloween_1_1math_1_1_second_unit_tag.html">halloween::math::SecondUnitTag</a></div><div class="ttdoc">秒の単位を表すタグです。</div><div class="ttdef"><b>Definition</b> TimeUnitTag.h:21</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_413dbd5065206810beec7458801e0c9e.html">Halloween</a></li><li class="navelem"><a href="dir_d72790939244acaaf199e65f1e15b1a8.html">Math</a></li><li class="navelem"><a href="_frame_time_8hpp.html">FrameTime.hpp</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+</body>
+</html>

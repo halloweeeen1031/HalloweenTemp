@@ -27,9 +27,11 @@ var searchData=
   ['matrix4x4f_24',['Matrix4x4f',['../namespacehalloween_1_1math.html#a7f2c4b28062fced67002b653f11cbd74',1,'halloween::math']]],
   ['matrix4x4ld_25',['Matrix4x4ld',['../namespacehalloween_1_1math.html#a75cd49a377675c2327cd37983f2edb34',1,'halloween::math']]],
   ['matrixtype_26',['MatrixType',['../classhalloween_1_1math_1_1_transform.html#abbd4d9f5781b77408dbf9a1c906e3068',1,'halloween::math::Transform']]],
-  ['meterunittag_27',['MeterUnitTag',['../structhalloween_1_1math_1_1_meter_unit_tag.html',1,'halloween::math::MeterUnitTag'],['../structhalloween_1_1math_1_1_meter_unit_tag.html#a7b3d2b416e842079170c218e60bdc972',1,'halloween::math::MeterUnitTag::MeterUnitTag()']]],
-  ['microseconds_28',['microSeconds',['../classhalloween_1_1math_1_1_delta_time.html#af6581fb8d61b0ec9b448488144cdb7aa',1,'halloween::math::DeltaTime']]],
+  ['meterpersecondunittag_27',['MeterPerSecondUnitTag',['../structhalloween_1_1math_1_1_meter_per_second_unit_tag.html',1,'halloween::math::MeterPerSecondUnitTag'],['../structhalloween_1_1math_1_1_meter_per_second_unit_tag.html#a79244fe76463aa4464f4351dd9c07c38',1,'halloween::math::MeterPerSecondUnitTag::MeterPerSecondUnitTag()']]],
+  ['meterunittag_28',['MeterUnitTag',['../structhalloween_1_1math_1_1_meter_unit_tag.html',1,'halloween::math::MeterUnitTag'],['../structhalloween_1_1math_1_1_meter_unit_tag.html#a7b3d2b416e842079170c218e60bdc972',1,'halloween::math::MeterUnitTag::MeterUnitTag()']]],
   ['microsecondunittag_29',['MicroSecondUnitTag',['../structhalloween_1_1math_1_1_micro_second_unit_tag.html',1,'halloween::math::MicroSecondUnitTag'],['../structhalloween_1_1math_1_1_micro_second_unit_tag.html#a89ba5c9a88e59c4c49f497b5cc9630b8',1,'halloween::math::MicroSecondUnitTag::MicroSecondUnitTag()']]],
-  ['milliseconds_30',['milliSeconds',['../classhalloween_1_1math_1_1_delta_time.html#acc60f1badde044aa65a85b65091c71eb',1,'halloween::math::DeltaTime']]],
-  ['millisecondunittag_31',['MilliSecondUnitTag',['../structhalloween_1_1math_1_1_milli_second_unit_tag.html',1,'halloween::math::MilliSecondUnitTag'],['../structhalloween_1_1math_1_1_milli_second_unit_tag.html#a879787fcf49bcae8fe8b822ceaae4925',1,'halloween::math::MilliSecondUnitTag::MilliSecondUnitTag()']]]
+  ['millisecondunittag_30',['MilliSecondUnitTag',['../structhalloween_1_1math_1_1_milli_second_unit_tag.html',1,'halloween::math::MilliSecondUnitTag'],['../structhalloween_1_1math_1_1_milli_second_unit_tag.html#a879787fcf49bcae8fe8b822ceaae4925',1,'halloween::math::MilliSecondUnitTag::MilliSecondUnitTag()']]],
+  ['mpf_31',['mpf',['../classhalloween_1_1math_1_1_speed.html#a47be929ecdf77d7fa231959a00b2e539',1,'halloween::math::Speed']]],
+  ['mps_32',['mps',['../classhalloween_1_1math_1_1_speed.html#a64d5e66348bcd8b0afea18bd3ef1ac8d',1,'halloween::math::Speed']]],
+  ['ms_33',['ms',['../classhalloween_1_1math_1_1_delta_time.html#af411ad1636eeb9708389f2bc2883d5d1',1,'halloween::math::DeltaTime']]]
 ];

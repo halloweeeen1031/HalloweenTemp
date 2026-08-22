@@ -1,0 +1,64 @@
+\doxysection{Halloween/\+\+Math/\+\+Time\+Constant.h ファイル}
+\hypertarget{_time_constant_8h}{}\label{_time_constant_8h}\index{Halloween/Math/TimeConstant.h@{Halloween/Math/TimeConstant.h}}
+
+
+時間に関する定数定義です。  
+
+
+{\ttfamily \+\#include "{}Halloween/\+\+Math/\+\+Concept.\+h"{}}\newline
+{\ttfamily \+\#include "{}Halloween/\+\+Math/\+\+Constant.\+h"{}}\newline
+Time\+Constant.\+h の依存先関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=313pt]{_time_constant_8h__incl}
+\end{center}
+\end{figure}
+被依存関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=245pt]{_time_constant_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{名前空間}
+\begin{DoxyCompactItemize}
+\item 
+namespace \doxymbox{\hyperlink{namespacehalloween}{halloween}}
+\item 
+namespace \doxymbox{\hyperlink{namespacehalloween_1_1math}{halloween::\+math}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{変数}
+\begin{DoxyCompactItemize}
+\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_gafba330501ec0ed5e4c2b68e1991d9877}{halloween::\+math::\+c\+Hour\+To\+Second}} = static\+\_\+cast$<$T$>$(60 \texorpdfstring{$\ast$}{*} 60)
+\begin{DoxyCompactList}\small\item\em 時間 -\/\texorpdfstring{$>$}{>} 秒に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_ga747d9145fbad4711effaab449a3b3eda}{halloween::\+math::\+c\+Minute\+To\+Second}} = static\+\_\+cast$<$T$>$(60)
+\begin{DoxyCompactList}\small\item\em 分 -\/\texorpdfstring{$>$}{>} 秒に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_gaf1b153de4f3134f56520783b95545ce6}{halloween::\+math::\+c\+Second\+To\+Milli\+Second}} = static\+\_\+cast$<$T$>$(1\textquotesingle{}000)
+\begin{DoxyCompactList}\small\item\em 秒 -\/\texorpdfstring{$>$}{>} ミリ秒に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_gabaeb1e817ede822245573ff34f70479b}{halloween::\+math::\+c\+Second\+To\+Micro\+Second}} = static\+\_\+cast$<$T$>$(1\textquotesingle{}000\textquotesingle{}000)
+\begin{DoxyCompactList}\small\item\em 秒 -\/\texorpdfstring{$>$}{>} マイクロ秒に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_ga52b1359fc1841d6acf76e1864a90a6ed}{halloween::\+math::\+c\+Second\+To\+Nano\+Second}} = static\+\_\+cast$<$T$>$(1\textquotesingle{}000\textquotesingle{}000\textquotesingle{}000)
+\begin{DoxyCompactList}\small\item\em 秒 -\/\texorpdfstring{$>$}{>} ナノ秒に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_ga0bb0fe4d445c5317977e8fbe1f8baba3}{halloween::\+math::\+c\+Milli\+Second\+To\+Second}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_gaf1b153de4f3134f56520783b95545ce6}{c\+Second\+To\+Milli\+Second}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em ミリ秒 -\/\texorpdfstring{$>$}{>} 秒に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_ga63461a73ecf0954653a18710c030c56e}{halloween::\+math::\+c\+Micro\+Second\+To\+Second}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_gabaeb1e817ede822245573ff34f70479b}{c\+Second\+To\+Micro\+Second}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em マイクロ秒 -\/\texorpdfstring{$>$}{>} 秒に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_ga3bb6cd5e66b134aacfa8040cc882494d}{halloween::\+math::\+c\+Nano\+Second\+To\+Second}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_ga52b1359fc1841d6acf76e1864a90a6ed}{c\+Second\+To\+Nano\+Second}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em ナノ秒 -\/\texorpdfstring{$>$}{>} 秒に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_gada692c0807ab64bc540aa512c4a5b9da}{halloween::\+math::\+c\+Second\+To\+Hour}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_gafba330501ec0ed5e4c2b68e1991d9877}{c\+Hour\+To\+Second}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em 秒 -\/\texorpdfstring{$>$}{>} 時間に変換するための係数です。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$std::\+floating\+\_\+point T$>$ }\\constexpr T \doxymbox{\hyperlink{group___math_time_ga8f20e8cf3900cacaba6464d082a1e719}{halloween::\+math::\+c\+Second\+To\+Minute}} = \doxymbox{\hyperlink{group___math_units_ga63f7097eb3e955e45dbca8037a4e1a1a}{c\+One}}$<$T$>$ /\+ \doxymbox{\hyperlink{group___math_time_ga747d9145fbad4711effaab449a3b3eda}{c\+Minute\+To\+Second}}$<$T$>$
+\begin{DoxyCompactList}\small\item\em 秒 -\/\texorpdfstring{$>$}{>} 分に変換するための係数です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+時間に関する定数定義です。 
+
+\begin{DoxyAuthor}{著者}
+Halloween 
+\end{DoxyAuthor}
+\begin{DoxyCopyright}{著作権所有}
+(C) Halloween 
+\end{DoxyCopyright}

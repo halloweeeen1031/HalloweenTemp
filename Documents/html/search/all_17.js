@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['タグ_0',['タグ',['../group___math_tags.html',1,'']]]
+  ['コンセプト_0',['コンセプト',['../group___math_concepts.html',1,'']]]
 ];

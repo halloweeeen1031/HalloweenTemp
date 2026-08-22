@@ -1,0 +1,196 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Halloween: Halloween/Math/TimeConstant.h ファイル</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Halloween<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Halloween フレームワーク</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="検索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_time_constant_8h.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#namespaces">名前空間</a> &#124;
+<a href="#var-members">変数</a>  </div>
+  <div class="headertitle"><div class="title">TimeConstant.h ファイル</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>時間に関する定数定義です。  
+<a href="#details">[詳解]</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="_concept_8h_source.html">Halloween/Math/Concept.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="_constant_8h_source.html">Halloween/Math/Constant.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+TimeConstant.h の依存先関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="_time_constant_8h__incl.svg" width="322" height="262"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+被依存関係図:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="_time_constant_8h__dep__incl.svg" width="231" height="112"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="_time_constant_8h_source.html">[ソースコード]</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+名前空間</h2></td></tr>
+<tr class="memitem:halloween" id="r_halloween"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacehalloween.html">halloween</a></td></tr>
+<tr class="memitem:halloween_3A_3Amath" id="r_halloween_3A_3Amath"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacehalloween_1_1math.html">halloween::math</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+変数</h2></td></tr>
+<tr class="memitem:gafba330501ec0ed5e4c2b68e1991d9877" id="r_gafba330501ec0ed5e4c2b68e1991d9877"><td class="memTemplParams" colspan="2">template&lt;std::floating_point T&gt; </td></tr>
+<tr class="memitem:gafba330501ec0ed5e4c2b68e1991d9877 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_time.html#gafba330501ec0ed5e4c2b68e1991d9877">halloween::math::cHourToSecond</a> = static_cast&lt;T&gt;(60 * 60)</td></tr>
+<tr class="memdesc:gafba330501ec0ed5e4c2b68e1991d9877"><td class="mdescLeft">&#160;</td><td class="mdescRight">時間 -&gt; 秒に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:ga747d9145fbad4711effaab449a3b3eda" id="r_ga747d9145fbad4711effaab449a3b3eda"><td class="memTemplParams" colspan="2">template&lt;std::floating_point T&gt; </td></tr>
+<tr class="memitem:ga747d9145fbad4711effaab449a3b3eda template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_time.html#ga747d9145fbad4711effaab449a3b3eda">halloween::math::cMinuteToSecond</a> = static_cast&lt;T&gt;(60)</td></tr>
+<tr class="memdesc:ga747d9145fbad4711effaab449a3b3eda"><td class="mdescLeft">&#160;</td><td class="mdescRight">分 -&gt; 秒に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:gaf1b153de4f3134f56520783b95545ce6" id="r_gaf1b153de4f3134f56520783b95545ce6"><td class="memTemplParams" colspan="2">template&lt;std::floating_point T&gt; </td></tr>
+<tr class="memitem:gaf1b153de4f3134f56520783b95545ce6 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_time.html#gaf1b153de4f3134f56520783b95545ce6">halloween::math::cSecondToMilliSecond</a> = static_cast&lt;T&gt;(1'000)</td></tr>
+<tr class="memdesc:gaf1b153de4f3134f56520783b95545ce6"><td class="mdescLeft">&#160;</td><td class="mdescRight">秒 -&gt; ミリ秒に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:gabaeb1e817ede822245573ff34f70479b" id="r_gabaeb1e817ede822245573ff34f70479b"><td class="memTemplParams" colspan="2">template&lt;std::floating_point T&gt; </td></tr>
+<tr class="memitem:gabaeb1e817ede822245573ff34f70479b template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_time.html#gabaeb1e817ede822245573ff34f70479b">halloween::math::cSecondToMicroSecond</a> = static_cast&lt;T&gt;(1'000'000)</td></tr>
+<tr class="memdesc:gabaeb1e817ede822245573ff34f70479b"><td class="mdescLeft">&#160;</td><td class="mdescRight">秒 -&gt; マイクロ秒に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:ga52b1359fc1841d6acf76e1864a90a6ed" id="r_ga52b1359fc1841d6acf76e1864a90a6ed"><td class="memTemplParams" colspan="2">template&lt;std::floating_point T&gt; </td></tr>
+<tr class="memitem:ga52b1359fc1841d6acf76e1864a90a6ed template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_time.html#ga52b1359fc1841d6acf76e1864a90a6ed">halloween::math::cSecondToNanoSecond</a> = static_cast&lt;T&gt;(1'000'000'000)</td></tr>
+<tr class="memdesc:ga52b1359fc1841d6acf76e1864a90a6ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">秒 -&gt; ナノ秒に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:ga0bb0fe4d445c5317977e8fbe1f8baba3" id="r_ga0bb0fe4d445c5317977e8fbe1f8baba3"><td class="memTemplParams" colspan="2">template&lt;std::floating_point T&gt; </td></tr>
+<tr class="memitem:ga0bb0fe4d445c5317977e8fbe1f8baba3 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_time.html#ga0bb0fe4d445c5317977e8fbe1f8baba3">halloween::math::cMilliSecondToSecond</a> = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="group___math_time.html#gaf1b153de4f3134f56520783b95545ce6">cSecondToMilliSecond</a>&lt;T&gt;</td></tr>
+<tr class="memdesc:ga0bb0fe4d445c5317977e8fbe1f8baba3"><td class="mdescLeft">&#160;</td><td class="mdescRight">ミリ秒 -&gt; 秒に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:ga63461a73ecf0954653a18710c030c56e" id="r_ga63461a73ecf0954653a18710c030c56e"><td class="memTemplParams" colspan="2">template&lt;std::floating_point T&gt; </td></tr>
+<tr class="memitem:ga63461a73ecf0954653a18710c030c56e template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_time.html#ga63461a73ecf0954653a18710c030c56e">halloween::math::cMicroSecondToSecond</a> = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="group___math_time.html#gabaeb1e817ede822245573ff34f70479b">cSecondToMicroSecond</a>&lt;T&gt;</td></tr>
+<tr class="memdesc:ga63461a73ecf0954653a18710c030c56e"><td class="mdescLeft">&#160;</td><td class="mdescRight">マイクロ秒 -&gt; 秒に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:ga3bb6cd5e66b134aacfa8040cc882494d" id="r_ga3bb6cd5e66b134aacfa8040cc882494d"><td class="memTemplParams" colspan="2">template&lt;std::floating_point T&gt; </td></tr>
+<tr class="memitem:ga3bb6cd5e66b134aacfa8040cc882494d template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_time.html#ga3bb6cd5e66b134aacfa8040cc882494d">halloween::math::cNanoSecondToSecond</a> = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="group___math_time.html#ga52b1359fc1841d6acf76e1864a90a6ed">cSecondToNanoSecond</a>&lt;T&gt;</td></tr>
+<tr class="memdesc:ga3bb6cd5e66b134aacfa8040cc882494d"><td class="mdescLeft">&#160;</td><td class="mdescRight">ナノ秒 -&gt; 秒に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:gada692c0807ab64bc540aa512c4a5b9da" id="r_gada692c0807ab64bc540aa512c4a5b9da"><td class="memTemplParams" colspan="2">template&lt;std::floating_point T&gt; </td></tr>
+<tr class="memitem:gada692c0807ab64bc540aa512c4a5b9da template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_time.html#gada692c0807ab64bc540aa512c4a5b9da">halloween::math::cSecondToHour</a> = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="group___math_time.html#gafba330501ec0ed5e4c2b68e1991d9877">cHourToSecond</a>&lt;T&gt;</td></tr>
+<tr class="memdesc:gada692c0807ab64bc540aa512c4a5b9da"><td class="mdescLeft">&#160;</td><td class="mdescRight">秒 -&gt; 時間に変換するための係数です。  <br /></td></tr>
+<tr class="memitem:ga8f20e8cf3900cacaba6464d082a1e719" id="r_ga8f20e8cf3900cacaba6464d082a1e719"><td class="memTemplParams" colspan="2">template&lt;std::floating_point T&gt; </td></tr>
+<tr class="memitem:ga8f20e8cf3900cacaba6464d082a1e719 template"><td class="memItemLeft">constexpr T&#160;</td><td class="memItemRight"><a class="el" href="group___math_time.html#ga8f20e8cf3900cacaba6464d082a1e719">halloween::math::cSecondToMinute</a> = <a class="el" href="group___math_units.html#ga63f7097eb3e955e45dbca8037a4e1a1a">cOne</a>&lt;T&gt; / <a class="el" href="group___math_time.html#ga747d9145fbad4711effaab449a3b3eda">cMinuteToSecond</a>&lt;T&gt;</td></tr>
+<tr class="memdesc:ga8f20e8cf3900cacaba6464d082a1e719"><td class="mdescLeft">&#160;</td><td class="mdescRight">秒 -&gt; 分に変換するための係数です。  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
+<div class="textblock"><p>時間に関する定数定義です。 </p>
+<dl class="section author"><dt>著者</dt><dd>Halloween </dd></dl>
+<dl class="section copyright"><dt>著作権所有</dt><dd>(C) Halloween </dd></dl>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_413dbd5065206810beec7458801e0c9e.html">Halloween</a></li><li class="navelem"><a href="dir_d72790939244acaaf199e65f1e15b1a8.html">Math</a></li><li class="navelem"><a href="_time_constant_8h.html">TimeConstant.h</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+</body>
+</html>

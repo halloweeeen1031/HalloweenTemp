@@ -1,7 +1,7 @@
 var _time_unit_tag_8h =
 [
-    [ "halloween::math::cMicroSecondUnitTag", "group___math_tags.html#gaaee08061fc75b465eca589612c74df83", null ],
-    [ "halloween::math::cMilliSecondUnitTag", "group___math_tags.html#ga2637ab92d27791929f513fd0f94044b3", null ],
-    [ "halloween::math::cNanoSecondUnitTag", "group___math_tags.html#gaa5cf4a1770e8ce646246669d0647f2ba", null ],
-    [ "halloween::math::cSecondUnitTag", "group___math_tags.html#ga0ad25df8a9bdca65cb61d1bb09d798c5", null ]
+    [ "halloween::math::cMicroSecondUnit", "group___math_tags.html#ga255ff606875ce24c7b5fdd7a4974f606", null ],
+    [ "halloween::math::cMilliSecondUnit", "group___math_tags.html#ga73b64511e0e8a6ad598979bffc9078e4", null ],
+    [ "halloween::math::cNanoSecondUnit", "group___math_tags.html#ga65b150e619e2da8d373327726f2c0820", null ],
+    [ "halloween::math::cSecondUnit", "group___math_tags.html#ga6df409b15a9d4b76028e6cdf61332f3c", null ]
 ];
