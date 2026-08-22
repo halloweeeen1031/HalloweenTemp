@@ -13,9 +13,9 @@ var searchData=
   ['speed_3c_20float_20_3e_10',['Speed&lt; float &gt;',['../classhalloween_1_1math_1_1_speed.html',1,'halloween::math']]],
   ['speed_3c_20long_20double_20_3e_11',['Speed&lt; long double &gt;',['../classhalloween_1_1math_1_1_speed.html',1,'halloween::math']]],
   ['speedconstant_2eh_12',['SpeedConstant.h',['../_speed_constant_8h.html',1,'']]],
-  ['speedd_13',['Speedd',['../namespacehalloween_1_1math.html#a578ebfa9356d5b92dd5d021326531b71',1,'halloween::math']]],
-  ['speedf_14',['Speedf',['../namespacehalloween_1_1math.html#a1c9764021b9ed55dd46f1f7fc566761f',1,'halloween::math']]],
-  ['speedld_15',['Speedld',['../namespacehalloween_1_1math.html#a8c57cb1778a132c34b1e7fb7d3ca78c9',1,'halloween::math']]],
+  ['speedd_13',['Speedd',['../group___math_motion.html#ga578ebfa9356d5b92dd5d021326531b71',1,'halloween::math']]],
+  ['speedf_14',['Speedf',['../group___math_motion.html#ga1c9764021b9ed55dd46f1f7fc566761f',1,'halloween::math']]],
+  ['speedld_15',['Speedld',['../group___math_motion.html#ga8c57cb1778a132c34b1e7fb7d3ca78c9',1,'halloween::math']]],
   ['speedunittag_2eh_16',['SpeedUnitTag.h',['../_speed_unit_tag_8h.html',1,'']]],
   ['sub_17',['sub',['../classhalloween_1_1math_1_1_frame_counter.html#ab26afe7beded125542c4a1890225c566',1,'halloween::math::FrameCounter']]]
 ];
