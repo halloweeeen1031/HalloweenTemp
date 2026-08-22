@@ -44,7 +44,7 @@ public:
     using ValueType = T;
 
 public:
-    inline constexpr ValueType cBaseFPS = static_cast<ValueType>(60); //!< ベースの FPS です。
+    static inline constexpr ValueType cBaseFPS = static_cast<ValueType>(60); //!< ベースの FPS です。
 
 public:
     /*!
