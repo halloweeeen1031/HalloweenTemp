@@ -22,49 +22,49 @@ public:
     TEST_METHOD(SecondsConstructor_And_Getters)
     {
         DeltaTimef dt{0.5f};
-        Assert::AreEqual(0.5f, dt.seconds(), 1e-6f);
-        Assert::AreEqual(500.f, dt.milliSeconds(), 1e-6f);
-        Assert::AreEqual(500'000.f, dt.microSeconds(), 1e-3f);
-        Assert::AreEqual(500'000'000.f, dt.nanoSeconds(), 1.f);
+        Assert::AreEqual(0.5f, dt.s(), 1e-6f);
+        Assert::AreEqual(500.f, dt.ms(), 1e-6f);
+        Assert::AreEqual(500'000.f, dt.us(), 1e-3f);
+        Assert::AreEqual(500'000'000.f, dt.ns(), 1.f);
     }
 
     TEST_METHOD(ZeroSeconds)
     {
         DeltaTimef dt{0.0f};
-        Assert::AreEqual(0.f, dt.seconds(), 1e-6f);
-        Assert::AreEqual(0.f, dt.milliSeconds(), 1e-6f);
-        Assert::AreEqual(0.f, dt.microSeconds(), 1e-6f);
-        Assert::AreEqual(0.f, dt.nanoSeconds(), 1e-6f);
+        Assert::AreEqual(0.f, dt.s(), 1e-6f);
+        Assert::AreEqual(0.f, dt.ms(), 1e-6f);
+        Assert::AreEqual(0.f, dt.us(), 1e-6f);
+        Assert::AreEqual(0.f, dt.ns(), 1e-6f);
     }
 
     TEST_METHOD(Precision_WithDouble)
     {
         DeltaTimed dt{0.000123456};
-        Assert::AreEqual(0.000123456, dt.seconds(), 1e-12);
-        Assert::AreEqual(0.123456, dt.milliSeconds(), 1e-9);
-        Assert::AreEqual(123.456, dt.microSeconds(), 1e-6);
-        Assert::AreEqual(123456.0, dt.nanoSeconds(), 1e-3);
+        Assert::AreEqual(0.000123456, dt.s(), 1e-12);
+        Assert::AreEqual(0.123456, dt.ms(), 1e-9);
+        Assert::AreEqual(123.456, dt.us(), 1e-6);
+        Assert::AreEqual(123456.0, dt.ns(), 1e-3);
     }
 
     TEST_METHOD(Constructor_From_MilliSeconds_Tag)
     {
         DeltaTimef dt{cMilliSecondUnit, 1000, 1500};
-        Assert::AreEqual(0.5f, dt.seconds(), 1e-6f);
-        Assert::AreEqual(500.f, dt.milliSeconds(), 1e-6f);
+        Assert::AreEqual(0.5f, dt.s(), 1e-6f);
+        Assert::AreEqual(500.f, dt.ms(), 1e-6f);
     }
 
     TEST_METHOD(Constructor_From_MicroSeconds_Tag)
     {
         DeltaTimef dt{cMicroSecondUnit, 1'000'000, 1'500'000};
-        Assert::AreEqual(0.5f, dt.seconds(), 1e-9f);
-        Assert::AreEqual(500'000.f, dt.microSeconds(), 1e-3f);
+        Assert::AreEqual(0.5f, dt.s(), 1e-9f);
+        Assert::AreEqual(500'000.f, dt.us(), 1e-3f);
     }
 
     TEST_METHOD(Constructor_From_NanoSeconds_Tag)
     {
         DeltaTimef dt{cNanoSecondUnit, 1'000'000'000LL, 1'500'000'000LL};
-        Assert::AreEqual(0.5f, dt.seconds(), 1e-9f);
-        Assert::AreEqual(500'000'000.f, dt.nanoSeconds(), 1e-3f);
+        Assert::AreEqual(0.5f, dt.s(), 1e-9f);
+        Assert::AreEqual(500'000'000.f, dt.ns(), 1e-3f);
     }
 
     TEST_METHOD(Constructor_From_FrameTime)
@@ -72,8 +72,8 @@ public:
         FrameTimef prev{cSecondUnit, 1.0f};
         FrameTimef curr{cSecondUnit, 1.5f};
         DeltaTimef dt{prev, curr};
-        Assert::AreEqual(0.5f, dt.seconds(), 1e-6f);
-        Assert::AreEqual(500.f, dt.milliSeconds(), 1e-6f);
+        Assert::AreEqual(0.5f, dt.s(), 1e-6f);
+        Assert::AreEqual(500.f, dt.ms(), 1e-6f);
     }
 };
 //------------------------------------------------------------------------------
