@@ -2,12 +2,15 @@ var namespacehalloween_1_1math =
 [
     [ "literals", "namespacehalloween_1_1math_1_1literals.html", [
       [ "operator\"\"_cm", "namespacehalloween_1_1math_1_1literals.html#a68a3fed68fff4960c101b0be0a51a092", null ],
+      [ "operator\"\"_cmps", "namespacehalloween_1_1math_1_1literals.html#aacc7d53ef5bf6a9b3bc7549ccd7db509", null ],
       [ "operator\"\"_Fi", "namespacehalloween_1_1math_1_1literals.html#afc1bc5f0e67e96b5651c3f30cd97ac29", null ],
       [ "operator\"\"_Fll", "namespacehalloween_1_1math_1_1literals.html#ab7a3507462f33892dba473e26f1097ae", null ],
       [ "operator\"\"_Fu", "namespacehalloween_1_1math_1_1literals.html#a9dee68142316f1bcae776e5e3375f3c5", null ],
       [ "operator\"\"_Full", "namespacehalloween_1_1math_1_1literals.html#a0e55574e0710417c9a1ff5db6c4c55fc", null ],
       [ "operator\"\"_km", "namespacehalloween_1_1math_1_1literals.html#a00c42142d9fbeac6c25e67be1ca6c728", null ],
-      [ "operator\"\"_m", "namespacehalloween_1_1math_1_1literals.html#a85a7a713fc1d107e3f0fe46f16b077a8", null ]
+      [ "operator\"\"_kmph", "namespacehalloween_1_1math_1_1literals.html#a3f9349fe52aae509158a62b2369b6e0d", null ],
+      [ "operator\"\"_m", "namespacehalloween_1_1math_1_1literals.html#a85a7a713fc1d107e3f0fe46f16b077a8", null ],
+      [ "operator\"\"_mps", "namespacehalloween_1_1math_1_1literals.html#a3027bd1bc3d6a1b0a8a98f6dc0bd6058", null ]
     ] ],
     [ "CentimeterPerSecondUnitTag", "structhalloween_1_1math_1_1_centimeter_per_second_unit_tag.html", "structhalloween_1_1math_1_1_centimeter_per_second_unit_tag" ],
     [ "CentimeterUnitTag", "structhalloween_1_1math_1_1_centimeter_unit_tag.html", "structhalloween_1_1math_1_1_centimeter_unit_tag" ],
@@ -70,12 +73,15 @@ var namespacehalloween_1_1math =
     [ "Vector4f", "namespacehalloween_1_1math.html#a28e648e7ecb3e3a6be72e097ec8c4151", null ],
     [ "Vector4ld", "namespacehalloween_1_1math.html#a3d0ee9dfa44df9f6dc79f3ab01fef0fe", null ],
     [ "operator\"\"_cm", "namespacehalloween_1_1math_1_1literals.html#a68a3fed68fff4960c101b0be0a51a092", null ],
+    [ "operator\"\"_cmps", "namespacehalloween_1_1math_1_1literals.html#aacc7d53ef5bf6a9b3bc7549ccd7db509", null ],
     [ "operator\"\"_Fi", "namespacehalloween_1_1math_1_1literals.html#afc1bc5f0e67e96b5651c3f30cd97ac29", null ],
     [ "operator\"\"_Fll", "namespacehalloween_1_1math_1_1literals.html#ab7a3507462f33892dba473e26f1097ae", null ],
     [ "operator\"\"_Fu", "namespacehalloween_1_1math_1_1literals.html#a9dee68142316f1bcae776e5e3375f3c5", null ],
     [ "operator\"\"_Full", "namespacehalloween_1_1math_1_1literals.html#a0e55574e0710417c9a1ff5db6c4c55fc", null ],
     [ "operator\"\"_km", "namespacehalloween_1_1math_1_1literals.html#a00c42142d9fbeac6c25e67be1ca6c728", null ],
+    [ "operator\"\"_kmph", "namespacehalloween_1_1math_1_1literals.html#a3f9349fe52aae509158a62b2369b6e0d", null ],
     [ "operator\"\"_m", "namespacehalloween_1_1math_1_1literals.html#a85a7a713fc1d107e3f0fe46f16b077a8", null ],
+    [ "operator\"\"_mps", "namespacehalloween_1_1math_1_1literals.html#a3027bd1bc3d6a1b0a8a98f6dc0bd6058", null ],
     [ "cCentimeterPerSecondToMeterPerSecond", "group___math_motion.html#ga29e6fc98facfd32a0e9116154983e97a", null ],
     [ "cCentimeterPerSecondUnit", "group___math_tags.html#gabce658b8a87d154d143ddbaca96e1899", null ],
     [ "cCentimeterToMeter", "group___math_motion.html#gad03880f7db9a7e7ce206d8cf2691814a", null ],
