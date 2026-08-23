@@ -51,7 +51,7 @@ constexpr Length<T> Length<T>::operator+(const Length len) const noexcept
 template<std::floating_point T>
 constexpr Length<T> Length<T>::operator-(const Length len) const noexcept
 {
-    Self tmp = (*this;);
+    Self tmp = (*this);
     {
         tmp -= len;
     }
