@@ -167,6 +167,8 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="Include\Halloween\Math\Direction2.h" />
+    <ClInclude Include="Include\Halloween\Math\Direction2.hpp" />
     <ClInclude Include="Include\Halloween\Math\DeltaTime.h" />
     <ClInclude Include="Include\Halloween\Math\DeltaTime.hpp" />
     <ClInclude Include="Include\Halloween\Math\Distance.h" />
