@@ -171,8 +171,8 @@ public:
     HW_NODISCARD constexpr Vector2 operator-() const noexcept;
 
 public:
-    ValueType x = cZero;  //!< X 成分です。
-    ValueType y = cZero;  //!< Y 成分です。
+    ValueType x = cZero<ValueType>;  //!< X 成分です。
+    ValueType y = cZero<ValueType>;  //!< Y 成分です。
 };
 //------------------------------------------------------------------------------
 using Vector2f  = Vector2<float>;

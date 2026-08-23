@@ -137,7 +137,7 @@ constexpr Vector2<T>& Vector2<T>::operator/=(const ScalarType scalar) noexcept
 template<std::floating_point T>
 constexpr Vector2<T> Vector2<T>::operator-() const noexcept
 {
-    return Vector2{.x = -x, .y = -y};
+    return Vector2(-x, -y );
 }
 //------------------------------------------------------------------------------
 } // namespace halloween::math
