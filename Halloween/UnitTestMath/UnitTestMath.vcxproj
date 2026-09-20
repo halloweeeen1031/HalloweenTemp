@@ -189,6 +189,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="DeltaTimeTest.cpp" />
+    <ClCompile Include="Direction2Test.cpp" />
     <ClCompile Include="DistanceTest.cpp" />
     <ClCompile Include="FrameCounterTest.cpp" />
     <ClCompile Include="FrameTimeTest.cpp" />
