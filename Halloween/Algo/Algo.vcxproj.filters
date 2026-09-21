@@ -13,10 +13,22 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="ソース ファイル\Container">
+      <UniqueIdentifier>{3218478c-774f-4547-92ab-99271845eaf3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Container">
+      <UniqueIdentifier>{e10dccae-e38e-4570-80be-fbcc2d2c69ff}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
       <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Container\StackMixin.h">
+      <Filter>ソース ファイル\Container</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Container\StackMixin.hpp">
+      <Filter>ソース ファイル\Container</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
