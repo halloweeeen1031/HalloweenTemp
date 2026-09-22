@@ -31,6 +31,12 @@ constexpr bool StackMixin<T>::isEmpty() const noexcept
 }
 //------------------------------------------------------------------------------
 template<typename T>
+constexpr bool StackMixin<T>::isFull() const noexcept
+{
+    return (mSize >= mMaxSize);
+}
+//------------------------------------------------------------------------------
+template<typename T>
 StackMixin<T>::ValueType* StackMixin<T>::top() noexcept
 {
     if (!hasBuffer() || isEmpty())
@@ -86,7 +92,32 @@ void StackMixin<T>::free() noexcept
  *  要素の追加/取出し
  */
 //------------------------------------------------------------------------------
+template<typename T>
+void StackMixin<T>::push(const ValueType& value) noexcept
+{
+    if (isFull())
+    {
+        return;
+    }
 
+    mBuffer[mSize] = value;
+
+    ++mSize;
+}
+//------------------------------------------------------------------------------
+template<typename T>
+template<typename... Args>
+void StackMixin<T>::push(Args&&... args) noexcept
+{
+    if (isFull())
+    {
+        return;
+    }
+
+    mBuffer[mSize] = ValueType(std::forward<Args>(args)...);
+
+    ++mSize;
+}
 //------------------------------------------------------------------------------
 /*!*/
 //------------------------------------------------------------------------------

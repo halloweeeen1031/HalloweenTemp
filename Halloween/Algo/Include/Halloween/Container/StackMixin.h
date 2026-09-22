@@ -40,6 +40,12 @@ public:
     [[nodiscard]] constexpr bool isEmpty() const noexcept;
 
     /*!
+     *  @brief スタックが満杯か取得します。
+     *  @return スタックが満杯の場合は true 、それ以外の場合は false を返します。
+     */
+    [[nodiscard]] constexpr bool isFull() const noexcept;
+
+    /*!
      *  @brief 一番最後に追加された要素を取得します。
      *  @return 一番最後に追加された要素を返します。
      */
@@ -62,6 +68,20 @@ public:
      *  @brief バッファを解放します。
      */
     void free() noexcept;
+
+public:
+    /*!
+     *  @brief 要素を追加します。
+     *  @param[in] value 追加する要素です。
+     */
+    void push(const ValueType& value) noexcept;
+
+    /*!
+     *  @brief 要素を追加します。
+     *  @param[in] args 追加する要素のコンストラクタ引数です。
+     */
+    template<typename... Args>
+    void push(Args&&... args) noexcept;
 
 private:
     /*!
