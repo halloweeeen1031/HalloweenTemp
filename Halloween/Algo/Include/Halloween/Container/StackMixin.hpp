@@ -24,6 +24,34 @@ constexpr bool StackMixin<T>::hasBuffer() const noexcept
     return (mBuffer != nullptr);
 }
 //------------------------------------------------------------------------------
+template<typename T>
+constexpr bool StackMixin<T>::isEmpty() const noexcept
+{
+    return (mSize <= 0);
+}
+//------------------------------------------------------------------------------
+template<typename T>
+StackMixin<T>::ValueType* StackMixin<T>::top() noexcept
+{
+    if (!hasBuffer() || isEmpty())
+    {
+        return nullptr;
+    }
+
+    return &(mBuffer[mSize - 1]);
+}
+//------------------------------------------------------------------------------
+template<typename T>
+const StackMixin<T>::ValueType* StackMixin<T>::top() const noexcept
+{
+    if (!hasBuffer() || isEmpty())
+    {
+        return nullptr;
+    }
+
+    return &(mBuffer[mSize - 1]);
+}
+//------------------------------------------------------------------------------
 /*!
  *  バッファ確保 / 解放
  */
@@ -37,9 +65,8 @@ void StackMixin<T>::allocate(const SizeType max_size) noexcept
         return;
     }
 
-    mSize    = 0;
-    mMaxSize = max_size;
-    mBuffer  = new (std::nothrow) ValueType[mMaxSize];
+    auto* buffer = new (std::nothrow) ValueType[max_size];
+    setBuffer_(buffer, max_size);
 }
 //------------------------------------------------------------------------------
 template<typename T>
@@ -52,8 +79,23 @@ void StackMixin<T>::free() noexcept
 
     delete[] mBuffer;
 
-    mBuffer  = nullptr;
-    mMaxSize = 0;
+    setBuffer_(nullptr, 0);
+}
+//------------------------------------------------------------------------------
+/*!
+ *  要素の追加/取出し
+ */
+//------------------------------------------------------------------------------
+
+//------------------------------------------------------------------------------
+/*!*/
+//------------------------------------------------------------------------------
+template<typename T>
+void StackMixin<T>::setBuffer_(ValueType* buffer, SizeType max_size) noexcept
+{
+    mBuffer = buffer;
+
+    mMaxSize = max_size;
     mSize    = 0;
 }
 //------------------------------------------------------------------------------
