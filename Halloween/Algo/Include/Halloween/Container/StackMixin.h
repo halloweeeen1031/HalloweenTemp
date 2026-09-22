@@ -83,6 +83,11 @@ public:
     template<typename... Args>
     void push(Args&&... args) noexcept;
 
+    /*!
+     *  @brief 一番最後に追加された要素を取り出します。
+     */
+    void pop() noexcept;
+
 private:
     /*!
      *  @brief バッファを設定します。

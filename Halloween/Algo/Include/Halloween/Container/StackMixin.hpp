@@ -95,7 +95,7 @@ void StackMixin<T>::free() noexcept
 template<typename T>
 void StackMixin<T>::push(const ValueType& value) noexcept
 {
-    if (isFull())
+    if (!hasBuffer() || isFull())
     {
         return;
     }
@@ -109,7 +109,7 @@ template<typename T>
 template<typename... Args>
 void StackMixin<T>::push(Args&&... args) noexcept
 {
-    if (isFull())
+    if (!hasBuffer() || isFull())
     {
         return;
     }
@@ -117,6 +117,17 @@ void StackMixin<T>::push(Args&&... args) noexcept
     mBuffer[mSize] = ValueType(std::forward<Args>(args)...);
 
     ++mSize;
+}
+//------------------------------------------------------------------------------
+template<typename T>
+void StackMixin<T>::pop() noexcept
+{
+    if (!hasBuffer() || isEmpty())
+    {
+        return;
+    }
+
+    --mSize;
 }
 //------------------------------------------------------------------------------
 /*!*/
