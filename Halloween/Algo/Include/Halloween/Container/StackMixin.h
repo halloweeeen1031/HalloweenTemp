@@ -6,6 +6,9 @@
 //------------------------------------------------------------------------------
 #pragma once
 
+// algo
+#include "Halloween/Container/MacroDefine.h"
+
 // std
 #include <cstddef>
 #include <cstdint>
@@ -25,6 +28,9 @@ using Buffer = std::byte*;
 template<typename T>
 class StackMixin
 {
+    ALGO_NOCOPYABLE(StackMixin);
+    ALGO_NOMOVABLE(StackMixin);
+
 public:
     /*!
      *  @brief 要素の型です。
