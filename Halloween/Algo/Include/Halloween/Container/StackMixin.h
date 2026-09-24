@@ -33,6 +33,17 @@ class StackMixin
 
 public:
     /*!
+     *  @brief コンストラクタです。
+     */
+    StackMixin() noexcept = default;
+
+    /*!
+     *  @brief デストラクタです。
+     */
+    ~StackMixin() noexcept;
+
+public:
+    /*!
      *  @brief 要素の型です。
      */
     using ValueType = T;
