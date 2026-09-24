@@ -51,7 +51,7 @@ public:
     /*!
      *  @brief 要素数の型です。
      */
-    using SizeType = std::ptrdiff_t;
+    using SizeType = std::size_t;
 
 public:
     /*!

@@ -89,8 +89,8 @@ void StackMixin<T>::allocate(const SizeType max_size) noexcept
     }
 
     // 生メモリを確保
-    const std::size_t buffer_size = cDataSize * max_size;
-    auto*             buffer      = ::operator new [](buffer_size, cAlignment, std::nothrow);
+    const SizeType buffer_size = cDataSize * max_size;
+    auto*          buffer      = ::operator new [](buffer_size, cAlignment, std::nothrow);
 
     setBuffer_(static_cast<Buffer>(buffer), max_size);
 }
