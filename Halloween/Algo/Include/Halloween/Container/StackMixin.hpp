@@ -10,6 +10,7 @@
 #include "Halloween/Container/StackMixin.h"
 
 // std
+#include <memory>
 #include <new>
 #include <utility>
 //------------------------------------------------------------------------------
@@ -20,19 +21,19 @@ namespace halloween::container {
  */
 //------------------------------------------------------------------------------
 template<typename T>
-constexpr bool StackMixin<T>::hasBuffer() const noexcept
+bool StackMixin<T>::hasBuffer() const noexcept
 {
     return (mBuffer != nullptr);
 }
 //------------------------------------------------------------------------------
 template<typename T>
-constexpr bool StackMixin<T>::isEmpty() const noexcept
+bool StackMixin<T>::isEmpty() const noexcept
 {
     return (mSize <= 0);
 }
 //------------------------------------------------------------------------------
 template<typename T>
-constexpr bool StackMixin<T>::isFull() const noexcept
+bool StackMixin<T>::isFull() const noexcept
 {
     return (mSize >= mMaxSize);
 }
@@ -45,7 +46,8 @@ StackMixin<T>::ValueType* StackMixin<T>::top() noexcept
         return nullptr;
     }
 
-    return &(mBuffer[mSize - 1]);
+    auto* data = &(mBuffer[getTopOffset_()]);
+    return reinterpret_cast<ValueType*>(data);
 }
 //------------------------------------------------------------------------------
 template<typename T>
@@ -56,7 +58,8 @@ const StackMixin<T>::ValueType* StackMixin<T>::top() const noexcept
         return nullptr;
     }
 
-    return &(mBuffer[mSize - 1]);
+    const auto* data = &(mBuffer[getTopOffset_()]);
+    return reinterpret_cast<const ValueType*>(data);
 }
 //------------------------------------------------------------------------------
 /*!
@@ -66,25 +69,40 @@ const StackMixin<T>::ValueType* StackMixin<T>::top() const noexcept
 template<typename T>
 void StackMixin<T>::allocate(const SizeType max_size) noexcept
 {
+    // ::operator new[] - cpprefjp C++日本語リファレンス
+    // https://cpprefjp.github.io/reference/new/op_new[].html
+
     if (hasBuffer() || (max_size <= 0))
     {
         // バッファが確保できない状態のため
         return;
     }
 
-    auto* buffer = new (std::nothrow) ValueType[max_size];
-    setBuffer_(buffer, max_size);
+    // 生メモリを確保
+    const std::size_t buffer_size = cDataSize * max_size;
+    auto*             buffer      = ::operator new [](buffer_size, cAlignment, std::nothrow);
+
+    setBuffer_(static_cast<Buffer>(buffer), max_size);
 }
 //------------------------------------------------------------------------------
 template<typename T>
 void StackMixin<T>::free() noexcept
 {
+    // ::operator delete[] - cpprefjp C++日本語リファレンス
+    // https://cpprefjp.github.io/reference/new/op_delete[].html
+
     if (!hasBuffer())
     {
         return;
     }
 
-    delete[] mBuffer;
+    while (!isEmpty())
+    {
+        pop();
+    }
+
+    const SizeType buffer_size = cDataSize * mMaxSize;
+    ::operator delete[](mBuffer, buffer_size, cAlignment);
 
     setBuffer_(nullptr, 0);
 }
@@ -92,19 +110,6 @@ void StackMixin<T>::free() noexcept
 /*!
  *  要素の追加/取出し
  */
-//------------------------------------------------------------------------------
-template<typename T>
-void StackMixin<T>::push(const ValueType& value) noexcept
-{
-    if (!hasBuffer() || isFull())
-    {
-        return;
-    }
-
-    mBuffer[mSize] = value;
-
-    ++mSize;
-}
 //------------------------------------------------------------------------------
 template<typename T>
 template<typename... Args>
@@ -115,7 +120,10 @@ void StackMixin<T>::push(Args&&... args) noexcept
         return;
     }
 
-    mBuffer[mSize] = ValueType(std::forward<Args>(args)...);
+    // std::construct_at - cpprefjp C++日本語リファレンス
+    // https://cpprefjp.github.io/reference/memory/construct_at.html
+
+    std::construct_at(getFreeBuffer_(), std::forward<Args>(args)...);
 
     ++mSize;
 }
@@ -128,18 +136,48 @@ void StackMixin<T>::pop() noexcept
         return;
     }
 
+    // std::destroy_at - cpprefjp C++日本語リファレンス
+    // https://cpprefjp.github.io/reference/memory/destroy_at.html
+
+    std::destroy_at(top());
+
     --mSize;
 }
 //------------------------------------------------------------------------------
-/*!*/
+/*!
+ *  バッファのゲッター/セッター
+ */
 //------------------------------------------------------------------------------
 template<typename T>
-void StackMixin<T>::setBuffer_(ValueType* buffer, SizeType max_size) noexcept
+StackMixin<T>::ValueType* StackMixin<T>::getFreeBuffer_() noexcept
+{
+    if (!hasBuffer() || isFull())
+    {
+        return nullptr;
+    }
+
+    auto* buffer = &(mBuffer[mSize * cDataSize]);
+    return reinterpret_cast<ValueType*>(buffer);
+}
+//------------------------------------------------------------------------------
+template<typename T>
+void StackMixin<T>::setBuffer_(Buffer buffer, SizeType max_size) noexcept
 {
     mBuffer = buffer;
 
     mMaxSize = max_size;
     mSize    = 0;
+}
+//------------------------------------------------------------------------------
+/*!*/
+//------------------------------------------------------------------------------
+template<typename T>
+StackMixin<T>::SizeType StackMixin<T>::getTopOffset_() const noexcept
+{
+    const SizeType index = (mSize - 1); // 一番最後に追加された要素のインデックス
+
+    // NOTE() データサイズを考慮して位置をずらす
+    return (index * cDataSize);
 }
 //------------------------------------------------------------------------------
 } // namespace halloween::container
