@@ -53,6 +53,7 @@ StackMixin<T>::ValueType* StackMixin<T>::top() noexcept
 {
     if (!hasBuffer() || isEmpty())
     {
+        // 要素が一つもない
         return nullptr;
     }
 
@@ -65,6 +66,7 @@ const StackMixin<T>::ValueType* StackMixin<T>::top() const noexcept
 {
     if (!hasBuffer() || isEmpty())
     {
+        // 要素が一つもない
         return nullptr;
     }
 
@@ -127,6 +129,7 @@ void StackMixin<T>::push(Args&&... args) noexcept
 {
     if (!hasBuffer() || isFull())
     {
+        // 空きがない
         return;
     }
 
@@ -143,6 +146,7 @@ void StackMixin<T>::pop() noexcept
 {
     if (!hasBuffer() || isEmpty())
     {
+        // 要素が一つもない
         return;
     }
 
@@ -163,6 +167,7 @@ StackMixin<T>::ValueType* StackMixin<T>::getFreeBuffer_() noexcept
 {
     if (!hasBuffer() || isFull())
     {
+        // 空きがない
         return nullptr;
     }
 
