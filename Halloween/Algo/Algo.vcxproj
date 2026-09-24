@@ -167,6 +167,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="Include\Halloween\Container\MacroDefine.h" />
     <ClInclude Include="Include\Halloween\Container\StackMixin.h" />
     <ClInclude Include="pch.h" />
     <ClInclude Include="Include\Halloween\Container\StackMixin.hpp" />

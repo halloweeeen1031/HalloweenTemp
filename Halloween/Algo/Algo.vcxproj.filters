@@ -30,6 +30,9 @@
     <ClInclude Include="Include\Halloween\Container\StackMixin.hpp">
       <Filter>ソース ファイル\Container</Filter>
     </ClInclude>
+    <ClInclude Include="Include\Halloween\Container\MacroDefine.h">
+      <Filter>ヘッダー ファイル\Container</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
