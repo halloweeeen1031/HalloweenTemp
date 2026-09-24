@@ -96,11 +96,11 @@ void StackMixin<T>::free() noexcept
         return;
     }
 
+    // スタックに残っている要素を破棄する
     while (!isEmpty())
     {
         pop();
     }
-
     const SizeType buffer_size = cDataSize * mMaxSize;
     ::operator delete[](mBuffer, buffer_size, cAlignment);
 
@@ -161,7 +161,7 @@ StackMixin<T>::ValueType* StackMixin<T>::getFreeBuffer_() noexcept
 }
 //------------------------------------------------------------------------------
 template<typename T>
-void StackMixin<T>::setBuffer_(Buffer buffer, SizeType max_size) noexcept
+void StackMixin<T>::setBuffer_(Buffer buffer, const SizeType max_size) noexcept
 {
     mBuffer = buffer;
 
@@ -169,7 +169,9 @@ void StackMixin<T>::setBuffer_(Buffer buffer, SizeType max_size) noexcept
     mSize    = 0;
 }
 //------------------------------------------------------------------------------
-/*!*/
+/*!
+ *  一番最後に追加された要素へのアクセス
+ */
 //------------------------------------------------------------------------------
 template<typename T>
 StackMixin<T>::SizeType StackMixin<T>::getTopIndex_() const noexcept
@@ -180,7 +182,7 @@ StackMixin<T>::SizeType StackMixin<T>::getTopIndex_() const noexcept
 template<typename T>
 StackMixin<T>::SizeType StackMixin<T>::getTopOffset_() const noexcept
 {
-    // NOTE() データサイズを考慮して位置をずらす
+    // NOTE() バッファがバイト配列のため、データサイズを考慮して位置をずらす
     return (getTopIndex_() * cDataSize);
 }
 //------------------------------------------------------------------------------
