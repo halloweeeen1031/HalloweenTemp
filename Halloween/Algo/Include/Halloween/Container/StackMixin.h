@@ -119,6 +119,12 @@ private:
 
 private:
     /*!
+     *  @brief 一番最後に追加された要素のインデックスを取得します。
+     *  @return 一番最後に追加された要素のインデックスを返します。
+     */
+    [[nodiscard]] SizeType getTopIndex_() const noexcept;
+
+    /*!
      *  @brief 一番最後に追加された要素が配置されている位置を取得します。
      *  @return 先頭からのオフセットを返します。
      */

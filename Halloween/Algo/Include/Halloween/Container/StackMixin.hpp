@@ -172,12 +172,16 @@ void StackMixin<T>::setBuffer_(Buffer buffer, SizeType max_size) noexcept
 /*!*/
 //------------------------------------------------------------------------------
 template<typename T>
+StackMixin<T>::SizeType StackMixin<T>::getTopIndex_() const noexcept
+{
+    return (mSize - 1);
+}
+//------------------------------------------------------------------------------
+template<typename T>
 StackMixin<T>::SizeType StackMixin<T>::getTopOffset_() const noexcept
 {
-    const SizeType index = (mSize - 1); // 一番最後に追加された要素のインデックス
-
     // NOTE() データサイズを考慮して位置をずらす
-    return (index * cDataSize);
+    return (getTopIndex_() * cDataSize);
 }
 //------------------------------------------------------------------------------
 } // namespace halloween::container
