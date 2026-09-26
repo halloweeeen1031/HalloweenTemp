@@ -58,31 +58,31 @@ public:
      *  @brief 有効なバッファを確保しているか取得します。
      *  @return バッファを確保している場合は true 、それ以外の場合は false を返します。
      */
-    [[nodiscard]] bool hasBuffer() const noexcept;
+    ALGO_NODISCARD bool hasBuffer() const noexcept;
 
     /*!
      *  @brief スタックが空か取得します。
      *  @return スタックが空の場合は true 、それ以外の場合は false を返します。
      */
-    [[nodiscard]] bool isEmpty() const noexcept;
+    ALGO_NODISCARD bool isEmpty() const noexcept;
 
     /*!
      *  @brief スタックが満杯か取得します。
      *  @return スタックが満杯の場合は true 、それ以外の場合は false を返します。
      */
-    [[nodiscard]] bool isFull() const noexcept;
+    ALGO_NODISCARD bool isFull() const noexcept;
 
     /*!
      *  @brief 一番最後に追加された要素を取得します。
      *  @return 一番最後に追加された要素を返します。
      */
-    [[nodiscard]] ValueType* top() noexcept;
+    ALGO_NODISCARD ValueType* top() noexcept;
 
     /*!
      *  @brief 一番最後に追加された要素を取得します。
      *  @return 一番最後に追加された要素を返します。
      */
-    [[nodiscard]] const ValueType* top() const noexcept;
+    ALGO_NODISCARD const ValueType* top() const noexcept;
 
 public:
     /*!
@@ -125,7 +125,7 @@ private:
      *  @brief 空きバッファを取得します。
      *  @return 空きがある場合はポインタ、それ以外の場合は nullptr を返します。
      */
-    [[nodiscard]] ValueType* getFreeBuffer_() noexcept;
+    ALGO_NODISCARD ValueType* getFreeBuffer_() noexcept;
 
     /*!
      *  @brief バッファを設定します。
@@ -139,13 +139,13 @@ private:
      *  @brief 一番最後に追加された要素のインデックスを取得します。
      *  @return 一番最後に追加された要素のインデックスを返します。
      */
-    [[nodiscard]] SizeType getTopIndex_() const noexcept;
+    ALGO_NODISCARD SizeType getTopIndex_() const noexcept;
 
     /*!
      *  @brief 一番最後に追加された要素が配置されている位置を取得します。
      *  @return 先頭からのオフセットを返します。
      */
-    [[nodiscard]] SizeType getTopOffset_() const noexcept;
+    ALGO_NODISCARD SizeType getTopOffset_() const noexcept;
 
 private:
     Buffer    mBuffer  = nullptr; //!< バッファです。
