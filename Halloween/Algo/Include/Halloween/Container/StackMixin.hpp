@@ -17,7 +17,7 @@
 namespace halloween::container {
 //------------------------------------------------------------------------------
 /*!
- *  コンストラクタ/デストラクタ
+ *  コンストラクタ / デストラクタ
  */
 //------------------------------------------------------------------------------
 template<typename T>
@@ -91,7 +91,7 @@ void StackMixin<T>::allocate(const SizeType max_size) noexcept
     }
 
     // 生メモリを確保
-    const SizeType buffer_size = cDataSize * max_size;
+    const SizeType buffer_size = (cDataSize * max_size);
     auto*          buffer      = ::operator new [](buffer_size, cAlignment, std::nothrow);
 
     setBuffer_(static_cast<Buffer>(buffer), max_size);
@@ -113,7 +113,9 @@ void StackMixin<T>::free() noexcept
     {
         pop();
     }
-    const SizeType buffer_size = cDataSize * mMaxSize;
+
+    // 生メモリを解放
+    const SizeType buffer_size = (cDataSize * mMaxSize);
     ::operator delete[](mBuffer, buffer_size, cAlignment);
 
     setBuffer_(nullptr, 0);
@@ -176,7 +178,7 @@ StackMixin<T>::ValueType* StackMixin<T>::getFreeBuffer_() noexcept
 }
 //------------------------------------------------------------------------------
 template<typename T>
-void StackMixin<T>::setBuffer_(Buffer buffer, const SizeType max_size) noexcept
+void StackMixin<T>::setBuffer_(const Buffer buffer, const SizeType max_size) noexcept
 {
     mBuffer = buffer;
 
