@@ -82,7 +82,9 @@ public:
     }
 
     /*!
-     *  @brief バッファを取得します。 (const 版)
+     *  @brief バッファを取得します。
+     * 
+     *  const 版です。
      *
      *  @return 確保したバッファを返します。
      */
@@ -93,10 +95,10 @@ public:
 
 public:
     /*!
-     *  @brief バッファを割り当てます。
+     *  @brief バッファを確保します。
      * 
-     *  @param[in] buffer_size 割り当てるバッファサイズです。
-     *  @param[in] alignment   割り当てるバッファのアライメントです。
+     *  @param[in] buffer_size 確保するバッファサイズです。
+     *  @param[in] alignment   確保するバッファのアライメントです。
      * 
      *  @pre 確保しているバッファがないことが前提です。
      *  @pre バッファサイズは 0 より大きい値である必要があります。
@@ -114,6 +116,29 @@ public:
      *  [::operator delete[] - cpprefjp C++日本語リファレンス](https://cpprefjp.github.io/reference/new/op_delete[].html)
      */
     void free() noexcept;
+
+public:
+    /*
+     *  @brief 確保しているバッファの指定位置のデータを取得します。
+     *  
+     *  @param[in] index 参照するインデックスです。
+     * 
+     *  @retval ポインタ 確保しているバッファから指定位置のデータを取得できました。
+     *  @retval nullptr  指定位置にデータがありません。
+     */
+    ALGO_NODISCARD std::byte* get(const SizeType index) noexcept;
+
+    /*
+     *  @brief 確保しているバッファの指定位置のデータを取得します。
+     * 
+     *  const 版です。
+     *
+     *  @param[in] index 参照するインデックスです。
+     *
+     *  @retval ポインタ 確保しているバッファから指定位置のデータを取得できました。
+     *  @retval nullptr  指定位置にデータがありません。
+     */
+    ALGO_NODISCARD const std::byte* get(const SizeType index) const noexcept;
 
 private:
     /*!
@@ -137,13 +162,13 @@ private:
     ALGO_NODISCARD bool isAlignmentValid_(const SizeType alignment) const noexcept;
 
     /*!
-     *  @brief バッファを割り当て可能かを取得します。
+     *  @brief バッファを確保することが可能かを取得します。
      *
      *  @param[in] buffer_size バッファサイズです。
      *  @param[in] alignment   アライメントです。
      *
-     *  @retval true  引数で指定したバッファは割り当て可能です。
-     *  @retval false 引数で指定したバッファは割り当て不可能です。
+     *  @retval true  引数で指定したバッファは確保できます。
+     *  @retval false 引数で指定したバッファは確保できません。
      */
     ALGO_NODISCARD bool isAllocatable_(SizeType buffer_size, SizeType alignment) const noexcept;
 
