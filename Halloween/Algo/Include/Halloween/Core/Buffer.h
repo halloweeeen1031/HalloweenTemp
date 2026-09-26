@@ -63,7 +63,8 @@ public:
     /*!
      *  @brief バッファが確保されているかを取得します。
      *
-     *  @return 確保されている場合は true 、それ以外の場合は false を返します。
+     *  @retval true  バッファが確保されています。
+     *  @retval false バッファが確保されていません。
      */
     ALGO_NODISCARD bool isAllocated() const noexcept
     {
@@ -120,7 +121,8 @@ private:
      *
      *  @param[in] size バッファサイズです。
      *
-     *  @return 有効な場合は true 、それ以外の場合は false を返します。
+     *  @retval true  バッファサイズが有効な値です。
+     *  @retval false バッファサイズが無効な値です。
      */
     ALGO_NODISCARD bool isSizeValid_(const SizeType size) const noexcept;
 
@@ -129,7 +131,8 @@ private:
      *
      *  @param[in] alignment アライメントです。
      *
-     *  @return 有効な場合は true 、それ以外の場合は false を返します。
+     *  @retval true  アライメントが有効な値です。
+     *  @retval false アライメントが無効な値です。
      */
     ALGO_NODISCARD bool isAlignmentValid_(const SizeType alignment) const noexcept;
 
@@ -139,7 +142,8 @@ private:
      *  @param[in] buffer_size バッファサイズです。
      *  @param[in] alignment   アライメントです。
      *
-     *  @return 割り当て可能な場合は true 、それ以外の場合は false を返します。
+     *  @retval true  引数で指定したバッファは割り当て可能です。
+     *  @retval false 引数で指定したバッファは割り当て不可能です。
      */
     ALGO_NODISCARD bool isAllocatable_(SizeType buffer_size, SizeType alignment) const noexcept;
 
