@@ -10,7 +10,7 @@
 namespace halloween {
 //------------------------------------------------------------------------------
 /*!
- *  @brief     コピーを禁止にするためのマクロです。
+ *  @brief コピーを禁止にするためのマクロです。
  *  @param[in] class_name クラス名
  */
 #define ALGO_NOCOPYABLE(class_name)                         \
@@ -19,13 +19,19 @@ namespace halloween {
         class_name& operator=(const class_name&) = delete
 //------------------------------------------------------------------------------
 /*!
- *  @brief     ムーブを禁止にするためのマクロです。
+ *  @brief ムーブを禁止にするためのマクロです。
  *  @param[in] class_name クラス名
  */
 #define ALGO_NOMOVABLE(class_name)                      \
     private:                                            \
         class_name(class_name&&) = delete;              \
         class_name& operator=(class_name&&) = delete
+//------------------------------------------------------------------------------
+/*!
+ *  @brief [[nodiscard]] 属性を付与するためのマクロです。
+ *  https://cpprefjp.github.io/lang/cpp17/nodiscard.html
+ */
+#define ALGO_NODISCARD [[nodiscard]]
 //------------------------------------------------------------------------------
 } // namespace halloween
 //------------------------------------------------------------------------------
