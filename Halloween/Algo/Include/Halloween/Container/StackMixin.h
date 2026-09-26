@@ -31,7 +31,7 @@ class StackMixin
     ALGO_NOCOPYABLE(StackMixin);
     ALGO_NOMOVABLE(StackMixin);
 
-public:
+protected:
     /*!
      *  @brief コンストラクタです。
      */
