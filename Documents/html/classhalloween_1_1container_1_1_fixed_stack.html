@@ -149,7 +149,7 @@ halloween::container::FixedStack&lt; T, MaxSize &gt; 連携図</div>
 <tr class="memitem:a2c0f4a2628f1198d1cb915e41cb64b68" id="r_a2c0f4a2628f1198d1cb915e41cb64b68"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2c0f4a2628f1198d1cb915e41cb64b68">~FixedStack</a> () noexcept=default</td></tr>
 <tr class="memdesc:a2c0f4a2628f1198d1cb915e41cb64b68"><td class="mdescLeft">&#160;</td><td class="mdescRight">デストラクタです。  <br /></td></tr>
 <tr class="memitem:a521d41189715b5b674f8ceee56e0576c" id="r_a521d41189715b5b674f8ceee56e0576c"><td class="memItemLeft"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> bool&#160;</td><td class="memItemRight"><a class="el" href="#a521d41189715b5b674f8ceee56e0576c">hasBuffer</a> () const noexcept</td></tr>
-<tr class="memdesc:a521d41189715b5b674f8ceee56e0576c"><td class="mdescLeft">&#160;</td><td class="mdescRight">&lt; 必要なインターフェースのみ公開する  <br /></td></tr>
+<tr class="memdesc:a521d41189715b5b674f8ceee56e0576c"><td class="mdescLeft">&#160;</td><td class="mdescRight">有効なバッファを確保しているか取得します。  <br /></td></tr>
 <tr class="memitem:adbc6f904a8cfa2fcc90b6ae331d882b1" id="r_adbc6f904a8cfa2fcc90b6ae331d882b1"><td class="memItemLeft"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> bool&#160;</td><td class="memItemRight"><a class="el" href="#adbc6f904a8cfa2fcc90b6ae331d882b1">isEmpty</a> () const noexcept</td></tr>
 <tr class="memdesc:adbc6f904a8cfa2fcc90b6ae331d882b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">スタックが空か取得します。  <br /></td></tr>
 <tr class="memitem:ae97d9e592904b2f14fdde5de8a6c7cf4" id="r_ae97d9e592904b2f14fdde5de8a6c7cf4"><td class="memItemLeft"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> bool&#160;</td><td class="memItemRight"><a class="el" href="#ae97d9e592904b2f14fdde5de8a6c7cf4">isFull</a> () const noexcept</td></tr>
@@ -296,7 +296,14 @@ template&lt;class T, std::size_t MaxSize&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>&lt; 必要なインターフェースのみ公開する </p>
+<p>有効なバッファを確保しているか取得します。 </p>
+<dl class="retval"><dt>戻り値</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">true</td><td>有効なバッファを確保しています。 </td></tr>
+    <tr><td class="paramname">false</td><td>有効なバッファが確保されていません。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

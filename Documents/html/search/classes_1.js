@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['fixedstack_0',['FixedStack',['../classhalloween_1_1container_1_1_fixed_stack.html',1,'halloween::container']]]
+  ['dynamicstack_0',['DynamicStack',['../classhalloween_1_1container_1_1_dynamic_stack.html',1,'halloween::container']]]
 ];

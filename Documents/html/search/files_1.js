@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['fixedstack_2eh_0',['FixedStack.h',['../_fixed_stack_8h.html',1,'']]]
+  ['dynamicstack_2eh_0',['DynamicStack.h',['../_dynamic_stack_8h.html',1,'']]]
 ];

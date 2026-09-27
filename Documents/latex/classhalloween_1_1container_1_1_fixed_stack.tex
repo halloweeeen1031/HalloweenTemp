@@ -42,7 +42,7 @@ using \doxymbox{\hyperlink{classhalloween_1_1container_1_1_fixed_stack_a3f1f5814
 \doxymbox{\hyperlink{classhalloween_1_1container_1_1_fixed_stack_a2c0f4a2628f1198d1cb915e41cb64b68}{\texorpdfstring{$\sim$}{\string~}\+Fixed\+Stack}} () noexcept=default
 \begin{DoxyCompactList}\small\item\em デストラクタです。 \end{DoxyCompactList}\item 
 \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} bool \doxymbox{\hyperlink{classhalloween_1_1container_1_1_fixed_stack_a521d41189715b5b674f8ceee56e0576c}{has\+Buffer}} () const noexcept
-\begin{DoxyCompactList}\small\item\em \texorpdfstring{$<$}{<} 必要なインターフェースのみ公開する \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em 有効なバッファを確保しているか取得します。 \end{DoxyCompactList}\item 
 \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} bool \doxymbox{\hyperlink{classhalloween_1_1container_1_1_fixed_stack_adbc6f904a8cfa2fcc90b6ae331d882b1}{is\+Empty}} () const noexcept
 \begin{DoxyCompactList}\small\item\em スタックが空か取得します。 \end{DoxyCompactList}\item 
 \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} bool \doxymbox{\hyperlink{classhalloween_1_1container_1_1_fixed_stack_ae97d9e592904b2f14fdde5de8a6c7cf4}{is\+Full}} () const noexcept
@@ -137,8 +137,15 @@ template$<$class T, std::\+size\+\_\+t Max\+Size$>$ \\
 
 
 
-\texorpdfstring{$<$}{<} 必要なインターフェースのみ公開する 
+有効なバッファを確保しているか取得します。 
 
+
+\begin{DoxyRetVals}{戻り値}
+{\em true} & 有効なバッファを確保しています。 \\
+\hline
+{\em false} & 有効なバッファが確保されていません。 \\
+\hline
+\end{DoxyRetVals}
 \Hypertarget{classhalloween_1_1container_1_1_fixed_stack_adbc6f904a8cfa2fcc90b6ae331d882b1}\index{halloween::container::FixedStack$<$ T, MaxSize $>$@{halloween::container::FixedStack$<$ T, MaxSize $>$}!isEmpty@{isEmpty}}
 \index{isEmpty@{isEmpty}!halloween::container::FixedStack$<$ T, MaxSize $>$@{halloween::container::FixedStack$<$ T, MaxSize $>$}}
 \doxysubsubsection{\texorpdfstring{isEmpty()}{isEmpty()}}

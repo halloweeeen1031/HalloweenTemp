@@ -121,7 +121,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('functions.html
 
 
 <h3 class="doxsection"><a id="index_a" name="index_a"></a>- a -</h3><ul>
-<li>allocate()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_buffer.html#af6ab3077851c41b05d8412b837ae3fdd">halloween::container::Buffer</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#ad283705962a9ddd594b4adf6ed87760b">halloween::container::StackMixin&lt; T &gt;</a></li>
+<li>allocate()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_buffer.html#af6ab3077851c41b05d8412b837ae3fdd">halloween::container::Buffer</a>, <a class="el" href="classhalloween_1_1container_1_1_dynamic_stack.html#ad283705962a9ddd594b4adf6ed87760b">halloween::container::DynamicStack&lt; T &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#ad283705962a9ddd594b4adf6ed87760b">halloween::container::StackMixin&lt; T &gt;</a></li>
 </ul>
 
 
@@ -132,12 +132,13 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('functions.html
 
 <h3 class="doxsection"><a id="index_d" name="index_d"></a>- d -</h3><ul>
 <li>data()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_buffer.html#abe25f0cfb23074a962a14bee04515607">halloween::container::Buffer</a></li>
+<li>DynamicStack()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_dynamic_stack.html#a00af7635b9d968fc52d3d08c0abddbfd">halloween::container::DynamicStack&lt; T &gt;</a></li>
 </ul>
 
 
 <h3 class="doxsection"><a id="index_f" name="index_f"></a>- f -</h3><ul>
 <li>FixedStack()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#a78c8c31d3a11d6ffbdfdf80c3ed42fec">halloween::container::FixedStack&lt; T, MaxSize &gt;</a></li>
-<li>free()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_buffer.html#a33bae111714496d541300dfa04175952">halloween::container::Buffer</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#a35c9a11814543902a5cf7055cf3c694f">halloween::container::StackMixin&lt; T &gt;</a></li>
+<li>free()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_buffer.html#a33bae111714496d541300dfa04175952">halloween::container::Buffer</a>, <a class="el" href="classhalloween_1_1container_1_1_dynamic_stack.html#a35c9a11814543902a5cf7055cf3c694f">halloween::container::DynamicStack&lt; T &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#a35c9a11814543902a5cf7055cf3c694f">halloween::container::StackMixin&lt; T &gt;</a></li>
 </ul>
 
 
@@ -147,41 +148,42 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('functions.html
 
 
 <h3 class="doxsection"><a id="index_h" name="index_h"></a>- h -</h3><ul>
-<li>hasBuffer()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#a521d41189715b5b674f8ceee56e0576c">halloween::container::FixedStack&lt; T, MaxSize &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#a521d41189715b5b674f8ceee56e0576c">halloween::container::StackMixin&lt; T &gt;</a></li>
+<li>hasBuffer()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_dynamic_stack.html#a521d41189715b5b674f8ceee56e0576c">halloween::container::DynamicStack&lt; T &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#a521d41189715b5b674f8ceee56e0576c">halloween::container::FixedStack&lt; T, MaxSize &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#a521d41189715b5b674f8ceee56e0576c">halloween::container::StackMixin&lt; T &gt;</a></li>
 </ul>
 
 
 <h3 class="doxsection"><a id="index_i" name="index_i"></a>- i -</h3><ul>
 <li>isAllocated()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_buffer.html#ad4fbcdbcb9c339b3d641283bf5ca0708">halloween::container::Buffer</a></li>
-<li>isEmpty()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#adbc6f904a8cfa2fcc90b6ae331d882b1">halloween::container::FixedStack&lt; T, MaxSize &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#adbc6f904a8cfa2fcc90b6ae331d882b1">halloween::container::StackMixin&lt; T &gt;</a></li>
-<li>isFull()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#ae97d9e592904b2f14fdde5de8a6c7cf4">halloween::container::FixedStack&lt; T, MaxSize &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#ae97d9e592904b2f14fdde5de8a6c7cf4">halloween::container::StackMixin&lt; T &gt;</a></li>
+<li>isEmpty()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_dynamic_stack.html#adbc6f904a8cfa2fcc90b6ae331d882b1">halloween::container::DynamicStack&lt; T &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#adbc6f904a8cfa2fcc90b6ae331d882b1">halloween::container::FixedStack&lt; T, MaxSize &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#adbc6f904a8cfa2fcc90b6ae331d882b1">halloween::container::StackMixin&lt; T &gt;</a></li>
+<li>isFull()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_dynamic_stack.html#ae97d9e592904b2f14fdde5de8a6c7cf4">halloween::container::DynamicStack&lt; T &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#ae97d9e592904b2f14fdde5de8a6c7cf4">halloween::container::FixedStack&lt; T, MaxSize &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#ae97d9e592904b2f14fdde5de8a6c7cf4">halloween::container::StackMixin&lt; T &gt;</a></li>
 </ul>
 
 
 <h3 class="doxsection"><a id="index_p" name="index_p"></a>- p -</h3><ul>
-<li>pop()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#a773490054b4e449e25b45ceb6f375187">halloween::container::FixedStack&lt; T, MaxSize &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#a773490054b4e449e25b45ceb6f375187">halloween::container::StackMixin&lt; T &gt;</a></li>
-<li>push()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#a8afe4a2dcafb370156cb7dfc65b39b5a">halloween::container::FixedStack&lt; T, MaxSize &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#a8afe4a2dcafb370156cb7dfc65b39b5a">halloween::container::StackMixin&lt; T &gt;</a></li>
+<li>pop()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_dynamic_stack.html#a773490054b4e449e25b45ceb6f375187">halloween::container::DynamicStack&lt; T &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#a773490054b4e449e25b45ceb6f375187">halloween::container::FixedStack&lt; T, MaxSize &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#a773490054b4e449e25b45ceb6f375187">halloween::container::StackMixin&lt; T &gt;</a></li>
+<li>push()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_dynamic_stack.html#a8afe4a2dcafb370156cb7dfc65b39b5a">halloween::container::DynamicStack&lt; T &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#a8afe4a2dcafb370156cb7dfc65b39b5a">halloween::container::FixedStack&lt; T, MaxSize &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#a8afe4a2dcafb370156cb7dfc65b39b5a">halloween::container::StackMixin&lt; T &gt;</a></li>
 </ul>
 
 
 <h3 class="doxsection"><a id="index_s" name="index_s"></a>- s -</h3><ul>
-<li>SizeType&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_buffer.html#af6996dff72ab3fe4d09e009359e43704">halloween::container::Buffer</a>, <a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#a3f1f58149ed197c332b3040e68be944e">halloween::container::FixedStack&lt; T, MaxSize &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#a3f1f58149ed197c332b3040e68be944e">halloween::container::StackMixin&lt; T &gt;</a></li>
+<li>SizeType&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_buffer.html#af6996dff72ab3fe4d09e009359e43704">halloween::container::Buffer</a>, <a class="el" href="classhalloween_1_1container_1_1_dynamic_stack.html#a3f1f58149ed197c332b3040e68be944e">halloween::container::DynamicStack&lt; T &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#a3f1f58149ed197c332b3040e68be944e">halloween::container::FixedStack&lt; T, MaxSize &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#a3f1f58149ed197c332b3040e68be944e">halloween::container::StackMixin&lt; T &gt;</a></li>
 <li>StackMixin()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#a904a4b72c4ac5bd7b5cb7ecbacb38be1">halloween::container::StackMixin&lt; T &gt;</a></li>
 </ul>
 
 
 <h3 class="doxsection"><a id="index_t" name="index_t"></a>- t -</h3><ul>
-<li>top()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#a0e71804912ed2706b0271c19eb5071ad">halloween::container::FixedStack&lt; T, MaxSize &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#a0e71804912ed2706b0271c19eb5071ad">halloween::container::StackMixin&lt; T &gt;</a></li>
+<li>top()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_dynamic_stack.html#a0e71804912ed2706b0271c19eb5071ad">halloween::container::DynamicStack&lt; T &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#a0e71804912ed2706b0271c19eb5071ad">halloween::container::FixedStack&lt; T, MaxSize &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#a0e71804912ed2706b0271c19eb5071ad">halloween::container::StackMixin&lt; T &gt;</a></li>
 </ul>
 
 
 <h3 class="doxsection"><a id="index_v" name="index_v"></a>- v -</h3><ul>
-<li>ValueType&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#a84cb34b7fb0bc818a8c80bb18a907806">halloween::container::FixedStack&lt; T, MaxSize &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#a84cb34b7fb0bc818a8c80bb18a907806">halloween::container::StackMixin&lt; T &gt;</a></li>
+<li>ValueType&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_dynamic_stack.html#a84cb34b7fb0bc818a8c80bb18a907806">halloween::container::DynamicStack&lt; T &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#a84cb34b7fb0bc818a8c80bb18a907806">halloween::container::FixedStack&lt; T, MaxSize &gt;</a>, <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#a84cb34b7fb0bc818a8c80bb18a907806">halloween::container::StackMixin&lt; T &gt;</a></li>
 </ul>
 
 
 <h3 class="doxsection"><a id="index__7E" name="index__7E"></a>- ~ -</h3><ul>
 <li>~Buffer()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_buffer.html#a2cefd6109501bb620f607f5f70b6ca0a">halloween::container::Buffer</a></li>
+<li>~DynamicStack()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_dynamic_stack.html#a8f01589d73bd1df30048ec9a8e8fa5eb">halloween::container::DynamicStack&lt; T &gt;</a></li>
 <li>~FixedStack()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_fixed_stack.html#a2c0f4a2628f1198d1cb915e41cb64b68">halloween::container::FixedStack&lt; T, MaxSize &gt;</a></li>
 <li>~StackMixin()&#160;:&#160;<a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html#ac3e8684c61670dd9240512c109e98866">halloween::container::StackMixin&lt; T &gt;</a></li>
 </ul>
