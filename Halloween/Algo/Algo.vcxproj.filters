@@ -19,24 +19,39 @@
     <Filter Include="ヘッダー ファイル\Container">
       <UniqueIdentifier>{e10dccae-e38e-4570-80be-fbcc2d2c69ff}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\Core">
+      <UniqueIdentifier>{2984a4e7-eedc-4590-8e12-98220c447e68}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル\Core">
+      <UniqueIdentifier>{4da85121-5550-4933-83a7-20f5c843b0d9}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
+    <ClInclude Include="Include\Halloween\Container\FixedStack.h">
+      <Filter>ヘッダー ファイル\Container</Filter>
+    </ClInclude>
     <ClInclude Include="Include\Halloween\Container\StackMixin.h">
-      <Filter>ソース ファイル\Container</Filter>
+      <Filter>ヘッダー ファイル\Container</Filter>
     </ClInclude>
     <ClInclude Include="Include\Halloween\Container\StackMixin.hpp">
-      <Filter>ソース ファイル\Container</Filter>
-    </ClInclude>
-    <ClInclude Include="Include\Halloween\Container\MacroDefine.h">
       <Filter>ヘッダー ファイル\Container</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Core\Buffer.h">
+      <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Core\MacroDefine.h">
+      <Filter>ヘッダー ファイル\Core</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
       <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Halloween\Core\Buffer.cpp">
+      <Filter>ソース ファイル\Core</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
