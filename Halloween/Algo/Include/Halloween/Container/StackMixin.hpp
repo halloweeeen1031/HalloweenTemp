@@ -11,20 +11,9 @@
 
 // std
 #include <memory>
-#include <new>
 #include <utility>
 //------------------------------------------------------------------------------
 namespace halloween::container {
-//------------------------------------------------------------------------------
-/*!
- *  コンストラクタ / デストラクタ
- */
-//------------------------------------------------------------------------------
-template<typename T>
-StackMixin<T>::~StackMixin() noexcept
-{
-    free();
-}
 //------------------------------------------------------------------------------
 /*!
  *  ゲッター
@@ -33,7 +22,7 @@ StackMixin<T>::~StackMixin() noexcept
 template<typename T>
 bool StackMixin<T>::hasBuffer() const noexcept
 {
-    return (mBuffer != nullptr);
+    return mBuffer.isAllocated();
 }
 //------------------------------------------------------------------------------
 template<typename T>
@@ -51,14 +40,7 @@ bool StackMixin<T>::isFull() const noexcept
 template<typename T>
 StackMixin<T>::ValueType* StackMixin<T>::top() noexcept
 {
-    if (!hasBuffer() || isEmpty())
-    {
-        // 要素が一つもない
-        return nullptr;
-    }
-
-    auto* data = &(mBuffer[getTopOffset_()]);
-    return reinterpret_cast<ValueType*>(data);
+    return const_cast<ValueType*>(std::as_const(*this).top());
 }
 //------------------------------------------------------------------------------
 template<typename T>
@@ -70,7 +52,7 @@ const StackMixin<T>::ValueType* StackMixin<T>::top() const noexcept
         return nullptr;
     }
 
-    const auto* data = &(mBuffer[getTopOffset_()]);
+    const auto* data = mBuffer.get(getTopOffset_());
     return reinterpret_cast<const ValueType*>(data);
 }
 //------------------------------------------------------------------------------
@@ -92,9 +74,16 @@ void StackMixin<T>::allocate(const SizeType max_size) noexcept
 
     // 生メモリを確保
     const SizeType buffer_size = (cDataSize * max_size);
-    auto*          buffer      = ::operator new [](buffer_size, cAlignment, std::nothrow);
+    mBuffer.allocate(buffer_size, cAlignment);
 
-    setBuffer_(static_cast<Buffer>(buffer), max_size);
+    if (!(mBuffer.isAllocated()))
+    {
+        // バッファの確保に失敗
+        return;
+    }
+
+    mMaxSize = max_size;
+    mSize    = 0;
 }
 //------------------------------------------------------------------------------
 template<typename T>
@@ -115,10 +104,10 @@ void StackMixin<T>::free() noexcept
     }
 
     // 生メモリを解放
-    const SizeType buffer_size = (cDataSize * mMaxSize);
-    ::operator delete[](mBuffer, buffer_size, cAlignment);
+    mBuffer.free();
 
-    setBuffer_(nullptr, 0);
+    mMaxSize = 0;
+    mSize    = 0;
 }
 //------------------------------------------------------------------------------
 /*!
@@ -161,7 +150,17 @@ void StackMixin<T>::pop() noexcept
 }
 //------------------------------------------------------------------------------
 /*!
- *  バッファのゲッター/セッター
+ *  コンストラクタ / デストラクタ
+ */
+ //------------------------------------------------------------------------------
+template<typename T>
+StackMixin<T>::~StackMixin() noexcept
+{
+    free();
+}
+//------------------------------------------------------------------------------
+/*!
+ *  バッファのゲッター
  */
 //------------------------------------------------------------------------------
 template<typename T>
@@ -173,17 +172,8 @@ StackMixin<T>::ValueType* StackMixin<T>::getFreeBuffer_() noexcept
         return nullptr;
     }
 
-    auto* buffer = &(mBuffer[mSize * cDataSize]);
+    auto* buffer = mBuffer.get(mSize * cDataSize);
     return reinterpret_cast<ValueType*>(buffer);
-}
-//------------------------------------------------------------------------------
-template<typename T>
-void StackMixin<T>::setBuffer_(const Buffer buffer, const SizeType max_size) noexcept
-{
-    mBuffer = buffer;
-
-    mMaxSize = max_size;
-    mSize    = 0;
 }
 //------------------------------------------------------------------------------
 /*!
