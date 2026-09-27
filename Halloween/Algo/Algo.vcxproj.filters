@@ -45,6 +45,9 @@
     <ClInclude Include="Include\Halloween\Core\MacroDefine.h">
       <Filter>ヘッダー ファイル\Core</Filter>
     </ClInclude>
+    <ClInclude Include="Include\Halloween\Container\DynamicStack.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">

@@ -167,6 +167,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="Include\Halloween\Container\DynamicStack.h" />
     <ClInclude Include="Include\Halloween\Core\Buffer.h" />
     <ClInclude Include="Include\Halloween\Container\FixedStack.h" />
     <ClInclude Include="Include\Halloween\Core\MacroDefine.h" />
