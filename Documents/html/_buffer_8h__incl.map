@@ -1,9 +1,0 @@
-<map id="Halloween/Core/Buffer.h" name="Halloween/Core/Buffer.h">
-<area shape="rect" id="Node000001" title="コンテナ共通で使用するバッファです。" alt="" coords="171,5,334,32"/>
-<area shape="rect" id="Node000002" href="$_macro_define_8h.html" title="マクロ定義です。" alt="" coords="5,80,209,107"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="230,32,147,75,145,70,224,33"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="233,80,272,107"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="254,31,255,66,250,63,250,34"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="296,80,360,107"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="267,30,307,70,302,69,265,35"/>
-</map>

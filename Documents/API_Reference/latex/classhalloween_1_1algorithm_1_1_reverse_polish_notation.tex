@@ -1,0 +1,100 @@
+\doxysection{halloween::\+algorithm::\+Reverse\+Polish\+Notation クラス}
+\hypertarget{classhalloween_1_1algorithm_1_1_reverse_polish_notation}{}\label{classhalloween_1_1algorithm_1_1_reverse_polish_notation}\index{halloween::algorithm::ReversePolishNotation@{halloween::algorithm::ReversePolishNotation}}
+
+
+逆ポーランド記法です。  
+
+
+
+
+{\ttfamily \+\#include $<$Reverse\+Polish\+Notation.\+h$>$}
+
+\doxysubsubsection*{公開型}
+\begin{DoxyCompactItemize}
+\item 
+using \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_reverse_polish_notation_ac7614afad91aa770ac158a19bd3b5287}{Token}} = char
+\item 
+using \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_reverse_polish_notation_abbee00afd5f84d0e8510272ac8b264c1}{Result}} = std::\+int32\+\_\+t
+\end{DoxyCompactItemize}
+\doxysubsubsection*{公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_reverse_polish_notation_a3d71cc3648f8d30279d9b5b41c1b79a5}{Reverse\+Polish\+Notation}} (std::\+size\+\_\+t max\+\_\+token\+\_\+num) noexcept
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$typename... Args$>$ }\\void \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_reverse_polish_notation_a4874ff647a22a0377768cc26a08ed308}{push}} (Args \&\&... args) noexcept
+\begin{DoxyCompactList}\small\item\em トークンを追加します。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_reverse_polish_notation_abbee00afd5f84d0e8510272ac8b264c1}{Result}} \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_reverse_polish_notation_a1da6ea60d0b8319a6c15b6e543c5f261}{evaluate}} () noexcept
+\begin{DoxyCompactList}\small\item\em 式を評価します。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+逆ポーランド記法です。 
+
+\label{classhalloween_1_1algorithm_1_1_reverse_polish_notation_doc-typedef-members}
+\Hypertarget{classhalloween_1_1algorithm_1_1_reverse_polish_notation_doc-typedef-members}
+\doxysubsection{型定義メンバ詳解}
+\Hypertarget{classhalloween_1_1algorithm_1_1_reverse_polish_notation_ac7614afad91aa770ac158a19bd3b5287}\index{halloween::algorithm::ReversePolishNotation@{halloween::algorithm::ReversePolishNotation}!Token@{Token}}
+\index{Token@{Token}!halloween::algorithm::ReversePolishNotation@{halloween::algorithm::ReversePolishNotation}}
+\doxysubsubsection{\texorpdfstring{Token}{Token}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_reverse_polish_notation_ac7614afad91aa770ac158a19bd3b5287} 
+using \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_reverse_polish_notation_ac7614afad91aa770ac158a19bd3b5287}{halloween::\+algorithm::\+\+Reverse\+Polish\+Notation::\+\+Token}} = char}
+
+オペランドや演算子の型です。 \Hypertarget{classhalloween_1_1algorithm_1_1_reverse_polish_notation_abbee00afd5f84d0e8510272ac8b264c1}\index{halloween::algorithm::ReversePolishNotation@{halloween::algorithm::ReversePolishNotation}!Result@{Result}}
+\index{Result@{Result}!halloween::algorithm::ReversePolishNotation@{halloween::algorithm::ReversePolishNotation}}
+\doxysubsubsection{\texorpdfstring{Result}{Result}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_reverse_polish_notation_abbee00afd5f84d0e8510272ac8b264c1} 
+using \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_reverse_polish_notation_abbee00afd5f84d0e8510272ac8b264c1}{halloween::\+algorithm::\+\+Reverse\+Polish\+Notation::\+\+Result}} = std::\+int32\+\_\+t}
+
+評価結果の型です。 
+
+\label{classhalloween_1_1algorithm_1_1_reverse_polish_notation_doc-constructors}
+\Hypertarget{classhalloween_1_1algorithm_1_1_reverse_polish_notation_doc-constructors}
+\doxysubsection{構築子と解体子}
+\Hypertarget{classhalloween_1_1algorithm_1_1_reverse_polish_notation_a3d71cc3648f8d30279d9b5b41c1b79a5}\index{halloween::algorithm::ReversePolishNotation@{halloween::algorithm::ReversePolishNotation}!ReversePolishNotation@{ReversePolishNotation}}
+\index{ReversePolishNotation@{ReversePolishNotation}!halloween::algorithm::ReversePolishNotation@{halloween::algorithm::ReversePolishNotation}}
+\doxysubsubsection{\texorpdfstring{ReversePolishNotation()}{ReversePolishNotation()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_reverse_polish_notation_a3d71cc3648f8d30279d9b5b41c1b79a5} 
+halloween::\+algorithm::\+\+Reverse\+Polish\+Notation::\+\+Reverse\+Polish\+Notation (\begin{DoxyParamCaption}\item[{std::\+size\+\_\+t}]{max\+\_\+token\+\_\+num}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [explicit]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em max\+\_\+token\+\_\+num} & トークンの最大数です。 \\
+\hline
+\end{DoxyParams}
+
+
+\label{classhalloween_1_1algorithm_1_1_reverse_polish_notation_doc-func-members}
+\Hypertarget{classhalloween_1_1algorithm_1_1_reverse_polish_notation_doc-func-members}
+\doxysubsection{関数詳解}
+\Hypertarget{classhalloween_1_1algorithm_1_1_reverse_polish_notation_a4874ff647a22a0377768cc26a08ed308}\index{halloween::algorithm::ReversePolishNotation@{halloween::algorithm::ReversePolishNotation}!push@{push}}
+\index{push@{push}!halloween::algorithm::ReversePolishNotation@{halloween::algorithm::ReversePolishNotation}}
+\doxysubsubsection{\texorpdfstring{push()}{push()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_reverse_polish_notation_a4874ff647a22a0377768cc26a08ed308} 
+template$<$typename... Args$>$ \\
+void halloween::\+algorithm::\+\+Reverse\+Polish\+Notation::\+push (\begin{DoxyParamCaption}\item[{Args \&\&...}]{args}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [noexcept]}}
+
+
+
+トークンを追加します。 
+
+オペランドや演算子を引数に渡してください。
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em args} & 追加するトークンのコンストラクタ引数です。 \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classhalloween_1_1algorithm_1_1_reverse_polish_notation_a1da6ea60d0b8319a6c15b6e543c5f261}\index{halloween::algorithm::ReversePolishNotation@{halloween::algorithm::ReversePolishNotation}!evaluate@{evaluate}}
+\index{evaluate@{evaluate}!halloween::algorithm::ReversePolishNotation@{halloween::algorithm::ReversePolishNotation}}
+\doxysubsubsection{\texorpdfstring{evaluate()}{evaluate()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_reverse_polish_notation_a1da6ea60d0b8319a6c15b6e543c5f261} 
+\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_reverse_polish_notation_abbee00afd5f84d0e8510272ac8b264c1}{Result}} halloween::\+algorithm::\+\+Reverse\+Polish\+Notation::\+evaluate (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [noexcept]}}
+
+
+
+式を評価します。 
+
