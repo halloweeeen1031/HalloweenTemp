@@ -24,6 +24,9 @@
     <ClCompile Include="Source\FixedStackTest.cpp">
       <Filter>ソース ファイル\Container</Filter>
     </ClCompile>
+    <ClCompile Include="Source\DynamicStackTest.cpp">
+      <Filter>ソース ファイル\Container</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
