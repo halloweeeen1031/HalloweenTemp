@@ -34,7 +34,7 @@ bool StackMixin<T>::isEmpty() const noexcept
 template<typename T>
 bool StackMixin<T>::isFull() const noexcept
 {
-    return (mSize >= mMaxSize);
+    return hasBuffer() && (mSize >= mMaxSize);
 }
 //------------------------------------------------------------------------------
 template<typename T>
