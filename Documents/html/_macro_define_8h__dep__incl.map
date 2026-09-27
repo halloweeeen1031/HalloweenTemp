@@ -1,0 +1,10 @@
+<map id="Halloween/Core/MacroDefine.h" name="Halloween/Core/MacroDefine.h">
+<area shape="rect" id="Node000001" title="マクロ定義です。" alt="" coords="5,5,209,32"/>
+<area shape="rect" id="Node000002" href="$_stack_mixin_8h.html" title="スタックの Mixin です。" alt="" coords="36,155,178,197"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,48,76,81,75,100,79,119,95,154,90,155,74,121,69,100,71,79,90,43"/>
+<area shape="rect" id="Node000004" href="$_buffer_8h.html" title="コンテナ共通で使用するバッファです。" alt="" coords="85,80,249,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="127,41,159,79,154,80,127,47"/>
+<area shape="rect" id="Node000003" href="$_fixed_stack_8h.html" title="固定サイズのスタックです。" alt="" coords="36,245,178,288"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="109,211,109,246,105,244,105,215"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="150,117,124,156,120,153,147,121"/>
+</map>

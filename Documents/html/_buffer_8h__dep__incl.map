@@ -1,0 +1,7 @@
+<map id="Halloween/Core/Buffer.h" name="Halloween/Core/Buffer.h">
+<area shape="rect" id="Node000001" title="コンテナ共通で使用するバッファです。" alt="" coords="5,5,169,32"/>
+<area shape="rect" id="Node000002" href="$_stack_mixin_8h.html" title="スタックの Mixin です。" alt="" coords="16,80,158,123"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,45,90,80,84,79,86,50"/>
+<area shape="rect" id="Node000003" href="$_fixed_stack_8h.html" title="固定サイズのスタックです。" alt="" coords="16,171,158,213"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="89,136,90,171,84,170,85,140"/>
+</map>

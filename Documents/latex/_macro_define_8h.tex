@@ -1,0 +1,110 @@
+\doxysection{Halloween/\+\+Core/\+\+Macro\+Define.h ファイル}
+\hypertarget{_macro_define_8h}{}\label{_macro_define_8h}\index{Halloween/Core/MacroDefine.h@{Halloween/Core/MacroDefine.h}}
+
+
+マクロ定義です。  
+
+
+被依存関係図:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=263pt]{_macro_define_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{名前空間}
+\begin{DoxyCompactItemize}
+\item 
+namespace \doxymbox{\hyperlink{namespacehalloween}{halloween}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{マクロ定義}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{_macro_define_8h_ab7dd7beeacf56b92b9d0b90d4f9d515e}{ALGO\+\_\+\+NOCOPYABLE}}(class\+\_\+name)
+\begin{DoxyCompactList}\small\item\em コピーを禁止にするためのマクロです。 \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{_macro_define_8h_a6711fbeecc8ecc752ee709509da8b30e}{ALGO\+\_\+\+NOMOVABLE}}(class\+\_\+name)
+\begin{DoxyCompactList}\small\item\em ムーブを禁止にするためのマクロです。 \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}}~\+[\+[nodiscard]\+]\+
+\begin{DoxyCompactList}\small\item\em \+[\+[nodiscard]\+]\+ 属性を付与するためのマクロです。 \href{https://cpprefjp.github.io/lang/cpp17/nodiscard.html}{\texttt{https:\+/\+/\+cpprefjp.\+github.\+io/\+lang/\+cpp17/\+nodiscard.\+html}} \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{_macro_define_8h_ad2aa33a45853c85e6fa0cbe2e740f75d}{ALGO\+\_\+\+DEFAULT\+\_\+\+NEW\+\_\+\+ALIGNMENT}}~\+\_\+\+\_\+\+STDCPP\+\_\+\+DEFAULT\+\_\+\+NEW\+\_\+\+ALIGNMENT\+\_\+\+\_\+
+\begin{DoxyCompactList}\small\item\em new 演算子のデフォルトアライメントを取得するためのマクロです。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+マクロ定義です。 
+
+\begin{DoxyAuthor}{著者}
+Halloween 
+\end{DoxyAuthor}
+\begin{DoxyCopyright}{著作権所有}
+(C) Halloween 
+\end{DoxyCopyright}
+
+
+\label{_macro_define_8h_doc-define-members}
+\Hypertarget{_macro_define_8h_doc-define-members}
+\doxysubsection{マクロ定義詳解}
+\Hypertarget{_macro_define_8h_ab7dd7beeacf56b92b9d0b90d4f9d515e}\index{MacroDefine.h@{MacroDefine.h}!ALGO\_NOCOPYABLE@{ALGO\_NOCOPYABLE}}
+\index{ALGO\_NOCOPYABLE@{ALGO\_NOCOPYABLE}!MacroDefine.h@{MacroDefine.h}}
+\doxysubsubsection{\texorpdfstring{ALGO\_NOCOPYABLE}{ALGO\_NOCOPYABLE}}
+{\footnotesize\ttfamily \label{_macro_define_8h_ab7dd7beeacf56b92b9d0b90d4f9d515e} 
+\+\#define ALGO\+\_\+\+NOCOPYABLE(\begin{DoxyParamCaption}\item[{}]{class\+\_\+name}{}\end{DoxyParamCaption})}
+
+{\bfseries 値:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\textcolor{keyword}{private}:\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ class\_name(\textcolor{keyword}{const}\ class\_name\&)\ =\ \textcolor{keyword}{delete};\ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ class\_name\&\ operator=(\textcolor{keyword}{const}\ class\_name\&)\ =\ \textcolor{keyword}{delete}}
+
+\end{DoxyCode}
+
+
+コピーを禁止にするためのマクロです。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em class\+\_\+name} & クラス名 \\
+\hline
+\end{DoxyParams}
+\Hypertarget{_macro_define_8h_a6711fbeecc8ecc752ee709509da8b30e}\index{MacroDefine.h@{MacroDefine.h}!ALGO\_NOMOVABLE@{ALGO\_NOMOVABLE}}
+\index{ALGO\_NOMOVABLE@{ALGO\_NOMOVABLE}!MacroDefine.h@{MacroDefine.h}}
+\doxysubsubsection{\texorpdfstring{ALGO\_NOMOVABLE}{ALGO\_NOMOVABLE}}
+{\footnotesize\ttfamily \label{_macro_define_8h_a6711fbeecc8ecc752ee709509da8b30e} 
+\+\#define ALGO\+\_\+\+NOMOVABLE(\begin{DoxyParamCaption}\item[{}]{class\+\_\+name}{}\end{DoxyParamCaption})}
+
+{\bfseries 値:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\textcolor{keyword}{private}:\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ class\_name(class\_name\&\&)\ =\ \textcolor{keyword}{delete};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ class\_name\&\ operator=(class\_name\&\&)\ =\ \textcolor{keyword}{delete}}
+
+\end{DoxyCode}
+
+
+ムーブを禁止にするためのマクロです。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em class\+\_\+name} & クラス名 \\
+\hline
+\end{DoxyParams}
+\Hypertarget{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}\index{MacroDefine.h@{MacroDefine.h}!ALGO\_NODISCARD@{ALGO\_NODISCARD}}
+\index{ALGO\_NODISCARD@{ALGO\_NODISCARD}!MacroDefine.h@{MacroDefine.h}}
+\doxysubsubsection{\texorpdfstring{ALGO\_NODISCARD}{ALGO\_NODISCARD}}
+{\footnotesize\ttfamily \label{_macro_define_8h_acde782006557fdc16b3500e55f8b1470} 
+\+\#define ALGO\+\_\+\+NODISCARD~\+[\+[nodiscard]\+]\+}
+
+
+
+\+[\+[nodiscard]\+]\+ 属性を付与するためのマクロです。 \href{https://cpprefjp.github.io/lang/cpp17/nodiscard.html}{\texttt{https:\+/\+/\+cpprefjp.\+github.\+io/\+lang/\+cpp17/\+nodiscard.\+html}} 
+
+\Hypertarget{_macro_define_8h_ad2aa33a45853c85e6fa0cbe2e740f75d}\index{MacroDefine.h@{MacroDefine.h}!ALGO\_DEFAULT\_NEW\_ALIGNMENT@{ALGO\_DEFAULT\_NEW\_ALIGNMENT}}
+\index{ALGO\_DEFAULT\_NEW\_ALIGNMENT@{ALGO\_DEFAULT\_NEW\_ALIGNMENT}!MacroDefine.h@{MacroDefine.h}}
+\doxysubsubsection{\texorpdfstring{ALGO\_DEFAULT\_NEW\_ALIGNMENT}{ALGO\_DEFAULT\_NEW\_ALIGNMENT}}
+{\footnotesize\ttfamily \label{_macro_define_8h_ad2aa33a45853c85e6fa0cbe2e740f75d} 
+\+\#define ALGO\+\_\+\+DEFAULT\+\_\+\+NEW\+\_\+\+ALIGNMENT~\+\_\+\+\_\+\+STDCPP\+\_\+\+DEFAULT\+\_\+\+NEW\+\_\+\+ALIGNMENT\+\_\+\+\_\+}
+
+
+
+new 演算子のデフォルトアライメントを取得するためのマクロです。 
+
