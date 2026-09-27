@@ -49,7 +49,8 @@ public:
     using typename Super::SizeType;
 
 public:
-    //!< 必要なインターフェースのみ公開する
+    // 必要なインターフェースのみ公開する
+
     using Super::hasBuffer;
     using Super::isEmpty;
     using Super::isFull;
