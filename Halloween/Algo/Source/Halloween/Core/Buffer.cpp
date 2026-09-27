@@ -36,6 +36,36 @@ Buffer::~Buffer() noexcept
 }
 //------------------------------------------------------------------------------
 /*!
+ *  要素アクセス
+ */
+ //------------------------------------------------------------------------------
+std::byte* Buffer::get(const SizeType index) noexcept
+{
+    // std::as_const - cpprefjp C++日本語リファレンス
+    // https://cpprefjp.github.io/reference/utility/as_const.html
+
+    // NOTE() const 版の実装と同じため
+    return const_cast<std::byte*>(std::as_const(*this).get(index));
+}
+//------------------------------------------------------------------------------
+const std::byte* Buffer::get(const SizeType index) const noexcept
+{
+    if ( !isAllocated() )
+    {
+        return nullptr;
+    }
+
+    if ( index >= mSize )
+    {
+        assert(false && "確保しているバッファの範囲外です。");
+        return nullptr;
+    }
+
+    const auto* data = &(mBuffer[index]);
+    return data;
+}
+//------------------------------------------------------------------------------
+/*!
  *  バッファ確保 / 解放
  */
 //------------------------------------------------------------------------------
@@ -73,36 +103,6 @@ void Buffer::free() noexcept
     mBuffer    = nullptr;
     mSize      = 0;
     mAlignment = 0;
-}
-//------------------------------------------------------------------------------
-/*!
- *  要素アクセス
- */
-//------------------------------------------------------------------------------
-std::byte* Buffer::get(const SizeType index) noexcept
-{
-    // std::as_const - cpprefjp C++日本語リファレンス
-    // https://cpprefjp.github.io/reference/utility/as_const.html
-
-    // NOTE() const 版の実装と同じため
-    return const_cast<std::byte*>(std::as_const(*this).get(index));
-}
-//------------------------------------------------------------------------------
-const std::byte* Buffer::get(const SizeType index) const noexcept
-{
-    if ( !isAllocated() )
-    {
-        return nullptr;
-    }
-
-    if ( index >= mSize )
-    {
-        assert(false && "確保しているバッファの範囲外です。");
-        return nullptr;
-    }
-
-    const auto* data = &(mBuffer[index]);
-    return data;
 }
 //------------------------------------------------------------------------------
 /*!

@@ -37,25 +37,31 @@ public:
      */
     ALGO_NODISCARD explicit Buffer() noexcept = default;
 
-    /*
+    /*!
      *  @brief コンストラクタです。
      * 
      *  @param[in] buffer_size バッファサイズです。
      * 
      *  @details アライメントはデフォルト値で初期化されます。
+     * 
+     *  @see allocate
      */
     ALGO_NODISCARD explicit Buffer(SizeType buffer_size) noexcept;
 
-    /*
+    /*!
      *  @brief コンストラクタです。
      * 
      *  @param[in] buffer_size バッファサイズです。
      *  @param[in] alignment   アライメントです。
+     * 
+     *  @see allocate
      */
     ALGO_NODISCARD explicit Buffer(SizeType buffer_size, SizeType alignment) noexcept;
 
     /*!
      *  @brief デストラクタです。
+     * 
+     *  @see free
      */
     ~Buffer() noexcept;
 
@@ -95,6 +101,29 @@ public:
 
 public:
     /*!
+     *  @brief 確保しているバッファの指定位置のデータを取得します。
+     *
+     *  @param[in] index 参照するインデックスです。
+     *
+     *  @retval ポインタ 確保しているバッファから指定位置のデータを取得できました。
+     *  @retval nullptr  指定位置にデータがありません。
+     */
+    ALGO_NODISCARD std::byte* get(SizeType index) noexcept;
+
+    /*!
+     *  @brief 確保しているバッファの指定位置のデータを取得します。
+     *
+     *  const 版です。
+     *
+     *  @param[in] index 参照するインデックスです。
+     *
+     *  @retval ポインタ 確保しているバッファから指定位置のデータを取得できました。
+     *  @retval nullptr  指定位置にデータがありません。
+     */
+    ALGO_NODISCARD const std::byte* get(SizeType index) const noexcept;
+
+public:
+    /*!
      *  @brief バッファを確保します。
      * 
      *  @param[in] buffer_size 確保するバッファサイズです。
@@ -117,29 +146,6 @@ public:
      */
     void free() noexcept;
 
-public:
-    /*
-     *  @brief 確保しているバッファの指定位置のデータを取得します。
-     *  
-     *  @param[in] index 参照するインデックスです。
-     * 
-     *  @retval ポインタ 確保しているバッファから指定位置のデータを取得できました。
-     *  @retval nullptr  指定位置にデータがありません。
-     */
-    ALGO_NODISCARD std::byte* get(const SizeType index) noexcept;
-
-    /*
-     *  @brief 確保しているバッファの指定位置のデータを取得します。
-     * 
-     *  const 版です。
-     *
-     *  @param[in] index 参照するインデックスです。
-     *
-     *  @retval ポインタ 確保しているバッファから指定位置のデータを取得できました。
-     *  @retval nullptr  指定位置にデータがありません。
-     */
-    ALGO_NODISCARD const std::byte* get(const SizeType index) const noexcept;
-
 private:
     /*!
      *  @brief バッファサイズが有効かを取得します。
@@ -149,7 +155,7 @@ private:
      *  @retval true  バッファサイズが有効な値です。
      *  @retval false バッファサイズが無効な値です。
      */
-    ALGO_NODISCARD bool isSizeValid_(const SizeType size) const noexcept;
+    ALGO_NODISCARD bool isSizeValid_(SizeType size) const noexcept;
 
     /*!
      *  @brief アライメントが有効かを取得します。
@@ -159,7 +165,7 @@ private:
      *  @retval true  アライメントが有効な値です。
      *  @retval false アライメントが無効な値です。
      */
-    ALGO_NODISCARD bool isAlignmentValid_(const SizeType alignment) const noexcept;
+    ALGO_NODISCARD bool isAlignmentValid_(SizeType alignment) const noexcept;
 
     /*!
      *  @brief バッファを確保することが可能かを取得します。
