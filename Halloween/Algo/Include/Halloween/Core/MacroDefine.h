@@ -29,7 +29,8 @@ namespace halloween {
 //------------------------------------------------------------------------------
 /*!
  *  @brief [[nodiscard]] 属性を付与するためのマクロです。
- *  https://cpprefjp.github.io/lang/cpp17/nodiscard.html
+ * 
+ *  [[[nodiscard]]属性 [P0189R1] - cpprefjp C++日本語リファレンス](https://cpprefjp.github.io/lang/cpp17/nodiscard.html)
  */
 #define ALGO_NODISCARD [[nodiscard]]
 //------------------------------------------------------------------------------
