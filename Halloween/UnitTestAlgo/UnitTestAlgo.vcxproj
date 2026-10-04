@@ -194,6 +194,7 @@
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
     </ClCompile>
+    <ClCompile Include="Source\AlgoConcecptTest.cpp" />
     <ClCompile Include="Source\DynamicStackTest.cpp" />
     <ClCompile Include="Source\FixedStackTest.cpp" />
   </ItemGroup>

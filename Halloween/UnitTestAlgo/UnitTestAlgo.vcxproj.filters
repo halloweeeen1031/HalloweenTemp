@@ -16,6 +16,9 @@
     <Filter Include="ソース ファイル\Container">
       <UniqueIdentifier>{80de2d93-18a9-4d54-9d3b-678fdb3a1269}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\Core">
+      <UniqueIdentifier>{be81fb1a-11d9-4f8d-a163-90b54ff6cdfa}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
@@ -26,6 +29,9 @@
     </ClCompile>
     <ClCompile Include="Source\DynamicStackTest.cpp">
       <Filter>ソース ファイル\Container</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\AlgoConcecptTest.cpp">
+      <Filter>ソース ファイル</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
