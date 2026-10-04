@@ -167,7 +167,11 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="Include\Halloween\Algorithm\ReversePolishNotation.h" />
     <ClInclude Include="Include\Halloween\Container\DynamicStack.h" />
+    <ClInclude Include="Include\Halloween\Core\AlgoConcept.h" />
+    <ClInclude Include="Include\Halloween\Core\AlgoTypeTraits.h" />
+    <ClInclude Include="Include\Halloween\Core\AlgoUtil.h" />
     <ClInclude Include="Include\Halloween\Core\Buffer.h" />
     <ClInclude Include="Include\Halloween\Container\FixedStack.h" />
     <ClInclude Include="Include\Halloween\Core\MacroDefine.h" />

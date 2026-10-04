@@ -25,6 +25,12 @@
     <Filter Include="ヘッダー ファイル\Core">
       <UniqueIdentifier>{4da85121-5550-4933-83a7-20f5c843b0d9}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ヘッダー ファイル\Algorithm">
+      <UniqueIdentifier>{f1cf386a-a3a5-4cd8-8b8a-9aba44acb2cb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Algorithm">
+      <UniqueIdentifier>{5b9e791a-d93d-4805-9015-314177ecd5bb}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -45,8 +51,20 @@
     <ClInclude Include="Include\Halloween\Core\MacroDefine.h">
       <Filter>ヘッダー ファイル\Core</Filter>
     </ClInclude>
+    <ClInclude Include="Include\Halloween\Core\AlgoConcept.h">
+      <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Core\AlgoTypeTraits.h">
+      <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Core\AlgoUtil.h">
+      <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
     <ClInclude Include="Include\Halloween\Container\DynamicStack.h">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>ヘッダー ファイル\Container</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Algorithm\ReversePolishNotation.h">
+      <Filter>ヘッダー ファイル\Algorithm</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
