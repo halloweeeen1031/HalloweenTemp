@@ -82,6 +82,24 @@ public:
         Assert::IsTrue(std::is_same_v<AddConstPointee<int>, const int*>);
         Assert::IsTrue(std::is_same_v<RemoveConstPointee<const int>, int*>);
     }
+
+    //! 参照型に対する動作テストです。
+    TEST_METHOD(ReferentTypeTraitsCheck)
+    {
+        // AddConstReferent
+        static_assert(std::is_same_v<AddConstReferent<int&>, const int&>);
+        static_assert(std::is_same_v<AddConstReferent<const int&>, const int&>);
+        static_assert(std::is_same_v<AddConstReferent<int>, const int&>);
+
+        // RemoveConstReferent
+        static_assert(std::is_same_v<RemoveConstReferent<const int&>, int&>);
+        static_assert(std::is_same_v<RemoveConstReferent<int&>, int&>);
+        static_assert(std::is_same_v<RemoveConstReferent<const int>, int&>);
+
+        // 実行時アサート
+        Assert::IsTrue(std::is_same_v<AddConstReferent<int&>, const int&>);
+        Assert::IsTrue(std::is_same_v<RemoveConstReferent<const int&>, int&>);
+    }
 };
 //------------------------------------------------------------------------------
 } // namespace UnitTestAlgo
