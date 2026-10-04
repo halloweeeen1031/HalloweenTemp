@@ -66,6 +66,9 @@
     <ClInclude Include="Include\Halloween\Algorithm\ReversePolishNotation.h">
       <Filter>ヘッダー ファイル\Algorithm</Filter>
     </ClInclude>
+    <ClInclude Include="Include\Halloween\Core\AlgoUtil.hpp">
+      <Filter>ヘッダー ファイル\Core</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
