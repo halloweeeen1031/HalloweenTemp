@@ -111,7 +111,7 @@ protected:
      */
     ~Token() = default;
 
-protected:
+private:
     /*!
      *  @brief  派生クラスへの const 参照を取得します。
      * 
