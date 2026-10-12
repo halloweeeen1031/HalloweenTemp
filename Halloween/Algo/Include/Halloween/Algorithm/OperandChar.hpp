@@ -15,6 +15,16 @@
 namespace halloween::algorithm {
 //------------------------------------------------------------------------------
 /*!
+ *  ゲッター群
+ */
+//------------------------------------------------------------------------------
+constexpr bool OperandChar::InRange(ValueType token) noexcept
+{
+    const bool in_range = (token >= cMin) && (token <= cMax);
+    return in_range;
+}
+//------------------------------------------------------------------------------
+/*!
  *  コンストラクタ群
  */
 //------------------------------------------------------------------------------
@@ -25,7 +35,7 @@ constexpr OperandChar::OperandChar(const ValueType value) noexcept
 }
 //------------------------------------------------------------------------------
 /*!
- *  ゲッター
+ *  ゲッター群
  */
 //------------------------------------------------------------------------------
 constexpr OperandChar::ValueType OperandChar::get() const noexcept
@@ -89,7 +99,7 @@ constexpr bool OperandChar::inRange_(const NumericType operand) noexcept
 //------------------------------------------------------------------------------
 constexpr OperandChar::NumericType OperandChar::toOperand_(const ValueType code) noexcept
 {
-    assert((code >= cMin) && (code <= cMax) && "value は '0'～'9' の範囲内に収めてください。");
+    assert(InRange(code) && "value は '0'～'9' の範囲内に収めてください。");
 
     return static_cast<NumericType>(code - cMin);
 }

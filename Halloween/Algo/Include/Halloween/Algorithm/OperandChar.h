@@ -39,8 +39,15 @@ public:
     using ValueType = char;
 
 public:
-    static constexpr ValueType cMin = '0'; //!< トークン値の最小値
-    static constexpr ValueType cMax = '9'; //!< トークン値の最大値
+    /*!
+     *  @brief トークンが有効な値の範囲内か取得
+     * 
+     *  @param[in] token トークンです。
+     * 
+     *  @retval true  '0'～'9' の範囲内です。
+     *  @retval false 範囲外です。
+     */
+    ALGO_NODISCARD static constexpr bool InRange(ValueType token) noexcept;
 
 public:
     /*!
@@ -111,6 +118,10 @@ public:
      *  0 除算を行おうとした場合は、nullopt を返します。
      */
     ALGO_NODISCARD constexpr Result div(OperandChar operand) const noexcept;
+
+private:
+    static constexpr ValueType cMin = '0'; //!< トークン値の最小値
+    static constexpr ValueType cMax = '9'; //!< トークン値の最大値
 
 private:
     /*!
