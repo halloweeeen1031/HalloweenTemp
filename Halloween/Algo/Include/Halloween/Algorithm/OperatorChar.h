@@ -51,7 +51,7 @@ public:
         assert(isPlus() || isMinus() || isMultipliedBy() || isDividedBy());
     }
 
-protected:
+public:
     /*!
      *  @brief '+' 演算子か取得します。
      *

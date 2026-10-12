@@ -55,7 +55,7 @@ public:
      */
     ALGO_NODISCARD explicit constexpr OperandChar(ValueType value) noexcept;
 
-protected:
+public:
     /*!
      *  @brief 加算処理です。
      *
