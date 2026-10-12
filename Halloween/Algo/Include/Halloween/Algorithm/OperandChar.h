@@ -39,6 +39,10 @@ public:
     using ValueType = char;
 
 public:
+    static constexpr ValueType cMin = '0'; //!< トークン値の最小値
+    static constexpr ValueType cMax = '9'; //!< トークン値の最大値
+
+public:
     /*!
      *  @brief コンストラクタです。
      *
@@ -107,10 +111,6 @@ public:
      *  0 除算を行おうとした場合は、nullopt を返します。
      */
     ALGO_NODISCARD constexpr Result div(OperandChar operand) const noexcept;
-
-private:
-    static constexpr ValueType cMin = '0'; //!< トークン値の最小値
-    static constexpr ValueType cMax = '9'; //!< トークン値の最大値
 
 private:
     /*!
