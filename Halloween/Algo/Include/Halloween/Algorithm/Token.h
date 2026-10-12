@@ -35,7 +35,7 @@ concept Operand = requires (const T& t) {
 template<class T>
 concept Operator = requires (const T& t) {
     
-    { t.isPulus() } noexcept        -> std::same_as<bool>;
+    { t.isPlus() } noexcept         -> std::same_as<bool>;
     { t.isMinus() } noexcept        -> std::same_as<bool>;
     { t.isMultipliedBy() } noexcept -> std::same_as<bool>;
     { t.isDividedBy() } noexcept    -> std::same_as<bool>;
