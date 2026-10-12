@@ -52,8 +52,8 @@ namespace halloween {
  *  
  *  @param[in] ... const メンバ関数の呼び出しです。
  */
-#define ALGO_AS_NONCONST(...)                                                       \
-    ::halloween::util::AlgoUtil::InvokeAsNonConst(this, [&](const auto* p_self) {   \
+#define ALGO_AS_NONCONST(...)                                                     \
+    ::halloween::util::AlgoUtil::InvokeAsNonConst(this, [&](const auto* p_self) { \
         return p_self->__VA_ARGS__;                                               \
     })
 //------------------------------------------------------------------------------
