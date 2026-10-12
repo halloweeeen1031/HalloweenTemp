@@ -64,6 +64,13 @@ public:
     ALGO_NODISCARD bool isFull() const noexcept;
 
     /*!
+     *  @brief スタック内の要素数を取得します。
+     * 
+     *  @return スタックに追加された要素数を返します。
+     */
+    ALGO_NODISCARD SizeType size() const noexcept;
+
+    /*!
      *  @brief 一番最後に追加された要素を取得します。
      * 
      *  @return 一番最後に追加された要素を返します。
