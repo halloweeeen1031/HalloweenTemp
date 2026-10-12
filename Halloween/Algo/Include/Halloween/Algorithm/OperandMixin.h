@@ -18,6 +18,9 @@ namespace halloween::algorithm {
 //------------------------------------------------------------------------------
 /*!
  *  @brief オペランドを扱うトークンの Mixin です。
+ * 
+ *  @tparam T       オペランドの値型です。
+ *  @tparam Derived 継承先のクラスです。
  */
 template<typename T, class Derived>
 class Token<T, true, Derived>
@@ -32,6 +35,17 @@ public:
      *  @brief 計算結果の型です。
      */
     using Result = std::optional<Derived>;
+
+public:
+    /*!
+     *  @brief オペランドの値を取得します。
+     * 
+     *  @return オペランドの値を返します。
+     */
+    ALGO_NODISCARD constexpr T value() const noexcept
+    {
+        return derived_().get();
+    }
 
 public:
     /*!

@@ -57,6 +57,14 @@ public:
 
 public:
     /*!
+     *  @brief オペランドの値を取得します。
+     *
+     *  @return トークンの値型に変換した結果を返します。
+     */
+    ALGO_NODISCARD constexpr ValueType get() const noexcept;
+
+public:
+    /*!
      *  @brief 加算処理です。
      *
      *  @param[in] operand 加算するオペランドです。

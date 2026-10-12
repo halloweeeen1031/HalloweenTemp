@@ -25,6 +25,16 @@ constexpr OperandChar::OperandChar(const ValueType value) noexcept
 }
 //------------------------------------------------------------------------------
 /*!
+ *  ゲッター
+ */
+//------------------------------------------------------------------------------
+constexpr OperandChar::ValueType OperandChar::get() const noexcept
+{
+    const ValueType value = static_cast<ValueType>(mOperand) + cMin;
+    return value;
+}
+//------------------------------------------------------------------------------
+/*!
  *  四則演算関数群
  */
 //------------------------------------------------------------------------------

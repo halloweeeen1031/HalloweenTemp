@@ -25,6 +25,7 @@ concept Operand = requires (const T& t) {
     { t.sub(t) } noexcept -> std::same_as<std::optional<T>>;
     { t.mul(t) } noexcept -> std::same_as<std::optional<T>>;
     { t.div(t) } noexcept -> std::same_as<std::optional<T>>;
+    { t.get() } noexcept  -> std::same_as<typename T::ValueType>;
 };
 //------------------------------------------------------------------------------
 /*!
