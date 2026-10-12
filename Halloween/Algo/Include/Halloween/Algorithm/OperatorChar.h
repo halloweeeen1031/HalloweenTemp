@@ -33,6 +33,30 @@ public:
 
 public:
     /*!
+     *  @brief トークンが有効な値の範囲内か取得
+     *
+     *  @param[in] token トークンです。
+     *
+     *  @retval true  四則演算子 ('+', '-', '*', '/') を表します。
+     *  @retval false 範囲外です。
+     */
+    ALGO_NODISCARD static constexpr bool InRange(const ValueType token) noexcept
+    {
+        switch (token)
+        {
+        case '+':
+        case '-':
+        case '*':
+        case '/':
+        {
+            return true;
+        }
+        }
+        return false;
+    }
+
+public:
+    /*!
      *  @brief コンストラクタです。
      *
      *  '+' 演算子として初期化されます。
@@ -48,7 +72,7 @@ public:
         : Super()
         , mValue{value}
     {
-        assert(isPlus() || isMinus() || isMultipliedBy() || isDividedBy());
+        assert(InRange(value));
     }
 
 public:

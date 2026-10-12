@@ -18,7 +18,7 @@ namespace halloween::algorithm {
  *  ゲッター群
  */
 //------------------------------------------------------------------------------
-constexpr bool OperandChar::InRange(ValueType token) noexcept
+constexpr bool OperandChar::InRange(const ValueType token) noexcept
 {
     const bool in_range = (token >= cMin) && (token <= cMax);
     return in_range;
