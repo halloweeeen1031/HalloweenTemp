@@ -17,15 +17,6 @@
 namespace halloween::algorithm {
 //------------------------------------------------------------------------------
 /*!
- *  @brief 継承先のメンバ関数が例外を送出する可能性があるかを指定するためのマクロです。
- * 
- *  @param[in] func_name 継承先のメンバ関数名です。
- * 
- *  メンバ関数の引数には必ず、引数 token が指定される前提です。
- */
-#define ALGO_NOEXCEPT_DERIVED_FUNC(func_name) noexcept(noexcept(derived_().func_name(token)))
-//------------------------------------------------------------------------------
-/*!
  *  @brief オペランドを扱うトークンの Mixin です。
  */
 template<typename T, class Derived>
@@ -52,7 +43,7 @@ public:
      *
      *  演算結果が有効な値の範囲外の場合は、nullopt を返します。
      */
-    ALGO_NODISCARD constexpr Result operator+(const Derived& token) const ALGO_NOEXCEPT_DERIVED_FUNC(add)
+    ALGO_NODISCARD constexpr Result operator+(const Derived& token) const noexcept
     {
         return derived_().add(token);
     }
@@ -66,7 +57,7 @@ public:
      *
      *  演算結果が有効な値の範囲外の場合は、nullopt を返します。
      */
-    ALGO_NODISCARD constexpr Result operator-(const Derived& token) const ALGO_NOEXCEPT_DERIVED_FUNC(sub)
+    ALGO_NODISCARD constexpr Result operator-(const Derived& token) const noexcept
     {
         return derived_().sub(token);
     }
@@ -80,7 +71,7 @@ public:
      *
      *  演算結果が有効な値の範囲外の場合は、nullopt を返します。
      */
-    ALGO_NODISCARD constexpr Result operator*(const Derived& token) const ALGO_NOEXCEPT_DERIVED_FUNC(mul)
+    ALGO_NODISCARD constexpr Result operator*(const Derived& token) const noexcept
     {
         return derived_().mul(token);
     }
@@ -95,7 +86,7 @@ public:
      *  演算結果が有効な値の範囲外の場合は、nullopt を返します。
      *  ゼロ除算を行おうとした場合も同様です。
      */
-    ALGO_NODISCARD constexpr Result operator/(const Derived& token) const ALGO_NOEXCEPT_DERIVED_FUNC(div)
+    ALGO_NODISCARD constexpr Result operator/(const Derived& token) const noexcept
     {
         return derived_().div(token);
     }
