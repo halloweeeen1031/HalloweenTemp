@@ -38,6 +38,12 @@ class Token<T, true, Derived>
 
 public:
     /*!
+     *  @brief 計算結果の型です。
+     */
+    using Result = std::optional<Derived>;
+
+public:
+    /*!
      *  @brief `+` 演算子です。
      *
      *  @param[in] token 加算するオペランドです。
@@ -46,7 +52,7 @@ public:
      *
      *  演算結果が有効な値の範囲外の場合は、nullopt を返します。
      */
-    ALGO_NODISCARD constexpr std::optional<Derived> operator+(const Derived& token) const ALGO_NOEXCEPT_DERIVED_FUNC(add)
+    ALGO_NODISCARD constexpr Result operator+(const Derived& token) const ALGO_NOEXCEPT_DERIVED_FUNC(add)
     {
         return derived_().add(token);
     }
@@ -60,7 +66,7 @@ public:
      *
      *  演算結果が有効な値の範囲外の場合は、nullopt を返します。
      */
-    ALGO_NODISCARD constexpr std::optional<Derived> operator-(const Derived& token) const ALGO_NOEXCEPT_DERIVED_FUNC(sub)
+    ALGO_NODISCARD constexpr Result operator-(const Derived& token) const ALGO_NOEXCEPT_DERIVED_FUNC(sub)
     {
         return derived_().sub(token);
     }
@@ -74,7 +80,7 @@ public:
      *
      *  演算結果が有効な値の範囲外の場合は、nullopt を返します。
      */
-    ALGO_NODISCARD constexpr std::optional<Derived> operator*(const Derived& token) const ALGO_NOEXCEPT_DERIVED_FUNC(mul)
+    ALGO_NODISCARD constexpr Result operator*(const Derived& token) const ALGO_NOEXCEPT_DERIVED_FUNC(mul)
     {
         return derived_().mul(token);
     }
@@ -89,7 +95,7 @@ public:
      *  演算結果が有効な値の範囲外の場合は、nullopt を返します。
      *  ゼロ除算を行おうとした場合も同様です。
      */
-    ALGO_NODISCARD constexpr std::optional<Derived> operator/(const Derived& token) const ALGO_NOEXCEPT_DERIVED_FUNC(div)
+    ALGO_NODISCARD constexpr Result operator/(const Derived& token) const ALGO_NOEXCEPT_DERIVED_FUNC(div)
     {
         return derived_().div(token);
     }
