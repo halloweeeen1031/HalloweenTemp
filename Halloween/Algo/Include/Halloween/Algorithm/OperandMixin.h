@@ -119,7 +119,7 @@ protected:
      */
     constexpr const Derived& derived_() const noexcept
     {
-        static_assert(Operand<Derived>, "add, sub, mul and div functions are undefined.");
+        static_assert(Operand<Derived>, "Derived does not satisfy the Operand concept.");
         static_assert(std::derived_from<Derived, Self>, "Derived must derive from Token.");
 
         return static_cast<const Derived&>(*this);

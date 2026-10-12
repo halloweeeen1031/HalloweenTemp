@@ -90,7 +90,7 @@ protected:
      */
     constexpr const Derived& derived_() const noexcept
     {
-        static_assert(Operator<Derived>, "isPlus, isMinus, isMultipliedBy and isDividedBy functions are undefined.");
+        static_assert(Operator<Derived>, "Derived does not satisfy the Operator concept.");
         static_assert(std::derived_from<Derived, Self>, "Derived must derive from Token.");
 
         return static_cast<const Derived&>(*this);
