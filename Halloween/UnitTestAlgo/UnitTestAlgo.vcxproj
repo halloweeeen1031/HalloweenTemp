@@ -199,6 +199,7 @@
     <ClCompile Include="Source\DynamicStackTest.cpp" />
     <ClCompile Include="Source\FixedStackTest.cpp" />
     <ClCompile Include="Source\OperandCharTest.cpp" />
+    <ClCompile Include="Source\OperatorCharTest.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h" />

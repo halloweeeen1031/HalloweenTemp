@@ -19,6 +19,9 @@
     <Filter Include="ソース ファイル\Core">
       <UniqueIdentifier>{be81fb1a-11d9-4f8d-a163-90b54ff6cdfa}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\Algorithm">
+      <UniqueIdentifier>{e619a720-3022-41d7-a1ed-52b5162e9856}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
@@ -36,8 +39,11 @@
     <ClCompile Include="Source\AlgoTypeTraitsTest.cpp">
       <Filter>ソース ファイル\Core</Filter>
     </ClCompile>
+    <ClCompile Include="Source\OperatorCharTest.cpp">
+      <Filter>ソース ファイル\Algorithm</Filter>
+    </ClCompile>
     <ClCompile Include="Source\OperandCharTest.cpp">
-      <Filter>ソース ファイル</Filter>
+      <Filter>ソース ファイル\Algorithm</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
