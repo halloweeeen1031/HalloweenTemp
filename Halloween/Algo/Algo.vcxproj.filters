@@ -69,6 +69,18 @@
     <ClInclude Include="Include\Halloween\Core\AlgoUtil.hpp">
       <Filter>ヘッダー ファイル\Core</Filter>
     </ClInclude>
+    <ClInclude Include="Include\Halloween\Algorithm\OperandChar.h">
+      <Filter>ヘッダー ファイル\Algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Algorithm\OperandChar.hpp">
+      <Filter>ヘッダー ファイル\Algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Algorithm\OperandMixin.h">
+      <Filter>ヘッダー ファイル\Algorithm</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Algorithm\Token.h">
+      <Filter>ヘッダー ファイル\Algorithm</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">

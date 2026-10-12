@@ -98,6 +98,7 @@
       <ForcedIncludeFiles>pch.h</ForcedIncludeFiles>
       <AdditionalIncludeDirectories>$(ProjectDir)Include</AdditionalIncludeDirectories>
       <TreatWarningAsError>true</TreatWarningAsError>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
     </ClCompile>
     <Link>
       <SubSystem>
@@ -119,6 +120,7 @@
       <ForcedIncludeFiles>pch.h</ForcedIncludeFiles>
       <AdditionalIncludeDirectories>$(ProjectDir)Include</AdditionalIncludeDirectories>
       <TreatWarningAsError>true</TreatWarningAsError>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
     </ClCompile>
     <Link>
       <SubSystem>
@@ -138,6 +140,7 @@
       <ForcedIncludeFiles>pch.h</ForcedIncludeFiles>
       <AdditionalIncludeDirectories>$(ProjectDir)Include</AdditionalIncludeDirectories>
       <TreatWarningAsError>true</TreatWarningAsError>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
     </ClCompile>
     <Link>
       <SubSystem>
@@ -159,6 +162,7 @@
       <ForcedIncludeFiles>pch.h</ForcedIncludeFiles>
       <AdditionalIncludeDirectories>$(ProjectDir)Include</AdditionalIncludeDirectories>
       <TreatWarningAsError>true</TreatWarningAsError>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
     </ClCompile>
     <Link>
       <SubSystem>
@@ -167,6 +171,9 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="Include\Halloween\Algorithm\OperandChar.h" />
+    <ClInclude Include="Include\Halloween\Algorithm\OperandChar.hpp" />
+    <ClInclude Include="Include\Halloween\Algorithm\OperandMixin.h" />
     <ClInclude Include="Include\Halloween\Algorithm\ReversePolishNotation.h" />
     <ClInclude Include="Include\Halloween\Container\DynamicStack.h" />
     <ClInclude Include="Include\Halloween\Core\AlgoConcept.h" />
@@ -179,6 +186,7 @@
     <ClInclude Include="Include\Halloween\Container\StackMixin.h" />
     <ClInclude Include="pch.h" />
     <ClInclude Include="Include\Halloween\Container\StackMixin.hpp" />
+    <ClInclude Include="Include\Halloween\Algorithm\Token.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
