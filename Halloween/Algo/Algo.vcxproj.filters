@@ -31,6 +31,9 @@
     <Filter Include="ソース ファイル\Algorithm">
       <UniqueIdentifier>{5b9e791a-d93d-4805-9015-314177ecd5bb}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ヘッダー ファイル\Algorithm\RPN">
+      <UniqueIdentifier>{b4f5998d-385a-4299-8652-1e0b5bd9c2fc}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -63,23 +66,29 @@
     <ClInclude Include="Include\Halloween\Container\DynamicStack.h">
       <Filter>ヘッダー ファイル\Container</Filter>
     </ClInclude>
-    <ClInclude Include="Include\Halloween\Algorithm\ReversePolishNotation.h">
-      <Filter>ヘッダー ファイル\Algorithm</Filter>
-    </ClInclude>
     <ClInclude Include="Include\Halloween\Core\AlgoUtil.hpp">
       <Filter>ヘッダー ファイル\Core</Filter>
     </ClInclude>
     <ClInclude Include="Include\Halloween\Algorithm\OperandChar.h">
-      <Filter>ヘッダー ファイル\Algorithm</Filter>
+      <Filter>ヘッダー ファイル\Algorithm\RPN</Filter>
     </ClInclude>
     <ClInclude Include="Include\Halloween\Algorithm\OperandChar.hpp">
-      <Filter>ヘッダー ファイル\Algorithm</Filter>
+      <Filter>ヘッダー ファイル\Algorithm\RPN</Filter>
     </ClInclude>
     <ClInclude Include="Include\Halloween\Algorithm\OperandMixin.h">
-      <Filter>ヘッダー ファイル\Algorithm</Filter>
+      <Filter>ヘッダー ファイル\Algorithm\RPN</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Algorithm\ReversePolishNotation.h">
+      <Filter>ヘッダー ファイル\Algorithm\RPN</Filter>
     </ClInclude>
     <ClInclude Include="Include\Halloween\Algorithm\Token.h">
-      <Filter>ヘッダー ファイル\Algorithm</Filter>
+      <Filter>ヘッダー ファイル\Algorithm\RPN</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Algorithm\OperatorChar.h">
+      <Filter>ヘッダー ファイル\Algorithm\RPN</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Algorithm\OperatorMixin.h">
+      <Filter>ヘッダー ファイル\Algorithm\RPN</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
