@@ -17,6 +17,9 @@ namespace halloween::algorithm {
 //------------------------------------------------------------------------------
 /*!
  *  @brief オペレーターを扱うトークンの Mixin です。
+ * 
+ *  @tparam T       オペレーターの値型です。
+ *  @tparam Derived 継承先のクラスです。
  */
 template<typename T, class Derived>
 class Token<T, false, Derived>
