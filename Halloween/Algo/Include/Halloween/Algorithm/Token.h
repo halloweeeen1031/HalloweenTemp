@@ -21,10 +21,24 @@ template<class T>
 concept Operand = requires (const T& t) {
     
     // 四則演算を行えるかどうか
-    { t.add(t) } -> std::same_as<std::optional<T>>;
-    { t.sub(t) } -> std::same_as<std::optional<T>>;
-    { t.mul(t) } -> std::same_as<std::optional<T>>;
-    { t.div(t) } -> std::same_as<std::optional<T>>;
+    { t.add(t) } noexcept -> std::same_as<std::optional<T>>;
+    { t.sub(t) } noexcept -> std::same_as<std::optional<T>>;
+    { t.mul(t) } noexcept -> std::same_as<std::optional<T>>;
+    { t.div(t) } noexcept -> std::same_as<std::optional<T>>;
+};
+//------------------------------------------------------------------------------
+/*!
+ *  @brief 四則演算子であることを表すコンセプトです。
+ *
+ *  @tparam T チェックする型です。
+ */
+template<class T>
+concept Operator = requires (const T& t) {
+    
+    { t.isPulus() } noexcept        -> std::same_as<bool>;
+    { t.isMinus() } noexcept        -> std::same_as<bool>;
+    { t.isMultipliedBy() } noexcept -> std::same_as<bool>;
+    { t.isDividedBy() } noexcept    -> std::same_as<bool>;
 };
 //------------------------------------------------------------------------------
 /*!
