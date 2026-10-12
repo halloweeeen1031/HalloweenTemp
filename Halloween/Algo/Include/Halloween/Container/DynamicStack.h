@@ -50,6 +50,7 @@ public:
     using Super::isEmpty;
     using Super::isFull;
     using Super::top;
+    using Super::size;
     using Super::allocate;
     using Super::free;
     using Super::push;

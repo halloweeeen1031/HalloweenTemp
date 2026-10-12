@@ -54,6 +54,7 @@ public:
     using Super::isEmpty;
     using Super::isFull;
     using Super::top;
+    using Super::size;
     using Super::push;
     using Super::pop;
 
