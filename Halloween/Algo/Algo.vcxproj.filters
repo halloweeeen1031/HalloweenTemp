@@ -34,6 +34,9 @@
     <Filter Include="ヘッダー ファイル\Algorithm\RPN">
       <UniqueIdentifier>{b4f5998d-385a-4299-8652-1e0b5bd9c2fc}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\Algorithm\RPN">
+      <UniqueIdentifier>{1dbf2ea0-207d-4c12-bcf2-68bd5340eeae}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -97,6 +100,9 @@
     </ClCompile>
     <ClCompile Include="Source\Halloween\Core\Buffer.cpp">
       <Filter>ソース ファイル\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Halloween\Algorithm\ReversePolishNotation.cpp">
+      <Filter>ソース ファイル\Algorithm\RPN</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
