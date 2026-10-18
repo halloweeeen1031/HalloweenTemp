@@ -200,6 +200,7 @@
     <ClCompile Include="Source\FixedStackTest.cpp" />
     <ClCompile Include="Source\OperandCharTest.cpp" />
     <ClCompile Include="Source\OperatorCharTest.cpp" />
+    <ClCompile Include="Source\ReversePolishNotationTest.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h" />

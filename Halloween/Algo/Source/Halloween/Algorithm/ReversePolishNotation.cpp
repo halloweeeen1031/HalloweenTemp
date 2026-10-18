@@ -74,7 +74,7 @@ void ReversePolishNotation::push(const Token token) noexcept
 //------------------------------------------------------------------------------
 OperandChar::Result ReversePolishNotation::evaluate() const noexcept
 {
-    if ( mTokens.isEmpty() )
+    if (mTokens.isEmpty())
     {
         return std::nullopt;
     }
