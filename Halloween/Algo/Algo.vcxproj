@@ -177,7 +177,9 @@
     <ClInclude Include="Include\Halloween\Algorithm\OperatorChar.h" />
     <ClInclude Include="Include\Halloween\Algorithm\OperatorMixin.h" />
     <ClInclude Include="Include\Halloween\Algorithm\ReversePolishNotation.h" />
+    <ClInclude Include="Include\Halloween\Container\DynamicQueue.h" />
     <ClInclude Include="Include\Halloween\Container\DynamicStack.h" />
+    <ClInclude Include="Include\Halloween\Container\FixedQueue.h" />
     <ClInclude Include="Include\Halloween\Core\AlgoConcept.h" />
     <ClInclude Include="Include\Halloween\Core\AlgoTypeTraits.h" />
     <ClInclude Include="Include\Halloween\Core\AlgoUtil.h" />
