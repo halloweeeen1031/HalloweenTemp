@@ -93,6 +93,12 @@
     <ClInclude Include="Include\Halloween\Algorithm\OperatorMixin.h">
       <Filter>ヘッダー ファイル\Algorithm\RPN</Filter>
     </ClInclude>
+    <ClInclude Include="Include\Halloween\Container\QueueMixin.h">
+      <Filter>ヘッダー ファイル\Container</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Container\QueueMixin.hpp">
+      <Filter>ヘッダー ファイル\Container</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">

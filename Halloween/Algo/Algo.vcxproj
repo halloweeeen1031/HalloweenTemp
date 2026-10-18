@@ -189,6 +189,8 @@
     <ClInclude Include="pch.h" />
     <ClInclude Include="Include\Halloween\Container\StackMixin.hpp" />
     <ClInclude Include="Include\Halloween\Algorithm\Token.h" />
+    <ClInclude Include="Include\Halloween\Container\QueueMixin.h" />
+    <ClInclude Include="Include\Halloween\Container\QueueMixin.hpp" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
