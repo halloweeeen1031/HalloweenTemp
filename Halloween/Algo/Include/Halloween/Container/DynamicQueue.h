@@ -19,7 +19,7 @@ namespace halloween::container {
 template<class T>
 class DynamicQueue final : private QueueMixin<T>
 {
-    LGO_NOCOPYABLE(DynamicQueue);
+    ALGO_NOCOPYABLE(DynamicQueue);
     ALGO_NOMOVABLE(DynamicQueue);
 
 private:
