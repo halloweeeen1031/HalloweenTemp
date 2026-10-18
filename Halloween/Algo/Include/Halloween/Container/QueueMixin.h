@@ -171,4 +171,4 @@ private:
 //------------------------------------------------------------------------------
 } // namespace halloween::container
 //------------------------------------------------------------------------------
-//#include "Halloween/Container/StackMixin.hpp"
+#include "Halloween/Container/QueueMixin.hpp"
