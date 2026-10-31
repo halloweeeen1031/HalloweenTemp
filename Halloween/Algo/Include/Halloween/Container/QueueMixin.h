@@ -139,6 +139,16 @@ private:
 
 private:
     /*!
+     *  @brief バッファの割り当てが可能か取得します。
+     * 
+     *  @param[in] max_size バッファの要素数です。
+     * 
+     *  @retval true  指定要素数のバッファを割り当てることが可能です。
+     *  @retval false バッファの割り当てが不可能です。
+     */
+    bool isAllocatable_(SizeType max_size) const noexcept;
+
+    /*!
      *  @brief 空きバッファを取得します。
      *
      *  @retval ポインタ バッファに空きがあります。
@@ -155,6 +165,13 @@ private:
     ALGO_NODISCARD SizeType getHeadOffset_() const noexcept;
 
     /*!
+     *  @brief 末尾要素のインデックスを計算します。
+     *  
+     *  @return 末尾要素のインデックスを返します。
+     */
+    ALGO_NODISCARD SizeType calcTailIndex_() const noexcept;
+
+    /*!
      *  @brief 末尾要素が配置されている位置を取得します。
      * 
      *  @returnバッファの先頭から末尾要素までのオフセットを返します。
@@ -164,9 +181,9 @@ private:
 private:
     Buffer   mBuffer{};       //!< バッファです。
     SizeType mMaxSize   = 0;  //!< 最大要素数です。
+    SizeType mSize      = 0;  //!< 要素数です。
 
     SizeType mHeadIndex = 0;  //!< 先頭要素のインデックスです。
-    SizeType mTailIndex = 0;  //!< 末尾要素のインデックスです。
 };
 //------------------------------------------------------------------------------
 } // namespace halloween::container

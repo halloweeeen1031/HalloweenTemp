@@ -11,6 +11,7 @@
 #include "Halloween/Core/AlgoUtil.h"
 
 // std
+#include <limits>
 #include <memory>
 #include <utility>
 //------------------------------------------------------------------------------
@@ -41,11 +42,7 @@ bool QueueMixin<T>::isFull() const noexcept
 template<typename T>
 QueueMixin<T>::SizeType QueueMixin<T>::size() const noexcept
 {
-    if (mHeadIndex <= mTailIndex)
-    {
-        return (mTailIndex - mHeadIndex);
-    }
-    return ((mMaxSize - mHeadIndex) + mTailIndex);
+    return mSize;
 }
 //------------------------------------------------------------------------------
 template<typename T>
@@ -74,7 +71,7 @@ const QueueMixin<T>::ValueType* QueueMixin<T>::front() const noexcept
 template<typename T>
 void QueueMixin<T>::allocate(const SizeType max_size) noexcept
 {
-    if (hasBuffer() || (max_size <= 0))
+    if (!isAllocatable_(max_size))
     {
         // バッファが確保できない状態のため
         return;
@@ -90,10 +87,9 @@ void QueueMixin<T>::allocate(const SizeType max_size) noexcept
         return;
     }
 
-    mMaxSize = max_size;
-
+    mMaxSize   = max_size;
+    mSize      = 0;
     mHeadIndex = 0;
-    mTailIndex = 0;
 }
 //------------------------------------------------------------------------------
 template<typename T>
@@ -104,7 +100,7 @@ void QueueMixin<T>::free() noexcept
         return;
     }
 
-    // スタックに残っている要素を破棄する
+    // キューに残っている要素を破棄する
     while (!isEmpty())
     {
         dequeue();
@@ -113,7 +109,9 @@ void QueueMixin<T>::free() noexcept
     // 生メモリを解放
     mBuffer.free();
 
-    mMaxSize = 0;
+    mMaxSize   = 0;
+    mSize      = 0;
+    mHeadIndex = 0;
 }
 //------------------------------------------------------------------------------
 /*!
@@ -132,7 +130,7 @@ void QueueMixin<T>::enqueue(Args&&... args) noexcept
 
     std::construct_at(getFreeBuffer_(), std::forward<Args>(args)...);
 
-    mTailIndex = (mTailIndex < (mMaxSize - 1)) ? (mTailIndex + 1) : 0;
+    ++mSize;
 }
 //------------------------------------------------------------------------------
 template<typename T>
@@ -144,9 +142,11 @@ void QueueMixin<T>::dequeue() noexcept
         return;
     }
 
+    // 先頭を後ろにずらす
     std::destroy_at(front());
+    mHeadIndex = (mHeadIndex + 1) % mMaxSize;
 
-    mHeadIndex = (mHeadIndex < (mMaxSize - 1)) ? (mHeadIndex + 1) : 0;
+    --mSize;
 }
 //------------------------------------------------------------------------------
 /*!
@@ -162,7 +162,22 @@ QueueMixin<T>::~QueueMixin() noexcept
 /*!
  *  バッファのゲッター
  */
- //------------------------------------------------------------------------------
+//------------------------------------------------------------------------------
+template<typename T>
+bool QueueMixin<T>::isAllocatable_(const SizeType max_size) const noexcept
+{
+    if (hasBuffer())
+    {
+        // 既にバッファを割り当てているため
+        return false;
+    }
+
+    using Limits = std::numeric_limits<SizeType>;
+
+    const bool is_allocatable = (max_size > 0) && (max_size <= (Limits::max() / cDataSize));
+    return is_allocatable;
+}
+//------------------------------------------------------------------------------
 template<typename T>
 QueueMixin<T>::ValueType* QueueMixin<T>::getFreeBuffer_() noexcept
 {
@@ -188,10 +203,22 @@ QueueMixin<T>::SizeType QueueMixin<T>::getHeadOffset_() const noexcept
 }
 //------------------------------------------------------------------------------
 template<typename T>
+QueueMixin<T>::SizeType QueueMixin<T>::calcTailIndex_() const noexcept
+{
+    if (const SizeType diff = (mMaxSize - mHeadIndex); diff <= mSize)
+    {
+        return (mSize - diff);
+    }
+    return (mHeadIndex + mSize);
+}
+//------------------------------------------------------------------------------
+template<typename T>
 QueueMixin<T>::SizeType QueueMixin<T>::getTailOffset_() const noexcept
 {
+    const SizeType tail_index = calcTailIndex_();
+
     // NOTE() バッファがバイト配列のため、データサイズを考慮して位置をずらす
-    return (mTailIndex * cDataSize);
+    return (tail_index * cDataSize);
 }
 //------------------------------------------------------------------------------
 } // namespace halloween::container
