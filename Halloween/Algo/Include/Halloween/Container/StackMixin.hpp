@@ -8,6 +8,7 @@
 
 // algo
 #include "Halloween/Container/StackMixin.h"
+#include "Halloween/Core/AlgoUtil.h"
 
 // std
 #include <memory>
@@ -28,13 +29,13 @@ bool StackMixin<T>::hasBuffer() const noexcept
 template<typename T>
 bool StackMixin<T>::isEmpty() const noexcept
 {
-    return (mSize <= 0);
+    return (size() <= 0);
 }
 //------------------------------------------------------------------------------
 template<typename T>
 bool StackMixin<T>::isFull() const noexcept
 {
-    return hasBuffer() && (mSize >= mMaxSize);
+    return hasBuffer() && (size() >= mMaxSize);
 }
 //------------------------------------------------------------------------------
 template<typename T>
@@ -46,7 +47,7 @@ StackMixin<T>::SizeType StackMixin<T>::size() const noexcept
 template<typename T>
 StackMixin<T>::ValueType* StackMixin<T>::top() noexcept
 {
-    return const_cast<ValueType*>(std::as_const(*this).top());
+    return ALGO_AS_NONCONST(top());
 }
 //------------------------------------------------------------------------------
 template<typename T>
@@ -72,7 +73,7 @@ void StackMixin<T>::allocate(const SizeType max_size) noexcept
     // ::operator new[] - cpprefjp C++日本語リファレンス
     // https://cpprefjp.github.io/reference/new/op_new[].html
 
-    if (hasBuffer() || (max_size <= 0))
+    if (!isAllocatable_(max_size))
     {
         // バッファが確保できない状態のため
         return;
@@ -168,6 +169,21 @@ StackMixin<T>::~StackMixin() noexcept
 /*!
  *  バッファのゲッター
  */
+ //------------------------------------------------------------------------------
+template<typename T>
+bool StackMixin<T>::isAllocatable_(const SizeType max_size) const noexcept
+{
+    if (hasBuffer())
+    {
+        // 既にバッファを割り当てているため
+        return false;
+    }
+
+    using Limits = std::numeric_limits<SizeType>;
+
+    const bool is_allocatable = (max_size > 0) && (max_size <= (Limits::max() / cDataSize));
+    return is_allocatable;
+}
 //------------------------------------------------------------------------------
 template<typename T>
 StackMixin<T>::ValueType* StackMixin<T>::getFreeBuffer_() noexcept
@@ -178,7 +194,7 @@ StackMixin<T>::ValueType* StackMixin<T>::getFreeBuffer_() noexcept
         return nullptr;
     }
 
-    auto* buffer = mBuffer.get(mSize * cDataSize);
+    auto* buffer = mBuffer.get(size() * cDataSize);
     return reinterpret_cast<ValueType*>(buffer);
 }
 //------------------------------------------------------------------------------

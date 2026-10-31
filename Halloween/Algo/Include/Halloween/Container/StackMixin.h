@@ -139,6 +139,16 @@ private:
 
 private:
     /*!
+     *  @brief バッファの割り当てが可能か取得します。
+     *
+     *  @param[in] max_size バッファの要素数です。
+     *
+     *  @retval true  指定要素数のバッファを割り当てることが可能です。
+     *  @retval false バッファの割り当てが不可能です。
+     */
+    bool isAllocatable_(SizeType max_size) const noexcept;
+
+    /*!
      *  @brief 空きバッファを取得します。
      * 
      *  @retval ポインタ バッファに空きがあります。
