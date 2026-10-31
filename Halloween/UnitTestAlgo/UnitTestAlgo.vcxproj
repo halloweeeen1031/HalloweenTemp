@@ -197,9 +197,11 @@
     <ClCompile Include="Source\AlgoConcecptTest.cpp" />
     <ClCompile Include="Source\AlgoTypeTraitsTest.cpp" />
     <ClCompile Include="Source\DynamicStackTest.cpp" />
+    <ClCompile Include="Source\FixedQueueTest.cpp" />
     <ClCompile Include="Source\FixedStackTest.cpp" />
     <ClCompile Include="Source\OperandCharTest.cpp" />
     <ClCompile Include="Source\OperatorCharTest.cpp" />
+    <ClCompile Include="Source\DynamicQueueTest.cpp" />
     <ClCompile Include="Source\ReversePolishNotationTest.cpp" />
   </ItemGroup>
   <ItemGroup>
