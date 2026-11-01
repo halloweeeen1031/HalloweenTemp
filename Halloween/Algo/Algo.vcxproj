@@ -176,6 +176,7 @@
     <ClInclude Include="Include\Halloween\Algorithm\OperandMixin.h" />
     <ClInclude Include="Include\Halloween\Algorithm\OperatorChar.h" />
     <ClInclude Include="Include\Halloween\Algorithm\OperatorMixin.h" />
+    <ClInclude Include="Include\Halloween\Algorithm\Job.h" />
     <ClInclude Include="Include\Halloween\Algorithm\ReversePolishNotation.h" />
     <ClInclude Include="Include\Halloween\Container\DynamicQueue.h" />
     <ClInclude Include="Include\Halloween\Container\DynamicStack.h" />
@@ -193,6 +194,7 @@
     <ClInclude Include="Include\Halloween\Algorithm\Token.h" />
     <ClInclude Include="Include\Halloween\Container\QueueMixin.h" />
     <ClInclude Include="Include\Halloween\Container\QueueMixin.hpp" />
+    <ClInclude Include="Include\Halloween\Algorithm\RoundRobinScheduling.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
@@ -202,6 +204,7 @@
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
     </ClCompile>
     <ClCompile Include="Source\Halloween\Algorithm\ReversePolishNotation.cpp" />
+    <ClCompile Include="Source\Halloween\Algorithm\RoundRobinScheduling.cpp" />
     <ClCompile Include="Source\Halloween\Core\Buffer.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

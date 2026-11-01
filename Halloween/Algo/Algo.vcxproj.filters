@@ -37,6 +37,12 @@
     <Filter Include="ソース ファイル\Algorithm\RPN">
       <UniqueIdentifier>{1dbf2ea0-207d-4c12-bcf2-68bd5340eeae}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ヘッダー ファイル\Algorithm\RR">
+      <UniqueIdentifier>{d96059e3-1f59-4678-b995-c8fd102c2c17}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Algorithm\RR">
+      <UniqueIdentifier>{996abe91-39ec-4727-a603-1668e4d087a8}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
@@ -105,6 +111,12 @@
     <ClInclude Include="Include\Halloween\Container\FixedQueue.h">
       <Filter>ヘッダー ファイル\Container</Filter>
     </ClInclude>
+    <ClInclude Include="Include\Halloween\Algorithm\RoundRobinScheduling.h">
+      <Filter>ヘッダー ファイル\Algorithm\RR</Filter>
+    </ClInclude>
+    <ClInclude Include="Include\Halloween\Algorithm\Job.h">
+      <Filter>ヘッダー ファイル\Algorithm\RR</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="pch.cpp">
@@ -115,6 +127,9 @@
     </ClCompile>
     <ClCompile Include="Source\Halloween\Algorithm\ReversePolishNotation.cpp">
       <Filter>ソース ファイル\Algorithm\RPN</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Halloween\Algorithm\RoundRobinScheduling.cpp">
+      <Filter>ソース ファイル\Algorithm\RR</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
