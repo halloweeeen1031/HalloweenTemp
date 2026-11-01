@@ -203,6 +203,7 @@
     <ClCompile Include="Source\OperatorCharTest.cpp" />
     <ClCompile Include="Source\DynamicQueueTest.cpp" />
     <ClCompile Include="Source\ReversePolishNotationTest.cpp" />
+    <ClCompile Include="Source\RoundRobinSchedulingTest.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h" />

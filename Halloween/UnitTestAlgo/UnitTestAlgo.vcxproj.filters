@@ -45,14 +45,17 @@
     <ClCompile Include="Source\OperandCharTest.cpp">
       <Filter>ソース ファイル\Algorithm</Filter>
     </ClCompile>
-    <ClCompile Include="Source\ReversePolishNotationTest.cpp">
-      <Filter>ソース ファイル</Filter>
-    </ClCompile>
     <ClCompile Include="Source\DynamicQueueTest.cpp">
-      <Filter>ソース ファイル</Filter>
+      <Filter>ソース ファイル\Container</Filter>
     </ClCompile>
     <ClCompile Include="Source\FixedQueueTest.cpp">
-      <Filter>ソース ファイル</Filter>
+      <Filter>ソース ファイル\Container</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\ReversePolishNotationTest.cpp">
+      <Filter>ソース ファイル\Algorithm</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\RoundRobinSchedulingTest.cpp">
+      <Filter>ソース ファイル\Algorithm</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
