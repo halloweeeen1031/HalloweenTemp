@@ -135,10 +135,14 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_macro_define_
 <tr class="memdesc:ab7dd7beeacf56b92b9d0b90d4f9d515e"><td class="mdescLeft">&#160;</td><td class="mdescRight">コピーを禁止にするためのマクロです。  <br /></td></tr>
 <tr class="memitem:a6711fbeecc8ecc752ee709509da8b30e" id="r_a6711fbeecc8ecc752ee709509da8b30e"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a6711fbeecc8ecc752ee709509da8b30e">ALGO_NOMOVABLE</a>(class_name)</td></tr>
 <tr class="memdesc:a6711fbeecc8ecc752ee709509da8b30e"><td class="mdescLeft">&#160;</td><td class="mdescRight">ムーブを禁止にするためのマクロです。  <br /></td></tr>
+<tr class="memitem:a2539b3fbe8ed25bba81d5a4d8ed98a1d" id="r_a2539b3fbe8ed25bba81d5a4d8ed98a1d"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a2539b3fbe8ed25bba81d5a4d8ed98a1d">ALGO_STATIC_CLASS</a>(class_name)</td></tr>
+<tr class="memdesc:a2539b3fbe8ed25bba81d5a4d8ed98a1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">静的クラスにするためのマクロです。  <br /></td></tr>
 <tr class="memitem:acde782006557fdc16b3500e55f8b1470" id="r_acde782006557fdc16b3500e55f8b1470"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a>&#160;&#160;&#160;[[nodiscard]]</td></tr>
 <tr class="memdesc:acde782006557fdc16b3500e55f8b1470"><td class="mdescLeft">&#160;</td><td class="mdescRight">[[nodiscard]] 属性を付与するためのマクロです。  <br /></td></tr>
 <tr class="memitem:ad2aa33a45853c85e6fa0cbe2e740f75d" id="r_ad2aa33a45853c85e6fa0cbe2e740f75d"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ad2aa33a45853c85e6fa0cbe2e740f75d">ALGO_DEFAULT_NEW_ALIGNMENT</a>&#160;&#160;&#160;__STDCPP_DEFAULT_NEW_ALIGNMENT__</td></tr>
 <tr class="memdesc:ad2aa33a45853c85e6fa0cbe2e740f75d"><td class="mdescLeft">&#160;</td><td class="mdescRight">new 演算子のデフォルトアライメントを取得するためのマクロです。  <br /></td></tr>
+<tr class="memitem:a22dc9984f4c09fd8e376c98eb5e59c8e" id="r_a22dc9984f4c09fd8e376c98eb5e59c8e"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a22dc9984f4c09fd8e376c98eb5e59c8e">ALGO_AS_NONCONST</a>(...)</td></tr>
+<tr class="memdesc:a22dc9984f4c09fd8e376c98eb5e59c8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">const オーバーロードを呼び出し、戻り値の const を除去して取得するためのマクロです。  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
 <div class="textblock"><p>マクロ定義です。 </p>
@@ -166,7 +170,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_macro_define_
 <p>コピーを禁止にするためのマクロです。 </p>
 <dl class="params"><dt>引数</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">class_name</td><td>クラス名 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">class_name</td><td>クラス名です。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -194,7 +198,34 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_macro_define_
 <p>ムーブを禁止にするためのマクロです。 </p>
 <dl class="params"><dt>引数</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">class_name</td><td>クラス名 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">class_name</td><td>クラス名です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a2539b3fbe8ed25bba81d5a4d8ed98a1d" name="a2539b3fbe8ed25bba81d5a4d8ed98a1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2539b3fbe8ed25bba81d5a4d8ed98a1d">&#9670;&#160;</a></span>ALGO_STATIC_CLASS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define ALGO_STATIC_CLASS</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>class_name</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>値:</b><div class="fragment"><div class="line"><span class="keyword">private</span>:                            \</div>
+<div class="line">    class_name() = <span class="keywordflow">default</span></div>
+</div><!-- fragment -->
+<p>静的クラスにするためのマクロです。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">class_name</td><td>クラス名です。 </td></tr>
   </table>
   </dd>
 </dl>
@@ -231,6 +262,35 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('_macro_define_
 </div><div class="memdoc">
 
 <p>new 演算子のデフォルトアライメントを取得するためのマクロです。 </p>
+
+</div>
+</div>
+<a id="a22dc9984f4c09fd8e376c98eb5e59c8e" name="a22dc9984f4c09fd8e376c98eb5e59c8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22dc9984f4c09fd8e376c98eb5e59c8e">&#9670;&#160;</a></span>ALGO_AS_NONCONST</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define ALGO_AS_NONCONST</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em></em></span>...</td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>値:</b><div class="fragment"><div class="line"><a class="code hl_function" href="classhalloween_1_1util_1_1_algo_util.html#afe1b461c4f96128a3dee5f45d14829f1">::halloween::util::AlgoUtil::InvokeAsNonConst</a>(<span class="keyword">this</span>, [&amp;](<span class="keyword">const</span> <span class="keyword">auto</span>* p_self) { \</div>
+<div class="line">    <span class="keywordflow">return</span> p_self-&gt;__VA_ARGS__;                                               \</div>
+<div class="line">})</div>
+<div class="ttc" id="aclasshalloween_1_1util_1_1_algo_util_html_afe1b461c4f96128a3dee5f45d14829f1"><div class="ttname"><a href="classhalloween_1_1util_1_1_algo_util.html#afe1b461c4f96128a3dee5f45d14829f1">halloween::util::AlgoUtil::InvokeAsNonConst</a></div><div class="ttdeci">static constexpr decltype(auto) InvokeAsNonConst(SelfPtr p_self, Invoker &amp;&amp;invoker)</div><div class="ttdoc">const オーバーロードを呼び出し、戻り値の const を除去して取得します。</div></div>
+</div><!-- fragment -->
+<p>const オーバーロードを呼び出し、戻り値の const を除去して取得するためのマクロです。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">...</td><td>const メンバ関数の呼び出しです。 </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

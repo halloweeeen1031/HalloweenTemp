@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['result_0',['Result',['../classhalloween_1_1algorithm_1_1_reverse_polish_notation.html#abbee00afd5f84d0e8510272ac8b264c1',1,'halloween::algorithm::ReversePolishNotation']]]
+  ['addconstpointee_0',['AddConstPointee',['../namespacehalloween.html#a79b15f40c642931b181cd5a7a5ca1155',1,'halloween']]],
+  ['addconstreferent_1',['AddConstReferent',['../namespacehalloween.html#abf9113880e25d86978f063d834e0cbbd',1,'halloween']]]
 ];

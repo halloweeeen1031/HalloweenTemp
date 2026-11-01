@@ -128,17 +128,15 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classhalloween
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 公開型</h2></td></tr>
 <tr class="memitem:ac7614afad91aa770ac158a19bd3b5287" id="r_ac7614afad91aa770ac158a19bd3b5287"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ac7614afad91aa770ac158a19bd3b5287">Token</a> = char</td></tr>
-<tr class="memitem:abbee00afd5f84d0e8510272ac8b264c1" id="r_abbee00afd5f84d0e8510272ac8b264c1"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#abbee00afd5f84d0e8510272ac8b264c1">Result</a> = std::int32_t</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 公開メンバ関数</h2></td></tr>
 <tr class="memitem:a3d71cc3648f8d30279d9b5b41c1b79a5" id="r_a3d71cc3648f8d30279d9b5b41c1b79a5"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a3d71cc3648f8d30279d9b5b41c1b79a5">ReversePolishNotation</a> (std::size_t max_token_num) noexcept</td></tr>
 <tr class="memdesc:a3d71cc3648f8d30279d9b5b41c1b79a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">コンストラクタです。  <br /></td></tr>
-<tr class="memitem:a4874ff647a22a0377768cc26a08ed308" id="r_a4874ff647a22a0377768cc26a08ed308"><td class="memTemplParams" colspan="2">template&lt;typename... Args&gt; </td></tr>
-<tr class="memitem:a4874ff647a22a0377768cc26a08ed308 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4874ff647a22a0377768cc26a08ed308">push</a> (Args &amp;&amp;... args) noexcept</td></tr>
-<tr class="memdesc:a4874ff647a22a0377768cc26a08ed308"><td class="mdescLeft">&#160;</td><td class="mdescRight">トークンを追加します。  <br /></td></tr>
-<tr class="memitem:a1da6ea60d0b8319a6c15b6e543c5f261" id="r_a1da6ea60d0b8319a6c15b6e543c5f261"><td class="memItemLeft"><a class="el" href="#abbee00afd5f84d0e8510272ac8b264c1">Result</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1da6ea60d0b8319a6c15b6e543c5f261">evaluate</a> () noexcept</td></tr>
-<tr class="memdesc:a1da6ea60d0b8319a6c15b6e543c5f261"><td class="mdescLeft">&#160;</td><td class="mdescRight">式を評価します。  <br /></td></tr>
+<tr class="memitem:a52607b5d8124a50ed15e1d12b74a2fca" id="r_a52607b5d8124a50ed15e1d12b74a2fca"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a52607b5d8124a50ed15e1d12b74a2fca">push</a> (<a class="el" href="#ac7614afad91aa770ac158a19bd3b5287">Token</a> token) noexcept</td></tr>
+<tr class="memdesc:a52607b5d8124a50ed15e1d12b74a2fca"><td class="mdescLeft">&#160;</td><td class="mdescRight">トークンを追加します。  <br /></td></tr>
+<tr class="memitem:aa5fd86173303a68e3cef7b8afeb1bc44" id="r_aa5fd86173303a68e3cef7b8afeb1bc44"><td class="memItemLeft">OperandChar::Result&#160;</td><td class="memItemRight"><a class="el" href="#aa5fd86173303a68e3cef7b8afeb1bc44">evaluate</a> () const noexcept</td></tr>
+<tr class="memdesc:aa5fd86173303a68e3cef7b8afeb1bc44"><td class="mdescLeft">&#160;</td><td class="mdescRight">評価を取得します。  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
 <div class="textblock"><p>逆ポーランド記法です。 </p>
@@ -155,21 +153,6 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classhalloween
       </table>
 </div><div class="memdoc">
 <p>オペランドや演算子の型です。 </p>
-
-</div>
-</div>
-<a id="abbee00afd5f84d0e8510272ac8b264c1" name="abbee00afd5f84d0e8510272ac8b264c1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abbee00afd5f84d0e8510272ac8b264c1">&#9670;&#160;</a></span>Result</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">using <a class="el" href="#abbee00afd5f84d0e8510272ac8b264c1">halloween::algorithm::ReversePolishNotation::Result</a> = std::int32_t</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>評価結果の型です。 </p>
 
 </div>
 </div>
@@ -192,7 +175,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classhalloween
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel explicit">explicit</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel explicit">explicit</span><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -208,13 +191,11 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('classhalloween
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">関数詳解</h2>
-<a id="a4874ff647a22a0377768cc26a08ed308" name="a4874ff647a22a0377768cc26a08ed308"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4874ff647a22a0377768cc26a08ed308">&#9670;&#160;</a></span>push()</h2>
+<a id="a52607b5d8124a50ed15e1d12b74a2fca" name="a52607b5d8124a50ed15e1d12b74a2fca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52607b5d8124a50ed15e1d12b74a2fca">&#9670;&#160;</a></span>push()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<div class="memtemplate">
-template&lt;typename... Args&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -222,30 +203,29 @@ template&lt;typename... Args&gt; </div>
         <tr>
           <td class="memname">void halloween::algorithm::ReversePolishNotation::push </td>
           <td>(</td>
-          <td class="paramtype">Args &amp;&amp;...</td>          <td class="paramname"><span class="paramname"><em>args</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="#ac7614afad91aa770ac158a19bd3b5287">Token</a></td>          <td class="paramname"><span class="paramname"><em>token</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p>トークンを追加します。 </p>
-<p>オペランドや演算子を引数に渡してください。</p>
 <dl class="params"><dt>引数</dt><dd>
   <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">args</td><td>追加するトークンのコンストラクタ引数です。 </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">token</td><td>追加するトークンです。 </td></tr>
   </table>
   </dd>
 </dl>
 
 </div>
 </div>
-<a id="a1da6ea60d0b8319a6c15b6e543c5f261" name="a1da6ea60d0b8319a6c15b6e543c5f261"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1da6ea60d0b8319a6c15b6e543c5f261">&#9670;&#160;</a></span>evaluate()</h2>
+<a id="aa5fd86173303a68e3cef7b8afeb1bc44" name="aa5fd86173303a68e3cef7b8afeb1bc44"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa5fd86173303a68e3cef7b8afeb1bc44">&#9670;&#160;</a></span>evaluate()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254,20 +234,22 @@ template&lt;typename... Args&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#abbee00afd5f84d0e8510272ac8b264c1">Result</a> halloween::algorithm::ReversePolishNotation::evaluate </td>
+          <td class="memname">OperandChar::Result halloween::algorithm::ReversePolishNotation::evaluate </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
+          <td> const</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>式を評価します。 </p>
+<p>評価を取得します。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>最終的な評価結果を返します。</dd></dl>
+<p>評価に失敗した場合は、nullopt を返します。 </p>
 
 </div>
 </div>

@@ -124,7 +124,91 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespacehallo
 名前空間</h2></td></tr>
 <tr class="memitem:algorithm" id="r_algorithm"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacehalloween_1_1algorithm.html">algorithm</a></td></tr>
 <tr class="memitem:container" id="r_container"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacehalloween_1_1container.html">container</a></td></tr>
+<tr class="memitem:util" id="r_util"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacehalloween_1_1util.html">util</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-concepts" class="groupheader"><a id="concepts" name="concepts"></a>
+Concepts</h2></td></tr>
+<tr class="memitem:ConstPointee" id="r_ConstPointee"><td class="memItemLeft">concept &#160;</td><td class="memItemRight"><a class="el" href="concepthalloween_1_1_const_pointee.html">ConstPointee</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ポインタ型であり、かつ指す先の型が const であることを表すコンセプトです。 <br /></td></tr>
+<tr class="memitem:NonConstPointee" id="r_NonConstPointee"><td class="memItemLeft">concept &#160;</td><td class="memItemRight"><a class="el" href="concepthalloween_1_1_non_const_pointee.html">NonConstPointee</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ポインタ型であり、かつ指す先の型が const でないことを表すコンセプトです。 <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+型定義</h2></td></tr>
+<tr class="memitem:a79b15f40c642931b181cd5a7a5ca1155" id="r_a79b15f40c642931b181cd5a7a5ca1155"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a79b15f40c642931b181cd5a7a5ca1155 template"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a79b15f40c642931b181cd5a7a5ca1155">AddConstPointee</a> = std::add_pointer_t&lt;std::add_const_t&lt;std::remove_pointer_t&lt;T&gt;&gt;&gt;</td></tr>
+<tr class="memitem:abfda2b9dfb94dabd5a63b889d76a9fa7" id="r_abfda2b9dfb94dabd5a63b889d76a9fa7"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:abfda2b9dfb94dabd5a63b889d76a9fa7 template"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#abfda2b9dfb94dabd5a63b889d76a9fa7">RemoveConstPointee</a> = std::add_pointer_t&lt;std::remove_const_t&lt;std::remove_pointer_t&lt;T&gt;&gt;&gt;</td></tr>
+<tr class="memitem:abf9113880e25d86978f063d834e0cbbd" id="r_abf9113880e25d86978f063d834e0cbbd"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:abf9113880e25d86978f063d834e0cbbd template"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#abf9113880e25d86978f063d834e0cbbd">AddConstReferent</a> = std::add_lvalue_reference_t&lt;std::add_const_t&lt;std::remove_reference_t&lt;T&gt;&gt;&gt;</td></tr>
+<tr class="memitem:ab48a5df9b91a59499990689842c5165b" id="r_ab48a5df9b91a59499990689842c5165b"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:ab48a5df9b91a59499990689842c5165b template"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ab48a5df9b91a59499990689842c5165b">RemoveConstReferent</a> = std::add_lvalue_reference_t&lt;std::remove_const_t&lt;std::remove_reference_t&lt;T&gt;&gt;&gt;</td></tr>
 </table>
+<a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">型定義詳解</h2>
+<a id="a79b15f40c642931b181cd5a7a5ca1155" name="a79b15f40c642931b181cd5a7a5ca1155"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a79b15f40c642931b181cd5a7a5ca1155">&#9670;&#160;</a></span>AddConstPointee</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#a79b15f40c642931b181cd5a7a5ca1155">halloween::AddConstPointee</a> = std::add_pointer_t&lt;std::add_const_t&lt;std::remove_pointer_t&lt;T&gt;&gt;&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abfda2b9dfb94dabd5a63b889d76a9fa7" name="abfda2b9dfb94dabd5a63b889d76a9fa7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abfda2b9dfb94dabd5a63b889d76a9fa7">&#9670;&#160;</a></span>RemoveConstPointee</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#abfda2b9dfb94dabd5a63b889d76a9fa7">halloween::RemoveConstPointee</a> = std::add_pointer_t&lt;std::remove_const_t&lt;std::remove_pointer_t&lt;T&gt;&gt;&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abf9113880e25d86978f063d834e0cbbd" name="abf9113880e25d86978f063d834e0cbbd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf9113880e25d86978f063d834e0cbbd">&#9670;&#160;</a></span>AddConstReferent</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#abf9113880e25d86978f063d834e0cbbd">halloween::AddConstReferent</a> = std::add_lvalue_reference_t&lt;std::add_const_t&lt;std::remove_reference_t&lt;T&gt;&gt;&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab48a5df9b91a59499990689842c5165b" name="ab48a5df9b91a59499990689842c5165b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab48a5df9b91a59499990689842c5165b">&#9670;&#160;</a></span>RemoveConstReferent</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ab48a5df9b91a59499990689842c5165b">halloween::RemoveConstReferent</a> = std::add_lvalue_reference_t&lt;std::remove_const_t&lt;std::remove_reference_t&lt;T&gt;&gt;&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 </div><!-- contents -->
 </div><!-- doc-content -->
 <div id="page-nav" class="page-nav-panel">

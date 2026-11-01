@@ -1,0 +1,189 @@
+\doxysection{halloween::\+algorithm::\+Token\texorpdfstring{$<$}{<} T, true, Derived \texorpdfstring{$>$}{>} クラステンプレート}
+\hypertarget{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4}{}\label{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4}\index{halloween::algorithm::Token$<$ T, true, Derived $>$@{halloween::algorithm::Token$<$ T, true, Derived $>$}}
+
+
+オペランドを扱うトークンの Mixin です。  
+
+
+
+
+{\ttfamily \+\#include $<$Operand\+Mixin.\+h$>$}
+
+\doxysubsubsection*{公開型}
+\begin{DoxyCompactItemize}
+\item 
+using \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a35669810c79c3a6b7e91acdbe404d106}{Result}} = std::\+optional$<$Derived$>$
+\begin{DoxyCompactList}\small\item\em 計算結果の型です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr T \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a0ca14c7505c81df57e721614ede3190b}{value}} () const noexcept
+\begin{DoxyCompactList}\small\item\em オペランドの値を取得します。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a35669810c79c3a6b7e91acdbe404d106}{Result}} \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_ac7ef64012d69d6666f9950edc071abcd}{operator+}} (const Derived \&token) const noexcept
+\begin{DoxyCompactList}\small\item\em {\ttfamily +} 演算子です。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a35669810c79c3a6b7e91acdbe404d106}{Result}} \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_aca3b12079785eafe4d33c5f2624eba0f}{operator-\/}} (const Derived \&token) const noexcept
+\begin{DoxyCompactList}\small\item\em {\ttfamily -\/} 演算子です。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a35669810c79c3a6b7e91acdbe404d106}{Result}} \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a18fb1d894ac03e90ab41bb559ecc970f}{operator\texorpdfstring{$\ast$}{*}}} (const Derived \&token) const noexcept
+\begin{DoxyCompactList}\small\item\em {\ttfamily \texorpdfstring{$\ast$}{*}} 演算子です。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a35669810c79c3a6b7e91acdbe404d106}{Result}} \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_aefab65f55dcf455316a4cc55dd823c1a}{operator/\+}} (const Derived \&token) const noexcept
+\begin{DoxyCompactList}\small\item\em {\ttfamily /\+} 演算子です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{限定公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+constexpr \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a7a20b4dcc2efa1e1721657fe3de37c7b}{Token}} () noexcept=default
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_ab0d6eab011612e17ab7b87370deb49bb}{\texorpdfstring{$\sim$}{\string~}\+Token}} ()=default
+\begin{DoxyCompactList}\small\item\em デストラクタです。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+\subsubsection*{template$<$typename T, class Derived$>$\newline
+class halloween::\+algorithm::\+\+Token$<$ T, true, Derived $>$}
+オペランドを扱うトークンの Mixin です。 
+
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em T} & オペランドの値型です。 \\
+\hline
+{\em Derived} & 継承先のクラスです。 \\
+\hline
+\end{DoxyTemplParams}
+
+
+\label{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_doc-typedef-members}
+\Hypertarget{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_doc-typedef-members}
+\doxysubsection{型定義メンバ詳解}
+\Hypertarget{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a35669810c79c3a6b7e91acdbe404d106}\index{halloween::algorithm::Token$<$ T, true, Derived $>$@{halloween::algorithm::Token$<$ T, true, Derived $>$}!Result@{Result}}
+\index{Result@{Result}!halloween::algorithm::Token$<$ T, true, Derived $>$@{halloween::algorithm::Token$<$ T, true, Derived $>$}}
+\doxysubsubsection{\texorpdfstring{Result}{Result}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a35669810c79c3a6b7e91acdbe404d106} 
+template$<$typename T, class Derived$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token}{halloween::\+algorithm::\+\+Token}}$<$ T, true, Derived $>$::\+\+Result = std::\+optional$<$Derived$>$}
+
+
+
+計算結果の型です。 
+
+
+
+\label{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_doc-constructors}
+\Hypertarget{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_doc-constructors}
+\doxysubsection{構築子と解体子}
+\Hypertarget{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a7a20b4dcc2efa1e1721657fe3de37c7b}\index{halloween::algorithm::Token$<$ T, true, Derived $>$@{halloween::algorithm::Token$<$ T, true, Derived $>$}!Token@{Token}}
+\index{Token@{Token}!halloween::algorithm::Token$<$ T, true, Derived $>$@{halloween::algorithm::Token$<$ T, true, Derived $>$}}
+\doxysubsubsection{\texorpdfstring{Token()}{Token()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a7a20b4dcc2efa1e1721657fe3de37c7b} 
+template$<$typename T, class Derived$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token}{halloween::\+algorithm::\+\+Token}}$<$ T, true, Derived $>$::\+\+Token (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [protected]}, {\ttfamily [default]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+\Hypertarget{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_ab0d6eab011612e17ab7b87370deb49bb}\index{halloween::algorithm::Token$<$ T, true, Derived $>$@{halloween::algorithm::Token$<$ T, true, Derived $>$}!````~Token@{\texorpdfstring{$\sim$}{\string~}Token}}
+\index{````~Token@{\texorpdfstring{$\sim$}{\string~}Token}!halloween::algorithm::Token$<$ T, true, Derived $>$@{halloween::algorithm::Token$<$ T, true, Derived $>$}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Token()}{\string~Token()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_ab0d6eab011612e17ab7b87370deb49bb} 
+template$<$typename T, class Derived$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token}{halloween::\+algorithm::\+\+Token}}$<$ T, true, Derived $>$::\+\texorpdfstring{$\sim$}{\string~}\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a7a20b4dcc2efa1e1721657fe3de37c7b}{Token}} (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}, {\ttfamily [default]}}
+
+
+
+デストラクタです。 
+
+
+
+\label{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_doc-func-members}
+\Hypertarget{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_doc-func-members}
+\doxysubsection{関数詳解}
+\Hypertarget{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a0ca14c7505c81df57e721614ede3190b}\index{halloween::algorithm::Token$<$ T, true, Derived $>$@{halloween::algorithm::Token$<$ T, true, Derived $>$}!value@{value}}
+\index{value@{value}!halloween::algorithm::Token$<$ T, true, Derived $>$@{halloween::algorithm::Token$<$ T, true, Derived $>$}}
+\doxysubsubsection{\texorpdfstring{value()}{value()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a0ca14c7505c81df57e721614ede3190b} 
+template$<$typename T, class Derived$>$ \\
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr T \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token}{halloween::\+algorithm::\+\+Token}}$<$ T, true, Derived $>$::\+value (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+オペランドの値を取得します。 
+
+\begin{DoxyReturn}{戻り値}
+オペランドの値を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_ac7ef64012d69d6666f9950edc071abcd}\index{halloween::algorithm::Token$<$ T, true, Derived $>$@{halloween::algorithm::Token$<$ T, true, Derived $>$}!operator+@{operator+}}
+\index{operator+@{operator+}!halloween::algorithm::Token$<$ T, true, Derived $>$@{halloween::algorithm::Token$<$ T, true, Derived $>$}}
+\doxysubsubsection{\texorpdfstring{operator+()}{operator+()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_ac7ef64012d69d6666f9950edc071abcd} 
+template$<$typename T, class Derived$>$ \\
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a35669810c79c3a6b7e91acdbe404d106}{Result}} \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token}{halloween::\+algorithm::\+\+Token}}$<$ T, true, Derived $>$::\+operator+ (\begin{DoxyParamCaption}\item[{const Derived \&}]{token}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+{\ttfamily +} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em token} & 加算するオペランドです。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+加算結果を返します。
+\end{DoxyReturn}
+演算結果が有効な値の範囲外の場合は、nullopt を返します。 \Hypertarget{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_aca3b12079785eafe4d33c5f2624eba0f}\index{halloween::algorithm::Token$<$ T, true, Derived $>$@{halloween::algorithm::Token$<$ T, true, Derived $>$}!operator-\/@{operator-\/}}
+\index{operator-\/@{operator-\/}!halloween::algorithm::Token$<$ T, true, Derived $>$@{halloween::algorithm::Token$<$ T, true, Derived $>$}}
+\doxysubsubsection{\texorpdfstring{operator-\/()}{operator-()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_aca3b12079785eafe4d33c5f2624eba0f} 
+template$<$typename T, class Derived$>$ \\
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a35669810c79c3a6b7e91acdbe404d106}{Result}} \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token}{halloween::\+algorithm::\+\+Token}}$<$ T, true, Derived $>$::\+operator-\/ (\begin{DoxyParamCaption}\item[{const Derived \&}]{token}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+{\ttfamily -\/} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em token} & 減算するオペランドです。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+減算結果を返します。
+\end{DoxyReturn}
+演算結果が有効な値の範囲外の場合は、nullopt を返します。 \Hypertarget{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a18fb1d894ac03e90ab41bb559ecc970f}\index{halloween::algorithm::Token$<$ T, true, Derived $>$@{halloween::algorithm::Token$<$ T, true, Derived $>$}!operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}}
+\index{operator\texorpdfstring{$\ast$}{*}@{operator\texorpdfstring{$\ast$}{*}}!halloween::algorithm::Token$<$ T, true, Derived $>$@{halloween::algorithm::Token$<$ T, true, Derived $>$}}
+\doxysubsubsection{\texorpdfstring{operator\texorpdfstring{$\ast$}{*}()}{operator*()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a18fb1d894ac03e90ab41bb559ecc970f} 
+template$<$typename T, class Derived$>$ \\
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a35669810c79c3a6b7e91acdbe404d106}{Result}} \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token}{halloween::\+algorithm::\+\+Token}}$<$ T, true, Derived $>$::\+operator\texorpdfstring{$\ast$}{*} (\begin{DoxyParamCaption}\item[{const Derived \&}]{token}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+{\ttfamily \texorpdfstring{$\ast$}{*}} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em token} & 乗算するオペランドです。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+乗算結果を返します。
+\end{DoxyReturn}
+演算結果が有効な値の範囲外の場合は、nullopt を返します。 \Hypertarget{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_aefab65f55dcf455316a4cc55dd823c1a}\index{halloween::algorithm::Token$<$ T, true, Derived $>$@{halloween::algorithm::Token$<$ T, true, Derived $>$}!operator/@{operator/}}
+\index{operator/@{operator/}!halloween::algorithm::Token$<$ T, true, Derived $>$@{halloween::algorithm::Token$<$ T, true, Derived $>$}}
+\doxysubsubsection{\texorpdfstring{operator/()}{operator/()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_aefab65f55dcf455316a4cc55dd823c1a} 
+template$<$typename T, class Derived$>$ \\
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a35669810c79c3a6b7e91acdbe404d106}{Result}} \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token}{halloween::\+algorithm::\+\+Token}}$<$ T, true, Derived $>$::\+operator/\+ (\begin{DoxyParamCaption}\item[{const Derived \&}]{token}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+{\ttfamily /\+} 演算子です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em token} & 除算するオペランドです。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+除算結果を返します。
+\end{DoxyReturn}
+演算結果が有効な値の範囲外の場合は、nullopt を返します。 ゼロ除算を行おうとした場合も同様です。 

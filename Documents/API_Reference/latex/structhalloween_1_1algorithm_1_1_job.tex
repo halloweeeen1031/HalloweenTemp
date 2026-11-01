@@ -1,0 +1,81 @@
+\doxysection{halloween::\+algorithm::\+Job 構造体}
+\hypertarget{structhalloween_1_1algorithm_1_1_job}{}\label{structhalloween_1_1algorithm_1_1_job}\index{halloween::algorithm::Job@{halloween::algorithm::Job}}
+
+
+ラウンドロビン・スケジューリングで使用するジョブです。  
+
+
+
+
+{\ttfamily \+\#include $<$Job.\+h$>$}
+
+\doxysubsubsection*{公開型}
+\begin{DoxyCompactItemize}
+\item 
+using \doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job_ab2aaec49002637f23babe074207d49d5}{Millisecond}} = std::\+uint64\+\_\+t
+\begin{DoxyCompactList}\small\item\em ミリ秒です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} bool \doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job_a2de5ed8ca262da56707d073a28dc0087}{is\+Completed}} () const noexcept
+\begin{DoxyCompactList}\small\item\em ジョブが完了したか取得します. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{公開変数類}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job_ab2aaec49002637f23babe074207d49d5}{Millisecond}} \doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job_afe7edbbc0b2a9a5dc3c790a2c2f5d106}{remain\+\_\+time\+\_\+ms}} = 0
+\begin{DoxyCompactList}\small\item\em 残り実行時間 \+[ミリ秒]\+ \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+ラウンドロビン・スケジューリングで使用するジョブです。 
+
+\label{structhalloween_1_1algorithm_1_1_job_doc-typedef-members}
+\Hypertarget{structhalloween_1_1algorithm_1_1_job_doc-typedef-members}
+\doxysubsection{型定義メンバ詳解}
+\Hypertarget{structhalloween_1_1algorithm_1_1_job_ab2aaec49002637f23babe074207d49d5}\index{halloween::algorithm::Job@{halloween::algorithm::Job}!Millisecond@{Millisecond}}
+\index{Millisecond@{Millisecond}!halloween::algorithm::Job@{halloween::algorithm::Job}}
+\doxysubsubsection{\texorpdfstring{Millisecond}{Millisecond}}
+{\footnotesize\ttfamily \label{structhalloween_1_1algorithm_1_1_job_ab2aaec49002637f23babe074207d49d5} 
+using \doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job_ab2aaec49002637f23babe074207d49d5}{halloween::\+algorithm::\+\+Job::\+\+Millisecond}} = std::\+uint64\+\_\+t}
+
+
+
+ミリ秒です。 
+
+
+
+\label{structhalloween_1_1algorithm_1_1_job_doc-func-members}
+\Hypertarget{structhalloween_1_1algorithm_1_1_job_doc-func-members}
+\doxysubsection{関数詳解}
+\Hypertarget{structhalloween_1_1algorithm_1_1_job_a2de5ed8ca262da56707d073a28dc0087}\index{halloween::algorithm::Job@{halloween::algorithm::Job}!isCompleted@{isCompleted}}
+\index{isCompleted@{isCompleted}!halloween::algorithm::Job@{halloween::algorithm::Job}}
+\doxysubsubsection{\texorpdfstring{isCompleted()}{isCompleted()}}
+{\footnotesize\ttfamily \label{structhalloween_1_1algorithm_1_1_job_a2de5ed8ca262da56707d073a28dc0087} 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} bool halloween::\+algorithm::\+\+Job::\+is\+Completed (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [noexcept]}}
+
+
+
+ジョブが完了したか取得します. 
+
+
+\begin{DoxyRetVals}{戻り値}
+{\em true} & ジョブが完了しました。 \\
+\hline
+{\em false} & ジョブが実行中です。 \\
+\hline
+\end{DoxyRetVals}
+
+
+\label{structhalloween_1_1algorithm_1_1_job_doc-variable-members}
+\Hypertarget{structhalloween_1_1algorithm_1_1_job_doc-variable-members}
+\doxysubsection{メンバ詳解}
+\Hypertarget{structhalloween_1_1algorithm_1_1_job_afe7edbbc0b2a9a5dc3c790a2c2f5d106}\index{halloween::algorithm::Job@{halloween::algorithm::Job}!remain\_time\_ms@{remain\_time\_ms}}
+\index{remain\_time\_ms@{remain\_time\_ms}!halloween::algorithm::Job@{halloween::algorithm::Job}}
+\doxysubsubsection{\texorpdfstring{remain\_time\_ms}{remain\_time\_ms}}
+{\footnotesize\ttfamily \label{structhalloween_1_1algorithm_1_1_job_afe7edbbc0b2a9a5dc3c790a2c2f5d106} 
+\doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job_ab2aaec49002637f23babe074207d49d5}{Millisecond}} halloween::\+algorithm::\+\+Job::\+remain\+\_\+time\+\_\+ms = 0}
+
+
+
+残り実行時間 \+[ミリ秒]\+ 
+

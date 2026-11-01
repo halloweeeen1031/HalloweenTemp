@@ -6,4 +6,57 @@
 namespace \doxymbox{\hyperlink{namespacehalloween_1_1algorithm}{algorithm}}
 \item 
 namespace \doxymbox{\hyperlink{namespacehalloween_1_1container}{container}}
+\item 
+namespace \doxymbox{\hyperlink{namespacehalloween_1_1util}{util}}
 \end{DoxyCompactItemize}
+\doxysubsubsection*{Concepts}
+\begin{DoxyCompactItemize}
+\item 
+concept \doxymbox{\hyperlink{concepthalloween_1_1_const_pointee}{Const\+Pointee}}
+\begin{DoxyCompactList}\small\item\em ポインタ型であり、かつ指す先の型が const であることを表すコンセプトです。 \end{DoxyCompactList}\item 
+concept \doxymbox{\hyperlink{concepthalloween_1_1_non_const_pointee}{Non\+Const\+Pointee}}
+\begin{DoxyCompactList}\small\item\em ポインタ型であり、かつ指す先の型が const でないことを表すコンセプトです。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{型定義}
+\begin{DoxyCompactItemize}
+\item 
+{\footnotesize template$<$typename T$>$ }\\using \doxymbox{\hyperlink{namespacehalloween_a79b15f40c642931b181cd5a7a5ca1155}{Add\+Const\+Pointee}} = std::\+add\+\_\+pointer\+\_\+t$<$std::\+add\+\_\+const\+\_\+t$<$std::\+remove\+\_\+pointer\+\_\+t$<$T$>$$>$$>$
+\item 
+{\footnotesize template$<$typename T$>$ }\\using \doxymbox{\hyperlink{namespacehalloween_abfda2b9dfb94dabd5a63b889d76a9fa7}{Remove\+Const\+Pointee}} = std::\+add\+\_\+pointer\+\_\+t$<$std::\+remove\+\_\+const\+\_\+t$<$std::\+remove\+\_\+pointer\+\_\+t$<$T$>$$>$$>$
+\item 
+{\footnotesize template$<$typename T$>$ }\\using \doxymbox{\hyperlink{namespacehalloween_abf9113880e25d86978f063d834e0cbbd}{Add\+Const\+Referent}} = std::\+add\+\_\+lvalue\+\_\+reference\+\_\+t$<$std::\+add\+\_\+const\+\_\+t$<$std::\+remove\+\_\+reference\+\_\+t$<$T$>$$>$$>$
+\item 
+{\footnotesize template$<$typename T$>$ }\\using \doxymbox{\hyperlink{namespacehalloween_ab48a5df9b91a59499990689842c5165b}{Remove\+Const\+Referent}} = std::\+add\+\_\+lvalue\+\_\+reference\+\_\+t$<$std::\+remove\+\_\+const\+\_\+t$<$std::\+remove\+\_\+reference\+\_\+t$<$T$>$$>$$>$
+\end{DoxyCompactItemize}
+
+
+\label{namespacehalloween_doc-typedef-members}
+\Hypertarget{namespacehalloween_doc-typedef-members}
+\doxysubsection{型定義詳解}
+\Hypertarget{namespacehalloween_a79b15f40c642931b181cd5a7a5ca1155}\index{halloween@{halloween}!AddConstPointee@{AddConstPointee}}
+\index{AddConstPointee@{AddConstPointee}!halloween@{halloween}}
+\doxysubsubsection{\texorpdfstring{AddConstPointee}{AddConstPointee}}
+{\footnotesize\ttfamily \label{namespacehalloween_a79b15f40c642931b181cd5a7a5ca1155} 
+template$<$typename T$>$ \\
+using \doxymbox{\hyperlink{namespacehalloween_a79b15f40c642931b181cd5a7a5ca1155}{halloween::\+\+Add\+Const\+Pointee}} = std::\+add\+\_\+pointer\+\_\+t$<$std::\+add\+\_\+const\+\_\+t$<$std::\+remove\+\_\+pointer\+\_\+t$<$T$>$$>$$>$}
+
+\Hypertarget{namespacehalloween_abfda2b9dfb94dabd5a63b889d76a9fa7}\index{halloween@{halloween}!RemoveConstPointee@{RemoveConstPointee}}
+\index{RemoveConstPointee@{RemoveConstPointee}!halloween@{halloween}}
+\doxysubsubsection{\texorpdfstring{RemoveConstPointee}{RemoveConstPointee}}
+{\footnotesize\ttfamily \label{namespacehalloween_abfda2b9dfb94dabd5a63b889d76a9fa7} 
+template$<$typename T$>$ \\
+using \doxymbox{\hyperlink{namespacehalloween_abfda2b9dfb94dabd5a63b889d76a9fa7}{halloween::\+\+Remove\+Const\+Pointee}} = std::\+add\+\_\+pointer\+\_\+t$<$std::\+remove\+\_\+const\+\_\+t$<$std::\+remove\+\_\+pointer\+\_\+t$<$T$>$$>$$>$}
+
+\Hypertarget{namespacehalloween_abf9113880e25d86978f063d834e0cbbd}\index{halloween@{halloween}!AddConstReferent@{AddConstReferent}}
+\index{AddConstReferent@{AddConstReferent}!halloween@{halloween}}
+\doxysubsubsection{\texorpdfstring{AddConstReferent}{AddConstReferent}}
+{\footnotesize\ttfamily \label{namespacehalloween_abf9113880e25d86978f063d834e0cbbd} 
+template$<$typename T$>$ \\
+using \doxymbox{\hyperlink{namespacehalloween_abf9113880e25d86978f063d834e0cbbd}{halloween::\+\+Add\+Const\+Referent}} = std::\+add\+\_\+lvalue\+\_\+reference\+\_\+t$<$std::\+add\+\_\+const\+\_\+t$<$std::\+remove\+\_\+reference\+\_\+t$<$T$>$$>$$>$}
+
+\Hypertarget{namespacehalloween_ab48a5df9b91a59499990689842c5165b}\index{halloween@{halloween}!RemoveConstReferent@{RemoveConstReferent}}
+\index{RemoveConstReferent@{RemoveConstReferent}!halloween@{halloween}}
+\doxysubsubsection{\texorpdfstring{RemoveConstReferent}{RemoveConstReferent}}
+{\footnotesize\ttfamily \label{namespacehalloween_ab48a5df9b91a59499990689842c5165b} 
+template$<$typename T$>$ \\
+using \doxymbox{\hyperlink{namespacehalloween_ab48a5df9b91a59499990689842c5165b}{halloween::\+\+Remove\+Const\+Referent}} = std::\+add\+\_\+lvalue\+\_\+reference\+\_\+t$<$std::\+remove\+\_\+const\+\_\+t$<$std::\+remove\+\_\+reference\+\_\+t$<$T$>$$>$$>$}
+

@@ -1,0 +1,74 @@
+\doxysection{Operand\+Mixin.\+h}
+\hypertarget{_operand_mixin_8h_source}{}\label{_operand_mixin_8h_source}\index{D:/project/Framework/Halloween/Halloween/Algo/Include/Halloween/Algorithm/OperandMixin.h@{D:/project/Framework/Halloween/Halloween/Algo/Include/Halloween/Algorithm/OperandMixin.h}}
+\doxymbox{\hyperlink{_operand_mixin_8h}{\+[詳解]\+}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00006\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{comment}{//\ algo}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_token_8h}{Halloween/Algorithm/Token.h}}"{}}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_macro_define_8h}{Halloween/Core/MacroDefine.h}}"{}}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{comment}{//\ std}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ <concepts>}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ <optional>}}
+\DoxyCodeLine{00016\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00017\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespacehalloween_1_1algorithm}{halloween::algorithm}}\ \{}
+\DoxyCodeLine{00018\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00025\ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ T,\ \textcolor{keyword}{class}\ Derived>}
+\DoxyCodeLine{00026\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a7a20b4dcc2efa1e1721657fe3de37c7b}{Token}}<T,\ true,\ Derived>}
+\DoxyCodeLine{00027\ \{}
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keyword}{using\ }Self\ =\ \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a7a20b4dcc2efa1e1721657fe3de37c7b}{Token<T,\ true,\ Derived>}};}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a35669810c79c3a6b7e91acdbe404d106}{Result}}\ =\ std::optional<Derived>;}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00039\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00045\ \ \ \ \ \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\_NODISCARD}}\ \textcolor{keyword}{constexpr}\ T\ \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a0ca14c7505c81df57e721614ede3190b}{value}}()\ const\ noexcept}
+\DoxyCodeLine{00046\ \ \ \ \ \{}
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ derived\_().get();}
+\DoxyCodeLine{00048\ \ \ \ \ \}}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00050\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00060\ \ \ \ \ \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\_NODISCARD}}\ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a35669810c79c3a6b7e91acdbe404d106}{Result}}\ \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_ac7ef64012d69d6666f9950edc071abcd}{operator+}}(\textcolor{keyword}{const}\ Derived\&\ token)\ \textcolor{keyword}{const}\ \textcolor{keyword}{noexcept}}
+\DoxyCodeLine{00061\ \ \ \ \ \{}
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ derived\_().add(token);}
+\DoxyCodeLine{00063\ \ \ \ \ \}}
+\DoxyCodeLine{00064\ }
+\DoxyCodeLine{00074\ \ \ \ \ \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\_NODISCARD}}\ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a35669810c79c3a6b7e91acdbe404d106}{Result}}\ \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_aca3b12079785eafe4d33c5f2624eba0f}{operator-\/}}(\textcolor{keyword}{const}\ Derived\&\ token)\ \textcolor{keyword}{const}\ \textcolor{keyword}{noexcept}}
+\DoxyCodeLine{00075\ \ \ \ \ \{}
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ derived\_().sub(token);}
+\DoxyCodeLine{00077\ \ \ \ \ \}}
+\DoxyCodeLine{00078\ }
+\DoxyCodeLine{00088\ \ \ \ \ \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\_NODISCARD}}\ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a35669810c79c3a6b7e91acdbe404d106}{Result}}\ \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a18fb1d894ac03e90ab41bb559ecc970f}{operator*}}(\textcolor{keyword}{const}\ Derived\&\ token)\ \textcolor{keyword}{const}\ \textcolor{keyword}{noexcept}}
+\DoxyCodeLine{00089\ \ \ \ \ \{}
+\DoxyCodeLine{00090\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ derived\_().mul(token);}
+\DoxyCodeLine{00091\ \ \ \ \ \}}
+\DoxyCodeLine{00092\ }
+\DoxyCodeLine{00103\ \ \ \ \ \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\_NODISCARD}}\ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a35669810c79c3a6b7e91acdbe404d106}{Result}}\ \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_aefab65f55dcf455316a4cc55dd823c1a}{operator/}}(\textcolor{keyword}{const}\ Derived\&\ token)\ \textcolor{keyword}{const}\ \textcolor{keyword}{noexcept}}
+\DoxyCodeLine{00104\ \ \ \ \ \{}
+\DoxyCodeLine{00105\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ derived\_().div(token);}
+\DoxyCodeLine{00106\ \ \ \ \ \}}
+\DoxyCodeLine{00107\ }
+\DoxyCodeLine{00108\ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{00112\ \ \ \ \ \textcolor{keyword}{constexpr}\ \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a7a20b4dcc2efa1e1721657fe3de37c7b}{Token}}()\ noexcept\ =\ default;}
+\DoxyCodeLine{00113\ }
+\DoxyCodeLine{00117\ \ \ \ \ \string~\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_token_3_01_t_00_01true_00_01_derived_01_4_a7a20b4dcc2efa1e1721657fe3de37c7b}{Token}}()\ =\ default;}
+\DoxyCodeLine{00118\ }
+\DoxyCodeLine{00119\ private:}
+\DoxyCodeLine{00125\ \ \ \ \ constexpr\ const\ Derived\&\ derived\_()\ const\ noexcept}
+\DoxyCodeLine{00126\ \ \ \ \ \{}
+\DoxyCodeLine{00127\ \ \ \ \ \ \ \ \ \textcolor{keyword}{static\_assert}(\doxymbox{\hyperlink{concepthalloween_1_1algorithm_1_1_operand}{Operand<Derived>}},\ \textcolor{stringliteral}{"{}Derived\ does\ not\ satisfy\ the\ Operand\ concept."{}});}
+\DoxyCodeLine{00128\ \ \ \ \ \ \ \ \ \textcolor{keyword}{static\_assert}(std::derived\_from<Derived,\ Self>,\ \textcolor{stringliteral}{"{}Derived\ must\ derive\ from\ Token."{}});}
+\DoxyCodeLine{00129\ }
+\DoxyCodeLine{00130\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{static\_cast<}\textcolor{keyword}{const\ }Derived\&\textcolor{keyword}{>}(*this);}
+\DoxyCodeLine{00131\ \ \ \ \ \}}
+\DoxyCodeLine{00132\ \};}
+\DoxyCodeLine{00133\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00134\ \textcolor{preprocessor}{\#undef\ ALGO\_NOEXCEPT\_DERIVED\_FUNC}}
+\DoxyCodeLine{00135\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00136\ \}\ \textcolor{comment}{//\ namespace\ halloween::algorithm}}
+\DoxyCodeLine{00137\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+
+\end{DoxyCode}

@@ -1,0 +1,35 @@
+\doxysection{D:\+/\+project/\+\+Framework/\+\+Halloween/\+\+Halloween/\+\+Algo/\+\+Include/\+\+Halloween/\+\+Core/\+\+Algo\+Type\+Traits.h ファイル}
+\hypertarget{_algo_type_traits_8h}{}\label{_algo_type_traits_8h}\index{D:/project/Framework/Halloween/Halloween/Algo/Include/Halloween/Core/AlgoTypeTraits.h@{D:/project/Framework/Halloween/Halloween/Algo/Include/Halloween/Core/AlgoTypeTraits.h}}
+
+
+Algo 型特性です。  
+
+
+{\ttfamily \+\#include $<$type\+\_\+traits$>$}\newline
+\doxysubsubsection*{名前空間}
+\begin{DoxyCompactItemize}
+\item 
+namespace \doxymbox{\hyperlink{namespacehalloween}{halloween}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{型定義}
+\begin{DoxyCompactItemize}
+\item 
+{\footnotesize template$<$typename T$>$ }\\using \doxymbox{\hyperlink{namespacehalloween_a79b15f40c642931b181cd5a7a5ca1155}{halloween::\+\+Add\+Const\+Pointee}} = std::\+add\+\_\+pointer\+\_\+t$<$std::\+add\+\_\+const\+\_\+t$<$std::\+remove\+\_\+pointer\+\_\+t$<$T$>$$>$$>$
+\item 
+{\footnotesize template$<$typename T$>$ }\\using \doxymbox{\hyperlink{namespacehalloween_abfda2b9dfb94dabd5a63b889d76a9fa7}{halloween::\+\+Remove\+Const\+Pointee}} = std::\+add\+\_\+pointer\+\_\+t$<$std::\+remove\+\_\+const\+\_\+t$<$std::\+remove\+\_\+pointer\+\_\+t$<$T$>$$>$$>$
+\item 
+{\footnotesize template$<$typename T$>$ }\\using \doxymbox{\hyperlink{namespacehalloween_abf9113880e25d86978f063d834e0cbbd}{halloween::\+\+Add\+Const\+Referent}} = std::\+add\+\_\+lvalue\+\_\+reference\+\_\+t$<$std::\+add\+\_\+const\+\_\+t$<$std::\+remove\+\_\+reference\+\_\+t$<$T$>$$>$$>$
+\item 
+{\footnotesize template$<$typename T$>$ }\\using \doxymbox{\hyperlink{namespacehalloween_ab48a5df9b91a59499990689842c5165b}{halloween::\+\+Remove\+Const\+Referent}} = std::\+add\+\_\+lvalue\+\_\+reference\+\_\+t$<$std::\+remove\+\_\+const\+\_\+t$<$std::\+remove\+\_\+reference\+\_\+t$<$T$>$$>$$>$
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+Algo 型特性です。 
+
+\begin{DoxyAuthor}{著者}
+Halloween 
+\end{DoxyAuthor}
+\begin{DoxyCopyright}{著作権所有}
+(C) Halloween 
+\end{DoxyCopyright}

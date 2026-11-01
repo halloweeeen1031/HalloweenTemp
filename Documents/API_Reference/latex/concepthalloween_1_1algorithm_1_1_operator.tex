@@ -1,0 +1,34 @@
+\doxysection{halloween::\+algorithm::\+Operator Concept Reference}
+\hypertarget{concepthalloween_1_1algorithm_1_1_operator}{}\label{concepthalloween_1_1algorithm_1_1_operator}\index{halloween::algorithm::Operator@{halloween::algorithm::Operator}}
+
+
+四則演算子であることを表すコンセプトです。  
+
+
+
+
+{\ttfamily \+\#include $<$Token.\+h$>$}
+
+\doxysubsection{Concept definition}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\textcolor{keyword}{template}<\textcolor{keyword}{class}\ T>}
+\DoxyCodeLine{\textcolor{keyword}{concept\ }\doxymbox{\hyperlink{concepthalloween_1_1algorithm_1_1_operator}{Operator}}\ =\ \textcolor{keyword}{requires}\ (\textcolor{keyword}{const}\ T\&\ t)\ \{}
+\DoxyCodeLine{\ \ \ \ }
+\DoxyCodeLine{\ \ \ \ \{\ t.isPlus()\ \}\ \textcolor{keyword}{noexcept}\ \ \ \ \ \ \ \ \ -\/>\ std::same\_as<bool>;}
+\DoxyCodeLine{\ \ \ \ \{\ t.isMinus()\ \}\ \textcolor{keyword}{noexcept}\ \ \ \ \ \ \ \ -\/>\ std::same\_as<bool>;}
+\DoxyCodeLine{\ \ \ \ \{\ t.isMultipliedBy()\ \}\ \textcolor{keyword}{noexcept}\ -\/>\ std::same\_as<bool>;}
+\DoxyCodeLine{\ \ \ \ \{\ t.isDividedBy()\ \}\ \textcolor{keyword}{noexcept}\ \ \ \ -\/>\ std::same\_as<bool>;}
+\DoxyCodeLine{\}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{詳解}
+四則演算子であることを表すコンセプトです。 
+
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em T} & チェックする型です。 \\
+\hline
+\end{DoxyTemplParams}

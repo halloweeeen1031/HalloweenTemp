@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['buffer_0',['Buffer',['../classhalloween_1_1container_1_1_buffer.html',1,'halloween::container']]]
+  ['algoutil_0',['AlgoUtil',['../classhalloween_1_1util_1_1_algo_util.html',1,'halloween::util']]]
 ];

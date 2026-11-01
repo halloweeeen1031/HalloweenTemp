@@ -1,0 +1,224 @@
+\doxysection{halloween::\+algorithm::\+Operand\+Char クラス}
+\hypertarget{classhalloween_1_1algorithm_1_1_operand_char}{}\label{classhalloween_1_1algorithm_1_1_operand_char}\index{halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}}
+
+
+char 型のオペランドです。  
+
+
+
+
+{\ttfamily \+\#include $<$Operand\+Char.\+h$>$}
+
+
+
+halloween::\+algorithm::\+Operand\+Char の継承関係図
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=185pt]{classhalloween_1_1algorithm_1_1_operand_char__inherit__graph}
+\end{center}
+\end{figure}
+
+
+halloween::\+algorithm::\+Operand\+Char 連携図
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=185pt]{classhalloween_1_1algorithm_1_1_operand_char__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{公開型}
+\begin{DoxyCompactItemize}
+\item 
+using \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a6ca39b81fe02757fb25485ed2fc6c271}{Value\+Type}} = char
+\begin{DoxyCompactList}\small\item\em トークンの値型です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a32d5a576c207a04ac9da637c9bc65d85}{Operand\+Char}} () noexcept=default
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a1c96dccc0cae1f3f39cbc59da2c8f735}{Operand\+Char}} (\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a6ca39b81fe02757fb25485ed2fc6c271}{Value\+Type}} value) noexcept
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a6ca39b81fe02757fb25485ed2fc6c271}{Value\+Type}} \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a4a93f1d22361fbe52cb62409e25b38f2}{get}} () const noexcept
+\begin{DoxyCompactList}\small\item\em オペランドの値を取得します。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr Result \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a8f8e4d0a95b2aa93eca9114a23b99ba0}{add}} (\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a32d5a576c207a04ac9da637c9bc65d85}{Operand\+Char}} operand) const noexcept
+\begin{DoxyCompactList}\small\item\em 加算処理です。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr Result \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a5bd73b22a2c556cb0cc3d808bc6230dd}{sub}} (\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a32d5a576c207a04ac9da637c9bc65d85}{Operand\+Char}} operand) const noexcept
+\begin{DoxyCompactList}\small\item\em 減算処理です。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr Result \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_ab694b3be61d803b6078fea34187913d6}{mul}} (\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a32d5a576c207a04ac9da637c9bc65d85}{Operand\+Char}} operand) const noexcept
+\begin{DoxyCompactList}\small\item\em 乗算処理です。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr Result \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a2703c84e5cdc70263854456ca42c0507}{div}} (\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a32d5a576c207a04ac9da637c9bc65d85}{Operand\+Char}} operand) const noexcept
+\begin{DoxyCompactList}\small\item\em 除算処理です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{静的公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+static \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr bool \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_ab3d59ed5df4b63f0328bed48e8942884}{In\+Range}} (\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a6ca39b81fe02757fb25485ed2fc6c271}{Value\+Type}} token) noexcept
+\begin{DoxyCompactList}\small\item\em トークンが有効な値の範囲内か取得 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+char 型のオペランドです。 
+
+数字文字 \textquotesingle{}0\textquotesingle{}～\textquotesingle{}9\textquotesingle{} を数値 0～9 として扱います。 
+
+\label{classhalloween_1_1algorithm_1_1_operand_char_doc-typedef-members}
+\Hypertarget{classhalloween_1_1algorithm_1_1_operand_char_doc-typedef-members}
+\doxysubsection{型定義メンバ詳解}
+\Hypertarget{classhalloween_1_1algorithm_1_1_operand_char_a6ca39b81fe02757fb25485ed2fc6c271}\index{halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}!ValueType@{ValueType}}
+\index{ValueType@{ValueType}!halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}}
+\doxysubsubsection{\texorpdfstring{ValueType}{ValueType}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_operand_char_a6ca39b81fe02757fb25485ed2fc6c271} 
+using \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a6ca39b81fe02757fb25485ed2fc6c271}{halloween::\+algorithm::\+\+Operand\+Char::\+\+Value\+Type}} = char}
+
+
+
+トークンの値型です。 
+
+
+
+\label{classhalloween_1_1algorithm_1_1_operand_char_doc-constructors}
+\Hypertarget{classhalloween_1_1algorithm_1_1_operand_char_doc-constructors}
+\doxysubsection{構築子と解体子}
+\Hypertarget{classhalloween_1_1algorithm_1_1_operand_char_a32d5a576c207a04ac9da637c9bc65d85}\index{halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}!OperandChar@{OperandChar}}
+\index{OperandChar@{OperandChar}!halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}}
+\doxysubsubsection{\texorpdfstring{OperandChar()}{OperandChar()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_operand_char_a32d5a576c207a04ac9da637c9bc65d85} 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr halloween::\+algorithm::\+\+Operand\+Char::\+\+Operand\+Char (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [constexpr]}, {\ttfamily [default]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+最小値で初期化されます。 \Hypertarget{classhalloween_1_1algorithm_1_1_operand_char_a1c96dccc0cae1f3f39cbc59da2c8f735}\index{halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}!OperandChar@{OperandChar}}
+\index{OperandChar@{OperandChar}!halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}}
+\doxysubsubsection{\texorpdfstring{OperandChar()}{OperandChar()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_operand_char_a1c96dccc0cae1f3f39cbc59da2c8f735} 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr halloween::\+algorithm::\+\+Operand\+Char::\+\+Operand\+Char (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a6ca39b81fe02757fb25485ed2fc6c271}{Value\+Type}}}]{value}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em value} & トークンの値です。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{事前条件}
+value は \textquotesingle{}0\textquotesingle{}～\textquotesingle{}9\textquotesingle{} の範囲内で指定してください。 
+\end{DoxyPrecond}
+
+
+\label{classhalloween_1_1algorithm_1_1_operand_char_doc-func-members}
+\Hypertarget{classhalloween_1_1algorithm_1_1_operand_char_doc-func-members}
+\doxysubsection{関数詳解}
+\Hypertarget{classhalloween_1_1algorithm_1_1_operand_char_ab3d59ed5df4b63f0328bed48e8942884}\index{halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}!InRange@{InRange}}
+\index{InRange@{InRange}!halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}}
+\doxysubsubsection{\texorpdfstring{InRange()}{InRange()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_operand_char_ab3d59ed5df4b63f0328bed48e8942884} 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr bool halloween::\+algorithm::\+\+Operand\+Char::\+\+In\+Range (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a6ca39b81fe02757fb25485ed2fc6c271}{Value\+Type}}}]{token}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+トークンが有効な値の範囲内か取得 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em token} & トークンです。\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{戻り値}
+{\em true} & \textquotesingle{}0\textquotesingle{}～\textquotesingle{}9\textquotesingle{} の範囲内です。 \\
+\hline
+{\em false} & 範囲外です。 \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{classhalloween_1_1algorithm_1_1_operand_char_a4a93f1d22361fbe52cb62409e25b38f2}\index{halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}!get@{get}}
+\index{get@{get}!halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}}
+\doxysubsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_operand_char_a4a93f1d22361fbe52cb62409e25b38f2} 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a6ca39b81fe02757fb25485ed2fc6c271}{Value\+Type}} halloween::\+algorithm::\+\+Operand\+Char::\+get (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+オペランドの値を取得します。 
+
+\begin{DoxyReturn}{戻り値}
+トークンの値型に変換した結果を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1algorithm_1_1_operand_char_a8f8e4d0a95b2aa93eca9114a23b99ba0}\index{halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}!add@{add}}
+\index{add@{add}!halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}}
+\doxysubsubsection{\texorpdfstring{add()}{add()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_operand_char_a8f8e4d0a95b2aa93eca9114a23b99ba0} 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr Result halloween::\+algorithm::\+\+Operand\+Char::\+add (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a32d5a576c207a04ac9da637c9bc65d85}{Operand\+Char}}}]{operand}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+加算処理です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em operand} & 加算するオペランドです。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+自身と引数の加算結果を返します。
+\end{DoxyReturn}
+演算結果が"{}有効な値の範囲外"{}の場合は、nullopt を返します。 \Hypertarget{classhalloween_1_1algorithm_1_1_operand_char_a5bd73b22a2c556cb0cc3d808bc6230dd}\index{halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}!sub@{sub}}
+\index{sub@{sub}!halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}}
+\doxysubsubsection{\texorpdfstring{sub()}{sub()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_operand_char_a5bd73b22a2c556cb0cc3d808bc6230dd} 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr Result halloween::\+algorithm::\+\+Operand\+Char::\+sub (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a32d5a576c207a04ac9da637c9bc65d85}{Operand\+Char}}}]{operand}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+減算処理です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em operand} & 減算するオペランドです。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+自身と引数の減算結果を返します。
+\end{DoxyReturn}
+演算結果が"{}有効な値の範囲外"{}の場合は、nullopt を返します。 \Hypertarget{classhalloween_1_1algorithm_1_1_operand_char_ab694b3be61d803b6078fea34187913d6}\index{halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}!mul@{mul}}
+\index{mul@{mul}!halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}}
+\doxysubsubsection{\texorpdfstring{mul()}{mul()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_operand_char_ab694b3be61d803b6078fea34187913d6} 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr Result halloween::\+algorithm::\+\+Operand\+Char::\+mul (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a32d5a576c207a04ac9da637c9bc65d85}{Operand\+Char}}}]{operand}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+乗算処理です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em operand} & 乗算するオペランドです。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+自身と引数の乗算結果を返します。
+\end{DoxyReturn}
+演算結果が"{}有効な値の範囲外"{}の場合は、nullopt を返します。 \Hypertarget{classhalloween_1_1algorithm_1_1_operand_char_a2703c84e5cdc70263854456ca42c0507}\index{halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}!div@{div}}
+\index{div@{div}!halloween::algorithm::OperandChar@{halloween::algorithm::OperandChar}}
+\doxysubsubsection{\texorpdfstring{div()}{div()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_operand_char_a2703c84e5cdc70263854456ca42c0507} 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} constexpr Result halloween::\+algorithm::\+\+Operand\+Char::\+div (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_operand_char_a32d5a576c207a04ac9da637c9bc65d85}{Operand\+Char}}}]{operand}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [constexpr]}, {\ttfamily [noexcept]}}
+
+
+
+除算処理です。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em operand} & 除算するオペランドです。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+自身と引数の除算結果を返します。
+\end{DoxyReturn}
+0 除算を行おうとした場合は、nullopt を返します。 

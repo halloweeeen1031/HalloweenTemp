@@ -1,0 +1,55 @@
+\doxysection{Round\+Robin\+Scheduling.\+h}
+\hypertarget{_round_robin_scheduling_8h_source}{}\label{_round_robin_scheduling_8h_source}\index{D:/project/Framework/Halloween/Halloween/Algo/Include/Halloween/Algorithm/RoundRobinScheduling.h@{D:/project/Framework/Halloween/Halloween/Algo/Include/Halloween/Algorithm/RoundRobinScheduling.h}}
+\doxymbox{\hyperlink{_round_robin_scheduling_8h}{\+[詳解]\+}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00006\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{comment}{//\ algo}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_job_8h}{Halloween/Algorithm/Job.h}}"{}}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_fixed_queue_8h}{Halloween/Container/FixedQueue.h}}"{}}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_macro_define_8h}{Halloween/Core/MacroDefine.h}}"{}}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{comment}{//\ std}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ <cstddef>}}
+\DoxyCodeLine{00016\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00017\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespacehalloween_1_1algorithm}{halloween::algorithm}}\ \{}
+\DoxyCodeLine{00018\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00022\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_round_robin_scheduling_af7af53cb5f0e22030f93f1f72bb5dc7f}{RoundRobinScheduling}}\ final}
+\DoxyCodeLine{00023\ \{}
+\DoxyCodeLine{00024\ \ \ \ \ \doxymbox{\hyperlink{_macro_define_8h_ab7dd7beeacf56b92b9d0b90d4f9d515e}{ALGO\_NOCOPYABLE}}(\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_round_robin_scheduling_af7af53cb5f0e22030f93f1f72bb5dc7f}{RoundRobinScheduling}});}
+\DoxyCodeLine{00025\ \ \ \ \ \doxymbox{\hyperlink{_macro_define_8h_a6711fbeecc8ecc752ee709509da8b30e}{ALGO\_NOMOVABLE}}(\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_round_robin_scheduling_af7af53cb5f0e22030f93f1f72bb5dc7f}{RoundRobinScheduling}});}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ std::size\_t\ \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_round_robin_scheduling_acf930ffe159c1855b8909545ea4174e1}{cMaxJobNum}}\ =\ 6;}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keyword}{explicit}\ \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_round_robin_scheduling_af7af53cb5f0e22030f93f1f72bb5dc7f}{RoundRobinScheduling}}()\ noexcept\ =\ default;}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00042\ \ \ \ \ \string~\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_round_robin_scheduling_af7af53cb5f0e22030f93f1f72bb5dc7f}{RoundRobinScheduling}}()\ noexcept\ =\ default;}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00044\ public:}
+\DoxyCodeLine{00050\ \ \ \ \ \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\_NODISCARD}}\ \doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job}{Job}}::Millisecond\ \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_round_robin_scheduling_a025cb4093d3cb3b1ebb6fd9b883f63a3}{elapsedTime}}()\ const\ noexcept;}
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00052\ public:}
+\DoxyCodeLine{00061\ \ \ \ \ \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\_NODISCARD}}\ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_round_robin_scheduling_a770925f0bfa1fead46cd87152f94f3d0}{append}}(const\ \doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job}{Job}}\&\ job)\ noexcept;}
+\DoxyCodeLine{00062\ }
+\DoxyCodeLine{00071\ \ \ \ \ \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\_NODISCARD}}\ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_round_robin_scheduling_a7d26c3648f91920702c333ceb019e01d}{executeRound}}(\doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job}{Job}}::Millisecond\ quantum\ =\ 100)\ noexcept;}
+\DoxyCodeLine{00072\ }
+\DoxyCodeLine{00073\ private:}
+\DoxyCodeLine{00077\ \ \ \ \ using\ Jobs\ =\ \doxymbox{\hyperlink{namespacehalloween_1_1container}{container}}::FixedQueue<\doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job}{Job}},\ \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_round_robin_scheduling_acf930ffe159c1855b8909545ea4174e1}{cMaxJobNum}}>;}
+\DoxyCodeLine{00078\ }
+\DoxyCodeLine{00079\ private:}
+\DoxyCodeLine{00086\ \ \ \ \ \textcolor{keywordtype}{void}\ \ execute\_(\doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job}{Job}}*\ p\_job,\ \doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job}{Job}}::Millisecond\ quantum)\ noexcept;}
+\DoxyCodeLine{00087\ }
+\DoxyCodeLine{00088\ private:}
+\DoxyCodeLine{00089\ \ \ \ \ Jobs\ mJobs\{\};\ }
+\DoxyCodeLine{00090\ }
+\DoxyCodeLine{00091\ \ \ \ \ \doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job_ab2aaec49002637f23babe074207d49d5}{Job::Millisecond}}\ mElapsedTime\ =\ 0;\ }
+\DoxyCodeLine{00092\ \};}
+\DoxyCodeLine{00093\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00094\ \}\ \textcolor{comment}{//\ namespace\ halloween::algorithm}}
+\DoxyCodeLine{00095\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+
+\end{DoxyCode}

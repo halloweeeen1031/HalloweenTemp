@@ -1,12 +1,14 @@
 var indexSectionsWithContent =
 {
-  0: "abdefghimprstv~",
-  1: "bdfrs",
+  0: "abcdefghijmnopqrstv~",
+  1: "abdfjoqrst",
   2: "h",
-  3: "bdfmprs",
-  4: "abdefghiprst~",
-  5: "rstv",
-  6: "a"
+  3: "abdfjmopqrst",
+  4: "abdefghimopqrstv~",
+  5: "cr",
+  6: "amrstv",
+  7: "a",
+  8: "cno"
 };
 
 var indexSectionNames =
@@ -16,8 +18,10 @@ var indexSectionNames =
   2: "namespaces",
   3: "files",
   4: "functions",
-  5: "typedefs",
-  6: "defines"
+  5: "variables",
+  6: "typedefs",
+  7: "defines",
+  8: "concepts"
 };
 
 var indexSectionLabels =
@@ -27,7 +31,9 @@ var indexSectionLabels =
   2: "名前空間",
   3: "ファイル",
   4: "関数",
-  5: "型定義",
-  6: "マクロ定義"
+  5: "変数",
+  6: "型定義",
+  7: "マクロ定義",
+  8: "Concepts"
 };
 

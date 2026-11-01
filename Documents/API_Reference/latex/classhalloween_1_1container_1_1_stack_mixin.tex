@@ -34,6 +34,8 @@ using \doxymbox{\hyperlink{classhalloween_1_1container_1_1_stack_mixin_a3f1f5814
 \begin{DoxyCompactList}\small\item\em スタックが空か取得します。 \end{DoxyCompactList}\item 
 \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} bool \doxymbox{\hyperlink{classhalloween_1_1container_1_1_stack_mixin_ae97d9e592904b2f14fdde5de8a6c7cf4}{is\+Full}} () const noexcept
 \begin{DoxyCompactList}\small\item\em スタックが満杯か取得します。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_stack_mixin_a3f1f58149ed197c332b3040e68be944e}{Size\+Type}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_stack_mixin_a76af114e871d6a93dc8d4b8bc6ae1731}{size}} () const noexcept
+\begin{DoxyCompactList}\small\item\em スタック内の要素数を取得します。 \end{DoxyCompactList}\item 
 \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_stack_mixin_a84cb34b7fb0bc818a8c80bb18a907806}{Value\+Type}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_stack_mixin_a0e71804912ed2706b0271c19eb5071ad}{top}} () noexcept
 \begin{DoxyCompactList}\small\item\em 一番最後に追加された要素を取得します。 \end{DoxyCompactList}\item 
 \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} const \doxymbox{\hyperlink{classhalloween_1_1container_1_1_stack_mixin_a84cb34b7fb0bc818a8c80bb18a907806}{Value\+Type}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_stack_mixin_ac71558f6f057acdd3a18d095da297be1}{top}} () const noexcept
@@ -178,6 +180,20 @@ template$<$typename T$>$ \\
 {\em false} & スタックは満杯ではありません。 \\
 \hline
 \end{DoxyRetVals}
+\Hypertarget{classhalloween_1_1container_1_1_stack_mixin_a76af114e871d6a93dc8d4b8bc6ae1731}\index{halloween::container::StackMixin$<$ T $>$@{halloween::container::StackMixin$<$ T $>$}!size@{size}}
+\index{size@{size}!halloween::container::StackMixin$<$ T $>$@{halloween::container::StackMixin$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{size()}{size()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1container_1_1_stack_mixin_a76af114e871d6a93dc8d4b8bc6ae1731} 
+template$<$typename T$>$ \\
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_stack_mixin_a3f1f58149ed197c332b3040e68be944e}{Size\+Type}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_stack_mixin}{halloween::\+container::\+\+Stack\+Mixin}}$<$ T $>$::\+size (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+スタック内の要素数を取得します。 
+
+\begin{DoxyReturn}{戻り値}
+スタックに追加された要素数を返します。 
+\end{DoxyReturn}
 \Hypertarget{classhalloween_1_1container_1_1_stack_mixin_a0e71804912ed2706b0271c19eb5071ad}\index{halloween::container::StackMixin$<$ T $>$@{halloween::container::StackMixin$<$ T $>$}!top@{top}}
 \index{top@{top}!halloween::container::StackMixin$<$ T $>$@{halloween::container::StackMixin$<$ T $>$}}
 \doxysubsubsection{\texorpdfstring{top()}{top()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}

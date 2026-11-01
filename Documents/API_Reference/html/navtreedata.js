@@ -26,8 +26,13 @@ var NAVTREE =
 [
   [ "Halloween", "index.html", [
     [ "名前空間", "namespaces.html", [
-      [ "名前空間一覧", "namespaces.html", "namespaces_dup" ]
+      [ "名前空間一覧", "namespaces.html", "namespaces_dup" ],
+      [ "名前空間メンバ", "namespacemembers.html", [
+        [ "全て", "namespacemembers.html", null ],
+        [ "型定義", "namespacemembers_type.html", null ]
+      ] ]
     ] ],
+    [ "Concepts", "concepts.html", "concepts" ],
     [ "クラス", "annotated.html", [
       [ "クラス一覧", "annotated.html", "annotated_dup" ],
       [ "クラス索引", "classes.html", null ],
@@ -35,6 +40,7 @@ var NAVTREE =
       [ "クラスメンバ", "functions.html", [
         [ "全て", "functions.html", null ],
         [ "関数", "functions_func.html", null ],
+        [ "変数", "functions_vars.html", null ],
         [ "型定義", "functions_type.html", null ]
       ] ]
     ] ],
@@ -50,7 +56,8 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"_buffer_8h.html"
+"_algo_concept_8h.html",
+"classhalloween_1_1container_1_1_fixed_queue.html#af851dddf8db248d7c2686b108e7179a3"
 ];
 
 const SYNCONMSG = 'クリックで同期表示が無効になります';

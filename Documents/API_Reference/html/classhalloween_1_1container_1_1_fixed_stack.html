@@ -158,6 +158,8 @@ halloween::container::FixedStack&lt; T, MaxSize &gt; 連携図</div>
 <tr class="memdesc:a0e71804912ed2706b0271c19eb5071ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">一番最後に追加された要素を取得します。  <br /></td></tr>
 <tr class="memitem:ac71558f6f057acdd3a18d095da297be1" id="r_ac71558f6f057acdd3a18d095da297be1"><td class="memItemLeft"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> const <a class="el" href="#a84cb34b7fb0bc818a8c80bb18a907806">ValueType</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ac71558f6f057acdd3a18d095da297be1">top</a> () const noexcept</td></tr>
 <tr class="memdesc:ac71558f6f057acdd3a18d095da297be1"><td class="mdescLeft">&#160;</td><td class="mdescRight">一番最後に追加された要素を取得します。  <br /></td></tr>
+<tr class="memitem:a76af114e871d6a93dc8d4b8bc6ae1731" id="r_a76af114e871d6a93dc8d4b8bc6ae1731"><td class="memItemLeft"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> <a class="el" href="#a3f1f58149ed197c332b3040e68be944e">SizeType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a76af114e871d6a93dc8d4b8bc6ae1731">size</a> () const noexcept</td></tr>
+<tr class="memdesc:a76af114e871d6a93dc8d4b8bc6ae1731"><td class="mdescLeft">&#160;</td><td class="mdescRight">スタック内の要素数を取得します。  <br /></td></tr>
 <tr class="memitem:a8afe4a2dcafb370156cb7dfc65b39b5a" id="r_a8afe4a2dcafb370156cb7dfc65b39b5a"><td class="memTemplParams" colspan="2">template&lt;typename... Args&gt; </td></tr>
 <tr class="memitem:a8afe4a2dcafb370156cb7dfc65b39b5a template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8afe4a2dcafb370156cb7dfc65b39b5a">push</a> (Args &amp;&amp;... args) noexcept</td></tr>
 <tr class="memdesc:a8afe4a2dcafb370156cb7dfc65b39b5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">要素を追加します。  <br /></td></tr>
@@ -436,6 +438,36 @@ template&lt;class T, std::size_t MaxSize&gt; </div>
 
 <p>一番最後に追加された要素を取得します。 </p>
 <dl class="section return"><dt>戻り値</dt><dd>一番最後に追加された要素を返します。 </dd></dl>
+
+</div>
+</div>
+<a id="a76af114e871d6a93dc8d4b8bc6ae1731" name="a76af114e871d6a93dc8d4b8bc6ae1731"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a76af114e871d6a93dc8d4b8bc6ae1731">&#9670;&#160;</a></span>size()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class T, std::size_t MaxSize&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> <a class="el" href="#a3f1f58149ed197c332b3040e68be944e">SizeType</a> <a class="el" href="classhalloween_1_1container_1_1_stack_mixin.html">halloween::container::StackMixin</a>&lt; T &gt;::size </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>スタック内の要素数を取得します。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>スタックに追加された要素数を返します。 </dd></dl>
 
 </div>
 </div>

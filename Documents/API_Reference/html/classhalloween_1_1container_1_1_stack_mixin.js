@@ -7,6 +7,7 @@ var classhalloween_1_1container_1_1_stack_mixin =
     [ "hasBuffer", "classhalloween_1_1container_1_1_stack_mixin.html#a521d41189715b5b674f8ceee56e0576c", null ],
     [ "isEmpty", "classhalloween_1_1container_1_1_stack_mixin.html#adbc6f904a8cfa2fcc90b6ae331d882b1", null ],
     [ "isFull", "classhalloween_1_1container_1_1_stack_mixin.html#ae97d9e592904b2f14fdde5de8a6c7cf4", null ],
+    [ "size", "classhalloween_1_1container_1_1_stack_mixin.html#a76af114e871d6a93dc8d4b8bc6ae1731", null ],
     [ "top", "classhalloween_1_1container_1_1_stack_mixin.html#a0e71804912ed2706b0271c19eb5071ad", null ],
     [ "top", "classhalloween_1_1container_1_1_stack_mixin.html#ac71558f6f057acdd3a18d095da297be1", null ],
     [ "allocate", "classhalloween_1_1container_1_1_stack_mixin.html#ad283705962a9ddd594b4adf6ed87760b", null ],

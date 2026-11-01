@@ -1,0 +1,134 @@
+\doxysection{halloween::\+algorithm::\+Round\+Robin\+Scheduling クラス}
+\hypertarget{classhalloween_1_1algorithm_1_1_round_robin_scheduling}{}\label{classhalloween_1_1algorithm_1_1_round_robin_scheduling}\index{halloween::algorithm::RoundRobinScheduling@{halloween::algorithm::RoundRobinScheduling}}
+
+
+ラウンドロビン・スケジューリングです。  
+
+
+
+
+{\ttfamily \+\#include $<$Round\+Robin\+Scheduling.\+h$>$}
+
+\doxysubsubsection*{公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_round_robin_scheduling_af7af53cb5f0e22030f93f1f72bb5dc7f}{Round\+Robin\+Scheduling}} () noexcept=default
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_round_robin_scheduling_a24a74d1cf33844d3562e1f1212c7ad2c}{\texorpdfstring{$\sim$}{\string~}\+Round\+Robin\+Scheduling}} () noexcept=default
+\begin{DoxyCompactList}\small\item\em デストラクタです。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} \doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job_ab2aaec49002637f23babe074207d49d5}{Job::\+\+Millisecond}} \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_round_robin_scheduling_a025cb4093d3cb3b1ebb6fd9b883f63a3}{elapsed\+Time}} () const noexcept
+\begin{DoxyCompactList}\small\item\em 経過時間を取得します。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} bool \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_round_robin_scheduling_a770925f0bfa1fead46cd87152f94f3d0}{append}} (const \doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job}{Job}} \&job) noexcept
+\begin{DoxyCompactList}\small\item\em ジョブを末尾に追加します。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} bool \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_round_robin_scheduling_a7d26c3648f91920702c333ceb019e01d}{execute\+Round}} (\doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job_ab2aaec49002637f23babe074207d49d5}{Job::\+\+Millisecond}} quantum=100) noexcept
+\begin{DoxyCompactList}\small\item\em 各ジョブを 1 ラウンド実行します。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{静的公開変数類}
+\begin{DoxyCompactItemize}
+\item 
+static constexpr std::\+size\+\_\+t \doxymbox{\hyperlink{classhalloween_1_1algorithm_1_1_round_robin_scheduling_acf930ffe159c1855b8909545ea4174e1}{c\+Max\+Job\+Num}} = 6
+\begin{DoxyCompactList}\small\item\em 同時に実行可能なジョブ数です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+ラウンドロビン・スケジューリングです。 
+
+\label{classhalloween_1_1algorithm_1_1_round_robin_scheduling_doc-constructors}
+\Hypertarget{classhalloween_1_1algorithm_1_1_round_robin_scheduling_doc-constructors}
+\doxysubsection{構築子と解体子}
+\Hypertarget{classhalloween_1_1algorithm_1_1_round_robin_scheduling_af7af53cb5f0e22030f93f1f72bb5dc7f}\index{halloween::algorithm::RoundRobinScheduling@{halloween::algorithm::RoundRobinScheduling}!RoundRobinScheduling@{RoundRobinScheduling}}
+\index{RoundRobinScheduling@{RoundRobinScheduling}!halloween::algorithm::RoundRobinScheduling@{halloween::algorithm::RoundRobinScheduling}}
+\doxysubsubsection{\texorpdfstring{RoundRobinScheduling()}{RoundRobinScheduling()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_round_robin_scheduling_af7af53cb5f0e22030f93f1f72bb5dc7f} 
+halloween::\+algorithm::\+\+Round\+Robin\+Scheduling::\+\+Round\+Robin\+Scheduling (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [default]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+\Hypertarget{classhalloween_1_1algorithm_1_1_round_robin_scheduling_a24a74d1cf33844d3562e1f1212c7ad2c}\index{halloween::algorithm::RoundRobinScheduling@{halloween::algorithm::RoundRobinScheduling}!````~RoundRobinScheduling@{\texorpdfstring{$\sim$}{\string~}RoundRobinScheduling}}
+\index{````~RoundRobinScheduling@{\texorpdfstring{$\sim$}{\string~}RoundRobinScheduling}!halloween::algorithm::RoundRobinScheduling@{halloween::algorithm::RoundRobinScheduling}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}RoundRobinScheduling()}{\string~RoundRobinScheduling()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_round_robin_scheduling_a24a74d1cf33844d3562e1f1212c7ad2c} 
+halloween::\+algorithm::\+\+Round\+Robin\+Scheduling::\+\texorpdfstring{$\sim$}{\string~}\+Round\+Robin\+Scheduling (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [default]}, {\ttfamily [noexcept]}}
+
+
+
+デストラクタです。 
+
+
+
+\label{classhalloween_1_1algorithm_1_1_round_robin_scheduling_doc-func-members}
+\Hypertarget{classhalloween_1_1algorithm_1_1_round_robin_scheduling_doc-func-members}
+\doxysubsection{関数詳解}
+\Hypertarget{classhalloween_1_1algorithm_1_1_round_robin_scheduling_a025cb4093d3cb3b1ebb6fd9b883f63a3}\index{halloween::algorithm::RoundRobinScheduling@{halloween::algorithm::RoundRobinScheduling}!elapsedTime@{elapsedTime}}
+\index{elapsedTime@{elapsedTime}!halloween::algorithm::RoundRobinScheduling@{halloween::algorithm::RoundRobinScheduling}}
+\doxysubsubsection{\texorpdfstring{elapsedTime()}{elapsedTime()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_round_robin_scheduling_a025cb4093d3cb3b1ebb6fd9b883f63a3} 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} \doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job_ab2aaec49002637f23babe074207d49d5}{Job::\+\+Millisecond}} halloween::\+algorithm::\+\+Round\+Robin\+Scheduling::\+elapsed\+Time (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+経過時間を取得します。 
+
+\begin{DoxyReturn}{戻り値}
+追加したジョブの合計経過時間 \+[ミリ秒]\+ を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1algorithm_1_1_round_robin_scheduling_a770925f0bfa1fead46cd87152f94f3d0}\index{halloween::algorithm::RoundRobinScheduling@{halloween::algorithm::RoundRobinScheduling}!append@{append}}
+\index{append@{append}!halloween::algorithm::RoundRobinScheduling@{halloween::algorithm::RoundRobinScheduling}}
+\doxysubsubsection{\texorpdfstring{append()}{append()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_round_robin_scheduling_a770925f0bfa1fead46cd87152f94f3d0} 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} bool halloween::\+algorithm::\+\+Round\+Robin\+Scheduling::\+append (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job}{Job}} \&}]{job}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+ジョブを末尾に追加します。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em job} & 追加するジョブです。\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{戻り値}
+{\em true} & ジョブの追加に成功しました。 \\
+\hline
+{\em false} & ジョブの追加に失敗しました。 \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{classhalloween_1_1algorithm_1_1_round_robin_scheduling_a7d26c3648f91920702c333ceb019e01d}\index{halloween::algorithm::RoundRobinScheduling@{halloween::algorithm::RoundRobinScheduling}!executeRound@{executeRound}}
+\index{executeRound@{executeRound}!halloween::algorithm::RoundRobinScheduling@{halloween::algorithm::RoundRobinScheduling}}
+\doxysubsubsection{\texorpdfstring{executeRound()}{executeRound()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_round_robin_scheduling_a7d26c3648f91920702c333ceb019e01d} 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} bool halloween::\+algorithm::\+\+Round\+Robin\+Scheduling::\+execute\+Round (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structhalloween_1_1algorithm_1_1_job_ab2aaec49002637f23babe074207d49d5}{Job::\+\+Millisecond}}}]{quantum}{ = {\ttfamily 100}}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+各ジョブを 1 ラウンド実行します。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em quantum} & クォンタム (CPU 時間の許容量) です。\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyRetVals}{戻り値}
+{\em true} & ジョブが全て完了しました。 \\
+\hline
+{\em false} & 実行中のジョブがあります。 \\
+\hline
+\end{DoxyRetVals}
+
+
+\label{classhalloween_1_1algorithm_1_1_round_robin_scheduling_doc-variable-members}
+\Hypertarget{classhalloween_1_1algorithm_1_1_round_robin_scheduling_doc-variable-members}
+\doxysubsection{メンバ詳解}
+\Hypertarget{classhalloween_1_1algorithm_1_1_round_robin_scheduling_acf930ffe159c1855b8909545ea4174e1}\index{halloween::algorithm::RoundRobinScheduling@{halloween::algorithm::RoundRobinScheduling}!cMaxJobNum@{cMaxJobNum}}
+\index{cMaxJobNum@{cMaxJobNum}!halloween::algorithm::RoundRobinScheduling@{halloween::algorithm::RoundRobinScheduling}}
+\doxysubsubsection{\texorpdfstring{cMaxJobNum}{cMaxJobNum}}
+{\footnotesize\ttfamily \label{classhalloween_1_1algorithm_1_1_round_robin_scheduling_acf930ffe159c1855b8909545ea4174e1} 
+std::\+size\+\_\+t halloween::\+algorithm::\+\+Round\+Robin\+Scheduling::\+c\+Max\+Job\+Num = 6\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [constexpr]}}
+
+
+
+同時に実行可能なジョブ数です。 
+

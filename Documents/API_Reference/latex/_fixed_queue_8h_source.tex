@@ -1,0 +1,55 @@
+\doxysection{Fixed\+Queue.\+h}
+\hypertarget{_fixed_queue_8h_source}{}\label{_fixed_queue_8h_source}\index{D:/project/Framework/Halloween/Halloween/Algo/Include/Halloween/Container/FixedQueue.h@{D:/project/Framework/Halloween/Halloween/Algo/Include/Halloween/Container/FixedQueue.h}}
+\doxymbox{\hyperlink{_fixed_queue_8h}{\+[詳解]\+}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00006\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{comment}{//\ algo}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_queue_mixin_8h}{Halloween/Container/QueueMixin.h}}"{}}}
+\DoxyCodeLine{00011\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00012\ \textcolor{keyword}{namespace\ }\doxymbox{\hyperlink{namespacehalloween_1_1container}{halloween::container}}\ \{}
+\DoxyCodeLine{00013\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00020\ \textcolor{keyword}{template}<\textcolor{keyword}{class}\ T,\ std::\textcolor{keywordtype}{size\_t}\ MaxSize>}
+\DoxyCodeLine{00021\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{classhalloween_1_1container_1_1_fixed_queue_a35b7ad4b5369903f401929b5a34037e5}{FixedQueue}}\ final\ :\ \textcolor{keyword}{private}\ \doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin_a1ea345c2ea7b9303cbc7fd1928a786c1}{QueueMixin}}<T>}
+\DoxyCodeLine{00022\ \{}
+\DoxyCodeLine{00023\ \ \ \ \ \doxymbox{\hyperlink{_macro_define_8h_ab7dd7beeacf56b92b9d0b90d4f9d515e}{ALGO\_NOCOPYABLE}}(\doxymbox{\hyperlink{classhalloween_1_1container_1_1_fixed_queue_a35b7ad4b5369903f401929b5a34037e5}{FixedQueue}});}
+\DoxyCodeLine{00024\ \ \ \ \ \doxymbox{\hyperlink{_macro_define_8h_a6711fbeecc8ecc752ee709509da8b30e}{ALGO\_NOMOVABLE}}(\doxymbox{\hyperlink{classhalloween_1_1container_1_1_fixed_queue_a35b7ad4b5369903f401929b5a34037e5}{FixedQueue}});}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keyword}{static\_assert}(MaxSize\ >\ 0,\ \textcolor{stringliteral}{"{}要素数は\ 0\ より大きい値を指定してください。"{}});}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00029\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keyword}{using\ }Super\ =\ \doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin_a1ea345c2ea7b9303cbc7fd1928a786c1}{QueueMixin<T>}};}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keyword}{using\ }Self\ =\ \doxymbox{\hyperlink{classhalloween_1_1container_1_1_fixed_queue_a35b7ad4b5369903f401929b5a34037e5}{FixedQueue}};}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00040\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00044\ \ \ \ \ \textcolor{keyword}{using\ }typename\ \doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin_a5cc7b5eee2c5b4694eb183982d67ea9a}{Super::ValueType}};}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00049\ \ \ \ \ \textcolor{keyword}{using\ }typename\ \doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin_a0a89d132f3ef0048f39c670fe9193a3d}{Super::SizeType}};}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00052\ \ \ \ \ \textcolor{comment}{//\ 必要なインターフェースのみ公開する}}
+\DoxyCodeLine{00053\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin_a4509c1e699e72bd0b7b04e8384a6fa9b}{Super::hasBuffer}};}
+\DoxyCodeLine{00054\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin_a6e330d78996620a12f69a48b92fd42f9}{Super::isEmpty}};}
+\DoxyCodeLine{00055\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin_a89b2dcb87be273c4dc479d87ae9b099c}{Super::isFull}};}
+\DoxyCodeLine{00056\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin_a46981dc1220afd106634d6d029db3055}{Super::front}};}
+\DoxyCodeLine{00057\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin_ade05c92b1eedd13b4259fd2e7a2edf67}{Super::size}};}
+\DoxyCodeLine{00058\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin_ac75c14fe0565e0ee8dc3e7a323033c93}{Super::enqueue}};}
+\DoxyCodeLine{00059\ \ \ \ \ \textcolor{keyword}{using\ }\doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin_abfea1034839ed4d83b141b69651fbc14}{Super::dequeue}};}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00061\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00065\ \ \ \ \ \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\_NODISCARD}}\ \textcolor{keyword}{explicit}\ \doxymbox{\hyperlink{classhalloween_1_1container_1_1_fixed_queue_a35b7ad4b5369903f401929b5a34037e5}{FixedQueue}}()\ noexcept}
+\DoxyCodeLine{00066\ \ \ \ \ \{}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin_a6a18b711d517ebed88f5ac7b710495fd}{Super::allocate}}(MaxSize);}
+\DoxyCodeLine{00068\ \ \ \ \ \}}
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00073\ \ \ \ \ \doxymbox{\hyperlink{classhalloween_1_1container_1_1_fixed_queue_af851dddf8db248d7c2686b108e7179a3}{\string~FixedQueue}}()\ noexcept\ =\ default;}
+\DoxyCodeLine{00074\ \};}
+\DoxyCodeLine{00075\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{00076\ \}\ \textcolor{comment}{//\ namespace\ halloween::container}}
+\DoxyCodeLine{00077\ \textcolor{comment}{//-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+
+\end{DoxyCode}

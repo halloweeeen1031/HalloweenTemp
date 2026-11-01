@@ -1,0 +1,624 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Halloween: halloween::container::QueueMixin&lt; T &gt; クラステンプレート</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Halloween<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Halloween フレームワーク</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="検索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('classhalloween_1_1container_1_1_queue_mixin.html','','classhalloween_1_1container_1_1_queue_mixin-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">halloween::container::QueueMixin&lt; T &gt; クラステンプレート</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>キューの Mixin です。  
+ <a href="#details">[詳解]</a></p>
+
+<p><code>#include &lt;<a class="el" href="_queue_mixin_8h_source.html">QueueMixin.h</a>&gt;</code></p>
+<div class="dynheader">
+halloween::container::QueueMixin&lt; T &gt; の継承関係図</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classhalloween_1_1container_1_1_queue_mixin__inherit__graph.svg" width="432" height="187"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">凡例</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+公開型</h2></td></tr>
+<tr class="memitem:a5cc7b5eee2c5b4694eb183982d67ea9a" id="r_a5cc7b5eee2c5b4694eb183982d67ea9a"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a5cc7b5eee2c5b4694eb183982d67ea9a">ValueType</a> = T</td></tr>
+<tr class="memdesc:a5cc7b5eee2c5b4694eb183982d67ea9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">要素の型です。  <br /></td></tr>
+<tr class="memitem:a0a89d132f3ef0048f39c670fe9193a3d" id="r_a0a89d132f3ef0048f39c670fe9193a3d"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a0a89d132f3ef0048f39c670fe9193a3d">SizeType</a> = std::size_t</td></tr>
+<tr class="memdesc:a0a89d132f3ef0048f39c670fe9193a3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">要素数の型です。  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+公開メンバ関数</h2></td></tr>
+<tr class="memitem:a4509c1e699e72bd0b7b04e8384a6fa9b" id="r_a4509c1e699e72bd0b7b04e8384a6fa9b"><td class="memItemLeft"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> bool&#160;</td><td class="memItemRight"><a class="el" href="#a4509c1e699e72bd0b7b04e8384a6fa9b">hasBuffer</a> () const noexcept</td></tr>
+<tr class="memdesc:a4509c1e699e72bd0b7b04e8384a6fa9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">有効なバッファを確保しているか取得します。  <br /></td></tr>
+<tr class="memitem:a6e330d78996620a12f69a48b92fd42f9" id="r_a6e330d78996620a12f69a48b92fd42f9"><td class="memItemLeft"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> bool&#160;</td><td class="memItemRight"><a class="el" href="#a6e330d78996620a12f69a48b92fd42f9">isEmpty</a> () const noexcept</td></tr>
+<tr class="memdesc:a6e330d78996620a12f69a48b92fd42f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">キューが空か取得します。  <br /></td></tr>
+<tr class="memitem:a89b2dcb87be273c4dc479d87ae9b099c" id="r_a89b2dcb87be273c4dc479d87ae9b099c"><td class="memItemLeft"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> bool&#160;</td><td class="memItemRight"><a class="el" href="#a89b2dcb87be273c4dc479d87ae9b099c">isFull</a> () const noexcept</td></tr>
+<tr class="memdesc:a89b2dcb87be273c4dc479d87ae9b099c"><td class="mdescLeft">&#160;</td><td class="mdescRight">キューが満杯か取得します。  <br /></td></tr>
+<tr class="memitem:ade05c92b1eedd13b4259fd2e7a2edf67" id="r_ade05c92b1eedd13b4259fd2e7a2edf67"><td class="memItemLeft"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> <a class="el" href="#a0a89d132f3ef0048f39c670fe9193a3d">SizeType</a>&#160;</td><td class="memItemRight"><a class="el" href="#ade05c92b1eedd13b4259fd2e7a2edf67">size</a> () const noexcept</td></tr>
+<tr class="memdesc:ade05c92b1eedd13b4259fd2e7a2edf67"><td class="mdescLeft">&#160;</td><td class="mdescRight">キュー内の要素数を取得します。  <br /></td></tr>
+<tr class="memitem:a46981dc1220afd106634d6d029db3055" id="r_a46981dc1220afd106634d6d029db3055"><td class="memItemLeft"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> <a class="el" href="#a5cc7b5eee2c5b4694eb183982d67ea9a">ValueType</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a46981dc1220afd106634d6d029db3055">front</a> () noexcept</td></tr>
+<tr class="memdesc:a46981dc1220afd106634d6d029db3055"><td class="mdescLeft">&#160;</td><td class="mdescRight">先頭要素を取得します。  <br /></td></tr>
+<tr class="memitem:acf5d8e121336c56bebb8e02e4b549376" id="r_acf5d8e121336c56bebb8e02e4b549376"><td class="memItemLeft"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> const <a class="el" href="#a5cc7b5eee2c5b4694eb183982d67ea9a">ValueType</a> *&#160;</td><td class="memItemRight"><a class="el" href="#acf5d8e121336c56bebb8e02e4b549376">front</a> () const noexcept</td></tr>
+<tr class="memdesc:acf5d8e121336c56bebb8e02e4b549376"><td class="mdescLeft">&#160;</td><td class="mdescRight">先頭要素を取得します。  <br /></td></tr>
+<tr class="memitem:a6a18b711d517ebed88f5ac7b710495fd" id="r_a6a18b711d517ebed88f5ac7b710495fd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6a18b711d517ebed88f5ac7b710495fd">allocate</a> (<a class="el" href="#a0a89d132f3ef0048f39c670fe9193a3d">SizeType</a> max_size) noexcept</td></tr>
+<tr class="memdesc:a6a18b711d517ebed88f5ac7b710495fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">バッファを割り当てます。  <br /></td></tr>
+<tr class="memitem:ab91476e3376dd0fb152b5e59558d46ec" id="r_ab91476e3376dd0fb152b5e59558d46ec"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab91476e3376dd0fb152b5e59558d46ec">free</a> () noexcept</td></tr>
+<tr class="memdesc:ab91476e3376dd0fb152b5e59558d46ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">確保しているバッファを解放します。  <br /></td></tr>
+<tr class="memitem:ac75c14fe0565e0ee8dc3e7a323033c93" id="r_ac75c14fe0565e0ee8dc3e7a323033c93"><td class="memTemplParams" colspan="2">template&lt;typename... Args&gt; </td></tr>
+<tr class="memitem:ac75c14fe0565e0ee8dc3e7a323033c93 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac75c14fe0565e0ee8dc3e7a323033c93">enqueue</a> (Args &amp;&amp;... args) noexcept</td></tr>
+<tr class="memdesc:ac75c14fe0565e0ee8dc3e7a323033c93"><td class="mdescLeft">&#160;</td><td class="mdescRight">末尾に要素を追加します。  <br /></td></tr>
+<tr class="memitem:abfea1034839ed4d83b141b69651fbc14" id="r_abfea1034839ed4d83b141b69651fbc14"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abfea1034839ed4d83b141b69651fbc14">dequeue</a> () noexcept</td></tr>
+<tr class="memdesc:abfea1034839ed4d83b141b69651fbc14"><td class="mdescLeft">&#160;</td><td class="mdescRight">先頭の要素を取り出します。  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+限定公開メンバ関数</h2></td></tr>
+<tr class="memitem:a1ea345c2ea7b9303cbc7fd1928a786c1" id="r_a1ea345c2ea7b9303cbc7fd1928a786c1"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a1ea345c2ea7b9303cbc7fd1928a786c1">QueueMixin</a> () noexcept=default</td></tr>
+<tr class="memdesc:a1ea345c2ea7b9303cbc7fd1928a786c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">コンストラクタです。  <br /></td></tr>
+<tr class="memitem:aee906d4edba8f334b70b895ff42961cb" id="r_aee906d4edba8f334b70b895ff42961cb"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aee906d4edba8f334b70b895ff42961cb">~QueueMixin</a> () noexcept</td></tr>
+<tr class="memdesc:aee906d4edba8f334b70b895ff42961cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">デストラクタです。  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">詳解</h2>
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename T&gt;<br />
+class halloween::container::QueueMixin&lt; T &gt;</div><p>キューの Mixin です。 </p>
+<dl class="tparams"><dt>テンプレート引数</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">T</td><td>要素の型です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+</div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">型定義メンバ詳解</h2>
+<a id="a5cc7b5eee2c5b4694eb183982d67ea9a" name="a5cc7b5eee2c5b4694eb183982d67ea9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5cc7b5eee2c5b4694eb183982d67ea9a">&#9670;&#160;</a></span>ValueType</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classhalloween_1_1container_1_1_queue_mixin.html">halloween::container::QueueMixin</a>&lt; T &gt;::ValueType = T</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>要素の型です。 </p>
+
+</div>
+</div>
+<a id="a0a89d132f3ef0048f39c670fe9193a3d" name="a0a89d132f3ef0048f39c670fe9193a3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a89d132f3ef0048f39c670fe9193a3d">&#9670;&#160;</a></span>SizeType</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classhalloween_1_1container_1_1_queue_mixin.html">halloween::container::QueueMixin</a>&lt; T &gt;::SizeType = std::size_t</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>要素数の型です。 </p>
+
+</div>
+</div>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">構築子と解体子</h2>
+<a id="a1ea345c2ea7b9303cbc7fd1928a786c1" name="a1ea345c2ea7b9303cbc7fd1928a786c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ea345c2ea7b9303cbc7fd1928a786c1">&#9670;&#160;</a></span>QueueMixin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classhalloween_1_1container_1_1_queue_mixin.html">halloween::container::QueueMixin</a>&lt; T &gt;::QueueMixin </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span><span class="mlabel default">default</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>コンストラクタです。 </p>
+
+</div>
+</div>
+<a id="aee906d4edba8f334b70b895ff42961cb" name="aee906d4edba8f334b70b895ff42961cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee906d4edba8f334b70b895ff42961cb">&#9670;&#160;</a></span>~QueueMixin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classhalloween_1_1container_1_1_queue_mixin.html">halloween::container::QueueMixin</a>&lt; T &gt;::~<a class="el" href="#a1ea345c2ea7b9303cbc7fd1928a786c1">QueueMixin</a> </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>デストラクタです。 </p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">関数詳解</h2>
+<a id="a4509c1e699e72bd0b7b04e8384a6fa9b" name="a4509c1e699e72bd0b7b04e8384a6fa9b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4509c1e699e72bd0b7b04e8384a6fa9b">&#9670;&#160;</a></span>hasBuffer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> bool <a class="el" href="classhalloween_1_1container_1_1_queue_mixin.html">halloween::container::QueueMixin</a>&lt; T &gt;::hasBuffer </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>有効なバッファを確保しているか取得します。 </p>
+<dl class="retval"><dt>戻り値</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">true</td><td>有効なバッファを確保しています。 </td></tr>
+    <tr><td class="paramname">false</td><td>有効なバッファが確保されていません。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a6e330d78996620a12f69a48b92fd42f9" name="a6e330d78996620a12f69a48b92fd42f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e330d78996620a12f69a48b92fd42f9">&#9670;&#160;</a></span>isEmpty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> bool <a class="el" href="classhalloween_1_1container_1_1_queue_mixin.html">halloween::container::QueueMixin</a>&lt; T &gt;::isEmpty </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>キューが空か取得します。 </p>
+<dl class="retval"><dt>戻り値</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">true</td><td>キューが空です。 </td></tr>
+    <tr><td class="paramname">false</td><td>キューに最低 1 つは要素が追加されています。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a89b2dcb87be273c4dc479d87ae9b099c" name="a89b2dcb87be273c4dc479d87ae9b099c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a89b2dcb87be273c4dc479d87ae9b099c">&#9670;&#160;</a></span>isFull()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> bool <a class="el" href="classhalloween_1_1container_1_1_queue_mixin.html">halloween::container::QueueMixin</a>&lt; T &gt;::isFull </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>キューが満杯か取得します。 </p>
+<dl class="retval"><dt>戻り値</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">true</td><td>キューが満杯です。 </td></tr>
+    <tr><td class="paramname">false</td><td>キューは満杯ではありません。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ade05c92b1eedd13b4259fd2e7a2edf67" name="ade05c92b1eedd13b4259fd2e7a2edf67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade05c92b1eedd13b4259fd2e7a2edf67">&#9670;&#160;</a></span>size()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> <a class="el" href="#a0a89d132f3ef0048f39c670fe9193a3d">SizeType</a> <a class="el" href="classhalloween_1_1container_1_1_queue_mixin.html">halloween::container::QueueMixin</a>&lt; T &gt;::size </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>キュー内の要素数を取得します。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>キューに追加された要素数を返します。 </dd></dl>
+
+</div>
+</div>
+<a id="a46981dc1220afd106634d6d029db3055" name="a46981dc1220afd106634d6d029db3055"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a46981dc1220afd106634d6d029db3055">&#9670;&#160;</a></span>front() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> <a class="el" href="#a5cc7b5eee2c5b4694eb183982d67ea9a">ValueType</a> * <a class="el" href="classhalloween_1_1container_1_1_queue_mixin.html">halloween::container::QueueMixin</a>&lt; T &gt;::front </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>先頭要素を取得します。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>一番最初に追加された要素を返します。 </dd></dl>
+
+</div>
+</div>
+<a id="acf5d8e121336c56bebb8e02e4b549376" name="acf5d8e121336c56bebb8e02e4b549376"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf5d8e121336c56bebb8e02e4b549376">&#9670;&#160;</a></span>front() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> const <a class="el" href="#a5cc7b5eee2c5b4694eb183982d67ea9a">ValueType</a> * <a class="el" href="classhalloween_1_1container_1_1_queue_mixin.html">halloween::container::QueueMixin</a>&lt; T &gt;::front </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>先頭要素を取得します。 </p>
+<dl class="section return"><dt>戻り値</dt><dd>一番最初に追加された要素を返します。 </dd></dl>
+
+</div>
+</div>
+<a id="a6a18b711d517ebed88f5ac7b710495fd" name="a6a18b711d517ebed88f5ac7b710495fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a18b711d517ebed88f5ac7b710495fd">&#9670;&#160;</a></span>allocate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classhalloween_1_1container_1_1_queue_mixin.html">halloween::container::QueueMixin</a>&lt; T &gt;::allocate </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a0a89d132f3ef0048f39c670fe9193a3d">SizeType</a></td>          <td class="paramname"><span class="paramname"><em>max_size</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>バッファを割り当てます。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">max_size</td><td>バッファの最大要素数です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ab91476e3376dd0fb152b5e59558d46ec" name="ab91476e3376dd0fb152b5e59558d46ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab91476e3376dd0fb152b5e59558d46ec">&#9670;&#160;</a></span>free()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classhalloween_1_1container_1_1_queue_mixin.html">halloween::container::QueueMixin</a>&lt; T &gt;::free </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>確保しているバッファを解放します。 </p>
+
+</div>
+</div>
+<a id="ac75c14fe0565e0ee8dc3e7a323033c93" name="ac75c14fe0565e0ee8dc3e7a323033c93"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac75c14fe0565e0ee8dc3e7a323033c93">&#9670;&#160;</a></span>enqueue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<div class="memtemplate">
+template&lt;typename... Args&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classhalloween_1_1container_1_1_queue_mixin.html">halloween::container::QueueMixin</a>&lt; T &gt;::enqueue </td>
+          <td>(</td>
+          <td class="paramtype">Args &amp;&amp;...</td>          <td class="paramname"><span class="paramname"><em>args</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>末尾に要素を追加します。 </p>
+<dl class="params"><dt>引数</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">args</td><td>追加する要素のコンストラクタ引数です。 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="abfea1034839ed4d83b141b69651fbc14" name="abfea1034839ed4d83b141b69651fbc14"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abfea1034839ed4d83b141b69651fbc14">&#9670;&#160;</a></span>dequeue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classhalloween_1_1container_1_1_queue_mixin.html">halloween::container::QueueMixin</a>&lt; T &gt;::dequeue </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>先頭の要素を取り出します。 </p>
+<p>取り出した要素のデストラクタが呼ばれます。 </p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespacehalloween.html">halloween</a></li><li class="navelem"><a href="namespacehalloween_1_1container.html">container</a></li><li class="navelem"><a href="classhalloween_1_1container_1_1_queue_mixin.html">QueueMixin</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+</body>
+</html>

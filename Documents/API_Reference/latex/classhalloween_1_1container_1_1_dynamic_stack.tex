@@ -53,6 +53,8 @@ using \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_stack_a3f1f58
 \begin{DoxyCompactList}\small\item\em 一番最後に追加された要素を取得します。 \end{DoxyCompactList}\item 
 \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} const \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_stack_a84cb34b7fb0bc818a8c80bb18a907806}{Value\+Type}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_stack_ac71558f6f057acdd3a18d095da297be1}{top}} () const noexcept
 \begin{DoxyCompactList}\small\item\em 一番最後に追加された要素を取得します。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_stack_a3f1f58149ed197c332b3040e68be944e}{Size\+Type}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_stack_a76af114e871d6a93dc8d4b8bc6ae1731}{size}} () const noexcept
+\begin{DoxyCompactList}\small\item\em スタック内の要素数を取得します。 \end{DoxyCompactList}\item 
 void \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_stack_ad283705962a9ddd594b4adf6ed87760b}{allocate}} (\doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_stack_a3f1f58149ed197c332b3040e68be944e}{Size\+Type}} max\+\_\+size) noexcept
 \begin{DoxyCompactList}\small\item\em バッファを割り当てます。 \end{DoxyCompactList}\item 
 void \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_stack_a35c9a11814543902a5cf7055cf3c694f}{free}} () noexcept
@@ -232,6 +234,20 @@ template$<$class T$>$ \\
 
 \begin{DoxyReturn}{戻り値}
 一番最後に追加された要素を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_stack_a76af114e871d6a93dc8d4b8bc6ae1731}\index{halloween::container::DynamicStack$<$ T $>$@{halloween::container::DynamicStack$<$ T $>$}!size@{size}}
+\index{size@{size}!halloween::container::DynamicStack$<$ T $>$@{halloween::container::DynamicStack$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{size()}{size()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1container_1_1_dynamic_stack_a76af114e871d6a93dc8d4b8bc6ae1731} 
+template$<$class T$>$ \\
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_stack_a3f1f58149ed197c332b3040e68be944e}{Size\+Type}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_stack_mixin}{halloween::\+container::\+\+Stack\+Mixin}}$<$ T $>$::\+size (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+スタック内の要素数を取得します。 
+
+\begin{DoxyReturn}{戻り値}
+スタックに追加された要素数を返します。 
 \end{DoxyReturn}
 \Hypertarget{classhalloween_1_1container_1_1_dynamic_stack_ad283705962a9ddd594b4adf6ed87760b}\index{halloween::container::DynamicStack$<$ T $>$@{halloween::container::DynamicStack$<$ T $>$}!allocate@{allocate}}
 \index{allocate@{allocate}!halloween::container::DynamicStack$<$ T $>$@{halloween::container::DynamicStack$<$ T $>$}}

@@ -1,0 +1,309 @@
+\doxysection{halloween::\+container::\+Dynamic\+Queue\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} クラステンプレート}
+\hypertarget{classhalloween_1_1container_1_1_dynamic_queue}{}\label{classhalloween_1_1container_1_1_dynamic_queue}\index{halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}}
+
+
+動的にサイズを決めるキューです。  
+
+
+
+
+{\ttfamily \+\#include $<$Dynamic\+Queue.\+h$>$}
+
+
+
+halloween::\+container::\+Dynamic\+Queue\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} の継承関係図
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=193pt]{classhalloween_1_1container_1_1_dynamic_queue__inherit__graph}
+\end{center}
+\end{figure}
+
+
+halloween::\+container::\+Dynamic\+Queue\texorpdfstring{$<$}{<} T \texorpdfstring{$>$}{>} 連携図
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=193pt]{classhalloween_1_1container_1_1_dynamic_queue__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{公開型}
+\begin{DoxyCompactItemize}
+\item 
+using \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a5cc7b5eee2c5b4694eb183982d67ea9a}{Value\+Type}}
+\begin{DoxyCompactList}\small\item\em 要素の型です。 \end{DoxyCompactList}\item 
+using \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a0a89d132f3ef0048f39c670fe9193a3d}{Size\+Type}}
+\begin{DoxyCompactList}\small\item\em 要素数の型です。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_ab72f779a1f21b26548a977d4744d91ac}{Dynamic\+Queue}} () noexcept=default
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a373254a1845777c4251afd52f4c8ca66}{Dynamic\+Queue}} (const \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a0a89d132f3ef0048f39c670fe9193a3d}{Size\+Type}} max\+\_\+size) noexcept
+\begin{DoxyCompactList}\small\item\em コンストラクタです。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a74c7fc5f490181373e81dfdf1c822e94}{\texorpdfstring{$\sim$}{\string~}\+Dynamic\+Queue}} () noexcept=default
+\begin{DoxyCompactList}\small\item\em デストラクタです。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} bool \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a4509c1e699e72bd0b7b04e8384a6fa9b}{has\+Buffer}} () const noexcept
+\begin{DoxyCompactList}\small\item\em 有効なバッファを確保しているか取得します。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} bool \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a6e330d78996620a12f69a48b92fd42f9}{is\+Empty}} () const noexcept
+\begin{DoxyCompactList}\small\item\em キューが空か取得します。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} bool \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a89b2dcb87be273c4dc479d87ae9b099c}{is\+Full}} () const noexcept
+\begin{DoxyCompactList}\small\item\em キューが満杯か取得します。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a5cc7b5eee2c5b4694eb183982d67ea9a}{Value\+Type}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a46981dc1220afd106634d6d029db3055}{front}} () noexcept
+\begin{DoxyCompactList}\small\item\em 先頭要素を取得します。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} const \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a5cc7b5eee2c5b4694eb183982d67ea9a}{Value\+Type}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_acf5d8e121336c56bebb8e02e4b549376}{front}} () const noexcept
+\begin{DoxyCompactList}\small\item\em 先頭要素を取得します。 \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a0a89d132f3ef0048f39c670fe9193a3d}{Size\+Type}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_ade05c92b1eedd13b4259fd2e7a2edf67}{size}} () const noexcept
+\begin{DoxyCompactList}\small\item\em キュー内の要素数を取得します。 \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a6a18b711d517ebed88f5ac7b710495fd}{allocate}} (\doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a0a89d132f3ef0048f39c670fe9193a3d}{Size\+Type}} max\+\_\+size) noexcept
+\begin{DoxyCompactList}\small\item\em バッファを割り当てます。 \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_ab91476e3376dd0fb152b5e59558d46ec}{free}} () noexcept
+\begin{DoxyCompactList}\small\item\em 確保しているバッファを解放します。 \end{DoxyCompactList}\item 
+{\footnotesize template$<$typename... Args$>$ }\\void \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_ac75c14fe0565e0ee8dc3e7a323033c93}{enqueue}} (Args \&\&... args) noexcept
+\begin{DoxyCompactList}\small\item\em 末尾に要素を追加します。 \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_abfea1034839ed4d83b141b69651fbc14}{dequeue}} () noexcept
+\begin{DoxyCompactList}\small\item\em 先頭の要素を取り出します。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{詳解}
+\subsubsection*{template$<$class T$>$\newline
+class halloween::\+container::\+\+Dynamic\+Queue$<$ T $>$}
+動的にサイズを決めるキューです。 
+
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em T} & キューに格納する要素の型です。 \\
+\hline
+\end{DoxyTemplParams}
+
+
+\label{classhalloween_1_1container_1_1_dynamic_queue_doc-typedef-members}
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_doc-typedef-members}
+\doxysubsection{型定義メンバ詳解}
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_a5cc7b5eee2c5b4694eb183982d67ea9a}\index{halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}!ValueType@{ValueType}}
+\index{ValueType@{ValueType}!halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{ValueType}{ValueType}}
+{\footnotesize\ttfamily \label{classhalloween_1_1container_1_1_dynamic_queue_a5cc7b5eee2c5b4694eb183982d67ea9a} 
+template$<$class T$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin}{halloween::\+container::\+\+Queue\+Mixin}}$<$ T $>$::\+\+Value\+Type}
+
+
+
+要素の型です。 
+
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_a0a89d132f3ef0048f39c670fe9193a3d}\index{halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}!SizeType@{SizeType}}
+\index{SizeType@{SizeType}!halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{SizeType}{SizeType}}
+{\footnotesize\ttfamily \label{classhalloween_1_1container_1_1_dynamic_queue_a0a89d132f3ef0048f39c670fe9193a3d} 
+template$<$class T$>$ \\
+using \doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin}{halloween::\+container::\+\+Queue\+Mixin}}$<$ T $>$::\+\+Size\+Type}
+
+
+
+要素数の型です。 
+
+
+
+\label{classhalloween_1_1container_1_1_dynamic_queue_doc-constructors}
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_doc-constructors}
+\doxysubsection{構築子と解体子}
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_ab72f779a1f21b26548a977d4744d91ac}\index{halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}!DynamicQueue@{DynamicQueue}}
+\index{DynamicQueue@{DynamicQueue}!halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{DynamicQueue()}{DynamicQueue()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1container_1_1_dynamic_queue_ab72f779a1f21b26548a977d4744d91ac} 
+template$<$class T$>$ \\
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue}{halloween::\+container::\+\+Dynamic\+Queue}}$<$ T $>$::\+\+Dynamic\+Queue (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}, {\ttfamily [default]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_a373254a1845777c4251afd52f4c8ca66}\index{halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}!DynamicQueue@{DynamicQueue}}
+\index{DynamicQueue@{DynamicQueue}!halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{DynamicQueue()}{DynamicQueue()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1container_1_1_dynamic_queue_a373254a1845777c4251afd52f4c8ca66} 
+template$<$class T$>$ \\
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue}{halloween::\+container::\+\+Dynamic\+Queue}}$<$ T $>$::\+\+Dynamic\+Queue (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a0a89d132f3ef0048f39c670fe9193a3d}{Size\+Type}}}]{max\+\_\+size}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [explicit]}, {\ttfamily [noexcept]}}
+
+
+
+コンストラクタです。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em max\+\_\+size} & 事前に確保するバッファの要素数です。\\
+\hline
+\end{DoxyParams}
+\begin{DoxySeeAlso}{参照}
+\doxylink{classhalloween_1_1container_1_1_dynamic_queue_a6a18b711d517ebed88f5ac7b710495fd}{allocate} 
+\end{DoxySeeAlso}
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_a74c7fc5f490181373e81dfdf1c822e94}\index{halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}!````~DynamicQueue@{\texorpdfstring{$\sim$}{\string~}DynamicQueue}}
+\index{````~DynamicQueue@{\texorpdfstring{$\sim$}{\string~}DynamicQueue}!halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}DynamicQueue()}{\string~DynamicQueue()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1container_1_1_dynamic_queue_a74c7fc5f490181373e81dfdf1c822e94} 
+template$<$class T$>$ \\
+\doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue}{halloween::\+container::\+\+Dynamic\+Queue}}$<$ T $>$::\+\texorpdfstring{$\sim$}{\string~}\doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_ab72f779a1f21b26548a977d4744d91ac}{Dynamic\+Queue}} (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [default]}, {\ttfamily [noexcept]}}
+
+
+
+デストラクタです。 
+
+
+
+\label{classhalloween_1_1container_1_1_dynamic_queue_doc-func-members}
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_doc-func-members}
+\doxysubsection{関数詳解}
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_a4509c1e699e72bd0b7b04e8384a6fa9b}\index{halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}!hasBuffer@{hasBuffer}}
+\index{hasBuffer@{hasBuffer}!halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{hasBuffer()}{hasBuffer()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1container_1_1_dynamic_queue_a4509c1e699e72bd0b7b04e8384a6fa9b} 
+template$<$class T$>$ \\
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} bool \doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin}{halloween::\+container::\+\+Queue\+Mixin}}$<$ T $>$::\+has\+Buffer (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+有効なバッファを確保しているか取得します。 
+
+
+\begin{DoxyRetVals}{戻り値}
+{\em true} & 有効なバッファを確保しています。 \\
+\hline
+{\em false} & 有効なバッファが確保されていません。 \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_a6e330d78996620a12f69a48b92fd42f9}\index{halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}!isEmpty@{isEmpty}}
+\index{isEmpty@{isEmpty}!halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{isEmpty()}{isEmpty()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1container_1_1_dynamic_queue_a6e330d78996620a12f69a48b92fd42f9} 
+template$<$class T$>$ \\
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} bool \doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin}{halloween::\+container::\+\+Queue\+Mixin}}$<$ T $>$::\+is\+Empty (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+キューが空か取得します。 
+
+
+\begin{DoxyRetVals}{戻り値}
+{\em true} & キューが空です。 \\
+\hline
+{\em false} & キューに最低 1 つは要素が追加されています。 \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_a89b2dcb87be273c4dc479d87ae9b099c}\index{halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}!isFull@{isFull}}
+\index{isFull@{isFull}!halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{isFull()}{isFull()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1container_1_1_dynamic_queue_a89b2dcb87be273c4dc479d87ae9b099c} 
+template$<$class T$>$ \\
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} bool \doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin}{halloween::\+container::\+\+Queue\+Mixin}}$<$ T $>$::\+is\+Full (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+キューが満杯か取得します。 
+
+
+\begin{DoxyRetVals}{戻り値}
+{\em true} & キューが満杯です。 \\
+\hline
+{\em false} & キューは満杯ではありません。 \\
+\hline
+\end{DoxyRetVals}
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_a46981dc1220afd106634d6d029db3055}\index{halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}!front@{front}}
+\index{front@{front}!halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{front()}{front()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1container_1_1_dynamic_queue_a46981dc1220afd106634d6d029db3055} 
+template$<$class T$>$ \\
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a5cc7b5eee2c5b4694eb183982d67ea9a}{Value\+Type}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin}{halloween::\+container::\+\+Queue\+Mixin}}$<$ T $>$::\+front (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+先頭要素を取得します。 
+
+\begin{DoxyReturn}{戻り値}
+一番最初に追加された要素を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_acf5d8e121336c56bebb8e02e4b549376}\index{halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}!front@{front}}
+\index{front@{front}!halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{front()}{front()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classhalloween_1_1container_1_1_dynamic_queue_acf5d8e121336c56bebb8e02e4b549376} 
+template$<$class T$>$ \\
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} const \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a5cc7b5eee2c5b4694eb183982d67ea9a}{Value\+Type}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin}{halloween::\+container::\+\+Queue\+Mixin}}$<$ T $>$::\+front (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+先頭要素を取得します。 
+
+\begin{DoxyReturn}{戻り値}
+一番最初に追加された要素を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_ade05c92b1eedd13b4259fd2e7a2edf67}\index{halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}!size@{size}}
+\index{size@{size}!halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{size()}{size()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1container_1_1_dynamic_queue_ade05c92b1eedd13b4259fd2e7a2edf67} 
+template$<$class T$>$ \\
+\doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a0a89d132f3ef0048f39c670fe9193a3d}{Size\+Type}} \doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin}{halloween::\+container::\+\+Queue\+Mixin}}$<$ T $>$::\+size (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+キュー内の要素数を取得します。 
+
+\begin{DoxyReturn}{戻り値}
+キューに追加された要素数を返します。 
+\end{DoxyReturn}
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_a6a18b711d517ebed88f5ac7b710495fd}\index{halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}!allocate@{allocate}}
+\index{allocate@{allocate}!halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{allocate()}{allocate()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1container_1_1_dynamic_queue_a6a18b711d517ebed88f5ac7b710495fd} 
+template$<$class T$>$ \\
+void \doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin}{halloween::\+container::\+\+Queue\+Mixin}}$<$ T $>$::\+allocate (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{classhalloween_1_1container_1_1_dynamic_queue_a0a89d132f3ef0048f39c670fe9193a3d}{Size\+Type}}}]{max\+\_\+size}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+バッファを割り当てます。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em max\+\_\+size} & バッファの最大要素数です。 \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_ab91476e3376dd0fb152b5e59558d46ec}\index{halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}!free@{free}}
+\index{free@{free}!halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{free()}{free()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1container_1_1_dynamic_queue_ab91476e3376dd0fb152b5e59558d46ec} 
+template$<$class T$>$ \\
+void \doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin}{halloween::\+container::\+\+Queue\+Mixin}}$<$ T $>$::\+free (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+確保しているバッファを解放します。 
+
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_ac75c14fe0565e0ee8dc3e7a323033c93}\index{halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}!enqueue@{enqueue}}
+\index{enqueue@{enqueue}!halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{enqueue()}{enqueue()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1container_1_1_dynamic_queue_ac75c14fe0565e0ee8dc3e7a323033c93} 
+template$<$class T$>$ \\
+template$<$typename... Args$>$ \\
+void \doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin}{halloween::\+container::\+\+Queue\+Mixin}}$<$ T $>$::\+enqueue (\begin{DoxyParamCaption}\item[{Args \&\&...}]{args}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+末尾に要素を追加します。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em args} & 追加する要素のコンストラクタ引数です。 \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classhalloween_1_1container_1_1_dynamic_queue_abfea1034839ed4d83b141b69651fbc14}\index{halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}!dequeue@{dequeue}}
+\index{dequeue@{dequeue}!halloween::container::DynamicQueue$<$ T $>$@{halloween::container::DynamicQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{dequeue()}{dequeue()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1container_1_1_dynamic_queue_abfea1034839ed4d83b141b69651fbc14} 
+template$<$class T$>$ \\
+void \doxymbox{\hyperlink{classhalloween_1_1container_1_1_queue_mixin}{halloween::\+container::\+\+Queue\+Mixin}}$<$ T $>$::\+dequeue (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+先頭の要素を取り出します。 
+
+取り出した要素のデストラクタが呼ばれます。 

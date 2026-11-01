@@ -17,10 +17,14 @@ namespace \doxymbox{\hyperlink{namespacehalloween}{halloween}}
 \begin{DoxyCompactList}\small\item\em コピーを禁止にするためのマクロです。 \end{DoxyCompactList}\item 
 \+\#define \doxymbox{\hyperlink{_macro_define_8h_a6711fbeecc8ecc752ee709509da8b30e}{ALGO\+\_\+\+NOMOVABLE}}(class\+\_\+name)
 \begin{DoxyCompactList}\small\item\em ムーブを禁止にするためのマクロです。 \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{_macro_define_8h_a2539b3fbe8ed25bba81d5a4d8ed98a1d}{ALGO\+\_\+\+STATIC\+\_\+\+CLASS}}(class\+\_\+name)
+\begin{DoxyCompactList}\small\item\em 静的クラスにするためのマクロです。 \end{DoxyCompactList}\item 
 \+\#define \doxymbox{\hyperlink{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}{ALGO\+\_\+\+NODISCARD}}~\+[\+[nodiscard]\+]\+
 \begin{DoxyCompactList}\small\item\em \+[\+[nodiscard]\+]\+ 属性を付与するためのマクロです。 \end{DoxyCompactList}\item 
 \+\#define \doxymbox{\hyperlink{_macro_define_8h_ad2aa33a45853c85e6fa0cbe2e740f75d}{ALGO\+\_\+\+DEFAULT\+\_\+\+NEW\+\_\+\+ALIGNMENT}}~\+\_\+\+\_\+\+STDCPP\+\_\+\+DEFAULT\+\_\+\+NEW\+\_\+\+ALIGNMENT\+\_\+\+\_\+
-\begin{DoxyCompactList}\small\item\em new 演算子のデフォルトアライメントを取得するためのマクロです。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em new 演算子のデフォルトアライメントを取得するためのマクロです。 \end{DoxyCompactList}\item 
+\+\#define \doxymbox{\hyperlink{_macro_define_8h_a22dc9984f4c09fd8e376c98eb5e59c8e}{ALGO\+\_\+\+AS\+\_\+\+NONCONST}}(...)
+\begin{DoxyCompactList}\small\item\em const オーバーロードを呼び出し、戻り値の const を除去して取得するためのマクロです。 \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{詳解}
@@ -56,7 +60,7 @@ Halloween
 
 
 \begin{DoxyParams}[1]{引数}
-\doxymbox{\texttt{in}}  & {\em class\+\_\+name} & クラス名 \\
+\doxymbox{\texttt{in}}  & {\em class\+\_\+name} & クラス名です。 \\
 \hline
 \end{DoxyParams}
 \Hypertarget{_macro_define_8h_a6711fbeecc8ecc752ee709509da8b30e}\index{MacroDefine.h@{MacroDefine.h}!ALGO\_NOMOVABLE@{ALGO\_NOMOVABLE}}
@@ -78,7 +82,28 @@ Halloween
 
 
 \begin{DoxyParams}[1]{引数}
-\doxymbox{\texttt{in}}  & {\em class\+\_\+name} & クラス名 \\
+\doxymbox{\texttt{in}}  & {\em class\+\_\+name} & クラス名です。 \\
+\hline
+\end{DoxyParams}
+\Hypertarget{_macro_define_8h_a2539b3fbe8ed25bba81d5a4d8ed98a1d}\index{MacroDefine.h@{MacroDefine.h}!ALGO\_STATIC\_CLASS@{ALGO\_STATIC\_CLASS}}
+\index{ALGO\_STATIC\_CLASS@{ALGO\_STATIC\_CLASS}!MacroDefine.h@{MacroDefine.h}}
+\doxysubsubsection{\texorpdfstring{ALGO\_STATIC\_CLASS}{ALGO\_STATIC\_CLASS}}
+{\footnotesize\ttfamily \label{_macro_define_8h_a2539b3fbe8ed25bba81d5a4d8ed98a1d} 
+\+\#define ALGO\+\_\+\+STATIC\+\_\+\+CLASS(\begin{DoxyParamCaption}\item[{}]{class\+\_\+name}{}\end{DoxyParamCaption})}
+
+{\bfseries 値:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\textcolor{keyword}{private}:\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ class\_name()\ =\ \textcolor{keywordflow}{default}}
+
+\end{DoxyCode}
+
+
+静的クラスにするためのマクロです。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em class\+\_\+name} & クラス名です。 \\
 \hline
 \end{DoxyParams}
 \Hypertarget{_macro_define_8h_acde782006557fdc16b3500e55f8b1470}\index{MacroDefine.h@{MacroDefine.h}!ALGO\_NODISCARD@{ALGO\_NODISCARD}}
@@ -101,3 +126,25 @@ Halloween
 
 new 演算子のデフォルトアライメントを取得するためのマクロです。 
 
+\Hypertarget{_macro_define_8h_a22dc9984f4c09fd8e376c98eb5e59c8e}\index{MacroDefine.h@{MacroDefine.h}!ALGO\_AS\_NONCONST@{ALGO\_AS\_NONCONST}}
+\index{ALGO\_AS\_NONCONST@{ALGO\_AS\_NONCONST}!MacroDefine.h@{MacroDefine.h}}
+\doxysubsubsection{\texorpdfstring{ALGO\_AS\_NONCONST}{ALGO\_AS\_NONCONST}}
+{\footnotesize\ttfamily \label{_macro_define_8h_a22dc9984f4c09fd8e376c98eb5e59c8e} 
+\+\#define ALGO\+\_\+\+AS\+\_\+\+NONCONST(\begin{DoxyParamCaption}\item[{}]{}...{}\end{DoxyParamCaption})}
+
+{\bfseries 値:\+}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\doxymbox{\hyperlink{classhalloween_1_1util_1_1_algo_util_afe1b461c4f96128a3dee5f45d14829f1}{::halloween::util::AlgoUtil::InvokeAsNonConst}}(\textcolor{keyword}{this},\ [\&](\textcolor{keyword}{const}\ \textcolor{keyword}{auto}*\ p\_self)\ \{\ \(\backslash\)}
+\DoxyCodeLine{\ \ \ \ \textcolor{keywordflow}{return}\ p\_self-\/>\_\_VA\_ARGS\_\_;\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \(\backslash\)}
+\DoxyCodeLine{\})}
+
+\end{DoxyCode}
+
+
+const オーバーロードを呼び出し、戻り値の const を除去して取得するためのマクロです。 
+
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em ...} & const メンバ関数の呼び出しです。 \\
+\hline
+\end{DoxyParams}

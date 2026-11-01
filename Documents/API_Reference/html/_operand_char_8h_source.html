@@ -1,0 +1,215 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ja">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Halloween: D:/project/Framework/Halloween/Halloween/Algo/Include/Halloween/Algorithm/OperandChar.h ソースファイル</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Halloween<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Halloween フレームワーク</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 構築: Doxygen 1.17.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+  init_search();
+});
+</script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1" style="position:absolute;right:8px;top:8px;height:36px;"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon" onmouseover="return searchBox.OnSearchSelectShow()" onmouseout="return searchBox.OnSearchSelectHide()"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="検索" accesskey="S"
+               onfocus="searchBox.OnSearchFieldFocus(true)" 
+               onblur="searchBox.OnSearchFieldFocus(false)" 
+               onkeyup="searchBox.OnSearchFieldChange(event)"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_operand_char_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">読み取り中…</div>
+<div class="SRStatus" id="Searching">検索中…</div>
+<div class="SRStatus" id="NoMatches">一致する文字列を見つけられません</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">OperandChar.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_operand_char_8h.html">[詳解]</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment">// algo</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="_operand_mixin_8h.html">Halloween/Algorithm/OperandMixin.h</a>&quot;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="_macro_define_8h.html">Halloween/Core/MacroDefine.h</a>&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment">// std</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacehalloween_1_1algorithm.html">halloween::algorithm</a> {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="foldopen" id="foldopen00023" data-start="{" data-end="};">
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="classhalloween_1_1algorithm_1_1_operand_char.html">   23</a></span><span class="keyword">class </span><a class="code hl_function" href="classhalloween_1_1algorithm_1_1_operand_char.html#a32d5a576c207a04ac9da637c9bc65d85">OperandChar</a> final : <span class="keyword">public</span> <a class="code hl_class" href="classhalloween_1_1algorithm_1_1_token.html">Token</a>&lt;char, true, OperandChar&gt;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>{</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keyword">using </span>Super = <a class="code hl_class" href="classhalloween_1_1algorithm_1_1_token.html">Token&lt;char, true, OperandChar&gt;</a>;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keyword">using </span>Self = <a class="code hl_function" href="classhalloween_1_1algorithm_1_1_operand_char.html#a32d5a576c207a04ac9da637c9bc65d85">OperandChar</a>;</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="classhalloween_1_1algorithm_1_1_operand_char.html#a6ca39b81fe02757fb25485ed2fc6c271">   39</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="classhalloween_1_1algorithm_1_1_operand_char.html#a6ca39b81fe02757fb25485ed2fc6c271">ValueType</a> = char;</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classhalloween_1_1algorithm_1_1_operand_char.html#ab3d59ed5df4b63f0328bed48e8942884">   50</a></span>    <a class="code hl_define" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classhalloween_1_1algorithm_1_1_operand_char.html#ab3d59ed5df4b63f0328bed48e8942884">InRange</a>(<a class="code hl_typedef" href="classhalloween_1_1algorithm_1_1_operand_char.html#a6ca39b81fe02757fb25485ed2fc6c271">ValueType</a> token) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="classhalloween_1_1algorithm_1_1_operand_char.html#a32d5a576c207a04ac9da637c9bc65d85">   58</a></span>    <a class="code hl_define" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> <span class="keyword">explicit</span> <span class="keyword">constexpr</span> <a class="code hl_function" href="classhalloween_1_1algorithm_1_1_operand_char.html#a32d5a576c207a04ac9da637c9bc65d85">OperandChar</a>() noexcept = default;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="classhalloween_1_1algorithm_1_1_operand_char.html#a1c96dccc0cae1f3f39cbc59da2c8f735">   67</a></span>    <a class="code hl_define" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> explicit constexpr <a class="code hl_function" href="classhalloween_1_1algorithm_1_1_operand_char.html#a32d5a576c207a04ac9da637c9bc65d85">OperandChar</a>(<a class="code hl_typedef" href="classhalloween_1_1algorithm_1_1_operand_char.html#a6ca39b81fe02757fb25485ed2fc6c271">ValueType</a> value) noexcept;</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span> </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>public:</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno"><a class="line" href="classhalloween_1_1algorithm_1_1_operand_char.html#a4a93f1d22361fbe52cb62409e25b38f2">   75</a></span>    <a class="code hl_define" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> constexpr <a class="code hl_typedef" href="classhalloween_1_1algorithm_1_1_operand_char.html#a6ca39b81fe02757fb25485ed2fc6c271">ValueType</a> <a class="code hl_function" href="classhalloween_1_1algorithm_1_1_operand_char.html#a4a93f1d22361fbe52cb62409e25b38f2">get</a>() const noexcept;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span> </div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>public:</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno"><a class="line" href="classhalloween_1_1algorithm_1_1_operand_char.html#a8f8e4d0a95b2aa93eca9114a23b99ba0">   87</a></span>    <a class="code hl_define" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> constexpr Result <a class="code hl_function" href="classhalloween_1_1algorithm_1_1_operand_char.html#a8f8e4d0a95b2aa93eca9114a23b99ba0">add</a>(<a class="code hl_function" href="classhalloween_1_1algorithm_1_1_operand_char.html#a32d5a576c207a04ac9da637c9bc65d85">OperandChar</a> operand) const noexcept;</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno"><a class="line" href="classhalloween_1_1algorithm_1_1_operand_char.html#a5bd73b22a2c556cb0cc3d808bc6230dd">   98</a></span>    <a class="code hl_define" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> constexpr Result <a class="code hl_function" href="classhalloween_1_1algorithm_1_1_operand_char.html#a5bd73b22a2c556cb0cc3d808bc6230dd">sub</a>(<a class="code hl_function" href="classhalloween_1_1algorithm_1_1_operand_char.html#a32d5a576c207a04ac9da637c9bc65d85">OperandChar</a> operand) const noexcept;</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span></div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno"><a class="line" href="classhalloween_1_1algorithm_1_1_operand_char.html#ab694b3be61d803b6078fea34187913d6">  109</a></span>    <a class="code hl_define" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> constexpr Result <a class="code hl_function" href="classhalloween_1_1algorithm_1_1_operand_char.html#ab694b3be61d803b6078fea34187913d6">mul</a>(<a class="code hl_function" href="classhalloween_1_1algorithm_1_1_operand_char.html#a32d5a576c207a04ac9da637c9bc65d85">OperandChar</a> operand) const noexcept;</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span></div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno"><a class="line" href="classhalloween_1_1algorithm_1_1_operand_char.html#a2703c84e5cdc70263854456ca42c0507">  120</a></span>    <a class="code hl_define" href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a> constexpr Result <a class="code hl_function" href="classhalloween_1_1algorithm_1_1_operand_char.html#a2703c84e5cdc70263854456ca42c0507">div</a>(<a class="code hl_function" href="classhalloween_1_1algorithm_1_1_operand_char.html#a32d5a576c207a04ac9da637c9bc65d85">OperandChar</a> operand) const noexcept;</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span> </div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>private:</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    static constexpr <a class="code hl_typedef" href="classhalloween_1_1algorithm_1_1_operand_char.html#a6ca39b81fe02757fb25485ed2fc6c271">ValueType</a> cMin = <span class="charliteral">&#39;0&#39;</span>; </div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    static constexpr <a class="code hl_typedef" href="classhalloween_1_1algorithm_1_1_operand_char.html#a6ca39b81fe02757fb25485ed2fc6c271">ValueType</a> cMax = <span class="charliteral">&#39;9&#39;</span>; </div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span> </div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>private:</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>    using NumericType = std::int8_t;</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span> </div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>private:</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>    static constexpr NumericType cMinOperand = 0; </div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>    static constexpr NumericType cMaxOperand = 9; </div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span> </div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>private:</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    static constexpr <span class="keywordtype">bool</span> inRange_(NumericType operand) noexcept;</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span></div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>    static constexpr NumericType toOperand_(<a class="code hl_typedef" href="classhalloween_1_1algorithm_1_1_operand_char.html#a6ca39b81fe02757fb25485ed2fc6c271">ValueType</a> code) noexcept;</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span></div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>    static constexpr <a class="code hl_function" href="classhalloween_1_1algorithm_1_1_operand_char.html#a32d5a576c207a04ac9da637c9bc65d85">OperandChar</a> toToken_(NumericType operand) noexcept;</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span> </div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>private:</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>    NumericType mOperand = cMinOperand; </div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>};</div>
+</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>} <span class="comment">// namespace halloween::algorithm</span></div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span><span class="preprocessor">#include &quot;Halloween/Algorithm/OperandChar.hpp&quot;</span></div>
+<div class="ttc" id="a_macro_define_8h_html"><div class="ttname"><a href="_macro_define_8h.html">MacroDefine.h</a></div><div class="ttdoc">マクロ定義です。</div></div>
+<div class="ttc" id="a_macro_define_8h_html_acde782006557fdc16b3500e55f8b1470"><div class="ttname"><a href="_macro_define_8h.html#acde782006557fdc16b3500e55f8b1470">ALGO_NODISCARD</a></div><div class="ttdeci">#define ALGO_NODISCARD</div><div class="ttdoc">[[nodiscard]] 属性を付与するためのマクロです。</div><div class="ttdef"><b>Definition</b> MacroDefine.h:43</div></div>
+<div class="ttc" id="a_operand_mixin_8h_html"><div class="ttname"><a href="_operand_mixin_8h.html">OperandMixin.h</a></div><div class="ttdoc">逆ポーランド記法で使用するオペランドの Mixin です。</div></div>
+<div class="ttc" id="aclasshalloween_1_1algorithm_1_1_operand_char_html_a2703c84e5cdc70263854456ca42c0507"><div class="ttname"><a href="classhalloween_1_1algorithm_1_1_operand_char.html#a2703c84e5cdc70263854456ca42c0507">halloween::algorithm::OperandChar::div</a></div><div class="ttdeci">ALGO_NODISCARD constexpr Result div(OperandChar operand) const noexcept</div><div class="ttdoc">除算処理です。</div></div>
+<div class="ttc" id="aclasshalloween_1_1algorithm_1_1_operand_char_html_a32d5a576c207a04ac9da637c9bc65d85"><div class="ttname"><a href="classhalloween_1_1algorithm_1_1_operand_char.html#a32d5a576c207a04ac9da637c9bc65d85">halloween::algorithm::OperandChar::OperandChar</a></div><div class="ttdeci">ALGO_NODISCARD constexpr OperandChar() noexcept=default</div><div class="ttdoc">コンストラクタです。</div></div>
+<div class="ttc" id="aclasshalloween_1_1algorithm_1_1_operand_char_html_a4a93f1d22361fbe52cb62409e25b38f2"><div class="ttname"><a href="classhalloween_1_1algorithm_1_1_operand_char.html#a4a93f1d22361fbe52cb62409e25b38f2">halloween::algorithm::OperandChar::get</a></div><div class="ttdeci">ALGO_NODISCARD constexpr ValueType get() const noexcept</div><div class="ttdoc">オペランドの値を取得します。</div></div>
+<div class="ttc" id="aclasshalloween_1_1algorithm_1_1_operand_char_html_a5bd73b22a2c556cb0cc3d808bc6230dd"><div class="ttname"><a href="classhalloween_1_1algorithm_1_1_operand_char.html#a5bd73b22a2c556cb0cc3d808bc6230dd">halloween::algorithm::OperandChar::sub</a></div><div class="ttdeci">ALGO_NODISCARD constexpr Result sub(OperandChar operand) const noexcept</div><div class="ttdoc">減算処理です。</div></div>
+<div class="ttc" id="aclasshalloween_1_1algorithm_1_1_operand_char_html_a6ca39b81fe02757fb25485ed2fc6c271"><div class="ttname"><a href="classhalloween_1_1algorithm_1_1_operand_char.html#a6ca39b81fe02757fb25485ed2fc6c271">halloween::algorithm::OperandChar::ValueType</a></div><div class="ttdeci">char ValueType</div><div class="ttdoc">トークンの値型です。</div><div class="ttdef"><b>Definition</b> OperandChar.h:39</div></div>
+<div class="ttc" id="aclasshalloween_1_1algorithm_1_1_operand_char_html_a8f8e4d0a95b2aa93eca9114a23b99ba0"><div class="ttname"><a href="classhalloween_1_1algorithm_1_1_operand_char.html#a8f8e4d0a95b2aa93eca9114a23b99ba0">halloween::algorithm::OperandChar::add</a></div><div class="ttdeci">ALGO_NODISCARD constexpr Result add(OperandChar operand) const noexcept</div><div class="ttdoc">加算処理です。</div></div>
+<div class="ttc" id="aclasshalloween_1_1algorithm_1_1_operand_char_html_ab3d59ed5df4b63f0328bed48e8942884"><div class="ttname"><a href="classhalloween_1_1algorithm_1_1_operand_char.html#ab3d59ed5df4b63f0328bed48e8942884">halloween::algorithm::OperandChar::InRange</a></div><div class="ttdeci">static ALGO_NODISCARD constexpr bool InRange(ValueType token) noexcept</div><div class="ttdoc">トークンが有効な値の範囲内か取得</div></div>
+<div class="ttc" id="aclasshalloween_1_1algorithm_1_1_operand_char_html_ab694b3be61d803b6078fea34187913d6"><div class="ttname"><a href="classhalloween_1_1algorithm_1_1_operand_char.html#ab694b3be61d803b6078fea34187913d6">halloween::algorithm::OperandChar::mul</a></div><div class="ttdeci">ALGO_NODISCARD constexpr Result mul(OperandChar operand) const noexcept</div><div class="ttdoc">乗算処理です。</div></div>
+<div class="ttc" id="aclasshalloween_1_1algorithm_1_1_token_html"><div class="ttname"><a href="classhalloween_1_1algorithm_1_1_token.html">halloween::algorithm::Token</a></div><div class="ttdoc">逆ポーランド記法で使用するトークンです。</div><div class="ttdef"><b>Definition</b> Token.h:53</div></div>
+<div class="ttc" id="anamespacehalloween_1_1algorithm_html"><div class="ttname"><a href="namespacehalloween_1_1algorithm.html">halloween::algorithm</a></div><div class="ttdef"><b>Definition</b> Job.h:14</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_275089585c7fc1b5fd5d7d42c69cb1da.html">D:</a></li><li class="navelem"><a href="dir_8733143adb4ffc9d3adaf92c8c3bb04e.html">project</a></li><li class="navelem"><a href="dir_81a70484d2b5e20d641859d38d95f4d3.html">Framework</a></li><li class="navelem"><a href="dir_ff4439fb9bcfbb375abb5a2c654238ae.html">Halloween</a></li><li class="navelem"><a href="dir_c1d009576135ab3510765b0b79e5e55d.html">Halloween</a></li><li class="navelem"><a href="dir_8b062a22c2dd6a5a4d408bf5e1515b4d.html">Algo</a></li><li class="navelem"><a href="dir_1fa9f8d0b646b147f5bfe9a44c8ef186.html">Include</a></li><li class="navelem"><a href="dir_22b566b251121d86ec7c3430c80bd13b.html">Halloween</a></li><li class="navelem"><a href="dir_f519526b4c2362bc7650c569b8c946b2.html">Algorithm</a></li><li class="navelem"><a href="_operand_char_8h.html">OperandChar.h</a></li>
+    <li class="footer">構築: <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+</body>
+</html>

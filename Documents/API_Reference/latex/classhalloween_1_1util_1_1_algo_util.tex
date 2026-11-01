@@ -1,0 +1,46 @@
+\doxysection{halloween::\+util::\+Algo\+Util クラス}
+\hypertarget{classhalloween_1_1util_1_1_algo_util}{}\label{classhalloween_1_1util_1_1_algo_util}\index{halloween::util::AlgoUtil@{halloween::util::AlgoUtil}}
+
+
+{\ttfamily \+\#include $<$Algo\+Util.\+h$>$}
+
+\doxysubsubsection*{静的公開メンバ関数}
+\begin{DoxyCompactItemize}
+\item 
+{\footnotesize template$<$Non\+Const\+Pointee Self\+Ptr, std::\+invocable$<$ \doxymbox{\hyperlink{namespacehalloween_a79b15f40c642931b181cd5a7a5ca1155}{Add\+Const\+Pointee}}$<$ Self\+Ptr $>$ $>$ Invoker$>$ }\\static constexpr decltype(auto) \doxymbox{\hyperlink{classhalloween_1_1util_1_1_algo_util_afe1b461c4f96128a3dee5f45d14829f1}{Invoke\+As\+Non\+Const}} (Self\+Ptr p\+\_\+self, Invoker \&\&invoker)
+\begin{DoxyCompactList}\small\item\em const オーバーロードを呼び出し、戻り値の const を除去して取得します。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\label{classhalloween_1_1util_1_1_algo_util_doc-func-members}
+\Hypertarget{classhalloween_1_1util_1_1_algo_util_doc-func-members}
+\doxysubsection{関数詳解}
+\Hypertarget{classhalloween_1_1util_1_1_algo_util_afe1b461c4f96128a3dee5f45d14829f1}\index{halloween::util::AlgoUtil@{halloween::util::AlgoUtil}!InvokeAsNonConst@{InvokeAsNonConst}}
+\index{InvokeAsNonConst@{InvokeAsNonConst}!halloween::util::AlgoUtil@{halloween::util::AlgoUtil}}
+\doxysubsubsection{\texorpdfstring{InvokeAsNonConst()}{InvokeAsNonConst()}}
+{\footnotesize\ttfamily \label{classhalloween_1_1util_1_1_algo_util_afe1b461c4f96128a3dee5f45d14829f1} 
+template$<$Non\+Const\+Pointee Self\+Ptr, std::\+invocable$<$ \doxymbox{\hyperlink{namespacehalloween_a79b15f40c642931b181cd5a7a5ca1155}{Add\+Const\+Pointee}}$<$ Self\+Ptr $>$ $>$ Invoker$>$ \\
+constexpr decltype(auto) halloween::\+util::\+\+Algo\+Util::\+\+Invoke\+As\+Non\+Const (\begin{DoxyParamCaption}\item[{Self\+Ptr}]{p\+\_\+self}{, }\item[{Invoker \&\&}]{invoker}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [constexpr]}}
+
+
+
+const オーバーロードを呼び出し、戻り値の const を除去して取得します。 
+
+int\texorpdfstring{$\ast$}{*} get(), const int\texorpdfstring{$\ast$}{*} get() const のような const オーバーロードを持つ関数に対して、 非 const オーバーロードの戻り値を取得するための関数です。
+
+
+\begin{DoxyTemplParams}{テンプレート引数}
+{\em Self\+Ptr} & 非 const オブジェクトのポインタ型です。 \\
+\hline
+{\em Invoker} & const 関数を呼び出すための関数オブジェクト型です。\\
+\hline
+\end{DoxyTemplParams}
+
+\begin{DoxyParams}[1]{引数}
+\doxymbox{\texttt{in}}  & {\em p\+\_\+self} & 非 const オブジェクトのポインタです。 \\
+\hline
+\doxymbox{\texttt{in}}  & {\em invoker} & const 関数を呼び出すための関数オブジェクトです。\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{戻り値}
+const オーバーロードの戻り値の const を除去した値を返します。 
+\end{DoxyReturn}

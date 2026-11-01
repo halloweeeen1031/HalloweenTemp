@@ -10,6 +10,7 @@ var classhalloween_1_1container_1_1_dynamic_stack =
     [ "isFull", "classhalloween_1_1container_1_1_dynamic_stack.html#ae97d9e592904b2f14fdde5de8a6c7cf4", null ],
     [ "top", "classhalloween_1_1container_1_1_dynamic_stack.html#a0e71804912ed2706b0271c19eb5071ad", null ],
     [ "top", "classhalloween_1_1container_1_1_dynamic_stack.html#ac71558f6f057acdd3a18d095da297be1", null ],
+    [ "size", "classhalloween_1_1container_1_1_dynamic_stack.html#a76af114e871d6a93dc8d4b8bc6ae1731", null ],
     [ "allocate", "classhalloween_1_1container_1_1_dynamic_stack.html#ad283705962a9ddd594b4adf6ed87760b", null ],
     [ "free", "classhalloween_1_1container_1_1_dynamic_stack.html#a35c9a11814543902a5cf7055cf3c694f", null ],
     [ "push", "classhalloween_1_1container_1_1_dynamic_stack.html#a8afe4a2dcafb370156cb7dfc65b39b5a", null ],
