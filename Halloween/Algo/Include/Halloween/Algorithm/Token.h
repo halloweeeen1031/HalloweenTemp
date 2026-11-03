@@ -50,7 +50,7 @@ concept Operator = requires (const T& t) {
  *  @tparam Derived   継承先のクラスです。
  */
 template<typename T, bool IsOperand, class Derived>
-class Token;
+class TokenA;
 //------------------------------------------------------------------------------
 } // namespace halloween::algorithm
 //------------------------------------------------------------------------------
