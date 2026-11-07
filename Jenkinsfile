@@ -7,7 +7,7 @@ pipeline{
     stages{
         stage("Checkout"){
             steps{
-                echo "========executing A========"
+                checkout(scm: scm, changelog: false)
             }
         }
     }
