@@ -4,7 +4,7 @@ pipeline{
 
     options{
         // デフォルトの自動チェックアウトをスキップ
-        skipDefaultCheckout()
+        // skipDefaultCheckout()
     }
 
     stages{
