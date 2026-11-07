@@ -10,9 +10,6 @@ pipeline{
     stages{
         stage("Checkout"){
             steps{
-                echo ''
-                echo "==== Checkout SCM ===="
-
                 checkout scm
             }
         }
