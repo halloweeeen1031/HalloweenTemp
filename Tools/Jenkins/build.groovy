@@ -34,7 +34,7 @@ def build () {
 
     // MSBuild を実行
     def exitCode = bat(
-        script: "\"${params.MSBUILD_PATH}\" \"%WORKSPACE%\\${params.SOLUTION_PATH}\" ${buildArgs()}",
+        script: "\"${env.MSBUILD_PATH}\" \"%WORKSPACE%\\${params.SOLUTION_PATH}\" ${buildArgs()}",
         returnStatus: true
     ).toInteger()
 
