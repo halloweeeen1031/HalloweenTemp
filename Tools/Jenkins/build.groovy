@@ -1,6 +1,6 @@
 // 必須パラメータが存在するか取得
 def exists() {
-    return params.MSBUILD_PATH?.trim() && params.SOLUTION_PATH?.trim()
+    return env.MSBUILD_PATH?.trim() && params.SOLUTION_PATH?.trim()
 }
 
 // MSBuild に渡す引数を構築
