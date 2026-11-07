@@ -10,6 +10,11 @@ pipeline{
     stages{
         stage("Checkout"){
             steps{
+                echo ''
+                echo '================================'
+                echo 'Checkout'
+                echo '================================'
+
                 checkout scm
             }
         }
