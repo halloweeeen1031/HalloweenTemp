@@ -11,11 +11,25 @@ pipeline{
         // GitHub リポジトリからチェックアウト
         stage("Checkout"){
             steps{
-                echo "\n============= Checkout Start =============\n"
+                echo "\n============ Checkout Start ============\n"
 
                 checkout scm
 
-                echo "\n============ Checkout Complete ============\n"
+                echo "\n============ Checkout Completed ============\n"
+            }
+        }
+
+        // ビルド
+        stage("Build"){
+            steps{
+                script{
+                    echo "\n============ Build Start ============\n"
+
+                    def builder = load "Tools/Jenkins/build.groovy"
+                    builder.build()
+
+                    echo "\n============ Build Completed ============\n"
+                }
             }
         }
     }
