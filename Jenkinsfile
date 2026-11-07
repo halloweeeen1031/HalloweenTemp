@@ -7,7 +7,7 @@ pipeline{
     stages{
         stage("Checkout"){
             steps{
-                checkout(scm: scm, changelog: false)
+                checkout(scm: scm, changelog: true)
             }
         }
     }
