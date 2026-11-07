@@ -25,7 +25,7 @@ pipeline{
                 script{
                     echo "\n============ Build Start ============\n"
 
-                    def builder = load "Tools\\Jenkins\\build.groovy"
+                    def builder = load "${env.WORKSPACE}/Tools/Jenkins/build.groovy"
                     builder.build()
 
                     echo "\n============ Build Completed ============\n"
