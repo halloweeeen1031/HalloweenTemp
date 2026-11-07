@@ -8,9 +8,10 @@ pipeline{
     }
 
     stages{
+        // GitHub リポジトリからチェックアウト
         stage("Checkout"){
             steps{
-                echo "\n================ Checkout ================\n"
+                echo "\n============= Checkout Start =============\n"
 
                 checkout scm
 
