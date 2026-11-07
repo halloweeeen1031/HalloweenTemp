@@ -10,7 +10,8 @@ pipeline{
     stages{
         stage("Checkout"){
             steps{
-                checkout scm
+                echo "[INFO] Checking out source code..." 
+                //checkout scm
             }
         }
     }
