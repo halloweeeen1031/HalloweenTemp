@@ -4,16 +4,14 @@ pipeline{
 
     options{
         // デフォルトの自動チェックアウトをスキップ
-        // skipDefaultCheckout()
+        skipDefaultCheckout()
     }
 
     stages{
         stage("Checkout"){
             steps{
-                echo "[INFO] Checking out source code..." 
-                //checkout scm
+                checkout scm
             }
         }
     }
-
 }
