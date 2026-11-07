@@ -42,3 +42,5 @@ def build () {
         error "MSBuild の実行に失敗しました。終了コード: ${exitCode}"
     }
 }
+
+return this
