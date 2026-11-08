@@ -7,7 +7,7 @@ def archive() {
 
     archiveArtifacts(
         artifacts:          artifacts,
-        exclude:            "${base_path}/**/*Test*", // テスト関連は除く
+        excludes:           "${base_path}/**/*Test*", // テスト関連は除く
         allowEmptyArchive:  false,
         fingerprint:        true
     )
