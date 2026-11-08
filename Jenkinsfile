@@ -33,6 +33,7 @@ pipeline{
             }
         }
 
+        // アーカイブ
         stage("Archive"){
             steps{
                 script{
@@ -42,6 +43,20 @@ pipeline{
                     archiver.archive()
 
                     echo "\n============ Archive Completed ============\n"
+                }
+            }
+        }
+
+        // テスト
+        stage("Test"){
+            steps{
+                script{
+                    echo "\n============ Test Start ============\n"
+
+                    def tester = load "Tools/Jenkins/test.groovy"
+                    tester.test()
+
+                    echo "\n============ Test Completed ============\n"
                 }
             }
         }
