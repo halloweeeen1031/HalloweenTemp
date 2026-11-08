@@ -60,5 +60,18 @@ pipeline{
                 }
             }
         }
+
+        // ドキュメント生成
+        stage("Generate Documents"){
+            steps{
+                script{
+                    echo "\n============ Generate Documents Start ============\n"
+
+                    def docGenerator = load "Tools/Jenkins/genDoc.groovy"
+                    docGenerator.generate()
+
+                    echo "\n============ Generate Documents Completed ============\n"
+                }
+            }
     }
 }
