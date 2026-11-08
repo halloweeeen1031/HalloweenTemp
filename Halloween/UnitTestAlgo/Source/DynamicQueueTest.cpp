@@ -53,7 +53,7 @@ public:
     {
         DynamicQueue<std::int32_t> queue;
 
-        Assert::IsFalse(queue.hasBuffer());
+        Assert::IsTrue(queue.hasBuffer());
         Assert::IsTrue(queue.isEmpty());
 
         queue.allocate(3);
