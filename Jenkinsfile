@@ -69,6 +69,7 @@ pipeline{
 
                     def docGenerator = load "Tools/Jenkins/genDoc.groovy"
                     docGenerator.generate()
+                    docGenerator.archive()
 
                     echo "\n============ Generate Documents Completed ============\n"
                 }
