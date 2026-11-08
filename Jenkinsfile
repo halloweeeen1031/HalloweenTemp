@@ -32,5 +32,16 @@ pipeline{
                 }
             }
         }
+
+        stage("Archive"){
+            steps{
+                echo "\n============ Archive Start ============\n"
+
+                def archiver = load "Tools/Jenkins/archive.groovy"
+                archiver.archive()
+
+                echo "\n============ Archive Completed ============\n"
+            }
+        }
     }
 }
