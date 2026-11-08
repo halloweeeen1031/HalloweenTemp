@@ -26,7 +26,7 @@ def test() {
     }
 
     // テスト対象の .dll ファイル
-    def dllFiles = "%WORKSPACE%/${params.PLATFORM}/${params.CONFIGURATION}/UnitTest*/*.dll"
+    def dllFiles = "%WORKSPACE%/${params.BUILD_PATH}/${params.PLATFORM}/${params.CONFIGURATION}/UnitTest*/*.dll"
 
     // VSTest を実行
     def exitCode = bat(
