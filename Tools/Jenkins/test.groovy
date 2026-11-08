@@ -8,7 +8,7 @@ def buildArgs() {
     // コマンドラインオプション
     def options = [
         '/Platform' : params.PLATFORM,
-        '/Logger'   : "console;verbosity=normal",
+        '/Logger'   : "console;verbosity=detailed",
     ]
 
     // オプション引数の生成
