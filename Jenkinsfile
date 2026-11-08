@@ -76,4 +76,18 @@ pipeline{
             }
         }
     }
+
+    post {
+        success {
+            slackSend(
+                color:   'good',
+                message: """
+                    :white_check_mark: ビルド成功
+                    Job: ${env.JOB_NAME}
+                    Build Number: ${env.BUILD_NUMBER}
+                    URL: ${env.BUILD_URL}
+                """
+            )
+        }
+    }
 }
