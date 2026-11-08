@@ -11,7 +11,7 @@ def generate() {
 
     // Doxygen を実行
     def exitCode = bat(
-        script: """ doxygen -g "%WORKSPACE%/${params.DOXYGEN_PATH}" """,
+        script: """ doxygen -g "%WORKSPACE%/${params.DOXYFILE_PATH}" """,
         returnStatus: true
     ).toInteger()
 
