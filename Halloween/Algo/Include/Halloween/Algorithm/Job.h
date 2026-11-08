@@ -16,7 +16,7 @@ namespace halloween::algorithm {
 /*!
  *  @brief ラウンドロビン・スケジューリングで使用するジョブです。
  */
-struct JobA final
+struct Job final
 {
 public:
     /*!
