@@ -73,5 +73,6 @@ pipeline{
                     echo "\n============ Generate Documents Completed ============\n"
                 }
             }
+        }
     }
 }
