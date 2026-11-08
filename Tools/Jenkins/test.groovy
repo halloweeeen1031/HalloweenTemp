@@ -22,7 +22,7 @@ def buildArgs() {
 def test() {
 
     if (!exists()) {
-        error "必須パラメータ (VSTEST_PATH) が設定されていません。"
+        error "\n必須パラメータ (VSTEST_PATH) が設定されていません。\n"
     }
 
     // テスト対象の .dll ファイル
@@ -35,7 +35,7 @@ def test() {
     ).toInteger()
 
     if (exitCode != 0) {
-        error "VSTest の実行に失敗しました。終了コード: ${exitCode}"
+        error "\nVSTest の実行に失敗しました。終了コード: ${exitCode}\n"
     }
 }
 
