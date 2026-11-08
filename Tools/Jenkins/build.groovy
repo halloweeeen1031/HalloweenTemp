@@ -13,7 +13,7 @@ def buildArgs() {
 
     // プロパティ引数の生成
     def args = properties.findAll{ k, v -> v }
-                        .collect{ k, v -> """/p:${k}="${v}" """ }
+                        .collect{ k, v -> "/p:${k}=\""${v}\"" }
 
     // 共通ビルドオプションを追加
     args += [
