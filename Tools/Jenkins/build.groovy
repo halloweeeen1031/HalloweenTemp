@@ -29,7 +29,7 @@ def buildArgs() {
 def build () {
 
     if (!exists()) {
-        error "\n必須パラメータ (MSBUILD_PATH or SOLUTION_PATH) が設定されていません。\n"
+        error "必須パラメータ (MSBUILD_PATH or SOLUTION_PATH) が設定されていません。\n"
     }
 
     // MSBuild を実行
@@ -39,7 +39,7 @@ def build () {
     ).toInteger()
 
     if (exitCode != 0) {
-        error "\nMSBuild の実行に失敗しました。終了コード: ${exitCode}\n"
+        error "MSBuild の実行に失敗しました。終了コード: ${exitCode}\n"
     }
 }
 
