@@ -35,12 +35,14 @@ pipeline{
 
         stage("Archive"){
             steps{
-                echo "\n============ Archive Start ============\n"
+                script{
+                    echo "\n============ Archive Start ============\n"
 
-                def archiver = load "Tools/Jenkins/archive.groovy"
-                archiver.archive()
+                    def archiver = load "Tools/Jenkins/archive.groovy"
+                    archiver.archive()
 
-                echo "\n============ Archive Completed ============\n"
+                    echo "\n============ Archive Completed ============\n"
+                }
             }
         }
     }
