@@ -27,7 +27,6 @@ def buildArgs() {
 
 // ビルド処理
 def build () {
-
     if (!exists()) {
         error "必須パラメータ (MSBUILD_PATH or SOLUTION_PATH) が設定されていません。\n"
     }
